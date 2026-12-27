@@ -1,6 +1,6 @@
 # The alphabet
 
-70 sounds: the whole Sanskrit alphabet, and 21 added to it. **Added sounds are in bold.**
+71 sounds: the whole Sanskrit alphabet, and 22 added to it. **Added sounds are in bold.**
 
 **Decided:** the sounds, their places in the grid, the lengths, and the use of sandhi for ḥ and ṁ (27 December 2026).
 **Meanings:** those of the Sanskrit sounds come from the mantra books; the short English words are Claude's glosses. The added sounds have no accepted meaning yet. Ideas for them are in [claude-proposals/added-sounds.md](claude-proposals/added-sounds.md).
@@ -12,7 +12,7 @@ A long vowel is the same meaning, sustained.
 | | Half a beat | One beat | Two beats: sustained |
 |---|---|---|---|
 | source | | a अ source, beginning | ā आ source, sustained |
-| will | | i इ the will to create | ī ई the will, sustained |
+| will | **ĭ** | i इ the will to create | ī ई the will, sustained |
 | expansion | **ŭ** | u उ expansion | ū ऊ thins out, dissolves |
 | spark | | r̥ ऋ a flash | r̥̄ ॠ the spark, sustained |
 | stillness | | l̥ ऌ settling | l̥̄ ॡ stillness, sustained |
@@ -22,7 +22,8 @@ A long vowel is the same meaning, sustained.
 - a + i = e and a + u = o. Adding a again gives ai and au, so the second a is what sustains them.
 - In aiṁ and auṁ, sutra 1 goes straight to the sustained form.
 - This differs from Sanskrit, where e and o take two beats.
-- ŭ is the Tamil kutriyalugaram.
+- ŭ is the Tamil kutriyalugaram, and ĭ is its partner, the kutriyalikaram: a u and an i of half a beat.*
+- ĭ is used to join infixes (sutra 4).
 
 ## Stops, with ḥ and ṁ worked out for each row
 ḥ (*visarga*) is release. ṁ (*anusvara*) is joining. Each takes the shape of the row that follows it, as in Sanskrit sandhi, so these are not extra letters.

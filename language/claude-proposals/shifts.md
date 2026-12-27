@@ -27,7 +27,7 @@ In the grid, a column already changes the *word*: k is solid, g is heat. If g we
 
 | Place in the root | What it carries |
 |---|---|
-| **first consonant** | the idea. All 70 sounds count, as in the grid. It never shifts |
+| **first consonant** | the idea. All the sounds that may stand in a root count, as in the grid. It never shifts |
 | **first vowel** | the time |
 | **last consonant** | its **row** says what the idea is about; its **column** is grammar |
 

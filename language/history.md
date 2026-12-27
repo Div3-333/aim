@@ -16,7 +16,8 @@ Shown with *tap* and *ata* in the root *guk*. "Clashes" are test words with two 
 | 6 | founder | guḥtappuḥk, guḥtapuḥk | gaḥtoḥk, gḥvaḥtak | 21,789 of 1,869,351 | without the doubling, slots 1 and 2 were the same word (481,059 clashes); ḥ stood after a consonant; the founder had a better idea before it was written up | this page only |
 | 7 | founder | guḥtappuk, gutapuḥk | gataʔuk, guʔatak | 37,179 of 1,985,721 | replaced by the founder's nasal form, which had fewer clashes on the same test (30,534 against 38,148) | `8393ac3` |
 | 8 | founder | guntappuk, gutapuḥk | gataʔuk, gunnatak | 30,534 of 1,822,458 | a nasal before a consonant already marks a prefix (sutra 3), so it had two jobs | `7e69f78` |
-| **9** | **founder** | **guttappuk, gutapuḥk** | **gataʔuk, gunnatak** | 30,534 of 1,822,458 | **current** | see [sutras.md](sutras.md) |
+| 9 | founder | guttappuk, gutapuḥk | gataʔuk, gunnatak | 30,534 of 1,822,458 | the founder: "getting too complicated". Each case had its own mark, and long roots and infixes needed more fixes | `1f964e6` |
+| **10** | **founder** | **gĭtapyuk, guytapĭkŭ** | gatok, gvatak, by sandhi (open) | 131,088 of 2,712,768, all with a vowel-first infix | **current** | see [sutras.md](sutras.md) |
 
 **The shapes, as the founder wrote them** (h is visarga, ? the glottal stop, n a nasal)
 
@@ -28,6 +29,7 @@ Shown with *tap* and *ata* in the root *guk*. "Clashes" are test words with two 
 | 7 | C(VhCVC)VC, CV(CVCVh)C | C(VCV?)VC, CV(?VCV)C |
 | 8 | C(VnCVC)VC, CV(CVCVh)C | C(VCV?)VC, CV(nnVCV)C |
 | 9 | C(VC[harden]CVC)VC, CV(CVCVh)C | C(VCV?)VC, CV(nnVCV)C |
+| 10 | C(iCVCi)VC, CV(iCVCi)C, where i is the half-beat ĭ | already VCV; not spelled out |
 
 What never changed: the four slots, the layer each one changes, and that bliss is closed to infixes.
 
@@ -51,6 +53,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | the deep row q, ħ, ʕ, ʔ; the gum row ṟ, ṉ | the founder set new rows: ʔ q γ ġ ʕ, and ṯ, ḏ, ṉ; ħ moved to the hisses and ṟ to the holders | `c648842` |
 | two gaps in the gum row, no partner for v, none for ṣ | the founder asked for a full grid: ṯh, ḏh, w and ẓ were added | `f4ffb5c` |
 | kṣ counted as a letter | the founder: it is a joined pair | `f4ffb5c` |
+| 70 sounds | the founder added ĭ, so that infixes can be joined | `1f964e6` |
 | ʔ may start a root | the founder: ʔ, ṁ and ḥ are forbidden in a root | this page only |
 
 ## Grammar and joining (all Claude's proposals)

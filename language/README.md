@@ -41,13 +41,13 @@ Status: first notes, 27 December 2026. The pages here hold what the founder has 
 
 Before another vowel, a long vowel joins as in Sanskrit (ā + i = e, ā + u = o). No glide is added. Known cost: e can come from a or ā with i or ī, and o from a or ā with u or ū, so the length is not heard after joining. Sutra 1 names short a, so ā + i + ṁ gives eṁ.
 
-**The alphabet (27 December 2026).** 70 sounds in one grid: the whole Sanskrit alphabet and 21 more. See [alphabet.md](alphabet.md).
+**The alphabet (27 December 2026).** 71 sounds in one grid: the whole Sanskrit alphabet and 22 more. See [alphabet.md](alphabet.md).
 
 **Grammar by shifting (27 December 2026).** Moving a consonant across its row, or changing a vowel, is a grammatical operation. See [shifts.md](shifts.md).
 
 **Roots (27 December 2026).** CVC, up to CVCVC. Each place is a layer of being, from body to bliss. See [roots.md](roots.md).
 
-**Sutras 2 and 3 (27 December 2026).** A lone nasal in the middle marks a suffix; a nasal before a consonant marks a prefix. **Sutra 4:** an infix goes in after the layer it changes, and a mark at its edge shows which. See [sutras.md](sutras.md).
+**Sutras 2 and 3 (27 December 2026).** A lone nasal in the middle marks a suffix; a nasal before a consonant marks a prefix. **Sutra 4:** an infix goes in after the layer it changes, and a half-beat ĭ at each end shows where it begins and stops. See [sutras.md](sutras.md).
 
 ## The name
 

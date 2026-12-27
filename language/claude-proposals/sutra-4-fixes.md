@@ -1,61 +1,54 @@
-# Sutra 4: small fixes
+# Sutra 4: what is left to settle
 
-**Not accepted. These are Claude's ideas, kept here until the founder says yes.** The rule they fix is in [sutras.md](../sutras.md).
+**Not accepted. These are Claude's ideas, kept here until the founder says yes.** The rule is in [sutras.md](../sutras.md).
 
-## What clashes as written
+## The main one: every infix gets ĭ at both ends
+**Step 1 becomes the same for all infixes:** put ĭ in front and ĭ behind, whether the infix starts with a consonant or a vowel. Steps 2 to 4 stay as they are.
 
-| Word | Could be | Or |
+*ata* becomes ĭataĭ, and ĭ beside a vowel glides to y, so it is said *yatay*.
+
+| Root | Slot | Put in | By sandhi | With ĭ at both ends |
+|---|---|---|---|---|
+| guk | 1 | g + yatay + uk | gatok | **gyatayuk** |
+| guk | 2 | gu + yatay + k | gvatak | **guyataykŭ** |
+| gutak | 3 | gut + yatay + ak | gutatāk | **gutyatayak** |
+| gutak | 4 | guta + yatay + k | gutātak | **gutayataykŭ** |
+
+The last ŭ is the founder's step 4, used for *ayk* as well as *ĭk*.
+
+**Why both ends?** With y only where two vowels meet (*gatayuk*, *guyatak*), one end has no mark, and 250,500 words had two readings.
+
+## Three small limits
+
+| | Limit | Why |
 |---|---|---|
-| gunnatak | *ata* in guk, slot 2 | the prefix *gu-* on natak |
-| gunnatapak | *atapa* in guk, slot 2 | *ata* in gupak, slot 2 |
-| gatapaʔak | *atapa* in gak, slot 1 | *apa* in gatak, slot 3 |
-| gatapataḥk | *tapat* in gak, slot 2 | *pat* in gatak, slot 4 |
-| tasnat (no infix) | tas + the suffix *-at* | the compound tas + nat |
+| 1 | **ĭ never stands in a root,** like ʔ, ṁ and ḥ | then ĭ always means an infix |
+| 2 | **An infix that starts with a vowel has no y inside** (*aya* is out) | *tayayataykŭ* could be *ayata* in tak, or *ata* in tayak |
+| 3 | **A compound takes ŭ before a root that starts with a nasal:** tasŭnat | *tasnat* could be tas + nat, or tas with the suffix *-at*. This has nothing to do with infixes |
 
-## The fixes
+With these, **a root may start with a nasal.** The idea of forbidding that is no longer needed.
 
-| | Fix | Before | After |
-|---|---|---|---|
-| 1 | **Slots 2 and 4 always end in ḥ**, also when the infix starts with a vowel: CV(nnVCVḥ)C | gunnatak | gunnata**ḥ**k |
-| 2 | **A long infix doubles its first inner consonant** | gatapaʔuk | ga**tt**apaʔuk |
-| 3 | **ŭ comes before a root that starts with a nasal,** when a prefix or another root is joined in front of it | gunnatak (prefix), tasnat | gun**ŭ**natak, tas**ŭ**nat |
-| 4 | **For the voice only:** a word that would end in two consonants takes ŭ | gutapuḥk | gutapuḥk**ŭ** |
+## One thing to listen for
+A y after ai or i, before a consonant, is hard to hear. So in slots 2 and 4 these sound the same or nearly so:
 
-With these, every sign has one job:
+| Root | Word | Sounds like |
+|---|---|---|
+| gak, gaik | gaytapĭkŭ, gaiytapĭkŭ | both *gaitapĭkŭ* |
+| gik, gīk | giytapĭkŭ, gīytapĭkŭ | both *gītapĭkŭ* |
 
-| Heard | It means |
-|---|---|
-| nn | an infix, and never a prefix |
-| the infix ends in ḥ | it changed the **vowel** |
-| the infix does not end in ḥ | it changed the **consonant** |
-
-## A lighter choice: harden the front only
-The founder's shape, C(VC[harden]CVC)VC, hardens only the first consonant. That gives *guttapuk* instead of *guttappuk*. It also reaches zero, with one more rule: ŭ also goes between two roots of a compound when the same consonant would meet itself, because *gut + tapuk* is *guttapuk* too. So it is a shorter word against one more rule.
-
-## All forms with the fixes
-
-| Root | Infix | Slot 1 | Slot 1, front only | Slot 2 |
-|---|---|---|---|---|
-| guk | tap | guttappuk | guttapuk | gutapuḥkŭ |
-| guk | ata | gataʔuk | | gunnataḥkŭ |
-| guk | tapal | guttappalluk | guttappaluk | gutappaluḥkŭ |
-| guk | atapa | gattapaʔuk | | gunnattapaḥkŭ |
-
-| Root | Infix | Slot 3 | Slot 3, front only | Slot 4 |
-|---|---|---|---|---|
-| gutak | kap | gutakkappak | gutakkapak | gutakapaḥkŭ |
-| gutak | ata | gutataʔak | | gutannataḥkŭ |
+In writing they are always different. In speech, roots that differ only by a and ai, or by i and ī, meet in these two slots.
 
 ## How it was tested
-`python3 language/claude-proposals/tests/sutra4.py` tests this form and the two before it.
+`python3 language/claude-proposals/tests/sutra4.py`
 
-| Form | Words | With two readings | Hard to say |
+| Vowel-first infixes | Words | With two readings | Hard to say |
 |---|---|---|---|
-| hardened, as written | 1,822,458 | 30,534 | 259,740 |
-| hardened, with the fixes | 1,852,992 | **0** | 1,512 |
-| hardened at the front only, with the fixes and the extra rule | 1,852,992 | **0** | 1,512 |
+| by Sanskrit sandhi | 2,712,768 | 131,088 | 0 |
+| y only where two vowels meet | 2,532,372 | 250,500 | 0 |
+| ĭ at both ends | 2,884,776 | 12,144 | 1,296 |
+| **ĭ at both ends, with the three limits** | 2,267,496 | **0** | 864 |
 
-- **Sounds used:** t, s, v, and n at the start of roots and infixes; t, d, s at the end; six vowels for the root's first vowel and three for the others.
-- **Words built:** roots, all four slots, all four infix shapes, every prefix of one consonant and one vowel, suffixes, a prefix with a suffix, compounds of two roots, and short infixes that also carry a prefix or a suffix.
-- **Hard to say** means two consonants at the start or end, or three in a row. A y or v after another consonant is allowed. What is left is ḥ before a root that ends in s and carries a suffix, such as *tatataḥsna*.
-- **Not tested:** two infixes in one word, an infix inside a compound, a hardened last consonant (the grammar shift) together with an infix, all 70 sounds, and people's ears.
+- **Sounds used:** t, s, y, and n at the start of roots and infixes; t, d, s, y at the end; a, i, u, ā, ai and o for the root's first vowel, and a, i, u for the others.
+- **Words built:** roots, all four slots, all four infix shapes, **two infixes in one short root**, prefixes, suffixes, a prefix with a suffix, compounds of two roots, and short infixes that also carry a prefix or a suffix.
+- **Hard to say** means two consonants at the start or end, or three in a row. A y or v after another consonant is allowed. What is left is a vowel-first infix in slot 2 or 4 of a root that ends in s or y and carries a suffix, such as *tayataysna*.
+- **Not tested:** an infix inside another infix, an infix inside a compound, all the sounds, and people's ears.

@@ -5,9 +5,9 @@
 | Page | About |
 |---|---|
 | [general.md](general.md) | reading sutra 1, half a beat, the energies, how to test the language, what each source language brings |
-| [added-sounds.md](added-sounds.md) | meanings for the 21 added sounds |
+| [added-sounds.md](added-sounds.md) | meanings for the added sounds (ĭ has none yet) |
 | [shifts.md](shifts.md) | what each shift means, and 100 forms from eight things |
 | [roots.md](roots.md) | reading the five places, the order of the old sets, how many roots, two examples |
-| [sutra-4-fixes.md](sutra-4-fixes.md) | small fixes for the founder's hardened form of sutra 4, with a test |
+| [sutra-4-fixes.md](sutra-4-fixes.md) | what is left to settle in the founder's trace form of sutra 4, with a test |
 | [sutra-4.md](sutra-4.md) | two older versions of the infix, with a test |
 | [joining.md](joining.md) | suffixes and shifts, limits on sandhi, linking vowels, four ways to join two roots |

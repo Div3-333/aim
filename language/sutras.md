@@ -10,8 +10,9 @@ So wherever one is heard, something has been joined:
 | Heard | It marks |
 |---|---|
 | ṁ, in the shape of the next sound | a prefix (sutra 3) |
-| ḥ | an infix in slot 2 or 4 (sutra 4) |
-| ʔ | an infix in slot 1 or 3 that starts with a vowel (sutra 4) |
+| ĭ, or the y it becomes | the edge of an infix (sutra 4) |
+
+ḥ and ʔ marked infixes in earlier forms of sutra 4. In the current form they have no work there.
 
 ## Sutra 1. The first words
 See [README.md](README.md): a + i + ṁ, all at once, is **aiṁ**; a + u + ṁ is **auṁ**.
@@ -59,8 +60,8 @@ Both at once: *sa + guk + at* = **saṅguṅat**.
 | r | rṇ | karṇ-a |
 | ṣ | ṣṇ | kaṣṇ-a |
 
-## Sutra 4. The infix (the founder's hardened form, 27 December 2026)
-*An infix goes in right after the layer it changes, and a mark at its edge shows which layer that is.*
+## Sutra 4. The infix (the founder's trace form, 27 December 2026)
+*First give the infix a vowel at each end. Then put it in right after the layer it changes.*
 
 ### Where it goes
 
@@ -77,47 +78,41 @@ Both at once: *sa + guk + at* = **saṅguṅat**.
 - It may itself be a root. Roots can be joined by compounding, prefixing, suffixing and infixing, and each way adds its own flavour.
 
 ### How it is built
-ḥ is visarga, ʔ is the glottal stop, and **hardening** is doubling a consonant.
+**ĭ** is the kutriyalikaram, an i of half a beat. **ŭ** is the kutriyalugaram, a u of half a beat.
 
-| The infix starts with | Slot | Shape | What to do |
-|---|---|---|---|
-| a consonant | 1 | C(V**CC**VC**C**)VC | put the root's vowel before the infix, harden the infix's first consonant, and double its last |
-| a consonant | 2 | CV(CVCV**ḥ**)C | put the root's vowel and ḥ after the infix |
-| a vowel | 1 | C(VCV**ʔ**)VC | put ʔ after the infix |
-| a vowel | 2 | CV(**nn**VCV)C | put a double nasal, nn, before the infix |
+| Step | Do this | *tap* |
+|---|---|---|
+| 1 | **Give the infix a vowel at each end.** CVC becomes ĭCVCĭ. VCV already has them | ĭtapĭ |
+| 2 | **Put it in its slot:** C(ĭCVCĭ)VC or CV(ĭCVCĭ)C | g + ĭtapĭ + uk, gu + ĭtapĭ + k |
+| 3 | **Where ĭ meets a vowel,** it lengthens to i and then glides to y: ĭ + V = yV, V + ĭ = Vy | gĭtapyuk, guytapĭk |
+| 4 | **If the word ends in ĭ and a consonant,** that syllable is heavy, so add ŭ | guytapĭkŭ |
 
-**In a long root** the same rules hold: slot 3 works like slot 1, and slot 4 like slot 2, with the vowel of their own pair (V2).
-
-The founder's shape for the first line is C(VC[harden]CVC)VC, and his words add the doubling at the end, so both are kept here.
+**In a long root** the same steps hold for slots 3 and 4.
 
 ### Step by step
 
-| Root | Slot | Infix | Steps | Word |
+| Root | Slot | Infix | Put in | Word |
 |---|---|---|---|---|
-| guk | 1, body | tap | g + **u** + **tt**a**pp** + uk | **guttappuk** |
-| guk | 2, breath | tap | gu + tap + **uḥ** + k | **gutapuḥk**, said *gutapuxk* |
-| gutak | 3, mind | kap | gut + **a** + **kk**a**pp** + ak | **gutakkappak** |
-| gutak | 4, wisdom | kap | guta + kap + **aḥ** + k | **gutakapaḥk**, said *gutakapaxk* |
-| guk | 1, body | ata | g + ata + **ʔ** + uk | **gataʔuk** |
-| guk | 2, breath | ata | gu + **nn** + ata + k | **gunnatak** |
-| gutak | 3, mind | ata | gut + ata + **ʔ** + ak | **gutataʔak** |
-| gutak | 4, wisdom | ata | guta + **nn** + ata + k | **gutannatak** |
+| guk | 1, body | tap | g + ĭtapĭ + uk | **gĭtapyuk** |
+| guk | 2, breath | tap | gu + ĭtapĭ + k | **guytapĭkŭ** |
+| gutak | 3, mind | kap | gut + ĭkapĭ + ak | **gutĭkapyak** |
+| gutak | 4, wisdom | kap | guta + ĭkapĭ + k | **gutaykapĭkŭ** |
+| guk | 1, body | tapal | g + ĭtapalĭ + uk | **gĭtapalyuk** |
+| guk | 2, breath | tapal | gu + ĭtapalĭ + k | **guytapalĭkŭ** |
 
-### Sandhi
-The rule mentions Sanskrit sandhi where two vowels meet. With ʔ or nn between them they never meet, so the length and grade of every vowel are kept.
+**What the listener hears:** ĭ and y stand at the two ends of the infix like a pair of brackets.
 
-### How it sits with sutras 2 and 3
+| First | Last | It changed |
+|---|---|---|
+| ĭ | y | the **consonant** before it (slot 1 or 3) |
+| y | ĭ | the **vowel** before it (slot 2 or 4) |
 
-| Heard in the middle | It means |
-|---|---|
-| a nasal, then a different consonant | a prefix |
-| one nasal, then a vowel | a suffix |
-| a hardened consonant | an infix |
-
-The one overlap in short words is nn: **gunnatak** is *ata* in guk, or *gu-* on the root *natak*.
+### Infixes that start with a vowel
+The founder's steps do not say what happens where *ata* meets the vowel of the root. Read with default Sanskrit sandhi, *ata* in guk gives *gatok* (slot 1) and *gvatak* (slot 2). This is the one open point: *gatok* could be a root. A proposal is in [claude-proposals/sutra-4-fixes.md](claude-proposals/sutra-4-fixes.md).
 
 ### Does it work?
-**Yes for consonant-first infixes in short roots.** Of 1,822,458 test words, 30,534 had two readings: the overlap above, and words with a long infix or a long root. Small fixes bring this to zero: see [claude-proposals/sutra-4-fixes.md](claude-proposals/sutra-4-fixes.md). They are not decided.
+**Yes for infixes that start with a consonant, short or long, in short and long roots.** Nothing has to be doubled, and no nasal, ḥ or ʔ is needed.
+With *ata* read by sandhi, 131,088 of 2,712,768 test words had two readings, because sandhi melts the vowels together. With the proposal, none did.
 
 **Every earlier form,** with the reason it was replaced, is in [history.md](history.md).
 
