@@ -32,24 +32,11 @@ The five layers are from the Taittiriya Upanishad, part 2*.
 
 In a CVCVC root C2 is no longer last, so it does not shift, and its column is free to add meaning.
 
-## The same places hold the old sets
-Each set runs from the heaviest to the finest, as the places do.
-
-**Sets of three, on C1 V1 C2**
-
-| | C1 body | V1 breath | C2 mind |
-|---|---|---|---|
-| essences | *ojas* | *prana* | *tejas* |
-| doshas* | *kapha* | *vata* | *pitta* |
-| gunas* | *tamas*, mass | *rajas*, movement | *sattva*, clarity |
-
-**Sets of five, on C1 V1 C2 V2 C3.** This is the order the grid's columns already use.
+## More sets for the same places
+The order of the doshas, gunas, essences, elements and senses was accepted on 28 December 2026 and is in [roots.md](../roots.md). These two are still proposals:
 
 | | C1 | V1 | C2 | V2 | C3 |
 |---|---|---|---|---|---|
-| layers | body | breath | mind | wisdom | bliss |
-| elements | earth | water | fire | air | space |
-| senses | smell | taste | sight | touch | hearing |
 | actions | bring forth | let out | go | grasp | speak |
 | states | waking | dream | deep sleep | *turiya*, the fourth | beyond the fourth |
 

@@ -53,4 +53,18 @@ This is the point of the system: a form has one meaning, however the speaker got
 ## The same places can hold other sets
 - **Sets of three, on CVC:** the three doshas, the three gunas, or ojas, prana and tejas.
 - **Sets of five, on CVCVC:** the five senses, the five elements and other traditional sets of five.
-- **Which member sits in which place is still open.** One order is proposed in [claude-proposals/roots.md](claude-proposals/roots.md).
+
+**Which member sits in which place** (accepted 28 December 2026). Each set runs from the heaviest to the finest, as the layers do. The elements and senses are in the order of the grid's columns ([alphabet.md](alphabet.md)).
+
+| Set | C1 | V1 | C2 | V2 | C3 |
+|---|---|---|---|---|---|
+| **doshas** | *kapha* | *vata* | *pitta* | | |
+| **gunas** | *tamas*, mass | *rajas*, movement | *sattva*, clarity | | |
+| **essences** | *ojas* | *prana* | *tejas* | | |
+| **elements** | earth | water | fire | air | space |
+| **senses** | smell | taste | sight | touch | hearing |
+
+- **An infix changes the member in its slot,** just as it changes a layer: in a root read by doshas, slot 2 changes *vata*; in one read by elements, slot 3 changes fire.
+- **The last member is closed to infixes:** the third in a set of three, because a CVC root has slots 1 and 2 only, and the fifth in a set of five.
+
+That each dosha and guna has this weight is general knowledge and still needs a cited source.

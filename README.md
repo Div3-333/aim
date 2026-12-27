@@ -273,18 +273,20 @@ A whole root can do any of these four jobs. "What it adds" is about whole roots.
 
 The fifth is for deep compression: a whole teaching in a few words.
 
-**The same places can hold other sets.**
+**The same places can hold other sets,** from the heaviest to the finest. Sets of three go on CVC, sets of five on CVCVC.
 
-| Set | Shape | Members |
-|---|---|---|
-| **doshas** | CVC | *kapha, vata, pitta* |
-| **gunas** | CVC | *tamas, rajas, sattva* |
-| **essences** | CVC | *ojas, prana, tejas* |
-| **elements** | CVCVC | earth, water, fire, air, space |
-| **senses** | CVCVC | smell, taste, sight, touch, hearing |
-| other traditional sets of five | CVCVC | |
+| Set | C1 | V1 | C2 | V2 | C3 |
+|---|---|---|---|---|---|
+| **doshas** | *kapha* | *vata* | *pitta* | | |
+| **gunas** | *tamas*, mass | *rajas*, movement | *sattva*, clarity | | |
+| **essences** | *ojas* | *prana* | *tejas* | | |
+| **elements** | earth | water | fire | air | space |
+| **senses** | smell | taste | sight | touch | hearing |
 
-Decided: these sets, and their shapes. **Still open:** which member sits in which place. The order above is [a proposal](language/claude-proposals/roots.md).
+Other traditional sets of five can be used too.
+
+- **An infix changes the member in its slot,** just as it changes a layer: in a root read by doshas, slot 2 changes *vata*; in one read by elements, slot 3 changes fire.
+- **The last member is closed to infixes:** the third in a set of three, because a CVC root has slots 1 and 2 only, and the fifth in a set of five.
 
 **Sutra 4. An infix goes in right after the layer it changes.** It has ĭ at each end, and h where two vowels would meet.
 
@@ -442,7 +444,6 @@ Everything the machine can say, under the name a grammar book would use.
 - **Sounds to choose:** the auxiliaries (motion and others), and the suffixes (question, maybe, how I know, because, if, royal and divine favour).
 - **Meanings to choose:** what shifting a root's last consonant does, the added sounds, and then the roots themselves.
 - **No place yet:** two "he"s kept apart (nearer and further, as in Cree); someone, something.
-- **Which member goes in which place** when a root holds the doshas, gunas, essences, elements or senses.
 - **Small points:** the *a* that lets a whole root stand as a prefix, suffix or auxiliary; ḥ and ṁ before the deep row, and ḥ before the gum row.
 - **Free for new work:** ḥ ʔ q γ ġ, copying a syllable, the grades of five case vowels, and gh jh dh ṅ ñ n in a person's place.
 - **Not tested yet:** people's ears. The word tests are by computer, with small sets of sounds.
