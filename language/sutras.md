@@ -53,7 +53,7 @@ Both at once: *sa + guk + at* = **saṅguṅat**.
 - **The other half of RUKI** turns s into ṣ after r, u, k and i. Proposal: leave it out where s is a letter of its own, because s (order) and ṣ (knowing) mean different things in Aim. **Still to decide.**
 
 ## Sutra 4. The infix (idea decided 27 December 2026; exact form proposed)
-*An infix goes in right after the layer it changes, and visarga closes it.*
+*An infix goes in right after the layer it changes. Its last consonant is doubled.*
 
 ### Where it goes
 
@@ -70,54 +70,47 @@ A CVC root has slots 1 and 2 only. After its C2 comes a suffix, not an infix.
 ### What it may be
 - **CVC**, in any slot. Any CVC root can be an infix.
 - **CVCVC**, in slots 1 and 3 only.
-- **VCV**, in slot 1 only.
+- **VCV**, in slots 1, 2 and 3 only.
 
 ### How it is built
 
 | Case | Steps | Example |
 |---|---|---|
-| consonant first, slots 1 and 3 | C + infix + **the root's vowel** + ḥ + the rest | g(tap)uk: g + tap + u + ḥ + k = **gtapuḥk** |
-| consonant first, slots 2 and 4 | CV + infix + **an echo of that vowel** + ḥ + the rest | gu(tap)k: gu + tap + u + ḥ + k = **gutapuḥk** |
-| vowel first, slot 1 | C + infix + ḥ + the rest | g(ata)uk: g + ata + ḥ + uk = **gataruk** |
+| consonant first, slots 1 and 3 | C + **ŭ** + infix, last consonant **doubled** + the rest | g(tap)uk: g + ŭ + tapp + uk = **gŭtappuk** |
+| consonant first, slots 2 and 4 | CV + infix, last consonant **doubled** + **echo** of that vowel + the rest | gu(tap)k: gu + tapp + u + k = **gutappuk** |
+| vowel first, slots 1 and 3 | C + infix + **ʔ** + the rest | g(ata)uk: g + ata + ʔ + uk = **gataʔuk** |
+| vowel first, slot 2 | CV + **ʔ** + infix + the rest | gu(ata)k: gu + ʔ + ata + k = **guʔatak** |
 
-- **The start:** in slots 1 and 3 the infix makes a consonant cluster, which no root has.
-- **The end:** ḥ appears in no root, so it always closes an infix.
+With a long root, *gutak*, and *sir*: slot 3 gives **gutŭsirrak**, and slot 4 gives **gutasirrak**.
+
+- **The doubled consonant closes the infix.** No root has a doubled consonant inside it.
+- **ŭ opens it** after a consonant. It is the half-beat Tamil vowel, and again it carries no meaning of its own. It is what makes the cluster sayable.
 - **The echo** is the short partner of the vowel before it: a for ā; i for ī, e and ai; u for ū, o and au.
+- **ʔ keeps two vowels apart**, so neither is lost. This is the one common use of ʔ inside a word.
+- **The root loses nothing:** its vowel, and so its time, always stays.
 
-### How ḥ sounds
-From the grid, by the sound that follows:
+### Why it changed twice
 
-| Before | ḥ becomes | gtapuḥk and its shifts |
+| Version | Example | Problem |
 |---|---|---|
-| k kh | x | gtapu**x**k, gtapu**x**kh |
-| c ch, ṭ ṭh, t th | ś, ṣ, s | |
-| p ph | f | |
-| a voiced stop, a nasal or a vowel | r | gtapu**r**g, gtapu**r**gh, gtapu**r**ṅ |
+| 1. cluster, ḥ, root vowel removed | gtapḥk | the root's vowel and time are lost; many words fall together |
+| 2. cluster, ḥ, root vowel kept | gtapuxk | clear on paper, but very hard to say |
+| 3. **now:** ŭ and a doubled consonant | gŭtappuk | |
 
-**Two steps away from Sanskrit**
-- Sanskrit turns aḥ into o before a voiced sound. In Aim it is ar, because o already means "has been".
-- In a cluster Sanskrit makes g + t into kt. In Aim the first consonant keeps its voice, because k (solid) and g (heat) are different ideas. Such clusters are harder to say.
-
-### Why the first draft changed
-The first draft was CC(VCh)V[remove]C for a consonant, and C(VCV)[sandhi]VC for a vowel.
-
-| First draft | Problem | Now |
-|---|---|---|
-| the root's vowel is removed | *guk, gak* and *gik* all give the same word, and the time is lost | the vowel moves to just after the infix |
-| ḥ comes after a consonant (gtapḥk) | ḥ needs a vowel before it to be heard | that same vowel carries it |
-| vowel first, by sandhi: g + ata + uk = gatok | it looks exactly like a CVCVC root | ḥ stands between them: gataruk |
+The doubling keeps the spirit of the visarga. When Sanskrit passed into the Prakrits, ḥ before a consonant often became a doubled one: *duḥkha*, pain, became *dukkha*\*.
 
 ## Four ways to join two roots
 
 | Way | Shape | What tells you | Flavour (proposed) |
 |---|---|---|---|
-| **compound** | tap + guk = tapguk | two consonants meet, with no nasal and no ḥ | two ideas side by side |
+| **compound** | tap + guk = tapguk | two different consonants meet, and neither is a nasal | two ideas side by side |
 | **prefix** | tap + a + ṁ + guk = tapaṅguk | a nasal, then a consonant | the first sets the scene for the second |
 | **suffix** | guk + a + tap = guṅatap | a nasal, then a vowel | the second says what the first is for |
-| **infix** | g(tap)uk = gtapuxk | ḥ after the infix | the inner root changes one layer of the outer one |
+| **infix** | g(tap)uk = gŭtappuk | a doubled consonant | the inner root changes one layer of the outer one |
 
-- **The linking a** (proposed): a prefix must end in a vowel to carry ṁ, and a suffix must start with one. When a whole root is used, a (source) fills the place, much as Indo-European compounds use a linking vowel*.
-- Compounding follows the Indo-European pattern. How each kind of compound is read is still to be worked out.
+- **The linking o** (proposed): if a compound would bring two of the same consonant together, o goes between them: *tap + puk* = **tapopuk**. Otherwise it would look like an infix. Indo-European compounds link with *-o-* too\*.
+- **The linking a** (proposed): a prefix must end in a vowel to carry ṁ, and a suffix must start with one. When a whole root is used, a (source) fills the place.
+- How each kind of compound is read is still to be worked out.
 
 \* General knowledge; still needs a cited source.
 
@@ -131,14 +124,15 @@ The first draft was CC(VCh)V[remove]C for a consonant, and C(VCV)[sandhi]VC for 
 | sutras 2 and 3, with n added after r, l and s | 321,750 | **0** |
 | and a nasal infix, such as Javanese *-um-* | 321,926 | 22 |
 
-The test uses 11 consonants, 3 vowels, 12 prefixes and 4 suffixes, with roots in their plain form. 
-`python3 language/tests/infixes.py` does the same for sutra 4, together with prefixes, suffixes, compounds, and infixes that also carry a prefix or a suffix.
+The test uses 11 consonants, 3 vowels, 12 prefixes and 4 suffixes, with roots in their plain form.
 
-| Version | Words | With two readings |
-|---|---|---|
-| first draft | 894,752 | 206,656 |
-| sutra 4 as written above | 483,360 | **0** |
+`python3 language/tests/infixes.py` does the same for sutra 4, together with prefixes, suffixes, compounds, and infixes that also carry a prefix or a suffix. It also counts words that are hard to say: two consonants at the start or the end, or three in a row.
 
-It uses 4 inner consonants, 5 last consonants and 4 root vowels, and one infix per word. Two infixes in one word, and compounds of long roots, are not tested.
+| Version | Words | With two readings | Hard to say |
+|---|---|---|---|
+| 2, clusters and ḥ | 916,896 | 640 | 619,520 |
+| 3, as written above | 1,017,632 | **0** | **0** |
 
-**Both tests show that the rules are clear on paper. They do not show what people can say or hear.**
+It uses 4 inner consonants, 5 last consonants and 4 root vowels, and one infix per word. Two infixes in one word are not tested, and neither is hardening together with an infix.
+
+**What the tests cannot show:** whether people hear the difference. The pair to try first is *gŭtappuk* (slot 1) and *gutappuk* (slot 2), which differ only in ŭ and u.
