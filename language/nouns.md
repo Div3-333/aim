@@ -63,6 +63,22 @@ The higher register uses describers ([verbs.md](verbs.md), section 10). Everyday
 
 - The consonant shows the number, so an adjective can agree with its noun: *guṅkŭdo*, hot, of many.
 - Pitch is optional, as in any noun.
-- **Comparative and superlative** use the higher grades of the same vowel. Which grade is which is a proposal: [claude-proposals/comparison.md](claude-proposals/comparison.md).
+
+### Comparison and degree (decided 28 December 2026)
+The higher grades of the same vowel show how much. Each grade keeps the meaning of its name.
+
+| Grade | Meaning of the name | Adjective (ŏ) | | Adverb (r̥) | |
+|---|---|---|---|---|---|
+| *guna* | quality | **guṅkŭto** | hot | **guṅkŭtr̥̄** | hotly |
+| *vriddhi* | growth | **guṅkŭtaʔŏ** | very hot | **guṅkŭtarŭ** | very hotly |
+| *adhika*, long a | surplus | **guṅkŭtāʔŏ** | hotter | **guṅkŭtārŭ** | more hotly |
+| *adhika*, long vowel | its mirror | **guṅkŭtaʔo** | less hot | **guṅkŭtrā** | less hotly |
+| *ati* | beyond | **guṅkŭtāʔo** | hottest | **guṅkŭtārā** | most hotly |
+
+- **It matches the verb,** where *vriddhi* on the subject already means "does it strongly".
+- ***Adhika* has two mirrored forms.** In the verb they are passive and causative; here they are more and less.
+- **"Than" is the case of ĕ, "from":** *hotter from fire* = hotter than fire. Sanskrit does this too\*.
+
+\* General knowledge; still needs a cited source.
 
 **Still open:** what the shifts of the last consonant do in a noun.

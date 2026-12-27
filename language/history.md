@@ -110,4 +110,5 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 |---|---|---|
 | the person as a suffix, then a second suffix for case (the founder's plan) | the founder agreed that the person's vowel can carry the case, so one suffix is enough | `496b181` |
 | calling someone is the bare root (Claude's reading) | the founder: it takes ĭ | `20969bc` |
+| comparison uses the higher grades, but which is which was open. A simpler choice (*vriddhi* more, *ati* most) was offered | the founder chose the full set, because it covers both comparison and degree | `bc0c0e3` |
 | **current** | | see [nouns.md](nouns.md) |
