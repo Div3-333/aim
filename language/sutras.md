@@ -11,7 +11,7 @@ So wherever one is heard, it is grammar and not part of the idea. These have a j
 |---|---|
 | ṁ, in the shape of the next sound | a piece in front of the root: a prefix (sutra 3), or a subject, object or auxiliary ([verbs.md](verbs.md)) |
 | ĭ, or the y it becomes | the edge of an infix (sutra 4); at the end of a noun, a call ([nouns.md](nouns.md)) |
-| h | the edge of an infix, where two vowels would meet (sutra 4); in a verb, "no object", and the a of a grade held apart ([verbs.md](verbs.md)) |
+| h | an empty place: "no object" in a verb, "no person" in a participle; also the edge of an infix where two vowels would meet (sutra 4), and the a of a grade held apart ([verbs.md](verbs.md)) |
 | ħ | willing: let, may, should ([verbs.md](verbs.md), section 8) |
 | ʕ | not, at the front of a verb ([verbs.md](verbs.md)) |
 | ŭ | the join before the person of a noun, and the vowel of a noun without case ([nouns.md](nouns.md)) |
@@ -36,8 +36,8 @@ Every other syllable is light, and its consonant stays single:
 |---|---|---|
 | **end of a word** | guk | **gukă** |
 | | kûntu̱ṅguk | **kûntu̱ṅgukă** |
-| | kakantar | **kakantară** |
-| | kakantār, heavy | **kakantārră** |
+| | hakantar | **hakantară** |
+| | hakantār, heavy | **hakantārră** |
 | **between two roots** | tap + guk | **tapăgguk**, at the end of a word **tapăggukă** |
 | **already ends in a vowel** | guṅka | guṅka, nothing is added |
 

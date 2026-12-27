@@ -1,6 +1,7 @@
 """Vowel pairs: every person form with every last vowel in a participle, and every subject form with every object form in a verb (28 December 2026).
-Run: python3 language/claude-proposals/tests/pairs.py describers | verbs | noperson | noperson-free     Letters as in verb.py.
-noperson = forms without a person with one vowel (the subject's), two (subject, glide, object) or three (two grades of the subject, then the object).
+Run: python3 language/claude-proposals/tests/pairs.py describers | verbs | empty | noperson | noperson-free     Letters as in verb.py.
+empty = forms without a person with h in the person's place (the rule since 28 December 2026), against everything else.
+noperson = the form before it: a copied syllable, with one vowel (the subject's), two (subject, glide, object) or three (two grades of the subject, then the object).
 noperson-free = the same, but two vowels may also be two grades of the subject: shows why the last vowel must always be the object's."""
 import sys
 from verb import G,pre,put,suf,end,pitch,comp
@@ -16,6 +17,19 @@ def run(part):
         for o,to in P[::4]+N:
             y=pre(o,'guk')
             for s,ts in P:add(pre(s,y),ts,to)
+    elif part=='empty':
+        for r in ('guk','kat','tis','gar','kan','takat','kakat','gutak'):
+            add(r,'root',r)
+            for z,tz in ((s,k) for k,s in F.items()):
+                add(suf(r)+z,'suffix',r,tz)
+                for p in ('pa','ta','ka'):add(pre(p,suf(r)+z),'prefix + suffix',p,r,tz)
+                for q,tq in N:
+                    add(Y(q)+suf(r)+z,'no person',tq,r,tz)
+                    for p in ('pa','gama'):add(pre(p,Y(q)+suf(r)+z),'front + no person',p,tq,r,tz)
+                for q,tq in P[::5]:add(Y(q)+suf(r)+z,'describer',tq,r,tz)
+            for q,tq in P[::3]:add(suf(r)+'Y'+q,'noun',r,tq)
+            for q,tq in P[::9]:
+                for o,to in P[::31]+N:add(pre(q,pre(o,r)),'verb',tq,to,r);add(pre(q,pre(o,suf(r)+'a')),'verb + suffix',tq,to,r)
     elif part.startswith('noperson'):
         g=lambda v:{'a':'y','i':'y','E':'y','u':'v','O':'v','R':'r','L':'l'}[v]
         one=[(s,(k,)) for k,s in F.items()]

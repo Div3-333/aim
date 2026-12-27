@@ -123,6 +123,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | *luṭ* is a suffix on a noun; middle and reflexive are auxiliaries; only the default tenses are used | the founder: put them in the empty places of the vowels, and let any pair be used. *luṭ* is i, r̥; middle and reflexive are *adhika* on the object | `9a4b2ad` |
 | the last vowel of a describer repeats the person's grade (*tā̂uguṅkāha*) | it is the object's vowel now, so that every stem and tense has a participle (*tā̂haguṅka*) | `9a4b2ad` |
 | a form without a person has one vowel | the founder: both, joined by a glide (*kakantayāha*) | `9a4b2ad` |
+| a form without a person copies the first syllable (*kakanta*), and joins two vowels with a glide (*kakantayāha*) | the founder: put h in the person's place (*hakanta*, *hakantāha*). One shape for every participle, and the copied syllable and two extra rules are gone | `4bbfad3` |
 | **current** | | see [verbs.md](verbs.md) |
 
 ## Settled on 28 December 2026, after a full reread

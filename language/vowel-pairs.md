@@ -76,25 +76,22 @@ The default set stays as it is. Any other pair is free to use, and says what its
 
 **What this changed.** Before, the last vowel repeated the person's grade (passive with passive). Now each vowel does its own work, as in a verb. The founder's first passive form, *tā̂uguṅka*, is right again: u with the passive, then a.
 
-## 5. With no person: both vowels at the end
-There is no person to carry the subject's vowel. **So both vowels stand at the end, joined by a glide** (the founder, 28 December 2026):
+## 5. With no person: h stands there
+**One shape for all of them** (the founder, 28 December 2026). The person carries the subject's vowel, the last vowel is the object's, and where there is no person, h takes the place:
 
-**copied syllable + root with its nasal + subject's vowel + glide + object's vowel**
+**h + subject's vowel + root with its nasal + object's vowel**
 
 | Vowels | Word | Meaning |
 |---|---|---|
-| a | kakanta | having done |
-| āha | kakantāha | having been done |
-| a, āha | **kakantayāha** | having done it for one's own good |
-| a, ahā | **kakantayahā** | having done it to oneself |
-| u, āu | **kakantuvāu** | while doing it for one's own good |
-| a, l̥ | **kakantayl̥** | having already done it by then |
-| r̥, u | **kakantr̥ru** | on beginning to do it |
+| a, a | hakanta | having done |
+| āha, a | hāhakanta | having been done |
+| a, āha | **hakantāha** | having done it for one's own good |
+| a, ahā | **hakantahā** | having done it to oneself |
+| u, āu | **hukantāu** | while doing it for one's own good |
+| a, l̥ | **hakantl̥** | having already done it by then |
+| r̥, u | **hr̥kantu** | on beginning to do it |
 
-- **The glide comes from the first vowel,** as everywhere: y after a i ĕ, v after u ŏ, r after r̥, l after l̥.
-- **One vowel alone is the subject's.** It is enough when the object's vowel would add nothing.
-- **After a glide, the last vowel is always the object's.** Two grades of the subject therefore need a third vowel after them: *kakantūvāuvu*, while wanting to be done to (ū wants, āu passive, u the object's plain vowel). Without this rule 700 test forms had two readings.
-- **With a person** nothing is added: the person carries the subject's vowel already.
+So nothing is special about these forms: *tâkanta*, he who did; *hakanta*, having done. There is no copied syllable, and no glide between the two vowels. A glide keeps its one job, two grades in one place.
 
 ## Beside the binyanim\*
 
@@ -106,12 +103,12 @@ There is no person to carry the subject's vowel. **So both vowels stand at the e
 | a doubled middle consonant | hardening, still without a meaning |
 
 ## How it was tested
-`python3 language/claude-proposals/tests/pairs.py describers`, `verbs` or `noperson`. All 42 vowel forms (7 vowels, 6 grades).
+`python3 language/claude-proposals/tests/pairs.py describers`, `verbs` or `empty`. All 42 vowel forms (7 vowels, 6 grades).
 
 | Part | Words | With two readings |
 |---|---|---|
 | participles: every person form with every last vowel, 7 roots, against nouns, verbs, suffixes and forms without a person | 412,489 | **0** |
 | verbs: every subject form with every object vowel, one root, a quarter of the object persons | 369,684 | **0** |
-| no person: one, two or three vowels at the end, 5 roots, against suffixes and participles | 186,760 | **0** |
+| no person: h with every pair of vowels, 8 roots, also with a prefix or auxiliary, against everything else | 282,248 | **0** |
 
-The first two are also 0 when ă is heard as a full a. The third then has 50, all from r̥ and l̥ with a long a, such as *guguṅkārră* and *guguṅkārra*. The test checks that words differ. It cannot check that the meanings feel right.
+All three are also 0 when ă is heard as a full a. The test checks that words differ. It cannot check that the meanings feel right.

@@ -52,7 +52,7 @@ The p row is a ladder and does not follow the elements.
 <summary><b>Finer rules for roots</b></summary>
 
 - **Sounds allowed:** 44 as the first or last consonant, 16 vowels, and 43 in the middle of CVCVC (all but y, because y marks an infix). A nasal may stand anywhere.
-- **Only the last consonant shifts for grammar:** voice, breath, nose, hardening. A shifted form never gets a meaning of its own: *gug* is always "*guk*, voiced", and *kakat* is always *kat* reduplicated.
+- **Only the last consonant shifts for grammar:** voice, breath, nose, hardening. A shifted form never gets a meaning of its own: *gug* is always "*guk*, voiced".
 - **Root vowels never shift,** so *gik* and *gīk* are two different roots.
 - The five places can also hold a set of three (doshas, gunas; ojas, prana and tejas) or of five (elements, senses).
 
@@ -138,8 +138,8 @@ The subject and object are always there (ħ- can take the subject's place). What
 | **not** | ʕa- in front | **ʕakûntu̱ṅguk**, I do not heat her |
 | **let, may, should** | ħ + who should act + root | **ħintûṅguk**, let him heat |
 | **he who did** | person + root + vowel | **tâguṅka**, he who heated |
-| **having done** | copy C and V + root + vowel | **guguṅka**, having heated |
-| **while doing** | the same, with u at the end | **guguṅku**, while heating |
+| **having done** | the same, with h for "no person" | **haguṅka**, having heated |
+| **while doing** | the same, with u and u | **huguṅku**, while heating |
 | **the next verb has a new subject** | *ati* on the subject | **tā̂ūṁhuṅguk** ..., he heats, and then someone else ... |
 | **a noun** | root + ŭ + person | **guṅkŭtâ**, one heat (m.), the doer |
 | no case; calling | end in ŭ; in ĭ | **guṅkŭtŭ**; **guṅkŭtĭ**, O heat! |
@@ -180,9 +180,9 @@ For an "if" that is not real, both verbs take ĕ.
 <details>
 <summary><b>Describers, and forms without a person</b></summary>
 
-- The last vowel shows the time: *kakanta*, having done; *kakantu*, while doing; *kakanti*, about to do.
-- **With no person, both vowels of a verb can stand at the end,** joined by a glide: *kakantayāha*, having done it for one's own good. One vowel alone is the subject's: *kakantāha*, having been done.
-- **With a person,** the person carries the subject's vowel and the last vowel is the object's: *tā̂haguṅka*, he who was heated; *tâguṅkahā*, he who heated himself; *tâguṅkl̥*, he who had heated. So every stem and every tense has a participle.
+- **One shape:** person + subject's vowel + root with its nasal + object's vowel. With no person, h stands there.
+- **With h:** *hakanta*, having done; *hukantu*, while doing; *hikanti*, about to do; *hāhakanta*, having been done; *hakantāha*, having done it for one's own good.
+- **With a person:** *tā̂haguṅka*, he who was heated; *tâguṅkahā*, he who heated himself; *tâguṅkl̥*, he who had heated. So every stem and every tense has a participle.
 - A describer goes with the doer unless it is passive. It belongs to the higher register; everyday speech uses the adjectives and adverbs above.
 
 </details>
@@ -241,7 +241,7 @@ A whole root can do any of these four jobs. "What it adds" is about whole roots.
 | **ĭ** (or y) | an infix is **inside** the root; at the end of a noun, a call |
 | **ŭ** | a person is joined on behind; at the end of a noun, no case |
 | **ă** | nothing: it helps the voice, at the end of a word and between two roots |
-| **h** | an empty place, or two vowels kept apart |
+| **h** | no one here: no object, or no person; also two vowels kept apart |
 | **ħ** | willing: let, may, should |
 | **ʕ** | not |
 
@@ -311,14 +311,14 @@ Everything the machine can say, under the name a grammar book would use.
 
 | Name | How | Example |
 |---|---|---|
-| **having done** | copied syllable, a at the end | **guguṅka**, having heated |
-| **while doing** | the same, u | **guguṅku**, while heating |
-| **about to, in order to** | the same, i | **guguṅki**, in order to heat |
-| **on doing, once** | the same, r̥ | **guguṅkr̥**, on heating |
-| **once it is done** | the same, l̥ | **guguṅkl̥**, once it is heated |
-| **if one did** | the same, ĕ | **guguṅkĕ**, if one heated |
-| **having been doing** | the same, ŏ | **guguṅkŏ**, having been heating |
-| having been done; while being done | the same, passive | **guguṅkāha**; **guguṅkāu** |
+| **having done** | h in the person's place; a, a | **haguṅka**, having heated |
+| **while doing** | u, u | **huguṅku**, while heating |
+| **about to, in order to** | i, i | **higuṅki**, in order to heat |
+| **on doing, once** | r̥, r̥ | **hr̥guṅkr̥**, on heating |
+| **once it is done** | l̥, l̥ | **hl̥guṅkl̥**, once it is heated |
+| **if one did** | ĕ, ĕ | **hĕguṅkĕ**, if one heated |
+| **having been doing** | ŏ, ŏ | **hŏguṅkŏ**, having been heating |
+| having been done; while being done | passive on the h | **hāhaguṅka**; **hāuguṅku** |
 | **switch reference**: the next verb has a new subject | *ati* on the subject | **tā̂ūṁhuṅguk** ..., he heats, and then someone else ... |
 | **an "if" that is not real** | ĕ in both verbs | *if he would come, I would see him* |
 | **if** (it may happen), **because** | a suffix | sounds still open |
@@ -327,7 +327,7 @@ Everything the machine can say, under the name a grammar book would use.
 | **passive participle** | passive on the person | **tā̂haguṅka**, he who was heated |
 | **middle; reflexive participle** | *adhika* on the last vowel | **tâguṅkāha**, he who heated for his own good; **tâguṅkahā**, he who heated himself |
 | **perfect participle** | l̥ as the last vowel | **tâguṅkl̥**, he who had heated |
-| **having done it for oneself** | both vowels at the end, with a glide | **guguṅkayāha** |
+| **having done it for oneself; to oneself** | middle; reflexive on the last vowel | **haguṅkāha**; **haguṅkahā** |
 
 **Nouns and describers**
 
@@ -355,7 +355,7 @@ Everything the machine can say, under the name a grammar book would use.
 - **Meanings to choose:** what shifting a root's last consonant does, the added sounds, and then the roots themselves.
 - **No place yet:** two "he"s kept apart (nearer and further, as in Cree); someone, something.
 - **Small points:** the *a* that lets a whole root stand as a prefix, suffix or auxiliary; ḥ and ṁ before the deep row, and ḥ before the gum row.
-- **Free for new work:** ḥ ʔ q γ ġ, and gh jh dh ṅ ñ n in a person's place.
+- **Free for new work:** ḥ ʔ q γ ġ, copying a syllable, and gh jh dh ṅ ñ n in a person's place.
 - **Not tested yet:** people's ears. The word tests are by computer, with small sets of sounds.
 
 More: [sounds](language/alphabet.md) · [roots](language/roots.md) · [joints](language/sutras.md) · [verbs](language/verbs.md) · [vowel pairs](language/vowel-pairs.md) · [nouns](language/nouns.md) · [every change and why](language/history.md) · [ideas not accepted yet](language/claude-proposals/README.md)

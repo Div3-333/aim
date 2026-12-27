@@ -62,7 +62,7 @@ Aim has grammatical tone, with the pitches of the Veda. **A person's vowel falls
 - All three persons and all three numbers take gender, so "I" can be masculine, feminine or neuter.
 - **Gender may be left out** (28 December 2026), in verbs and in nouns, but not in describers (section 10), hollow roots or extra persons (section 12). The vowel is then raised, like everything without gender: *kuntuṅguk*, I heat him, her or it.
 - **But saying it is much preferred.** It is the mark of respectful and literary speech. **It shows respect to the listener too,** even when the listener has no part in the sentence.
-- **Why masculine is not *udatta*:** then *kakanta* could be a form without a person, or a describer with "me" (section 10). Now a listener who hears a fall or a low pitch knows it is a person.
+- **Why masculine is not *udatta*:** then *takanta* could be the root takat with a suffix, or a describer with "him" (section 10). Now a listener who hears a fall or a low pitch knows it is a person.
 - *Dirgha svarita* is a kind of fall here, not extra length. A short vowel stays short, so *shunya* and *guna* stay apart.
 - When a grade has two vowels, as in aha, the pitch is written on the first.
 - The accent marks are Claude's choice.
@@ -128,7 +128,7 @@ The same vowel twice means the plain tense. With no object, h still carries the 
 | **l̥** | l̥ | l̥̄ | al | āl, lā | ālā |
 
 - a, ĕ and ŏ would lose themselves beside the a, so h holds them apart. r̥ and l̥ become plain r and l beside a. Their second *adhika* turns the letters round, **rā, lā**, and their *ati* is long on both sides, **ārā, ālā** (28 December 2026).
-- **ar, ār, al, āl take ŭ after them** before ṁ and before a root: *kârŭṅguk*. At the end of a word they take ă, as every consonant does: *kakantară*, and *kakantārră* where the vowel is long. The r and l then never crash into the next consonant.
+- **ar, ār, al, āl take ŭ after them** before ṁ and before a root: *kârŭṅguk*. At the end of a word they take ă, as every consonant does: *hakantară*, and *hakantārră* where the vowel is long. The r and l then never crash into the next consonant.
 - The founder's *e and *o are taken as ĕ and ŏ, and his iA as aī, to match his aU.
 - These names are Aim's own. Sanskrit *guna* turns i into e; here it makes i long.
 
@@ -258,48 +258,43 @@ Uncertainty, questions, **royal and divine favour**, how the speaker knows (evid
 The suffix for royal and divine favour (28 December 2026) is for what a king or a god grants. Everyday respect does not need a suffix: pitch and the plural do it (section 2).
 
 ## 10. Forms without a person
-For "having done", "while doing" and the like:
-1. **Drop the subject and the object.**
-2. **Reduplicate:** copy the root's first consonant and **its own vowel** in front. *kat* gives **kakat**, *guk* gives **guguk**.
-3. **Add a vowel** at the end, as a suffix (sutra 2). **It shows the tense,** with the same seven vowels as in section 4.
+For "having done", "while doing" and the like. **They are participles with h in the person's place** (28 December 2026): h is "no one here", as it is for an empty object.
 
-| Form of *kat* | Vowel | Meaning |
+**h + the subject's vowel + root with its nasal + the object's vowel**
+
+The two vowels show tense and stem as in any verb. The same vowel twice is the plain tense.
+
+| Form of *kat* | Vowels | Meaning |
 |---|---|---|
-| **kakanta** | a, past | having done |
-| **kakantu** | u, present | while doing |
-| **kakanti** | i, future | about to do, in order to do |
-| **kakantr̥** | r̥, aorist | on doing it, once |
-| **kakantl̥** | l̥, perfect | once it is done |
-| **kakantĕ** | ĕ, conditional | if one did it |
-| **kakantŏ** | ŏ, continuing | having been doing |
+| **hakanta** | a, a: past | having done |
+| **hukantu** | u, u: present | while doing |
+| **hikanti** | i, i: future | about to do, in order to do |
+| **hr̥kantr̥** | r̥, r̥: aorist | on doing it, once |
+| **hl̥kantl̥** | l̥, l̥: perfect | once it is done |
+| **hĕkantĕ** | ĕ, ĕ: conditional | if one did it |
+| **hŏkantŏ** | ŏ, ŏ: continuing | having been doing |
+| **hāhakanta** | a passive, a | having been done |
+| **hahākanta** | a causative, a | having made someone do |
+| **hāukantu** | u passive, u | while being done |
+| **hakantāha** | a, a middle | having done it for one's own good |
+| **hakantahā** | a, a reflexive | having done it to oneself |
 
-- **The nasal is what sets these apart from an ordinary root.** *kakat* has none; *kakanta* has one in front of its last consonant, so the listener knows a suffix has come.
-- **The last vowel also shows the grade,** always (28 December 2026):
-
-| Form of *kat* | Vowel at the end | Meaning |
-|---|---|---|
-| kakant**a** | a | having done |
-| kakant**āha** | a, passive | having been done |
-| kakant**ahā** | a, causative | having made someone do |
-| kakant**āu** | u, passive | while being done |
-
-- **Both vowels of a verb can stand here, joined by a glide** (28 December 2026): the subject's, then the object's. *kakantayāha*, having done it for one's own good ([vowel-pairs.md](vowel-pairs.md), section 5).
+- **No ṁ after h here.** With ṁ it would be the object of a whole verb.
+- **A whole verb still needs a subject.** h in the person's place makes a form without a person, never a sentence.
 - The rule is the founder's. The English meanings are Claude's glosses of it.
-
-Not, auxiliary, prefix and suffix still work.
-
-**A root built as *kakat* is the same word** as *kat* reduplicated, with the same meaning, just as *gug* is *guk* voiced. So it needs no ban, but it never gets a meaning of its own. *kukat* is a different root, because its two vowels differ.
+- Not, auxiliary, prefix and suffix still work.
+- **Copying a syllable has no job now.** It made these forms until this rule, and is free for something else. *kakat* is an ordinary root.
 
 ### Describers: adjectives and participles
 **These belong to the higher register.** Everyday speech uses a noun as an adjective or adverb instead ([nouns.md](nouns.md)).
 
-**Drop the subject. Keep the object, in place of the copied syllable.** The rest is the same: the nasal, and a vowel at the end.
+**The same shape, with a real person in place of h.**
 
 **person + root with its nasal + vowel**
 
 | Pieces | Word | It goes with |
 |---|---|---|
-| ka + kant + a | **kakanta** | no one: having done |
+| ha + kant + a | **hakanta** | no one: having done |
 | kâ + kant + a | **kâkanta** | me (m.) |
 | jâ + kant + a | **jâkanta** | you all (m.) |
 | tu̱ + kant + u | **tu̱kantu** | her |
@@ -313,9 +308,9 @@ Not, auxiliary, prefix and suffix still work.
 | **tā̂haguṅka** | t + āha with the long fall + guk + a | he who **was heated** |
 
 - The consonant agrees with the noun in person and number, and the pitch in gender.
-- The person is joined **without ṁ,** because it stands where the copied syllable stood.
-- **A describer always keeps its pitch** (28 December 2026). So do hollow roots and extra persons (section 12). Without it, *kakanta* is both "having done" and a describer for me, and *takanta* is both a describer and the root takat with *-a*.
-- *kakanta* and *kâkanta* differ only in pitch. So do *takanta*, the root takat with the suffix *-a*, and *tâkanta*, a describer.
+- The person is joined **without ṁ**. With ṁ it would be part of a whole verb.
+- **A describer always keeps its pitch** (28 December 2026). So do hollow roots and extra persons (section 12). Without it, *takanta* is both a describer and the root takat with *-a*.
+- *takanta*, the root takat with the suffix *-a*, and *tâkanta*, a describer, differ only in pitch.
 - **The person's vowel is the subject's vowel, and the last vowel is the object's** (28 December 2026). So a describer has every tense and stem that a verb has: *tâguṅkl̥*, he who had heated; *tâguṅkahā*, he who heated himself ([vowel-pairs.md](vowel-pairs.md), section 4).
 
 ## 11. Built step by step
@@ -330,8 +325,7 @@ The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix
 | you two (f.), them (n.) | chu̱ + ṁ + dù + ṁ + guk | **chu̱ndùṅguk** |
 | the same, with an auxiliary and a prefix | chu̱ + ṁ + dù + ṁ + gama + ṁ + pa + ṁ + guk | **chu̱ndùṅgamampaṅguk** |
 | she, passive, no object | tā̱u + ṁ + hu + ṁ + guk | **tā̱uṁhuṅguk** |
-| no person | gu + guk | **guguk** |
-| no person, with a vowel | gu + guk + a | **guguṅka** |
+| no person | ha + guk + a | **haguṅka** |
 | a describer, for him | tâ + guk + a | **tâguṅka** |
 
 *gama* is *gam* with a linking a, so that ṁ has a vowel to stand on. The linking a is [Claude's proposal](claude-proposals/joining.md).

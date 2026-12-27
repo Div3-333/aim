@@ -26,7 +26,7 @@ The places are decided. What each consonant, vowel and grade **means** is not.
 | middle, oneself, each other | *adhika* on the object |
 | motion (towards here, away) | an auxiliary root |
 | wanting to, strongly, modals, switch reference | the other grades |
-| "having done", "while doing" | no subject or object, reduplication, and a vowel for the tense |
+| "having done", "while doing" | h in the person's place, and a vowel on each side of the root |
 | adjectives and participles | the object, the root with its nasal, and a vowel |
 | "had done", "will have done" | two vowels that need not agree |
 | asking, how one knows, royal and divine favour, because, if | suffixes |

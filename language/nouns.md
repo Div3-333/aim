@@ -8,7 +8,7 @@ A verb puts all its grammar in the pieces around the root and never touches the 
 |---|---|---|
 | **guk** | nothing | heat |
 | **kûntu̱ṅguk** | subject and object | I (m.) heat her |
-| **guguṅka** | the copied syllable, and a vowel | having heated |
+| **haguṅka** | h for "no person", and a vowel on each side | having heated |
 | **tâguṅka** | a person, and a vowel | he who heated |
 
 **What follows**
