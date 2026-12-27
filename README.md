@@ -9,6 +9,7 @@ A language for people, built from the ground up, in which new words can be worke
 
 ### 1. The root
 - **CVC**, up to CVCVC. On its own it is a **noun**: *guk*, heat.
+- **Each place is a layer of being:** C1 body, V1 breath, C2 mind, V2 wisdom, C3 bliss.
 - In a verb the root **never changes**. All the grammar stands around it.
 - **Never in a root,** so that they always mean grammar: ṁ ḥ ĭ ŭ ă, h ħ, and the deep row ʔ q γ ġ ʕ.
 
@@ -49,6 +50,8 @@ Two grades at once: join them with a glide, *kū̂vāu-*, I want to be ...
 |---|---|---|
 | **a verb** | subject + object + root | **kûntu̱ṅguk**, I (m.) heat her |
 | nothing it is done to | h as the object | **kûṁhuṅguk**, I heat |
+| **had done, will have done** | two times: the object's vowel is seen from the subject's | **kântl̥̱ṅguk**, I had heated her |
+| **is heated** | long a on the subject, h as the object | **tā̱uṁhuṅguk**, she is heated |
 | **can** | *guna* on the object | **kûntū̱ṅguk**, I can heat her |
 | **not** | ʕa- in front | **ʕakûntu̱ṅguk**, I do not heat her |
 | **let, may, should** | ħ + who should act + root | **ħintûṅguk**, let him heat |
@@ -58,6 +61,9 @@ Two grades at once: join them with a glide, *kū̂vāu-*, I want to be ...
 | **he who did** | person + root + vowel | **tâguṅka**, he who heated |
 | **having done** | copy C and V + root + vowel | **guguṅka**, having heated |
 | two ideas in one | root + ă + root | **tapăgguk** |
+| a prefix | prefix + ṁ + root | **saṅguk** |
+| an infix | goes in right after the layer it changes, and never touches bliss | **gĭtapyuk**, body; **guytapĭkkă**, breath |
+| more hot than | *adhika* of ŏ, with ĕ on the other noun | **guṅkŭtāhŏ**, hotter |
 
 For poetry: extra persons after the object (*-tî-*, for him), and hollow roots such as g-k in a person's place.
 
@@ -79,6 +85,9 @@ For poetry: extra persons after the object (*-tî-*, for him), and hollow roots 
 ### 8. Still open
 - The sounds of the auxiliaries (oneself, each other, motion), of the suffixes (question, maybe, how I know, because, if, royal and divine favour) and of *luṭ*, the far future.
 - What moving a root's last consonant means (voice, breath, nose, hardening).
+- What each way of joining two roots adds: side by side, as a prefix, as a suffix, as an infix.
+- Whether s becomes ṣ before the added n, as Sanskrit's RUKI rule says (*tiṣṇa*, or *tisna*).
+- Two "he"s kept apart (nearer and further, as in Cree).
 - The meanings of the added sounds, and then the roots themselves.
 
 More: [sounds](language/alphabet.md) · [roots](language/roots.md) · [joints](language/sutras.md) · [verbs](language/verbs.md) · [nouns](language/nouns.md) · [every change and why](language/history.md) · [ideas not accepted yet](language/claude-proposals/README.md)

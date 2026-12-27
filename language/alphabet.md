@@ -24,7 +24,7 @@ A long vowel is the same meaning, sustained.
 - This differs from Sanskrit, where e and o take two beats.
 - ŭ is the Tamil kutriyalugaram, and ĭ is its partner, the kutriyalikaram: a u and an i of half a beat.*
 - **ă is an a of half a beat (28 December 2026). It is only there to help the voice.** It closes every word that ends in a consonant, and joins two roots: *guk* is said **gukă**, and tap + guk is **tapăgguk**. See [sutras.md](sutras.md), "The half-beat ă". It carries no meaning, and is forbidden in a root.
-- ĭ and ŭ are kept for joining, and are forbidden in a root. ĕ and ŏ are allowed, as Dravidian roots have them.
+- ĭ and ŭ are kept for grammar, and are forbidden in a root: ĭ marks an infix and a call, ŭ joins a person on behind and marks a noun without case. ĕ and ŏ are allowed, as Dravidian roots have them.
 
 ## Pitch (decided 28 December 2026)
 Aim has grammatical tone. The vowel of a person falls or is low: *dirgha svarita* â for masculine, *anudatta* a̱ for feminine, *svarita* à for neuter. Every other vowel is *udatta*, raised, and is not marked. Gender may be left out, but saying it is respectful and literary. See [verbs.md](verbs.md).
