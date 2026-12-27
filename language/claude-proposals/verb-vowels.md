@@ -5,15 +5,45 @@
 ## 1. Free places in the person rows
 gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be: *we* with or without you; someone, something; the further person, as in Cree; oneself.
 
-## 2. A command to more than one person
-*hi-* has no column, so it does not show number. **Proposal: say it with a call, when it matters.** The call already has a number and a gender ([nouns.md](../nouns.md)), and people often call out before a command. With *kat* standing in for "friend":
+## 2. Seven kinds of willing
+The founder decided that shifts and ablaut choose the kind of willing ([verbs.md](../verbs.md), section 8). **Proposal: each vowel has a job, and none has two.**
 
-| To | Word |
-|---|---|
-| one friend (f.) | kantŭtĭ̱, hi̱ntùṅguk! |
-| many friends (f.) | kantŭdĭ̱, hi̱ntùṅguk! |
+### The vowel of h says which kind
+Each one follows from what the vowel already means.
 
-No new sound is needed, and *hi-* stays one form.
+| | The vowel means | Kind | English | In Sanskrit |
+|---|---|---|---|---|
+| **hi** | will | command | do! let him | *loṭ* |
+| **hu** | opening out | permission | may, is allowed to | *loṭ*, *liṅ* |
+| **hl̥** | stillness, what stands | duty, a standing rule | should | *vidhi-liṅ* |
+| **hĕ** | will at its source | wish | would that, if only | *liṅ* |
+| **hŏ** | growth | blessing | may you prosper | *āśīr-liṅ* |
+| **ha** | source | intention, from the speaker | shall | *leṭ* |
+| **hr̥** | a flash | at once, with no time said | now! | the injunctive |
+
+The Sanskrit names are general knowledge and still need a cited source.
+
+### The grade of h says how strongly
+| Grade | Force | From *hi* |
+|---|---|---|
+| *shunya* | plain | hi, do |
+| *guna*, "wants to" in the verb | gently | hī, please do |
+| *vriddhi*, "strongly" in the verb | firmly | hai, you must |
+
+*Adhika* and *ati* stay free here.
+
+### The person after it keeps its own vowel
+It still shows time and voice, so the two combine:
+
+| Word | Pieces | Meaning |
+|---|---|---|
+| **hl̥ntuṅguk** | hl̥ + ṁ + tu + ṁ + guk | he, she or it should heat |
+| **hl̥ntâṅguk** | hl̥ + ṁ + tâ + ṁ + guk | he **should have** heated |
+| **hŏntā̂uṅguk** | hŏ + ṁ + tā̂u + ṁ + guk | may he **be heated** (passive) |
+
+### What this changes
+- ĕ on an ordinary subject was the optative. It could now mean only that something is *possible*, and leave wishing to *hĕ*.
+- *Guna* on the object was "can, must". "Must" could move here, and leave "can".
 
 ## How it was tested
 `python3 language/claude-proposals/tests/verb.py`
@@ -60,7 +90,7 @@ No new sound is needed, and *hi-* stays one form.
 | verbs and nouns without pitch | 592,794 | **0** | **0** |
 | extra persons and hollow roots | 1,572,528 | not run | **0** |
 
-- **Commands:** with h as a tenth person consonant and ă heard as a full a: every subject with every object 1,488,000 words, all slots 833,857, and without pitch 709,704. **0** with two readings.
+- **Willing:** `python3 language/claude-proposals/tests/moods.py`. All 40 vowel forms on h, every person after it, with and without a second person, and with prefixes that look like persons (*ti-*, *tu-*): 804,592 words, **0** with two readings, also when ă is heard as a full a.
 - **40 vowel forms x 27 people = 1,080 different subjects.** r̥ and l̥ have five forms each, the other vowels six.
 - **Included:** not, auxiliary, prefix, suffix, infixes in slots 1 and 2, forms without a person, and bare words with one prefix.
 - **Assumed:** an auxiliary is a whole root with a linking a, and a prefix is only CV. If a whole root is also used as a prefix, the two slots look the same.

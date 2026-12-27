@@ -30,7 +30,7 @@ The places are decided. What each consonant, vowel and grade **means** is not.
 | "had done", "will have done" | two vowels that need not agree |
 | asking, how one knows, royal and divine favour, because, if | suffixes |
 | respect | pitch, and the plural for one person |
-| commands | *hi-* in place of the subject |
+| commands, let, may, should | *hi-* in place of the subject, and who should act after it |
 | for or to someone | *ati* on the object, or an extra person |
 | a thing inside the verb (noun incorporation, as in Nahuatl) | a hollow root in a person's place |
 
