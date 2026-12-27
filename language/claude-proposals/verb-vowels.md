@@ -2,17 +2,19 @@
 
 **Not accepted. These are Claude's ideas, kept here until the founder says yes.** What is decided is in [verbs.md](../verbs.md).
 
-## 1. The vowel at the end of a form without a person
-With no subject and object, the tense has nowhere to stand. **So let the vowel at the end carry it,** with the same seven tenses:
+## 1. The object's vowel: a second point in time
+The subject's vowel says **when, seen from now.** Let the object's vowel say **when, seen from that moment.** Two vowels then build what other languages need many tenses for:
 
-| Form of *kat* | Vowel | Meaning |
+| Subject | Object | Together |
 |---|---|---|
-| kakant**a** | a, past | **having done** |
-| kakant**u** | u, present | **while doing** |
-| kakant**i** | i, future | **about to do, in order to do** |
-| kakant**l̥** | l̥, perfect | **once it is done** |
+| u, present | u, present | is doing |
+| a, past | l̥, perfect | had done |
+| i, future | l̥, perfect | will have done |
+| a, past | i, future | was going to do |
+| a, past | ĕ, optative | should have done, if only |
+| i, future | ĕ, optative | may yet do |
 
-Nothing new to learn. The grades that end in r or l (ar, ār, al, āl) cannot stand here, because a suffix ends in a vowel.
+The same vowel twice means plain tense. This is where tense and mood mix, as the founder wanted. With no object, ʔ still carries the vowel.
 
 ## 2. Which *adhika* is which
 The heavy side shows where the force is:

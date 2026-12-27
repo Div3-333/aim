@@ -104,7 +104,21 @@ Uncertainty, questions, respect, how the speaker knows (evidentiality), because 
 For "having done", "while doing" and the like:
 1. **Drop the subject and the object.**
 2. **Reduplicate:** copy the root's first consonant and **its own vowel** in front. *kat* gives **kakat**, *guk* gives **guguk**.
-3. **Add a vowel** at the end, as a suffix (sutra 2): *kakat* + *-a* = **kakanta** **(reading)**.
+3. **Add a vowel** at the end, as a suffix (sutra 2). **It shows the tense,** with the same seven vowels as in section 4.
+
+| Form of *kat* | Vowel | Meaning |
+|---|---|---|
+| **kakanta** | a, past | having done |
+| **kakantu** | u, present | while doing |
+| **kakanti** | i, future | about to do, in order to do |
+| **kakantr̥** | r̥, aorist | on doing it, once |
+| **kakantl̥** | l̥, perfect | once it is done |
+| **kakantĕ** | ĕ, optative | so that it may be done |
+| **kakantŏ** | ŏ, periphrastic | not settled |
+
+- **The nasal is what sets these apart from an ordinary root.** *kakat* has none; *kakanta* has one in front of its last consonant, so the listener knows a suffix has come.
+- The grades that end in r or l (ar, ār, al, āl) cannot stand here, because a suffix ends in a vowel.
+- The rule is the founder's. The English meanings are Claude's glosses of it.
 
 Not, auxiliary, prefix and suffix still work.
 
@@ -130,8 +144,7 @@ The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix
 1. What the vowel of the **object** shows, if the subject's vowel shows the tense.
 2. Which *adhika* is passive and which is causative.
 3. Which grade is which: modal, switch reference, wanting, strongly.
-4. What the vowel at the end of a form without a person shows.
-5. The sounds of the auxiliary roots, the command prefix and the six kinds of suffix.
+4. The sounds of the auxiliary roots, the command prefix and the six kinds of suffix.
 
 Proposals for these, and problems found in testing, are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
 
