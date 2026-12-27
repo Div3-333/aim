@@ -1,76 +1,84 @@
 # The alphabet
 
-**Decided (27 December 2026):** Aim takes the whole Sanskrit alphabet, with meanings from the mantra books. The English words below are our short glosses and can still be improved.
+67 sounds: the whole Sanskrit alphabet, and 17 added to it. **Added sounds are in bold.**
 
-**Base text:** the Paratrimshika, verses 5 to 8, with Abhinavagupta's commentary, and his Tantraloka, chapter 3. All read in Sanskrit Wikisource copies. This system was chosen because it is an **order**, not a list: know the order and you know every sound.
+**Decided:** the sounds, their places in the grid, the lengths, and the use of sandhi for ḥ and ṁ (27 December 2026).
+**Proposed:** the meanings of the added sounds, and all the short English words.
+Items marked * are general knowledge and still need a cited source.
 
 ## Vowels
+Length is how long the meaning lasts.
 
-| Sound | | Text | In Aim |
+| | Trace: half a beat | Once: one beat | Sustained: two beats |
 |---|---|---|---|
-| a | अ | *anuttara*, nothing above it | source, beginning |
-| ā | आ | *ananda*, bliss | the source, sustained |
-| i | इ | *iccha*, will | the will to create |
-| ī | ई | *ishana*, mastery: the will stirred up (3.72) | the will, sustained |
-| u | उ | *unmesha*, opening out | expansion |
-| ū | ऊ | *unata*, growing less (3.76) | expansion, sustained: it thins out and dissolves |
-| ṛ ṝ | ऋ ॠ | *amrita*, resting in itself (3.91); the will as a flash of fire (3.79) | a flash, a spark |
-| ḷ ḹ | ऌ ॡ | *amrita* (3.91); the will as steady earth (3.79) | stillness, settling |
-| e | ए | a or ā with i (3.94) | by joining |
-| ai | ऐ | a or ā with that again (3.95 to 96) | by joining |
-| o, au | ओ औ | the same with u (3.96 to 97) | by joining |
-| ṁ | अं | *bindu*, the point | joining |
-| ḥ | अः | *visarga*, letting go | release, sending out |
+| source | | a अ source, beginning | ā आ source, sustained |
+| will | | i इ the will to create | ī ई the will, sustained |
+| expansion | **ŭ** fading, almost gone | u उ expansion | ū ऊ thins out, dissolves |
+| spark | | r̥ ऋ a flash | r̥̄ ॠ the spark, sustained |
+| stillness | | l̥ ऌ settling | l̥̄ ॡ stillness, sustained |
+| a with i | **ĕ ऎ** a trace of making | e ए making | ai ऐ making, sustained |
+| a with u | **ŏ ऒ** a trace of growth | o ओ growth | au औ growth, sustained |
 
-The rule "long is sustained" holds, and the texts' words for ā, ī and ū say what each becomes when it is sustained.
+- a + i = e and a + u = o. Adding a again gives ai and au, so the second a is what sustains them.
+- In aiṁ and auṁ, sutra 1 goes straight to the sustained form.
+- This differs from Sanskrit, where e and o take two beats.
+- ŭ is the Tamil kutriyalugaram.
 
-## The 25 stops: five rows by five columns
-Verse 6: the principles from earth up to the person stand, in order, in the five rows from k to m. Learn five rows and five columns, and all 25 follow.
+## Stops, with ḥ and ṁ worked out for each row
+ḥ (*visarga*) is release. ṁ (*anusvara*) is joining. Each takes the shape of the row that follows it, as in Sanskrit sandhi, so these are not extra letters.
 
-| | 1 earth | 2 water | 3 fire | 4 air | 5 space |
-|---|---|---|---|---|---|
-| **k row, from a: things** | k क earth, solid | kh ख water, liquid | g ग fire, heat | gh घ air, wind | ṅ ङ space |
-| **c row, from i: qualities** | c च smell | ch छ taste | j ज form, look | jh झ touch, texture | ñ ञ sound |
-| **ṭ row, from ṛ: doing** | ṭ ट bring forth | ṭh ठ let out | ḍ ड go | ḍh ढ hold, grasp | ṇ ण speak |
-| **t row, from ḷ: sensing** | t त smell | th थ taste | d द see | dh ध feel | n न hear |
+| Row | 1 earth | 2 water | 3 fire | 4 air | 5 space | ḥ before it | ṁ before it |
+|---|---|---|---|---|---|---|---|
+| **deep: within** | **ʔ** core, stillness | q **क़** the depths, deep rest | **γ** longing, inner heat | **ġ** stirring, emotion | **ʕ** inner space, openness | ħ (ours) | ɴ, a deep n (ours) |
+| k, from a: things | k क solid | kh ख liquid | g ग heat | gh घ wind | ṅ ङ space | **x**, Semitic kh | ṅ |
+| c, from i: qualities | c च a smell | ch छ a taste | j ज a form | jh झ a texture | ñ ञ a sound | ś | ñ |
+| ṭ, from r̥: doing | ṭ ट bring forth | ṭh ठ let out | ḍ ड go | ḍh ढ grasp | ṇ ण speak | ṣ | ṇ |
+| **gum: limits** | **ṯ** how much | | **ḏ** when, time | | **ṉ ऩ ன** where, place | s, at the gum (ours) | ṉ |
+| t, from l̥: sensing | t त to smell | th थ to taste | d द to see | dh ध to feel | n न to hear | s | n |
+| p, from u: the inner person | p प mind | ph फ the sense of "I" | b ब understanding | bh भ nature | m म the person | **f** | m |
 
-Read down a column and it stays in one family: fire (g), form (j), going (ḍ), seeing (d).
+The p row is a ladder and does not follow the elements.
 
-The last row is a ladder and not the five elements:
+**When ḥ takes these shapes:** only before the first two sounds of a row (k kh, c ch, ṭ ṭh, t th, p ph). Before a voiced sound, Sanskrit turns ḥ into r, and aḥ into o. The x shape is *jihvamuliya* and the f shape is *upadhmaniya*.
+**What follows:** x and f are not letters of their own. They are heard only before k kh and p ph, and always mean release.
 
-| **p row, from u: the inner person** | p प mind | ph फ the sense of "I" | b ब understanding | bh भ nature | m म the person |
-|---|---|---|---|---|---|
+**The added rows**
+- **ʔ** counts only inside a word. It is the catch in *uh-oh*.
+- **γ** is Modern Greek gamma, made where k is made. **ġ** is Arabic ghayn, made further back, close to a French r*. In PHOIBLE, 36 of 3,020 sound lists have both ɣ and ʁ.
+- **ṯ** is the old Malayalam t, the sound of doubled ṟ in Tamil. **ḏ** is the sound in ku**nd**ram (குன்றம்).
+- *Sefer Yetzirah* (chapters 3 and 5) was read as a check: alef is the balance between two, q is sleep, ayin is laughter.
 
-- **Rows from vowels:** Tantraloka 3.149 to 152 derives the k row from a, the c row from i, the ṭ and t rows from the will in its two other forms (ṛ and ḷ), and the p row from u.
-- **Order inside a row:** the verse says "in order". The order used is the usual one for these principles; the passages read so far do not spell out each letter.
-- **m and ṁ are different.** m is the person; ṁ is joining.
+## The holders
 
-## y r l v: the four that hold
-
-| Sound | | In Aim |
+| | Plain | Added |
 |---|---|---|
-| y | य | air: moving |
-| r | र | fire: changing |
-| l | ल | earth: holding firm |
-| v | व | water: flowing |
+| air | y य moving | **ḻ ऴ ழ** turning, winding |
+| fire | r र changing | **ṟ ऱ ற** changing again and again, a cycle |
+| earth | l ल holding firm | **ḷ ळ ள** carrying, supporting |
+| water | v व flowing | |
 
-k, kh, g and gh are the things themselves; l, v, r and y are what they do.
-**The sources differ on l and v.** Verse 7 lists air, fire, water, Indra, which would make l water and v earth. The seed sounds in the Shiva Svarodaya (209 to 212) give l to earth and v to water, and Tantraloka 3.79 ties ḷ to earth. **Decided (27 December 2026): l is earth and v is water.**
+The curled tongue (ḷ, ḻ) turns a holder into something done, as the curled ṭ row is the row of doing. The rolled ṟ is r repeated.
 
-## ś ṣ s h kṣ: the five above
-The commentary on verse 7 names them, in order:
+## The hisses and what stands above
 
-| Sound | | Text | In Aim |
-|---|---|---|---|
-| ś | श | *mahamaya*, the great veil | what hides, a boundary |
-| ṣ | ष | *vidya*, knowledge | knowing |
-| s | स | *ishvara*, the lord | ruling, order |
-| h | ह | *sadashiva*, the ever kind | presence, being |
-| kṣ | क्ष | *shakti*, power | power |
+| | Plain | Voiced: the same thing at work |
+|---|---|---|
+| veil | ś श what hides, a boundary | **ž** disguise, illusion |
+| knowledge | ṣ ष knowing | |
+| order | s स ruling | **z ज़** commanding |
+| presence | h ह being | |
+| living presence | **ħ** soul, life within | |
+| power | kṣ क्ष power | |
 
-## Not used as the base
-The Ekakshara Kosha gives each letter several unconnected meanings (k: the creator, wind, the self, light, head, water, joy). It is a list to memorise. It stays as a second opinion.
+## Where it comes from
+- **Base text:** the Paratrimshika, verses 5 to 8, with Abhinavagupta's commentary, and his Tantraloka, chapter 3, read in Sanskrit Wikisource copies. This system was chosen because it is an **order**, not a list.
+- **Vowels:** a is *anuttara* (nothing above it), ā *ananda* (bliss), i *iccha* (will), ī *ishana* (mastery), u *unmesha* (opening out), ū *unata* (growing less). r̥ and l̥ are the will as a flash of fire and as steady earth (Tantraloka 3.72 to 3.79).
+- **Rows from vowels:** Tantraloka 3.149 to 152.
+- **Columns:** verse 6 says the principles from earth up to the person stand, in order, in the rows from k to m. The passages read so far do not spell out each letter, so the usual order of these principles was used.
+- **l is earth and v is water:** decided. The verse implies the reverse; the Shiva Svarodaya (209 to 212) gives l to earth and v to water.
+- **ś ṣ s h kṣ:** *mahamaya*, *vidya*, *ishvara*, *sadashiva*, *shakti*, in the commentary on verse 7.
+- **Not used:** the Ekakshara Kosha gives each letter several unconnected meanings, so it would have to be memorised.
 
-## To test
-- **Can people hear it?** k and kh, or t and ṭ, are hard to tell apart for speakers of many languages, English and Tamil among them. Near sounds here have near meanings.
-- **Can people guess it?** See the test in [the notes](README.md).
+## To settle and to test
+- ś, ṣ and s are letters with their own meaning and also shapes of ḥ. Sanskrit lives with this. Test whether listeners do.
+- Hardest to tell apart: γ and ġ; k, kh and q; h, ḥ and ħ; ṯ, t and ṭ; n, ṉ and ṇ.

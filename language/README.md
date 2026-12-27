@@ -39,11 +39,11 @@ Status: first notes, 27 December 2026. Everything here is a proposal until it is
 
 **Long vowels (27 December 2026).** A long vowel is the same meaning, **sustained**: ā, ī, ū. As in Sanskrit, a vowel that meets itself becomes long (a + a = ā), so length is not a new thing to learn: the sound said again is the meaning kept going.
 
+Half a beat is a trace. ĕ and ŏ take half a beat, e and o one, ai and au two. So a + e = ai is making, sustained.
+
 Before another vowel, a long vowel joins as in Sanskrit (ā + i = e, ā + u = o). No glide is added. Known cost: e can come from a or ā with i or ī, and o from a or ā with u or ū, so the length is not heard after joining. Sutra 1 names short a, so ā + i + ṁ gives eṁ.
 
-**The alphabet (27 December 2026).** The whole Sanskrit alphabet, with meanings from the mantra books: [alphabet.md](alphabet.md).
-
-**The added sounds (27 December 2026).** Fifteen sounds from the other languages join it. Their meanings are proposed: [added-sounds.md](added-sounds.md).
+**The alphabet (27 December 2026).** 67 sounds in one grid: the whole Sanskrit alphabet and 17 more. See [alphabet.md](alphabet.md).
 
 ## The name
 

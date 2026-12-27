@@ -1,6 +1,6 @@
 # Sounds the other languages have and Sanskrit lacks
 
-The list the added sounds were chosen from. The 15 chosen are in [added-sounds.md](added-sounds.md).
+The list the added sounds were chosen from. The ones chosen are in [alphabet.md](alphabet.md).
 
 **Where it comes from.** Checked against the PHOIBLE inventories in this repository: Tamil, Telugu, Malayalam, Kannada, isiZulu, modern Javanese. PHOIBLE's rows here have only modern Tibetan and Hebrew, and nothing for Latin, Homeric Greek, Classical Nahuatl, Plains Cree or Biblical Hebrew. Those (marked *) are from general grammar knowledge and still need a cited source.
 
