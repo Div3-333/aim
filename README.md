@@ -28,6 +28,8 @@ A language for people trained in languages, built from the ground up. New words 
 | **gum** | ṯ | ṯh | ḏ | ḏh | ṉ |
 | **deep**, grammar only | ʔ | q | γ | ġ | ʕ |
 
+**Each stop is its row and its column together.** The row says the level (things, qualities, doing, sensing). The column says the element. So g is heat, fire as a thing, and d is seeing, fire as a sense. No two sounds share both.
+
 The p row is a ladder and does not follow the elements.
 
 | | Plain | Partner |

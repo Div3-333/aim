@@ -42,6 +42,8 @@ Aim has grammatical tone. The vowel of a person falls or is low: *dirgha svarita
 | t, from l̥: sensing | t त to smell | th थ to taste | d द to see | dh ध to feel | n न to hear | s | n |
 | p, from u: the inner person | p प mind | ph फ the sense of "I" | b ब understanding | bh भ nature | m म the person | **f** | m |
 
+**Each stop is its row and its column together.** The row says the level (things, qualities, doing, sensing). The column says the element. So g is heat, fire as a thing, and d is seeing, fire as a sense. No two sounds share both.
+
 The p row is a ladder and does not follow the elements.
 
 **When ḥ takes these shapes:** only before the first two sounds of a row (k kh, c ch, ṭ ṭh, t th, p ph). Before a voiced sound, Sanskrit turns ḥ into r, and aḥ into o. The x shape is *jihvamuliya* and the f shape is *upadhmaniya*.
