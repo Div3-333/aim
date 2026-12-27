@@ -97,7 +97,10 @@ Both at once: *sa + guk + at* = **saṅguṅat**.
 | 1 | C(VCVʔ)VC | g + ata**ʔ** + uk = **gataʔuk** |
 | 2 | CV(ʔVCV)C | gu + **ʔ**ata + k = **guʔatak** |
 
-**In a long root** the same steps hold for slots 3 and 4.
+**In a long root** the same steps hold for slots 3 and 4. The founder's shapes for all four slots:
+
+- consonant first: C(ĭCVCĭ)V(ĭCVCĭ)C(ĭCVCĭ)V(ĭCVCĭ)C
+- vowel first: C(VCVʔ)V(ʔVCV)C(VCVʔ)V(ʔVCV)C
 
 ### Step by step
 

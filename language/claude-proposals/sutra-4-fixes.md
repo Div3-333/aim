@@ -55,4 +55,13 @@ In writing they are always different. In speech, roots that differ only by a and
 - **Sounds used:** t, s, y, and n at the start of roots and infixes; t, d, s, y at the end; a, i, u, ā, ai and o for the root's first vowel, and a, i, u for the others.
 - **Words built:** roots, all four slots, all four infix shapes, **two infixes in one short root**, prefixes, suffixes, a prefix with a suffix, compounds of two roots, and short infixes that also carry a prefix or a suffix.
 - **Hard to say** means two consonants at the start or end, or three in a row. A y or v after another consonant is allowed. What is left is a vowel-first infix in slot 2 or 4 of a root that ends in s or y and carries a suffix, such as *taʔataysna*.
+
+**Several slots filled at once,** up to all four in a long root: `sutra4_slots.py` in the same folder, with a smaller set of sounds.
+
+| Infixes | As written | With ĭ at the open end |
+|---|---|---|
+| all start with a consonant | 0 of 198,056 | 0 of 198,056 |
+| all start with a vowel | 8,768 of 254,440 | **0** of 265,256 |
+| mixed | 15,680 of 1,251,880 | **0** of 1,269,608 |
+
 - **Not tested:** an infix inside another infix, an infix inside a compound, all the sounds, and people's ears.
