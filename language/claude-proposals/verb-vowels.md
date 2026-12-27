@@ -5,16 +5,17 @@
 ## 1. Free places in the person rows
 gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be: *we* with or without you; someone, something; the further person, as in Cree; oneself.
 
-## 2. *Adhika* and *ati* on h: respect
-*Guna* and *vriddhi* already show force. That leaves three forms for respect:
+## 2. ŏ: has been doing
+ŏ on a person was the founder's "periphrastic". Claude read that as *luṭ*, a second future, and was never sure. **Proposal: read ŏ as ĕ was read, from its two parts.**
 
-| Grade | It means | From *hi* | To whom |
-|---|---|---|---|
-| *adhika*, long a | surplus: upwards | hāi | someone above you: I ask you, sir |
-| *adhika*, long vowel | its mirror: downwards | haī | a child or a close friend: go on, do it |
-| *ati* | beyond | hāī | a king or a god: a prayer |
+| Vowel | Its parts | So it means |
+|---|---|---|
+| ĕ | a, past + i, future | the future seen from the past: **would** |
+| ŏ | a, past + u, present | from the past into the present: **has been doing**, keeps doing |
 
-*Ati* here is what you **ask** of a god. The suffix for royal and divine favour is what they **give**.
+- Example: **tŏ̂ṁʔŏṅguk**, he has been heating.
+- The table of tenses would then hold together by itself: five simple vowels, and two made from them.
+- *luṭ*, the far future, would have no vowel of its own. *i* covers the future.
 
 ## How it was tested
 `python3 language/claude-proposals/tests/verb.py`

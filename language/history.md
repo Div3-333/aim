@@ -117,6 +117,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | *hi-* takes the subject's place and always means "you" | the founder: any person may stand after it, so that one form does let, may and should | `bcb2483` |
 | ĕ on a person is the optative, and *guna* on the object is "can, must" | *hĕ-* now wishes and *hai-* means must. ĕ is free for a new use, and *guna* on the object is ability only | `f2f5208` |
 | ĕ on a person has no use | the founder: it is the conditional, "would" | `a5611ce` |
+| the grades of h show only force: *hi*, *hī*, *hai* | the founder added respect: *hāi*, *haī*, *hāī* | `ccc6769` |
 | **current** | | see [verbs.md](verbs.md) |
 
 ## Nouns

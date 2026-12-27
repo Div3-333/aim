@@ -212,13 +212,17 @@ Each kind follows from what the vowel already means.
 ### The grade of h: how strongly, and with how much respect
 **The five grades show degree, respect, or both** (28 December 2026).
 
-| Grade | Force | From *hi* |
-|---|---|---|
-| *shunya* | plain | hi, do |
-| *guna* | gently | hī, please do |
-| *vriddhi* | firmly | hai, you must |
+| Grade | It shows | From *hi* | Use |
+|---|---|---|---|
+| *shunya* | plain | **hi** | do |
+| *guna* | force: gently | **hī** | please do |
+| *vriddhi* | force: firmly | **hai** | you must |
+| *adhika*, long a | respect: upwards | **hāi** | to someone above you: I ask you, sir |
+| *adhika*, long vowel | its mirror: downwards | **haī** | to a child or a close friend: go on, do it |
+| *ati* | respect: beyond | **hāī** | to a king or a god: a prayer |
 
-*Adhika* and *ati* for respect are a proposal: [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md), part 2.
+- Every vowel of h has these forms: *hŏ*, may you prosper; *hāʔo*, the same as a prayer.
+- ***hāī* is what you ask of a god. The suffix for royal and divine favour (section 9) is what they give.**
 
 ### The person after it keeps its own tense and voice
 
@@ -362,7 +366,7 @@ a and u are not used, because the doer and the one it is done to have their own 
 - A hollow root is a third person. It does not show its number; a noun beside the verb can **(reading)**.
 
 ## 13. Still open
-The sounds of the auxiliary roots, the six kinds of suffix, and *adhika* and *ati* on h (section 8).
+The sounds of the auxiliary roots and of the six kinds of suffix.
 
 Proposals for these, and problems found in testing, are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
 
