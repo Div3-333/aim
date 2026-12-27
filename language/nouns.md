@@ -14,6 +14,25 @@ A verb puts all its grammar in the pieces around the root and never touches the 
 **What follows**
 - **Nouns cost nothing.** Every root is one already. There is no ending to learn that makes a noun out of a verb.
 - **One entry in a dictionary is enough:** the root, with its meaning as a noun.
-- A root's vowels are raised (*udatta*), like everything without gender. So a noun does not show its gender itself. The words that agree with it do.
+- A root's vowels are raised (*udatta*), like everything without gender. The gender is in the suffix.
 
-**Not decided yet:** how a noun shows number, and its part in the sentence (case); and what the shifts of the last consonant do in a noun.
+## Number and gender: the person as a suffix (the founder, 28 December 2026)
+A verb has its person in front. **A noun has the same person behind:** the same consonant for number, the same pitch for gender.
+
+**root with its nasal (sutra 2) + ŭ + person**
+
+| Pieces | Word | Meaning |
+|---|---|---|
+| guk | **guk** | heat, nothing more said |
+| guṅk + ŭ + tâ | **guṅkŭtâ** | one heat (m.) |
+| guṅk + ŭ + thà | **guṅkŭthà** | two heats (f.) |
+| guṅk + ŭ + da̱ | **guṅkŭda̱** | many heats (n.) |
+
+- **ŭ is Claude's addition (reading).** Without it three consonants meet: *guṅktâ*.
+- The k and c rows work too: *guṅkŭkâ*, "I, the heat". Nahuatl does this: *nitlācatl*, I am a person.
+- In front of a root a person makes a verb or a describer. Behind it, a noun.
+
+## Case
+**To be decided.** The founder's plan is a second suffix after the person. A proposal that needs no second suffix is in [claude-proposals/noun-case.md](claude-proposals/noun-case.md).
+
+**Also open:** what the shifts of the last consonant do in a noun.

@@ -105,7 +105,35 @@ The same vowel twice means the plain tense. With no object, ʔ still carries the
 
 The founder gave the passive, *tāu-*. The causative is then the other form.
 
-- **The other grades** are for modals, switch reference (whether the next verb has the same subject), wanting to (desiderative) and doing strongly (intensive). Which is which is not settled yet.
+- **The other grades** (decided 28 December 2026):
+
+| Grade | On the subject | On the object |
+|---|---|---|
+| *shunya* | plain | plain |
+| *guna*, held longer | **wants to** | **can, must** |
+| *vriddhi*, "growth" | **does it strongly**, again and again | open |
+| *ati*, "beyond" | **the next verb has a new subject** | open |
+
+### Two grades at once
+One vowel holds one grade. To say two things, such as "wants to" and passive, **use the vowel twice, joined by a glide** (28 December 2026):
+
+**consonant + vowel in the first grade + glide + the same vowel in the second grade**
+
+| Vowel | Its glide |
+|---|---|
+| a, i, ĕ | y |
+| u, ŏ | v |
+| r̥ | r |
+| l̥ | l |
+
+| Pieces | Subject | Meaning |
+|---|---|---|
+| k + ū + v + āu, with the long fall | **kū̂vāu-** | I (m.) want to be ...ed (present) |
+| t + ī + y + aī, with the fall | **tī̀yaī-** | she will want to make someone ... |
+
+- The first grade takes in the second: *wants* (*to be heated*). The other order says that the wanting itself is passive **(reading)**.
+- The glides follow Sanskrit, where i becomes y, u becomes v, r̥ becomes r and l̥ becomes l. y for a is Claude's choice **(reading)**.
+- The pitch is written once, on the first vowel.
 
 ## 6. Voice
 
@@ -200,7 +228,7 @@ The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix
 *gama* is *gam* with a linking a, so that ṁ has a vowel to stand on. The linking a is [Claude's proposal](claude-proposals/joining.md).
 
 ## 12. Still open
-1. Which grade is which: modal, switch reference, wanting, strongly.
+1. What *vriddhi* and *ati* mean on the object.
 2. The sounds of the auxiliary roots, the command prefix and the six kinds of suffix.
 
 Proposals for these, and problems found in testing, are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).

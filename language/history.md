@@ -97,4 +97,5 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | Claude's proposals: a plain describer goes with the one it happens to, and the passive is the *adhika* with the long vowel | the founder: a plain describer goes with the doer, and the passive has the long a (*tāu-*) | `33dcf66` |
 | r̥ and l̥ have one *adhika*, so no causative | the founder accepted rā and lā | `1969064` |
 | the vowel at the end shows only tense; Claude proposed a grade there only without a person | the founder: always. One exception less | `1969064` |
+| one grade on each vowel | the founder: two are possible, joined by a glide | `68de7b0` |
 | **current** | | see [verbs.md](verbs.md) |
