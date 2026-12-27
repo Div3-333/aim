@@ -118,6 +118,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | ĕ on a person is the optative, and *guna* on the object is "can, must" | *hĕ-* now wishes and *hai-* means must. ĕ is free for a new use, and *guna* on the object is ability only | `f2f5208` |
 | ĕ on a person has no use | the founder: it is the conditional, "would" | `a5611ce` |
 | the grades of h show only force: *hi*, *hī*, *hai* | the founder added respect: *hāi*, *haī*, *hāī* | `ccc6769` |
+| ŏ is read as *luṭ*, a second future (Claude's guess) | the founder: ŏ is "has been doing", and *luṭ* is a suffix on a noun | `66eebc3` |
 | **current** | | see [verbs.md](verbs.md) |
 
 ## Nouns

@@ -1,8 +1,89 @@
 # Aim
 
-A language for people, built from the ground up, in which new words can be worked out and never need rote learning. Start with **[the language](language/README.md)**.
+A language for people, built from the ground up, in which new words can be worked out and never need rote learning. Every detail is in **[the language](language/README.md)**.
 
-The rest of this repository is its evidence base:
+## The machine on one page
+**A root is an idea. What you put around it makes it a noun, a verb or a describer. Vowels do most of the work, and each vowel keeps one meaning everywhere.**
+
+*guk* below is only a stand-in, for "heat".
+
+### 1. The root
+- **CVC**, up to CVCVC. On its own it is a **noun**: *guk*, heat.
+- In a verb the root **never changes**. All the grammar stands around it.
+
+### 2. The seven vowels
+| | Means | In a verb: **time** | On a noun: **case** | After h: **willing** |
+|---|---|---|---|---|
+| **a** | source | past | the doer | *ha*, shall |
+| **i** | will | future | for, to | *hi*, do! let |
+| **u** | unfolding | present | what it is done to | *hu*, may |
+| **r̥** | a flash | once, at a stroke | with, by | *hr̥*, now! |
+| **l̥** | stillness | has done | in, on, at | *hl̥*, should |
+| **ĕ** | a + i | would | from | *hĕ*, if only |
+| **ŏ** | a + u | has been doing | of | *hŏ*, may you prosper |
+
+### 3. The five grades: the same vowel, made stronger
+| Grade | From i | Subject | Object | After h | Adjective |
+|---|---|---|---|---|---|
+| **shunya** | i | plain | plain | plain | (case only) |
+| **guna** | ī | **wants to** | **can** | please | hot |
+| **vriddhi** | ai | strongly | wholly | must | very hot |
+| **adhika**, long a | āi | **passive** | | to someone above | hotter |
+| **adhika**, long vowel | aī | **causative** | | to someone close | less hot |
+| **ati** | āī | next verb has a new subject | for someone else | a prayer | hottest |
+
+Two grades at once: join them with a glide, *kū̂vāu-*, I want to be ...
+
+### 4. Who
+| | One | Two | Many |
+|---|---|---|---|
+| **I, we** | k | kh | g |
+| **you** | c | ch | j |
+| **he, she, it, they** | t | th | d |
+
+**Pitch is gender:** â masculine, a̱ feminine, à neuter. No mark: gender not said. Using pitch is respectful. So is "many" for one person.
+
+### 5. The patterns
+| To say | Build | Example |
+|---|---|---|
+| **a verb** | subject + object + root | **kûntu̱ṅguk**, I (m.) heat her |
+| nothing it is done to | ʔ as the object | **kûṁʔuṅguk**, I heat |
+| **can** | *guna* on the object | **kûntū̱ṅguk**, I can heat her |
+| **not** | ʕa- in front | **ʕakûntu̱ṅguk**, I do not heat her |
+| **let, may, should** | h + who should act + root | **hintûṅguk**, let him heat |
+| **a noun** | root + ŭ + person | **guṅkŭtâ**, one heat (m.), the doer |
+| no case; calling | end in ŭ; in ĭ | **guṅkŭtŭ**; **guṅkŭtĭ**, O heat! |
+| **an adjective; an adverb** | *guna* of ŏ; of r̥ | **guṅkŭto**, hot; **guṅkŭtr̥̄**, hotly |
+| **he who did** | person + root + vowel | **tâguṅka**, he who heated |
+| **having done** | copy C and V + root + vowel | **guguṅka**, having heated |
+| two ideas in one | root + ă + root | **tapăgguk** |
+
+For poetry: extra persons after the object (*-tî-*, for him), and hollow roots such as g-k in a person's place.
+
+### 6. The joints: what you hear between the pieces
+| Sound | It tells you |
+|---|---|
+| **ṁ**, shaped to the next sound | something stands **in front of** the root |
+| **a nasal before the last consonant** | something comes **after** the root |
+| **ĭ** (or y) | an infix is **inside** the root: *guytapĭkkă* |
+| **ŭ** | a person is joined on behind |
+| **ă** | nothing: it helps the voice, at the end of a word and between two roots |
+| **ʔ** | an empty place, or two vowels kept apart |
+| **ʕ** | not |
+
+### 7. One verb, taken apart
+**kûntu̱ṅguk** = **k** I, one · **u** now · **^** masculine · *n* joint · **t** third person, one · **u** at that time · **low** feminine · *ṅ* joint · **guk** heat
+
+### 8. Still open
+- The sounds of the auxiliaries (oneself, each other, motion), of the suffixes (question, maybe, how I know, because, if, royal and divine favour) and of *luṭ*, the far future.
+- What moving a root's last consonant means (voice, breath, nose, hardening).
+- Whether h takes over from ʔ.
+- The meanings of the added sounds, and then the roots themselves.
+
+More: [sounds](language/alphabet.md) · [roots](language/roots.md) · [joints](language/sutras.md) · [verbs](language/verbs.md) · [nouns](language/nouns.md) · [every change and why](language/history.md) · [ideas not accepted yet](language/claude-proposals/README.md)
+
+## The evidence base
+The rest of this repository is the research behind Aim.
 
 # Grammar Atlas
 

@@ -81,4 +81,7 @@ The higher grades of the same vowel show how much. Each grade keeps the meaning 
 
 \* General knowledge; still needs a cited source.
 
+## The far future: a suffix on a noun (decided 28 December 2026)
+***Luṭ* is a noun suffix, not a vowel of the verb.** Sanskrit builds it from a noun too\*: *kartāsmi*, I shall do it, is *kartā*, a doer, with *asmi*, I am. In Aim the person already stands behind a noun, so the suffix goes on the root and the person after it **(reading)**. Its sound is not decided.
+
 **Still open:** what the shifts of the last consonant do in a noun.

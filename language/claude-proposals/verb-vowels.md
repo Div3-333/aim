@@ -5,17 +5,19 @@
 ## 1. Free places in the person rows
 gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be: *we* with or without you; someone, something; the further person, as in Cree; oneself.
 
-## 2. ŏ: has been doing
-ŏ on a person was the founder's "periphrastic". Claude read that as *luṭ*, a second future, and was never sure. **Proposal: read ŏ as ĕ was read, from its two parts.**
+## 2. h in place of ʔ
+**The founder is considering this (28 December 2026):** ʔ sounds choppy, so h would take over all its work, and h would be forbidden in roots.
 
-| Vowel | Its parts | So it means |
+| Where | With ʔ, now | With h |
 |---|---|---|
-| ĕ | a, past + i, future | the future seen from the past: **would** |
-| ŏ | a, past + u, present | from the past into the present: **has been doing**, keeps doing |
+| no object | kûṁʔuṅguk | **kûṁhuṅguk** |
+| two vowels held apart | aʔa, āʔa | **aha, āha** |
+| the edge of an infix | gyataʔuk, guʔatayk | **gyatahuk, guhatayk** |
 
-- Example: **tŏ̂ṁʔŏṅguk**, he has been heating.
-- The table of tenses would then hold together by itself: five simple vowels, and two made from them.
-- *luṭ*, the far future, would have no vowel of its own. *i* covers the future.
+- **It works.** *hi-* and the other willing forms stand where the subject goes, and "no object" stands where the object goes. They never meet. Tested in `moods.py` with every ʔ said as h: 804,912 words, **0** with two readings.
+- **The condition:** no root may hold h.
+- **The cost:** h is *release*, and a root could no longer say it. Its partner ħ, *constriction*, would stay in roots alone. ḥ is release too, but it is also kept for grammar.
+- ʔ would then be free.
 
 ## How it was tested
 `python3 language/claude-proposals/tests/verb.py`

@@ -78,9 +78,11 @@ The seven vowels a, i, u, r̥, l̥, ĕ, ŏ (the Semitic shift) are the seven ten
 | **r̥** | a flash, all at once | **aorist**: it happened, once | *luṅ* |
 | **l̥** | stillness | **perfect**: it is done and stands | *liṭ* |
 | **ĕ** | a with i: the future (i) seen from the past (a) | **conditional**: would (28 December 2026) | *lṛṅ* |
-| **ŏ** | a with u, unfolding from a source | **periphrastic** | *luṭ*, if the periphrastic future is meant **(reading)** |
+| **ŏ** | a with u: from the past (a) into the present (u) | **continuing**: has been doing, keeps doing (28 December 2026) | none |
 
-Nothing here has to be learned by heart: each tense is what its vowel already means. Seven of Panini's ten *lakaras* are in this table. The command (*loṭ*) is *hi-*, the wish and duty (*liṅ*) *hĕ-* and *hl̥-*, and the Vedic *leṭ* *ha-* (section 8).
+Nothing here has to be learned by heart: each tense is what its vowel already means. Six of Panini's ten *lakaras* are in this table. The command (*loṭ*) is *hi-*, the wish and duty (*liṅ*) *hĕ-* and *hl̥-*, and the Vedic *leṭ* *ha-* (section 8). *Luṭ*, the far future, is a suffix on a noun ([nouns.md](nouns.md)).
+
+So five tenses are single vowels, and two are made from them: ĕ (a with i) and ŏ (a with u).
 
 ### Two vowels, two points in time
 The vowels of the subject and object **need not agree.** The subject's vowel says **when, seen from now.** The object's vowel says **when, seen from that moment.**
@@ -105,6 +107,7 @@ The same vowel twice means the plain tense. With no object, ʔ still carries the
 |---|---|---|
 | **tĕ̂ṁʔĕṅguk** | tĕ̂ + ṁ + ʔĕ + ṁ + guk | he would heat |
 | **tĕ̂ṁʔl̥ṅguk** | tĕ̂ + ṁ + ʔl̥ + ṁ + guk | he would have heated |
+| **tŏ̂ṁʔŏṅguk** | tŏ̂ + ṁ + ʔŏ + ṁ + guk | he has been heating |
 
 ## 5. The five grades
 **One line builds them all: the vowel, short or long; then the same with a in front, short or long.**
@@ -258,7 +261,7 @@ For "having done", "while doing" and the like:
 | **kakantr̥** | r̥, aorist | on doing it, once |
 | **kakantl̥** | l̥, perfect | once it is done |
 | **kakantĕ** | ĕ, conditional | if one did it **(reading)** |
-| **kakantŏ** | ŏ, periphrastic | not settled |
+| **kakantŏ** | ŏ, continuing | having been doing **(reading)** |
 
 - **The nasal is what sets these apart from an ordinary root.** *kakat* has none; *kakanta* has one in front of its last consonant, so the listener knows a suffix has come.
 - **The last vowel also shows the grade,** always (28 December 2026):
@@ -366,7 +369,7 @@ a and u are not used, because the doer and the one it is done to have their own 
 - A hollow root is a third person. It does not show its number; a noun beside the verb can **(reading)**.
 
 ## 13. Still open
-The sounds of the auxiliary roots and of the six kinds of suffix.
+The sounds of the auxiliary roots, of the six kinds of suffix, and of the *luṭ* suffix.
 
 Proposals for these, and problems found in testing, are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
 
