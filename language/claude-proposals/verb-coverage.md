@@ -15,25 +15,33 @@
 
 The places are decided. What each consonant, vowel and grade **means** is not.
 
+## Placed since, by the founder (28 December 2026)
+
+| What | In Aim |
+|---|---|
+| not | ʕ at the front |
+| how many: one, two, many | the column of the person consonant |
+| gender: three | pitch |
+| passive, causative | *adhika* |
+| middle, oneself, motion (towards here, away) | an auxiliary root |
+| wanting to, strongly, modals, switch reference | the other grades |
+| "having done", "while doing" | no subject or object, and reduplication |
+| asking, how one knows, respect, because, if | suffixes |
+| commands | a prefix |
+
 ## It has no place yet
 
 | What | Seen in | Room |
 |---|---|---|
-| **not** | all; inside the verb in Zulu, Telugu, Kannada | a free deep sound |
-| **how many** (one, two, many) | all but Tibetan and Old Javanese | subject and object consonants |
-| **kind of person or thing** (class, gender, nearer and further) | Zulu, Hebrew, Kannada, Cree | subject and object consonants |
-| **making another do it, being done to** | Sanskrit, Hebrew, Zulu, Nahuatl, Telugu | *adhika*, or the last consonant's shift |
-| **for or to someone** | Zulu *-el-*, Nahuatl *-lia*, Old Javanese *-akĕn* | infix or prefix |
-| **oneself, each other** | Nahuatl, Zulu, Hebrew, Greek middle | object consonant |
-| **someone, something** | Nahuatl *tē-, tla-* | object consonant |
-| **towards here, away** | Nahuatl | prefix |
-| **again and again, strongly** | Sanskrit, Old Javanese | hardening |
-| **wanting to** | Sanskrit | a mood vowel |
-| **putting the place or the thing first** | Old Javanese | open |
-| **"having done", "while doing"; linked verbs** | Dravidian, Sanskrit, Tibetan, Cree, Zulu | open |
-| **asking; how one knows; respect** | Tibetan and others | the free deep sounds |
+| **for or to someone** (a third person in the verb) | Zulu *-el-*, Nahuatl *-lia*, Old Javanese *-akĕn* | an auxiliary root, or an infix |
+| **each other** | Nahuatl, Zulu | an auxiliary root |
+| **someone, something** | Nahuatl *tē-, tla-* | the free sounds of the person rows |
+| **nearer and further person** | Cree | the free sounds of the person rows |
+| **noun classes beyond three genders** | Zulu | not needed if three genders are enough |
+| **putting the place or the thing first** | Old Javanese | the passive covers the thing; the place is open |
 
 ## Tools that are still free
 - the shifts of the last consonant: voice, breath, nose, hardening
-- the sounds kept for grammar: ḥ, q, γ, ġ, ʕ
-- the prefix and the infix
+- ḥ, q, γ, ġ
+- gh, jh, dh, ṅ, ñ, n in the subject and object
+- the infix

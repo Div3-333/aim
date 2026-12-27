@@ -25,6 +25,9 @@ A long vowel is the same meaning, sustained.
 - ŭ is the Tamil kutriyalugaram, and ĭ is its partner, the kutriyalikaram: a u and an i of half a beat.*
 - ĭ and ŭ are kept for joining, and are forbidden in a root. ĕ and ŏ are allowed, as Dravidian roots have them.
 
+## Pitch (decided 28 December 2026)
+Aim has grammatical tone. A vowel in the subject or object of a verb is raised (*udatta*, á), falling (*svarita*, à) or low (*anudatta*, a̱), for masculine, feminine and neuter. See [verbs.md](verbs.md).
+
 ## Stops, with ḥ and ṁ worked out for each row
 ḥ (*visarga*) is release. ṁ (*anusvara*) is joining. Each takes the shape of the row that follows it, as in Sanskrit sandhi, so these are not extra letters.
 
@@ -44,7 +47,7 @@ The p row is a ladder and does not follow the elements.
 **Decided for now:** x and f are not letters of their own. They are heard only before k kh and p ph, and always mean release.
 
 **The added rows**
-- **The whole deep row is kept for grammar,** with ṁ and ḥ, and is forbidden in a root (27 December 2026). Only ʔ has a job so far.
+- **The whole deep row is kept for grammar,** with ṁ and ḥ, and is forbidden in a root (27 December 2026). ʔ and ʕ have jobs so far.
 - **ʔ** counts only inside a word. It is the catch in *uh-oh*. In sutra 4 it stands where an infix and a root would bring two vowels together.
 - **γ** is Modern Greek gamma, made where k is made. **ġ** is Arabic ghayn, made further back, close to a French r*. In PHOIBLE, 36 of 3,020 sound lists have both ɣ and ʁ.
 - **ṯ** is the old Malayalam t, the sound of doubled ṟ in Tamil. **ḏ** is the sound in ku**nd**ram (குன்றம்).

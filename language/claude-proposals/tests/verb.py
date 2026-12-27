@@ -1,0 +1,66 @@
+"""The whole verb (the founder's system, 28 December 2026): (not)-subject-object-(aux)-(prefix)-root-(suffix), and forms without a person.
+Run: python3 language/claude-proposals/tests/verb.py PART   (PART: people = every subject with every object; slots = all slots, with fewer people;
+norepeat = slots again, but no root repeats its first consonant as its second)
+Letters: K C T = kh ch th; 9 5 n m M = the nasal before the k, c, t, p row and before the rest; ' = long; R L = the vowels r and l; E O = short e and o, e o = one beat;
+q = glottal stop; A = ayin; I Y = half-beat i and u; 1 2 3 = raised, falling and low pitch, written after the first vowel."""
+import collections as C,re,sys
+def grades():
+    G={}
+    for v,(s,l) in {'a':("a","a'"),'i':("i","i'"),'u':("u","u'"),'E':('E','e'),'O':('O','o'),'R':('R',"R'"),'L':('L',"L'")}.items():
+        j='q' if v in 'aEO' else '';G[v,'shunya'],G[v,'guna']=s,l
+        if v in 'RL':G[v,'vriddhi'],G[v,'adhika']='a'+v.lower(),"a'"+v.lower();G[v,'adhika, turned (proposed)']=v.lower()+"a'";continue
+        G[v,'vriddhi'],G[v,'adhika'],G[v,'adhika, turned'],G[v,'ati']='a'+j+s,"a'"+j+s,'a'+j+l,"a'"+j+l
+    return G
+G=grades();VOW="aiuRLEOeoIY'123";isv=lambda c:c in VOW
+ROW={**dict.fromkeys('kKg9','9'),**dict.fromkeys('cCj5','5'),**dict.fromkeys('tTdn','n'),**dict.fromkeys('pbm','m')}
+nas=lambda c:ROW.get(c,'M')
+pre=lambda p,w:p+('Y' if p[-1] in 'rl' else '')+nas(w[0])+w
+pitch=lambda s,g:re.sub(r"([aiuRLEOeo]'?)",lambda m:m[1]+g,s,count=1)
+PEOPLE=[c+pitch(s,g) for c in 'kKgcCjtTd' for s in G.values() for g in '123'];NOBODY=['q'+s for s in G.values()]
+SUF={'k':'9','g':'9','t':'n','s':'sn'}
+def put(a,x,b):return a+('y' if isv(a[-1]) else 'I')+x+('y' if isv(b[0]) else 'I')+b if not isv(x[0]) else a+('q' if isv(a[-1]) else 'y')+x+('q' if isv(b[0]) else 'y')+b
+end=lambda w:w+('Y' if re.search(f'I[^{VOW}]$|[^{VOW}]{{2}}$',w) else '')
+def run(part):
+    W={};bad={}
+    def add(w,*t):
+        w=end(w)
+        if W.setdefault(w,t)!=t:bad[w]=(W[w],t)
+    if part=='people':
+        print('subject forms',len(PEOPLE),'different',len(set(PEOPLE)))
+        for o in PEOPLE+NOBODY:
+            y=pre(o,'guk')
+            for s in PEOPLE:add(pre(s,y),s,o)
+    else:
+        roots=['guk','kat','tis','gutak','kukat','tatis','nak'];roots=[r for r in roots if part!='norepeat' or len(r)==3 or r[0]!=r[2]];AUX=['','gama','tasa'];PRE=['','pa','ti'];S=PEOPLE[::41];O=PEOPLE[5::67]+NOBODY[::9]
+        def stems(r,redup=False):
+            yield r,(r,)
+            yield r[:-1]+SUF[r[-1]]+'a',(r,'suffix')
+            if not redup:yield put(r[:1],'pit',r[1:]),(r,'infix 1');yield put(r[:2],'ata',r[2:]),(r,'infix 2')
+        def front(w):
+            for a in AUX:
+                for p in PRE:
+                    x=pre(p,w) if p else w
+                    yield (pre(a,x) if a else x),(a,p)
+        for r in roots:
+            for w,t in stems(r):
+                for x,f in front(w):
+                    if not(f[0] or f[1]):add(x,'bare word',*t)
+                    elif not(f[0] and f[1]):add(x,'word with one prefix',f,*t)
+                    for o in O:
+                        y=pre(o,x)
+                        for s in S:add(pre(s,y),'verb',s,o,f,*t);add('Aa'+pre(s,y),'not','verb',s,o,f,*t)
+            for v in G.values():
+                for w,t in stems(r,True):
+                    for x,f in front(r[0]+v+('Y' if v[-1] in 'rl' else '')+w):add(x,'no person',v,f,*t);add('Aa'+x,'not','no person',v,f,*t)
+        for a in roots:
+            for b in roots:add(a+b,'compound',a,b)
+        for c in '' if part=='norepeat' else 'gkt':
+            for v in 'aiu':
+                for v2 in 'aiu':
+                    for f in 'kts':add(c+v+c+v2+f,*(('bare word',c+v+c+v2+f)))
+    k=C.defaultdict(list)
+    for w,(a,b) in bad.items():k[' = '.join(sorted({a[0],b[0]}))].append((w,a,b))
+    print(part,f'| words {len(W):,} | two readings {len(bad):,}');[print('   ',len(l),n,l[:2]) for n,l in sorted(k.items(),key=lambda z:-len(z[1]))[:7]]
+    hard=[w for w in W if re.search(f'[^{VOW}]{{3}}',w)];print('    three consonants together:',len(hard),hard[:3])
+if __name__=='__main__':
+    for p in sys.argv[1:] or ('people','slots','norepeat'):run(p)

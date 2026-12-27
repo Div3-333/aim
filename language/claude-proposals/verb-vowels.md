@@ -1,56 +1,62 @@
-# Meanings for the verb's vowels
+# The verb: proposals for what is still open
 
-**Not accepted. These are Claude's ideas, kept here until the founder says yes.** The forms are decided: see [verbs.md](../verbs.md).
+**Not accepted. These are Claude's ideas, kept here until the founder says yes.** What is decided is in [verbs.md](../verbs.md).
 
-## *Adhika*: which way the force goes
-**The founder has not decided yet** (28 December 2026).
+## 1. Which vowel is which tense
+Each tense is matched to what its vowel already means, so there is nothing to memorise.
 
-*Adhika* has a heavy side, and the heavy side can swap. So let it show **which way the action's force runs**:
-
-| Form | Heavy side | Force | Covers |
+| Vowel | It means | Tense | Sanskrit *lakara* |
 |---|---|---|---|
-| āi | **a**, the source | runs **out** from this person | does it to another, causes it (transitive, causative) |
-| aī | **the vowel**, away from the source | runs **in** to this person | it is done to them, it happens to them (passive, intransitive) |
+| **a** | source, where it came from | **past** | *laṅ* |
+| **u** | unfolding | **present** | *laṭ* |
+| **i** | will | **future** | *lṛṭ* |
+| **r̥** | a flash, all at once | **aorist**: it happened, once | *luṅ* |
+| **l̥** | stillness | **perfect**: it is done and stands | *liṭ* |
+| **ĕ** | a with i, will at the source | **optative**: may it be. Sanskrit has e here too: *bhavet* | *liṅ* |
+| **ŏ** | a with u, unfolding from a source | **periphrastic** | *luṭ*, if the periphrastic future is meant |
 
-- One contrast covers valency, transitivity and causing. Nothing else has to be listed.
-- It comes from what is already decided: a is the source.
-- Cree does the same with its direct and inverse marks: *ki-wâpam-in*, you see me; *ki-wâpam-iti-n*, I see you.
+**It fits Panini.** Of his ten *lakaras*, seven are these tenses. The command (*loṭ*) is Aim's prefix, and the conditional (*lṛṅ*) is a suffix. The Vedic *leṭ* is the one left out.
 
-## The other grades
+## 2. Which *adhika* is which
+The heavy side shows where the force is:
+- **āi, a is heavy: causative.** a is the source, so this person makes it happen.
+- **aī, the vowel is heavy: passive.** The weight is away from the source, so it happens to this person.
 
-| Grade | What is done | Aspect |
+## 3. The other grades
+
+| Grade | On the subject | On the object |
 |---|---|---|
-| *shunya* | nothing | the bare event, seen as a whole |
-| *guna* | the vowel is held longer | it goes on |
-| *vriddhi* | the source stands behind it, in balance | it is complete |
-| *ati* | both sides are heavy | it goes both ways: each other, or oneself |
+| *shunya* | plain | plain |
+| *guna*, held longer | **wants to** | **modal**: can, must |
+| *vriddhi*, "growth" | **strongly**, again and again | |
+| *ati*, "beyond" | **switch reference**: the next verb has another subject | |
 
-## Tense, from what each vowel means
+## 4. A turned *adhika* for r̥ and l̥
+They have only ār and āl, so one of passive and causative cannot be said in those two tenses. **Turn the letters round: rā and lā.** Sanskrit also swaps r̥ and ra. The test below includes them. The cost is three consonants together when the object has one: *kaṅkrāṅguk*.
 
-| Vowel | It means | Tense |
-|---|---|---|
-| a | source | it came to be: past |
-| u | unfolding | it unfolds: present |
-| i | will | it will be: future |
-| r̥ | a flash | just now, all at once |
-| l̥ | stillness | always true |
-| ĕ | a with i | was going to |
-| ŏ | a with u | since then, up to now |
+## 5. Two rules the test asks for
+1. **A long root may not have the same consonant as C1 and C2.** *kukat* could be a root, or *kat* reduplicated. Semitic roots avoid this too*.
+2. **ar and al take ŭ before ṁ:** *kárŭṅguk*, because *kárṅguk* has three consonants together.
 
-## Three things to settle
-1. **ar and al before ṁ.** Three consonants would meet (*sarṅguk*), so the half-beat ŭ goes in: *sarŭṅguk*. The test uses this.
-2. **The object's place must always be filled in a verb,** even when there is no object. Otherwise *subject + prefix* and *subject + object* look the same. It also gives the second vowel somewhere to stand. The filler could be a consonant that means "no one".
-3. **r̥ and l̥ have no turned *adhika*,** so in those two the direction cannot be shown.
+## 6. Watch: suffixes and the last consonant
+A suffix turns the last consonant into a nasal, so *guk*, *gug* and *gukh* fall together before a question or an "if". This matters only if the shifts of the last consonant get a job. Passive and causative no longer need them.
+
+## 7. Free places in the person rows
+gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be: *we* with or without you; someone, something; the further person, as in Cree; oneself.
 
 ## How it was tested
-`python3 language/claude-proposals/tests/prefix_vowels.py`
+`python3 language/claude-proposals/tests/verb.py`
 
 | Part | Words | With two readings |
 |---|---|---|
-| verbs, with and without a third prefix | 285,960 | 8 |
-| verbs with an infix in the root | 470,792 | 8 |
-| verbs with a suffix or a compound | 193,544 | 8 |
+| every subject with every object, one root | 1,209,600 | **0** |
+| all slots, a sample of the people | 309,697 | 27, all from roots such as *kukat* |
+| the same, with rule 5.1 | 221,165 | **0** |
 
-- **The 8 are the same in each part and have no prefix at all:** *tasnit*, the clash between a compound and a suffix that is already noted in [sutra-4-fixes.md](sutra-4-fixes.md). No verb had two readings, and no word had three consonants in a row.
-- **Sounds used:** t and s for the persons, all 38 vowel forms on both, in every mix; t, n, s, r and a, ā, i, u, r̥ in the roots.
-- **Not tested:** a verb with its object left out, all the sounds, and people's ears.
+- The founder's own forms give 38 vowels x 27 people = **1,026 different subjects.** The test adds the 54 that rā and lā would give.
+- **Included:** not, auxiliary, prefix, suffix, infixes in slots 1 and 2, forms without a person, and bare words with one prefix.
+- **Assumed:** an auxiliary is a whole root with a linking a, and a prefix is only CV. If a whole root is also used as a prefix, the two slots look the same.
+- **Not included:** words that are not verbs and have two prefixes. They could look like subject + object.
+- The earlier test of the vowels alone is `prefix_vowels.py`.
+
+\* General knowledge; still needs a cited source.

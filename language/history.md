@@ -79,4 +79,5 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | Version | Why it changed | Commit |
 |---|---|---|
 | the root's first vowel shows tense, and its grade shows aspect; seven vowels, four grades (the founder) | five pairs of forms fell together, and the root's vowel lost its own meaning. On 28 December the founder moved the vowels to the subject and object, and added *adhika* | `a62d213` |
-| **current:** the vowels of the subject and object, five grades | | see [verbs.md](verbs.md) |
+| the vowels of the subject and object, five grades, with no meanings yet | the founder added the whole system around it: persons, number, gender by pitch, tenses, voice, not, auxiliaries, forms without a person | `80e67f3` |
+| **current** | | see [verbs.md](verbs.md) |
