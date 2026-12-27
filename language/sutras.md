@@ -48,8 +48,10 @@ Both at once: *sa + guk + at* = **saṅguṅat**.
 | r | rṇ | karṇ-a |
 | ṣ | ṣṇ | kaṣṇ-a |
 
-## Sutra 4. The infix (the founder is thinking it through again)
-**The founder's rule so far: where an infix goes and what it changes.**
+## Sutra 4. The infix (the founder's second form, 27 December 2026)
+*An infix goes in right after the layer it changes. It borrows the root's own vowel: before it for the consonant, after it for the vowel.*
+
+### Where it goes
 
 | Slot | In the root | It changes |
 |---|---|---|
@@ -59,11 +61,41 @@ Both at once: *sa + guk + at* = **saṅguṅat**.
 | 4 | C1 V1 C2 V2 **(4)** C3 | *jnanamaya* |
 | none | | *anandamaya* is restricted: no infix may change it |
 
-- An infix may start with a consonant or a vowel: CVC or VCV, up to CVCVC or VCVCV.
-- An infix may itself be a root. Roots can be joined by compounding, prefixing, suffixing and infixing, and each way adds its own flavour.
+### What it may be
+- It may start with a consonant or a vowel: CVC or VCV, up to CVCVC or VCVCV.
+- It may itself be a root. Roots can be joined by compounding, prefixing, suffixing and infixing, and each way adds its own flavour.
 
-**The founder's first form** (27 December 2026): with a consonant, CC(VCh)V[remove]C; with a vowel, C(VCV)[sandhi]VC. Under test it gave words with two readings. The final form is open.
-Proposals: two versions from Claude, in [claude-proposals/sutra-4.md](claude-proposals/sutra-4.md), and the echo from ChatGPT, in [chatgpt-proposals/sutra-4.md](chatgpt-proposals/sutra-4.md).
+### How it is built
+
+| The infix starts with | Slot | Shape | What to do |
+|---|---|---|---|
+| a consonant | 1 | C(VCVCC)VC | put the root's vowel before the infix, and double the infix's last consonant |
+| a consonant | 2 | CV(CVCVḥ)C | put the root's vowel after the infix, then add visarga |
+| a vowel | 1 | C(VCV)VC | put it in; the two vowels that meet join by Sanskrit sandhi |
+| a vowel | 2 | CV(VCV)C | the same |
+
+**In a long root** the same rules hold. Slot 3 works like slot 1, and slot 4 like slot 2, with the vowel of their own pair (V2).
+
+### Step by step, exactly as the rule is written
+
+| Root | Slot | Infix | Steps | Word |
+|---|---|---|---|---|
+| guk | 1, body | tap | g + **u** + tap**p** + uk | **gutappuk** |
+| guk | 2, breath | tap | gu + tap + **uḥ** + k | **gutapuḥk** |
+| gutak | 3, mind | sir | gut + **a** + sir**r** + ak | **gutasirrak** |
+| gutak | 4, wisdom | sir | guta + sir + **aḥ** + k | **gutasiraḥk** |
+| guk | 1, body | ata | g + at**a + u**k | **gatok** |
+| guk | 2, breath | ata | g**u + a**ta + k | **gvatak** |
+| gutak | 3, mind | ata | gut + at**a + a**k | **gutatāk** |
+| gutak | 4, wisdom | ata | gut**a + a**ta + k | **gutātak** |
+
+ḥ sounds as the grid says: before k it is x, so *gutapuḥk* is said *gutapuxk*.
+
+### Does it work?
+**Yes for its heart:** a short infix that starts with a consonant (CVC) gave no word with two readings, in any slot.
+**Not yet for the rest.** Of 1,833,009 test words, 53,109 had two readings. They come from long infixes, infixes that start with a vowel, and compounds. Five small fixes bring this to zero: see [claude-proposals/sutra-4-fixes.md](claude-proposals/sutra-4-fixes.md). They are not decided.
+
+Earlier ideas: [Claude's two versions](claude-proposals/sutra-4.md) and [ChatGPT's echo](chatgpt-proposals/sutra-4.md), which led to this form. The founder's first form is in the git history.
 
 ## How sutras 2 and 3 were tested
 `python3 language/tests/word_edges.py` builds every root, prefixed word and suffixed word from a small set of sounds, and counts the words with two readings.
