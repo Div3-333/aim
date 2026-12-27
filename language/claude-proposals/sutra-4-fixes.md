@@ -1,15 +1,9 @@
-# Sutra 4: what is left to settle
+# Sutra 4: tests and notes
 
 **Not accepted. These are Claude's ideas, kept here until the founder says yes.** The rule is in [sutras.md](../sutras.md). ĭ at the open end of a vowel-first infix was accepted on 27 December 2026 and is now part of it. So was the rule that ĭ never stands in a root.
 
-## One small limit
-**A better way, since sutra 2 changed (28 December 2026):** if every suffix ends in a vowel, *tasnat* can only be the compound, and this limit is not needed. See [verb-vowels.md](verb-vowels.md).
-
-| Limit | Why |
-|---|---|
-| **A compound takes ŭ before a root that starts with a nasal:** tasŭnat | *tasnat* could be tas + nat, or tas with the suffix *-at*. This has nothing to do with infixes |
-
-With this, **a root may start with a nasal.** The idea of forbidding that is no longer needed.
+## Settled: *tasnat*
+It could be the compound tas + nat, or tas with the suffix *-at*. Since 28 December 2026 every suffix ends in a vowel, so it can only be the compound. The ŭ proposed here before (*tasŭnat*) is not needed.
 
 ## One thing to listen for
 A y after ai or i, before a consonant, is hard to hear. So in slots 2 and 4 these sound the same or nearly so:

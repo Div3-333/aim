@@ -21,7 +21,7 @@ So wherever one is heard, it is grammar and not part of the idea. Four of them h
 See [README.md](README.md): a + i + ṁ, all at once, is **aiṁ**; a + u + ṁ is **auṁ**.
 
 ## Sutra 2. The suffix (the founder's second form, 28 December 2026)
-*Before a suffix, a nasal goes in just in front of the root's last consonant. The consonant itself stays as it is. In a root, a nasal never stands alone in the middle (C2 of C1V1C2V2C3).*
+*Before a suffix, a nasal goes in just in front of the root's last consonant. The consonant itself stays as it is. Every suffix ends in a vowel.*
 
 | Root | With the nasal | With a suffix, here -a |
 |---|---|---|
@@ -33,7 +33,8 @@ See [README.md](README.md): a + i + ṁ, all at once, is **aiṁ**; a + u + ṁ 
 - **The nasal takes the row of the consonant after it,** as ṁ does everywhere.
 - **Why it changed:** in the first form the last consonant *became* the nasal, so *guk* and *gug* both gave *guṅ-*. Now the shift is kept.
 - Sanskrit does the same inside some roots: *yuj*, join, gives *yuñj-*. Indo-European has this nasal infix too (general knowledge; still needs a cited source).
-- **Watch:** a nasal and a consonant are also the sign of a prefix (sutra 3). See "The two signals together".
+- **Why a suffix ends in a vowel** (decided 28 December 2026): a nasal and a consonant are also the sign of a prefix (sutra 3). *guṅkat* could be guk with *-at*, or *gu-* on the root kat. *guṅkati* can only be guk with *-ati*, because every root ends in a consonant and *kati* does not.
+- **A nasal may stand alone in the middle of a root again** (28 December 2026), as in *gumat*. It was forbidden when a lone nasal marked a suffix. Now it does not.
 
 ## Sutra 3. The prefix (decided 27 December 2026)
 *A prefix joins its root through ṁ: prefix + ṁ + C1 + the rest of the root.*
@@ -57,7 +58,7 @@ See [README.md](README.md): a + i + ṁ, all at once, is **aiṁ**; a + u + ṁ 
 
 Both at once: *sa + guk + a* = **saṅguṅka**.
 
-**One case is still open:** a suffix that ends in a consonant. *guṅkat* could be guk with *-at*, or *gu-* on the root kat. A proposal is in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
+The end of the word tells them apart: a root ends in a consonant, a suffix in a vowel.
 
 ## Roots that end in a holder or a hiss (decided 27 December 2026)
 *They keep their sound and add n after it, before a suffix. The n follows Sanskrit sandhi, such as RUKI.*
@@ -134,7 +135,7 @@ Both at once: *sa + guk + a* = **saṅguṅka**.
 | one infix, two in a short root, prefixes, suffixes and compounds | 2,896,440 | 0 |
 | up to four infixes in one root, a smaller set of sounds | 1,269,608 | 0 |
 
-The first test did find 480 clashes that have nothing to do with infixes: *tasnat* could be the compound tas + nat, or tas with the suffix *-at*. That is still open: see [claude-proposals/sutra-4-fixes.md](claude-proposals/sutra-4-fixes.md). How it was tested is there too.
+The first test also found 480 clashes without an infix, such as *tasnat*: the compound tas + nat, or tas with *-at*. They are gone since every suffix ends in a vowel (sutra 2). How it was tested: [claude-proposals/sutra-4-fixes.md](claude-proposals/sutra-4-fixes.md).
 
 **Every earlier form,** with the reason it was replaced, is in [history.md](history.md).
 

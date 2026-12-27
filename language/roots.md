@@ -18,14 +18,14 @@ Ideas for how to read the places are in [claude-proposals/roots.md](claude-propo
 | **Never** | ṁ, ḥ, ĭ, ŭ | they join things |
 | **Never** | the deep row: ʔ q γ ġ ʕ | kept for grammar |
 | **Not as C2 of CVCVC** | y | y is what ĭ becomes at the edge of an infix |
-| **Not as C2 of CVCVC** | a nasal: ṅ ñ ṇ ṉ n m | sutra 2 |
+| **Allowed** | a nasal anywhere, also alone in the middle (since 28 December 2026) | a lone nasal no longer marks a suffix |
 | **Allowed** | ĕ and ŏ | Dravidian roots have short e and o |
 | **Allowed** | every other vowel, long or joined, and every other consonant | see "Shifted sounds" |
 
 | Place | Sounds allowed |
 |---|---|
 | C1, and the last consonant | 46 |
-| C2 of CVCVC | 39 |
+| C2 of CVCVC | 45 (all but y) |
 | V1, V2 | 16 |
 
 ## Shifted sounds in a root

@@ -51,6 +51,8 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | Version | Why it changed | Commit |
 |---|---|---|
 | the last consonant **becomes** the nasal: guk and gug both give guṅ- | the shift on the last consonant was lost before a suffix. The founder put the nasal in front of it instead | `63b1a81` |
+| a suffix may end in a consonant | *guṅkat* had two readings; the founder accepted that every suffix ends in a vowel | `bb160e9` |
+| a nasal may not stand alone in the middle of a root | the founder lifted the ban, after a test: a lone nasal no longer marks a suffix | `bb160e9` |
 | **current:** guk gives guṅk-, gug gives guṅg- | | see [sutras.md](sutras.md) |
 
 ## Sounds and vowels

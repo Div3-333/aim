@@ -65,7 +65,7 @@ Any of 46 consonants can come first: all but the deep row, which is kept for gra
 | Shape | Roots |
 |---|---|
 | CVC | 46 x 22 = **1,012** |
-| CVCVC | 46 x 39 x 3 x 22 = **118,404** (the six nasals and y cannot be C2) |
+| CVCVC | 46 x 45 x 3 x 22 = **136,620** (y cannot be C2) |
 
 Nobody learns these. They learn the sounds and the five places.
 

@@ -2,18 +2,23 @@
 
 **Not accepted. These are Claude's ideas, kept here until the founder says yes.** What is decided is in [verbs.md](../verbs.md).
 
-## 1. A suffix ends in a vowel
-Sutra 2 now puts a nasal in front of the last consonant. A nasal before a consonant is also what a prefix does:
+## 1. A compound takes ŭ after a nasal
+A root may end in a nasal. In front of another root it then looks like a prefix:
 
 | Word | Could be | Or |
 |---|---|---|
-| guṅkat | guk + the suffix *-at* | the prefix *gu-* + the root kat |
-| guṅkati | guk + the suffix *-ati* | nothing else: *kati* is not a root |
+| kantak | the compound kan + tak | the prefix *ka-* + the root tak |
+| kan**ŭ**tak | the compound | nothing else |
 
-**Every root ends in a consonant. So let every suffix end in a vowel,** and the two can never be mistaken.
+**So put ŭ between them** when the first root ends in a nasal. ŭ is forbidden in roots, so it can only be a join. Earlier tests missed this because none of their roots ended in a nasal. It has nothing to do with nasals in the middle.
 
-- It also settles *tasnat*, the last clash from sutra 4. It could be tas + nat, or tas + *-at*. If *-at* cannot be a suffix, it is only the compound, and no ŭ is needed.
-- **The ban on a lone nasal in C2 may no longer be needed.** It was there because a lone nasal marked a suffix, and now it does not. Lifting it would allow roots such as *gumat*. Not tested.
+Test: `python3 language/claude-proposals/tests/middle_nasal.py`
+
+| | Words | With two readings |
+|---|---|---|
+| no nasal in the middle | 241,650 | 3,942 |
+| nasal in the middle allowed | 343,170 | 5,022, all of this kind |
+| the same, with ŭ | 348,192 | **0** |
 
 ## 2. Which *adhika* is which
 The heavy side shows where the force is:
@@ -48,7 +53,8 @@ gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be:
 | all slots, a sample of the people | 464,485 | 37, all from roots such as *kukat* |
 | the same, with rule 5.1 | 331,735 | **0** |
 | more roots, suffixes *-a, -at, -ik* | 257,477 | 1,093 |
-| more roots, suffixes *-a, -ati* | 218,560 | **0** |
+| more roots, suffixes *-a, -ati* (now the rule) | 218,560 | **0** |
+| roots and infixes with a nasal in the middle | 677,887 | **0** |
 
 - The founder's own forms give 38 vowels x 27 people = **1,026 different subjects.** The test adds the 54 that rā and lā would give.
 - **Included:** not, auxiliary, prefix, suffix, infixes in slots 1 and 2, forms without a person, and bare words with one prefix.

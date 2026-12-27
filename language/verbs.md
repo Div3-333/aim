@@ -14,7 +14,7 @@
 | **auxiliary** | a root | optional, one at a time |
 | **prefix** | as in sutra 3 | optional |
 | **root** | CVC or CVCVC, with infixes (sutra 4) | always. **Its vowels are never touched** |
-| **suffix** | as in sutra 2 | optional |
+| **suffix** | as in sutra 2; it ends in a vowel | optional |
 
 - Each piece in front of the root is joined with ṁ (sutra 3), which takes the shape of the sound after it.
 - **The person stands in front of the root** (27 December 2026). A prefix leaves the root whole.

@@ -1,7 +1,8 @@
 """The whole verb (the founder's system, 28 December 2026): (not)-subject-object-(aux)-(prefix)-root-(suffix), and forms without a person.
 Run: python3 language/claude-proposals/tests/verb.py PART   (PART: people = every subject with every object; slots = all slots, with fewer people;
 norepeat = slots again, but no root repeats its first consonant as its second;
-anysuffix, vowelsuffix = norepeat again, with suffixes of any shape, or only ones that end in a vowel)
+anysuffix, vowelsuffix = norepeat again, with suffixes of any shape, or only ones that end in a vowel;
+nasals = vowelsuffix with roots and infixes that have a nasal alone in the middle)
 Letters: K C T = kh ch th; 9 5 n m M = the nasal before the k, c, t, p row and before the rest; ' = long; R L = the vowels r and l; E O = short e and o, e o = one beat;
 q = glottal stop; A = ayin; I Y = half-beat i and u; 1 2 3 = raised, falling and low pitch, written after the first vowel."""
 import collections as C,re,sys
@@ -32,11 +33,14 @@ def run(part):
             y=pre(o,'guk')
             for s in PEOPLE:add(pre(s,y),s,o)
     else:
-        roots=['guk','kat','tis','gutak','kukat','tatis','nak']+(['pak','gug','pis','tisat','pakit'] if 'suffix' in part else []);roots=[r for r in roots if part=='slots' or len(r)==3 or r[0]!=r[2]];Z=('a','at','ik') if part=='anysuffix' else ('a','ati');AUX=['','gama','tasa'];PRE=['','pa','ti'];S=PEOPLE[::41 if 'suffix' not in part else 83];O=PEOPLE[5::67 if 'suffix' not in part else 151]+NOBODY[::9]
+        roots=['guk','kat','tis','gutak','kukat','tatis','nak']+(['pak','gug','pis','tisat','pakit'] if 'suffix' in part else ['pak','gumat','mat','tinak','ku9as','ta5is','pamun','namit'] if part=='nasals' else []);roots=[r for r in roots if part=='slots' or len(r)==3 or r[0]!=r[2]];Z=('a','at','ik') if part=='anysuffix' else ('a','ati');AUX=['','gama','tasa'];PRE=['','pa','ti'];S=PEOPLE[::41 if part not in('anysuffix','vowelsuffix','nasals') else 83];O=PEOPLE[5::67 if part not in('anysuffix','vowelsuffix','nasals') else 151]+NOBODY[::9]
         def stems(r,redup=False):
             yield r,(r,)
             yield from ((suf(r)+z,(r,'suffix',z)) for z in Z)
             if not redup:yield put(r[:1],'pit',r[1:]),(r,'infix 1');yield put(r[:2],'ata',r[2:]),(r,'infix 2');yield suf(put(r[:2],'pit',r[2:]))+Z[1],(r,'infix 2','suffix')
+            if not redup and part=='nasals':
+                for x in ('nit','anu','tamis'):
+                    for n in range(1,len(r)):yield put(r[:n],x,r[n:]),(r,'infix',n,x)
         def front(w):
             for a in AUX:
                 for p in PRE:
