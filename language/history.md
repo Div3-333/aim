@@ -35,7 +35,7 @@ Shown with *tap* and *ata* in the root *guk*. "Clashes" are test words with two 
 | 11 | the same | C(VCV)?VC, CV(?VCV)C |
 | 12 | the same | C(iVCV?)VC, CV(?VCVi)C |
 
-**The ending (28 December 2026).** Form 12 closed a heavy last syllable with ŭ (*guytapĭkŭ*). The founder changed it to a doubled consonant and ă (*guytapĭkkă*): easier to say, and ŭ is kept for grammar. Last page with the old ending: `cfeb0f2`.
+**The ending (28 December 2026).** Form 12 closed a heavy last syllable with ŭ (*guytapĭkŭ*). The founder changed it to a doubled consonant and ă (*guytapĭkkă*): easier to say, and ŭ is kept for grammar. Last page with the old ending: `cfeb0f2`. The same day h took the place of ʔ (*gyatahuk*, *guhataykkă*): `828ae48`.
 
 What never changed: the four slots, the layer each one changes, and that bliss is closed to infixes.
 
@@ -121,6 +121,15 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | the grades of h show only force: *hi*, *hī*, *hai* | the founder added respect: *hāi*, *haī*, *hāī* | `ccc6769` |
 | ŏ is read as *luṭ*, a second future (Claude's guess) | the founder: ŏ is "has been doing", and *luṭ* is a suffix on a noun | `66eebc3` |
 | **current** | | see [verbs.md](verbs.md) |
+
+## Settled on 28 December 2026, after a full reread
+
+| Version | Why it changed | Commit |
+|---|---|---|
+| Sanskrit sandhi with RUKI for the added n | the founder: leave s as it is; the rule adds little value here | `28a8e16` |
+| the flavours of the four ways to join roots were Claude's proposal | the founder accepted them | `28a8e16` |
+| some lines were marked "(reading)", to be checked | the founder: the readings are correct | `28a8e16` |
+| a hollow root does not show number | the founder: voice or breath can show it. Which consonant is open | `28a8e16` |
 
 ## Nouns
 

@@ -28,7 +28,7 @@ So wherever one is heard, it is grammar and not part of the idea. These have a j
 |---|---|---|
 | **long or joined:** ā ī ū r̥̄ l̥̄ ai au | gūk | **gūkkă** |
 | **half a beat** (ĭ ĕ ŏ), so that two consonants nearly touch | guytapĭk, gĕk | **guytapĭkkă**, **gĕkkă** |
-| **followed by a glide** (reading) | guhatayk | **guhataykkă** |
+| **followed by a glide** | guhatayk | **guhataykkă** |
 
 Every other syllable is light, and its consonant stays single:
 
@@ -43,11 +43,11 @@ Every other syllable is light, and its consonant stays single:
 
 - **Why:** a bare consonant at the end sounds abrupt, and after a heavy vowel a doubled one is easier to say.
 - **Hardening stays a possible shift,** because a light root can show it: *gukă* against *gukkă*. A heavy root cannot, because *gūkkă* is doubled anyway.
-- **ă has no meaning.** It always comes, so it tells the listener nothing new. Most tables on these pages leave out the closing ă and its doubling for the same reason **(reading)**: *guk* is written, *gukă* is said.
-- **A sound with breath doubles as in Sanskrit:** kh becomes kkh **(reading)**.
+- **ă has no meaning.** It always comes, so it tells the listener nothing new. Most tables on these pages leave out the closing ă and its doubling for the same reason: *guk* is written, *gukă* is said.
+- **A sound with breath doubles as in Sanskrit:** kh becomes kkh.
 - **It is not the suffix *-a*.** *guk* with *-a* is *guṅka*. *kan* with *-a* is *kanna*, and alone it is *kană*.
-- ṁ and ḥ are not counted as consonants here **(reading)**. In Sanskrit they belong to the vowel before them, so *aiṁ* stays *aiṁ*.
-- **ŭ stays where grammar is joined on:** before the person of a noun (*guṅkŭta*), after a hollow root (*gâṅkŭ-*), and after ar and al before ṁ (*kârŭṅguk*) **(reading)**. At the end of a word it means a noun without case.
+- ṁ and ḥ are not counted as consonants here. In Sanskrit they belong to the vowel before them, so *aiṁ* stays *aiṁ*.
+- **ŭ stays where grammar is joined on:** before the person of a noun (*guṅkŭta*), after a hollow root (*gâṅkŭ-*), and after ar and al before ṁ (*kârŭṅguk*). At the end of a word it means a noun without case.
 - ă is forbidden in a root, like the eleven sounds above.
 
 ## Sutra 1. The first words
@@ -108,7 +108,7 @@ The end of the word tells them apart: a root ends in a consonant, a suffix in a 
 - One rule for every compound, and no two different consonants ever crash together.
 
 ## Roots that end in a holder or a hiss (decided 27 December 2026)
-*They keep their sound and add n after it, before a suffix. The n follows Sanskrit sandhi, such as RUKI.*
+*They keep their sound and add n after it, before a suffix. The n becomes ṇ after r and ṣ, as in Sanskrit. s stays s.*
 
 | Root ends in | Becomes | With -a |
 |---|---|---|
@@ -116,6 +116,8 @@ The end of the word tells them apart: a root ends in a consonant, a suffix in a 
 | s | sn | kasn-a |
 | r | rṇ | karṇ-a |
 | ṣ | ṣṇ | kaṣṇ-a |
+
+**s does not become ṣ** (28 December 2026). RUKI, the Sanskrit rule that would turn *tisna* into *tiṣṇa*, is not used. s is order and ṣ is knowing, so the roots *tis* and *tiṣ* would fall together.
 
 ## Sutra 4. The infix (the founder's trace form, 27 December 2026; h in place of ʔ, 28 December 2026)
 *An infix goes in right after the layer it changes. It has ĭ at each end, but h where two vowels would meet.*
@@ -132,7 +134,14 @@ The end of the word tells them apart: a root ends in a consonant, a suffix in a 
 
 ### What it may be
 - It may start with a consonant or a vowel: CVC or VCV, up to CVCVC or VCVCV.
-- It may itself be a root. Roots can be joined by compounding, prefixing, suffixing and infixing, and each way adds its own flavour.
+- It may itself be a root. Roots can be joined by compounding, prefixing, suffixing and infixing, and each way adds its own flavour (accepted 28 December 2026):
+
+| Way | Flavour |
+|---|---|
+| compound | two ideas side by side |
+| prefix | the first sets the scene for the second |
+| suffix | the second says what the first is for |
+| infix | the inner root changes one layer of the outer one |
 
 ### How it is built
 **ĭ** is the kutriyalikaram, an i of half a beat. **ŭ** is the kutriyalugaram, a u of half a beat. **h** is the plain breath.

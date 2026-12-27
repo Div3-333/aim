@@ -1,6 +1,6 @@
 # Verbs
 
-**The founder's system, decided 27 and 28 December 2026.** Lines marked **(reading)** are how Claude understood a short note; the founder should check them. What is still open is listed at the end.
+**The founder's system, decided 27 and 28 December 2026.** Claude's readings of the founder's short notes were checked and accepted on 28 December 2026. What is still open is listed at the end.
 
 ## 1. The shape
 
@@ -8,7 +8,7 @@
 
 | Slot | Shape | Must it be filled? |
 |---|---|---|
-| **not** | ʕa **(reading)** | only to say no |
+| **not** | ʕa | only to say no |
 | **subject** | consonant + vowel | **always**. An empty subject is not allowed. For let, may and should it is *ħi-* (section 8) |
 | **object** | consonant + vowel | **always**. With no object, its consonant is h |
 | **extra persons** | as the subject and object | optional, for poetry or emphasis (section 12) |
@@ -63,8 +63,8 @@ Aim has grammatical tone, with the pitches of the Veda. **A person's vowel falls
 - **Gender may be left out** (28 December 2026), in verbs and in nouns, but not in describers (section 10), hollow roots or extra persons (section 12). The vowel is then raised, like everything without gender: *kuntuṅguk*, I heat him, her or it.
 - **But saying it is much preferred.** It is the mark of respectful and literary speech. **It shows respect to the listener too,** even when the listener has no part in the sentence.
 - **Why masculine is not *udatta*:** then *kakanta* could be a form without a person, or a describer with "me" (section 10). Now a listener who hears a fall or a low pitch knows it is a person.
-- *Dirgha svarita* is a kind of fall here, not extra length. A short vowel stays short, so *shunya* and *guna* stay apart **(reading)**.
-- When a grade has two vowels, as in aha, the pitch is written on the first **(reading)**.
+- *Dirgha svarita* is a kind of fall here, not extra length. A short vowel stays short, so *shunya* and *guna* stay apart.
+- When a grade has two vowels, as in aha, the pitch is written on the first.
 - The accent marks are Claude's choice.
 
 ## 4. Tense: which vowel
@@ -100,7 +100,7 @@ The same vowel twice means the plain tense. With no object, h still carries the 
 
 ### Would, and if
 - **ĕ is "would"** because that is what its two parts say: *he said he would come* is the future, seen from the past. Sanskrit builds its conditional the same way: the future stem with the past augment a-, *abhaviṣyat*, it would be\*.
-- **For an "if" that is not real, both verbs take ĕ:** *if he would come, I would see him*. The first one is the condition **(reading)**.
+- **For an "if" that is not real, both verbs take ĕ:** *if he would come, I would see him*. The first one is the condition.
 - For an "if" that may really happen, the suffix for "if" is used (section 9).
 
 | Word | Pieces | Meaning |
@@ -126,7 +126,7 @@ The same vowel twice means the plain tense. With no object, h still carries the 
 
 - a, ĕ and ŏ would lose themselves beside the a, so h holds them apart. r̥ and l̥ become plain r and l beside a. Their second *adhika* turns the letters round, **rā, lā**, and their *ati* is long on both sides, **ārā, ālā** (28 December 2026).
 - **ar, ār, al, āl take ŭ after them** before ṁ and before a root: *kârŭṅguk*. At the end of a word they take ă, as every consonant does: *kakantară*, and *kakantārră* where the vowel is long. The r and l then never crash into the next consonant.
-- **(reading)** The founder's *e and *o are taken as ĕ and ŏ, and his iA as aī, to match his aU.
+- The founder's *e and *o are taken as ĕ and ŏ, and his iA as aī, to match his aU.
 - These names are Aim's own. Sanskrit *guna* turns i into e; here it makes i long.
 
 **What they mean**
@@ -165,8 +165,8 @@ One vowel holds one grade. To say two things, such as "wants to" and passive, **
 | k + ū + v + āu, with the long fall | **kū̂vāu-** | I (m.) want to be ...ed (present) |
 | t + ī + y + aī, low | **tī̱yaī-** | she will want to make someone ... |
 
-- The first grade takes in the second: *wants* (*to be heated*). The other order says that the wanting itself is passive **(reading)**.
-- The glides follow Sanskrit, where i becomes y, u becomes v, r̥ becomes r and l̥ becomes l. y for a is Claude's choice **(reading)**.
+- The first grade takes in the second: *wants* (*to be heated*). The other order says that the wanting itself is passive.
+- The glides follow Sanskrit, where i becomes y, u becomes v, r̥ becomes r and l̥ becomes l. a takes y.
 - The pitch is written once, on the first vowel.
 
 ## 6. Voice
@@ -178,7 +178,7 @@ One vowel holds one grade. To say two things, such as "wants to" and passive, **
 | **middle, reflexive, motion and others** | one auxiliary root in the auxiliary slot |
 
 ## 7. Not
-**ʕ at the very front,** like the Sanskrit augment *a-*: ʕa + the whole verb **(reading)**. ʕ does this and nothing else, so no ṁ is needed after it.
+**ʕ at the very front,** like the Sanskrit augment *a-*: ʕa + the whole verb. ʕ does this and nothing else, so no ṁ is needed after it.
 
 ## 8. Willing: let, may, should
 **ħi- stands in the subject's place and does the willing. Whoever should act stands right after it, in the object's place** (28 December 2026). English does the same: in "let *him* go", *him* is the object of "let".
@@ -196,8 +196,8 @@ One vowel holds one grade. To say two things, such as "wants to" and passive, **
 
 - **All three persons, numbers and genders** can stand there, so one form does the work of let, may and should.
 - **Why ħi-:** ħ is constriction and i is will: the will is pressed on someone, and binds them. (It was *hi-* first; h now marks an empty place.) Sanskrit has the close sound *-hi* for commands, as in *śṛṇuhi*, hear!\*
-- **ħi- has no pitch of its own.** It is not a person. The person after it has one, and keeps it when a second person follows **(reading)**.
-- **What it is done to** comes next, as an extra person with the vowel u, which is "what it is done to" in a noun too **(reading)**. Unlike the other extra persons, this one is everyday speech.
+- **ħi- has no pitch of its own.** It is not a person. The person after it has one, and keeps it when a second person follows.
+- **What it is done to** comes next, as an extra person with the vowel u, which is "what it is done to" in a noun too. Unlike the other extra persons, this one is everyday speech.
 
 ### The vowel of ħ: which kind of willing (decided 28 December 2026)
 Each kind follows from what the vowel already means.
@@ -245,7 +245,7 @@ Each kind follows from what the vowel already means.
 ## 9. Optional suffixes
 Uncertainty, questions, **royal and divine favour**, how the speaker knows (evidentiality), because (causal) and if (conditional).
 
-The suffix for royal and divine favour (28 December 2026) is for what a king or a god grants **(reading)**. Everyday respect does not need a suffix: pitch and the plural do it (section 2).
+The suffix for royal and divine favour (28 December 2026) is for what a king or a god grants. Everyday respect does not need a suffix: pitch and the plural do it (section 2).
 
 ## 10. Forms without a person
 For "having done", "while doing" and the like:
@@ -260,8 +260,8 @@ For "having done", "while doing" and the like:
 | **kakanti** | i, future | about to do, in order to do |
 | **kakantr̥** | r̥, aorist | on doing it, once |
 | **kakantl̥** | l̥, perfect | once it is done |
-| **kakantĕ** | ĕ, conditional | if one did it **(reading)** |
-| **kakantŏ** | ŏ, continuing | having been doing **(reading)** |
+| **kakantĕ** | ĕ, conditional | if one did it |
+| **kakantŏ** | ŏ, continuing | having been doing |
 
 - **The nasal is what sets these apart from an ordinary root.** *kakat* has none; *kakanta* has one in front of its last consonant, so the listener knows a suffix has come.
 - **The last vowel also shows the grade,** always (28 December 2026):
@@ -352,7 +352,7 @@ a and u are not used, because the doer and the one it is done to have their own 
 | ablaut: plain, wants to, passive | ta, tā, tāha | g**a**k, g**ā**k, g**āha**k |
 
 - So the thing itself becomes the subject or the object, with its own tense, grade and pitch.
-- **A hollow root in a person's place always has a pitch** (28 December 2026). This keeps it apart from a prefix, which is raised. Extra persons follow the same rule **(reading)**: without pitch, *ti* could be "for him" or a prefix.
+- **A hollow root in a person's place always has a pitch** (28 December 2026). This keeps it apart from a prefix, which is raised. Extra persons follow the same rule: without pitch, *ti* could be "for him" or a prefix.
 - This does not break the rule that a root's vowels are never touched. That rule is about the root the verb is built on. A hollow root has no vowel of its own.
 - **A hollow root means the idea that its whole family shares** (28 December 2026). *guk*, *gik* and *gāk* all become g-k, so g-k is what they have in common. If the exact root matters, say it as a noun beside the verb.
 - **This is for poetry, metre and literature only.** That is why a wider meaning is no problem: everyday speech uses the full noun, which is exact.
@@ -365,8 +365,9 @@ a and u are not used, because the doer and the one it is done to have their own 
 | kû + ṁ + tu̱ + ṁ + gr̥̂ṅkŭ + ṁ + kat | **kûntu̱ṅgr̥̂ṅkŭṅkat** | I (m.) do her **with heat** |
 
 - Why the nasal: with ŭ alone, *gârŭ-* has two readings, the hollow root g-r with a, or "we" (g) with *vriddhi* of r̥. With it, g-r is **gârnŭ-**.
-- Only CVC roots for now **(reading)**. CVCVC has two vowels, and it is not clear which would carry the tense.
-- A hollow root is a third person. It does not show its number; a noun beside the verb can **(reading)**.
+- Only CVC roots for now. CVCVC has two vowels, and it is not clear which would carry the tense.
+- A hollow root is a third person.
+- **Number: breath for two, voice for many** (28 December 2026), as in the persons. The founder's first thought is to put it on the first consonant, "probably". There it has two readings: *g-k* is one g-k, or many k-k. Which consonant carries it is open; see [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md), section 2.
 
 ## 13. Still open
 The sounds of the auxiliary roots, of the six kinds of suffix, and of the *luṭ* suffix.

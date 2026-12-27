@@ -5,6 +5,8 @@
 The shape of a root and its five layers are accepted: see [roots.md](../roots.md).
 Items marked * are general knowledge and still need a cited source.
 
+**Overtaken in part (28 December 2026):** a root's vowels do not show time any more; the subject and object do ([verbs.md](../verbs.md)). So V1 below still needs a reading that is not time.
+
 ## The five places
 
 | Place | Layer | It answers | Read from |
@@ -60,12 +62,12 @@ Each set runs from the heaviest to the finest, as the places do.
 So bliss and turiya are not the same thing there. In the table of states turiya sits at V2 and "beyond the fourth" at C3. The layers are a different set and keep bliss at C3.
 
 ## How many roots
-Any of 46 consonants can come first: all but the deep row, which is kept for grammar. 22 can come last: six rows of stops, eight holders and eight hisses. Time and grammar are not counted, as they are forms of one root.
+Any of 44 consonants can come first: all but the deep row, h and ħ, which are kept for grammar. 20 can come last: six rows of stops, eight holders and six hisses. Time and grammar are not counted, as they are forms of one root.
 
 | Shape | Roots |
 |---|---|
-| CVC | 46 x 22 = **1,012** |
-| CVCVC | 46 x 45 x 3 x 22 = **136,620** (y cannot be C2) |
+| CVC | 44 x 20 = **880** |
+| CVCVC | 44 x 43 x 3 x 20 = **113,520** (y cannot be C2) |
 
 Nobody learns these. They learn the sounds and the five places.
 

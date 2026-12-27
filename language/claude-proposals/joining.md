@@ -9,13 +9,13 @@ Sutras 2 and 3 are accepted: see [sutras.md](../sutras.md).
 - A whole root used as a suffix needs a vowel after it (guṅkatap**a**), or it looks like *gu-* on the root *katap*.
 
 ## The n after a holder or a hiss
-The founder chose Sanskrit sandhi here. Two limits are suggested:
+The founder chose Sanskrit sandhi here. One limit is suggested:
 - **Only when they touch.** In Sanskrit this ṇ can also reach across other sounds. In Aim it does not, or roots in t and roots in ṭ would fall together.
-- **The other half of RUKI** turns s into ṣ after r, u, k and i. Proposal: leave it out where s is a letter of its own, because s (order) and ṣ (knowing) mean different things in Aim.
+- The other half of RUKI, s to ṣ, is settled: it is not used ([sutras.md](../sutras.md)).
 
 ## Four ways to join two roots
 
-| Way | Shape | What tells you | Flavour (proposed) |
+| Way | Shape | What tells you | Flavour (accepted 28 December 2026) |
 |---|---|---|---|
 | **compound** | tap + guk = tapăgguk | ă between two roots, and a doubled consonant (decided: [sutras.md](../sutras.md)) | two ideas side by side |
 | **prefix** | tap + a + ṁ + guk = tapaṅguk | a nasal, then a consonant | the first sets the scene for the second |

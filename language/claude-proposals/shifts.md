@@ -2,7 +2,7 @@
 
 **Not accepted. These are Claude's ideas, kept here until the founder says yes.** When one is accepted it moves to the main page and leaves this one.
 
-**Overtaken in part (27 December 2026):** the founder prefers ablaut to swapping a, i and u. The section on time below swaps vowels, so it needs to be rebuilt on grades.
+**Overtaken in part (27 December 2026):** the founder prefers ablaut to swapping a, i and u. The section on time below swaps vowels, so it needs to be rebuilt on grades. **And since 28 December 2026** a root's vowels never shift: time is on the subject and object ([verbs.md](../verbs.md)). Read "first vowel: the time" below as an older idea.
 
 The idea itself, and the rule that only the last consonant shifts, are accepted: see [shifts.md](../shifts.md).
 Examples from other languages are general knowledge and still need a cited source.

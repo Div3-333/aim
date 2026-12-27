@@ -29,7 +29,7 @@ A verb has its person in front. **A noun has the same person behind:** the same 
 | guṅk + ŭ + dà | **guṅkŭdà** | many heats (n.) |
 
 - **The pitch may be left out:** *guṅkŭta*, one heat, gender not said; *guṅkŭda*, many heats. With it, the speech is respectful and literary ([verbs.md](verbs.md), section 3).
-- **ŭ is Claude's addition (reading).** Without it three consonants meet: *guṅktâ*.
+- **Why ŭ:** without it three consonants meet: *guṅktâ*.
 - The k and c rows work too: *guṅkŭkâ*, "I, the heat". Nahuatl does this: *nitlācatl*, I am a person.
 - In front of a root a person makes a verb or a describer. Behind it, a noun.
 
@@ -82,6 +82,6 @@ The higher grades of the same vowel show how much. Each grade keeps the meaning 
 \* General knowledge; still needs a cited source.
 
 ## The far future: a suffix on a noun (decided 28 December 2026)
-***Luṭ* is a noun suffix, not a vowel of the verb.** Sanskrit builds it from a noun too\*: *kartāsmi*, I shall do it, is *kartā*, a doer, with *asmi*, I am. In Aim the person already stands behind a noun, so the suffix goes on the root and the person after it **(reading)**. Its sound is not decided.
+***Luṭ* is a noun suffix, not a vowel of the verb.** Sanskrit builds it from a noun too\*: *kartāsmi*, I shall do it, is *kartā*, a doer, with *asmi*, I am. In Aim the person already stands behind a noun, so the suffix goes on the root and the person after it. Its sound is not decided.
 
 **Still open:** what the shifts of the last consonant do in a noun.
