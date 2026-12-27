@@ -53,3 +53,4 @@ This is the point of the system: a form has one meaning, however the speaker got
 ## The same places can hold other sets
 - **Sets of three, on CVC:** the three doshas, the three gunas, or ojas, prana and tejas.
 - **Sets of five, on CVCVC:** the five senses, the five elements and other traditional sets of five.
+- **Which member sits in which place is still open.** One order is proposed in [claude-proposals/roots.md](claude-proposals/roots.md).

@@ -5,13 +5,13 @@ A language for people trained in languages, built from the ground up. New words 
 ## The machine on one page
 **A root is an idea. What you put around it makes it a noun, a verb or a describer. Vowels do most of the work, and each vowel keeps one meaning everywhere.**
 
-*guk* below is only a stand-in, for "heat". The tables are the machine, and the folded parts hold the finer rules. To look something up by its grammar name, go to section 10.
+*guk* below is only a stand-in, for "heat". The tables are the machine, and the folded parts hold the finer rules. To look something up by its grammar name, go to section 11.
 
 **The name.** a (source) + i (will) + ṁ (joining) = **aiṁ**, the first act of making.
 
 ### 1. The root
 - **CVC**, up to CVCVC. Anyone can build one on the spot. On its own it is a **noun**: *guk*, heat.
-- **Each place is a layer of being:** C1 body, V1 breath, C2 mind, V2 wisdom, C3 bliss.
+- **Each place is a layer of being:** C1 body, V1 breath, C2 mind, V2 wisdom, C3 bliss. An infix can change one layer from inside: section 8.
 - In a verb the root **never changes**. All the grammar stands around it.
 - **Never in a root,** so that they always mean grammar: ṁ ḥ ĭ ŭ ă, h ħ, and the deep row ʔ q γ ġ ʕ.
 
@@ -67,11 +67,10 @@ The meanings come from the Paratrimshika and the Tantraloka. Which passage says 
 <summary><b>Finer rules for roots</b></summary>
 
 - **Sounds allowed:** 44 as the first or last consonant, 16 vowels, and 43 in the middle of CVCVC (all but y, because y marks an infix). A nasal may stand anywhere.
-- **Most roots are CVC.** CVCVC is for special purposes. The five layers are *annamaya, pranamaya, manomaya, jnanamaya, anandamaya*; the last two are optional, and the fifth is for the most abstract ideas.
+- **Most roots are CVC.** CVCVC is for special purposes.
 - **A dictionary needs one entry for each root,** its meaning as a noun.
 - **Only the last consonant shifts for grammar:** voice on or off, breath on or off, nose, hardening. A shifted form never gets a meaning of its own: *gug* is always "*guk*, voiced".
 - **Root vowels never shift,** so *gik* and *gīk* are two different roots.
-- The five places can also hold a set of three (doshas, gunas; ojas, prana and tejas) or of five (elements, senses).
 
 </details>
 
@@ -256,20 +255,65 @@ A whole root can do any of these four jobs. "What it adds" is about whole roots.
 - **Prefix or suffix?** Both put a nasal in the middle. A root ends in a consonant and a suffix in a vowel, so *guṅkat* is *gu-* + kat, and *guṅkati* is guk + *-ati*. Both at once: *saṅguṅka*.
 - **A root that ends in a nasal takes one too:** kan + a = *kanna*. Alone it is *kană*.
 - A root that ends in a holder or a hiss adds n after it: *kalna, kasna, karṇa, kaṣṇa*. s stays s.
-- **An infix** is CVC or VCV, up to CVCVC or VCVCV, and may be a root itself. It has ĭ at each end, which becomes y beside a vowel. Where two vowels would meet it has h.
-
-| Infix in *guk* | Changes the body | Changes the breath |
-|---|---|---|
-| *tap* | **gĭtapyuk** | **guytapĭkkă** |
-| *ata* | **gyatahuk** | **guhataykkă** |
-
-- **A long root has two more slots:** mind, *gutĭkapyak* and *gutyatahak*; wisdom, *gutaykapĭkkă* and *gutahataykkă*. Several can be filled at once: *gĭtapyuhataykkă*. **Bliss is closed to infixes.**
 - **A word that ends in a consonant is said with ă:** *guk* is said *gukă*. If the last syllable is heavy, the consonant doubles: *gūk* is said *gūkkă*. Most tables leave this out.
 - **Heavy means** a long or joined vowel, a half-beat vowel, or a glide before the last consonant. A breathed sound doubles as kkh. ṁ and ḥ take no ă.
 
 </details>
 
-### 8. The joints: what you hear between the pieces
+### 8. Inside the root: dimensions and infixes
+**Every place in a root is a dimension.** A root is read from the body inwards.
+
+| Place | Dimension | Layer | Holds | Infix slot |
+|---|---|---|---|---|
+| **C1** | 1 | *annamaya* | body, the physical | 1, right after it |
+| **V1** | 2 | *pranamaya* | breath, life force | 2 |
+| **C2** | 3 | *manomaya* | mind and feeling | 3, in a long root |
+| **V2** | 4, optional | *jnanamaya* | philosophy, wisdom | 4 |
+| **C3** | 5, optional | *anandamaya*, turiya | the most abstract ideas, the essence of ancient literature | **closed** |
+
+The fifth is for deep compression: a whole teaching in a few words.
+
+**The same places can hold other sets.**
+
+| Set | Shape | Members |
+|---|---|---|
+| **doshas** | CVC | *kapha, vata, pitta* |
+| **gunas** | CVC | *tamas, rajas, sattva* |
+| **essences** | CVC | *ojas, prana, tejas* |
+| **elements** | CVCVC | earth, water, fire, air, space |
+| **senses** | CVCVC | smell, taste, sight, touch, hearing |
+| other traditional sets of five | CVCVC | |
+
+Decided: these sets, and their shapes. **Still open:** which member sits in which place. The order above is [a proposal](language/claude-proposals/roots.md).
+
+**Sutra 4. An infix goes in right after the layer it changes.** It has ĭ at each end, and h where two vowels would meet.
+
+- **What can be an infix:** CVC or VCV, up to CVCVC or VCVCV. It may be a root itself.
+- **ĭ beside a vowel becomes y.**
+- **A CVC root has slots 1 and 2.** CVCVC has all four.
+
+| Slot | It changes | *tap* or *kap* goes in | *ata* goes in |
+|---|---|---|---|
+| **1** | body | g(tap)uk = **gĭtapyuk** | g(ata)uk = **gyatahuk** |
+| **2** | breath | gu(tap)k = **guytapĭkkă** | gu(ata)k = **guhataykkă** |
+| **3** | mind | gut(kap)ak = **gutĭkapyak** | gut(ata)ak = **gutyatahak** |
+| **4** | wisdom | guta(kap)k = **gutaykapĭkkă** | guta(ata)k = **gutahataykkă** |
+
+**What you hear is a pair of brackets,** and they tell you the slot:
+
+| Infix starts with | Opens | Closes | It changed |
+|---|---|---|---|
+| a consonant | ĭ | y | the consonant before it: slot 1 or 3 |
+| a consonant | y | ĭ | the vowel before it: slot 2 or 4 |
+| a vowel | y | h | the consonant before it: slot 1 or 3 |
+| a vowel | h | y | the vowel before it: slot 2 or 4 |
+
+- **Longer infixes:** *tapal* in *guk* = **gĭtapalyuk** (body), **guytapalĭkkă** (breath).
+- **Several at once:** *tap* in slot 1 and *ata* in slot 2 = **gĭtapyuhataykkă**.
+- **All four slots,** *tap* in each = **gĭtapyuytapĭtĭtapyaytapĭkkă**.
+- **Inside a verb** the root goes in with its infix: **kûntu̱ṅgĭtapyuk**, I heat her, with *tap* changing the body of the heat.
+
+### 9. The joints: what you hear between the pieces
 | Sound | It tells you |
 |---|---|
 | **ṁ**, shaped to the next sound | something stands **in front of** the root |
@@ -281,10 +325,10 @@ A whole root can do any of these four jobs. "What it adds" is about whole roots.
 | **ħ** | willing: let, may, should |
 | **ʕ** | not |
 
-### 9. One verb, taken apart
+### 10. One verb, taken apart
 **kûntu̱ṅguk** = **k** I, one · **u** now · **^** masculine · *n* joint · **t** third person, one · **u** at that time · **low** feminine · *ṅ* joint · **guk** heat
 
-### 10. Find it by its grammar name
+### 11. Find it by its grammar name
 Everything the machine can say, under the name a grammar book would use.
 
 **Time**
@@ -394,10 +438,11 @@ Everything the machine can say, under the name a grammar book would use.
 |---|---|---|---|---|---|---|---|---|---|
 | u, u | a, a | i, i | r̥, r̥ | l̥, l̥ | ĕ, ĕ | i, r̥ | ħi | ħl̥, ħĕ; blessing ħŏ | ħa |
 
-### 11. Still open
+### 12. Still open
 - **Sounds to choose:** the auxiliaries (motion and others), and the suffixes (question, maybe, how I know, because, if, royal and divine favour).
 - **Meanings to choose:** what shifting a root's last consonant does, the added sounds, and then the roots themselves.
 - **No place yet:** two "he"s kept apart (nearer and further, as in Cree); someone, something.
+- **Which member goes in which place** when a root holds the doshas, gunas, essences, elements or senses.
 - **Small points:** the *a* that lets a whole root stand as a prefix, suffix or auxiliary; ḥ and ṁ before the deep row, and ḥ before the gum row.
 - **Free for new work:** ḥ ʔ q γ ġ, copying a syllable, the grades of five case vowels, and gh jh dh ṅ ñ n in a person's place.
 - **Not tested yet:** people's ears. The word tests are by computer, with small sets of sounds.

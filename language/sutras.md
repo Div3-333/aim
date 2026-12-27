@@ -173,6 +173,7 @@ The end of the word tells them apart: a root ends in a consonant, a suffix in a 
 | gutak | 3, mind | ata | gut + ĭatah + ak | **gutyatahak** |
 | gutak | 4, wisdom | ata | guta + hataĭ + k | **gutahataykkă** |
 | guk | 1 and 2 | tap, ata | g + ĭtapĭ + u + hataĭ + k | **gĭtapyuhataykkă** |
+| gutak | all four | tap in each | g + ĭtapĭ + u + ĭtapĭ + t + ĭtapĭ + a + ĭtapĭ + k | **gĭtapyuytapĭtĭtapyaytapĭkkă** |
 
 **What the listener hears:** a mark at each end, like a pair of brackets.
 
