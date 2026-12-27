@@ -280,7 +280,7 @@ The two vowels show tense and stem as in any verb. The same vowel twice is the p
 | **hakantahā** | a, a reflexive | having done it to oneself |
 
 - **No ṁ after h here.** With ṁ it would be the object of a whole verb.
-- **A whole verb still needs a subject.** h in the person's place makes a form without a person, never a sentence.
+- **A whole verb still needs a subject.** h in the person's place makes a form without a person, never a sentence. **Such a form always leans on a whole verb in the same sentence** (the founder, 28 December 2026): *having heated it, he goes*.
 - The rule is the founder's. The English meanings are Claude's glosses of it.
 - Not, auxiliary, prefix and suffix still work.
 - **Copying a syllable has no job now.** It made these forms until this rule, and is free for something else. *kakat* is an ordinary root.

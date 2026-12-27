@@ -32,7 +32,7 @@ The p row is a ladder and does not follow the elements.
 
 | | Plain | Partner |
 |---|---|---|
-| **holders** | y moving, r changing, l holding firm, v flowing | ḻ, ṟ, ḷ, w |
+| **holders** | y moving (air), r changing (fire), l holding firm (earth), v flowing (water) | ḻ, ṟ, ḷ, w |
 | **hisses** | ś the veil, ṣ knowing, s order | ž, ẓ, z |
 | **breath**, grammar only | h release | ħ constriction |
 | **marks**, grammar only | ḥ release | ṁ joining |
@@ -42,9 +42,24 @@ The p row is a ladder and does not follow the elements.
 | **vowels** | ă ĭ ŭ ĕ ŏ | a i u r̥ l̥ e o | ā ī ū r̥̄ l̥̄ ai au |
 
 - The gum row, the partners and ĕ ŏ have no meaning of their own in a root yet.
-- ḥ is said *x* before k and kh, and *f* before p and ph. *kṣ*, power, is a joined pair.
-- **Vowels join as in Sanskrit:** a + i = e, a + u = o, a + e = ai, a + o = au.
+- **Energies:** a is masculine, i is feminine, u is dissolution.
+- **ṁ takes the shape of the next sound:** ṅ before k, ñ before c, ṇ before ṭ, ṉ before the gum row, n before t, m before p. Before anything else it stays ṁ.
+- **ḥ too:** *x* before k kh, ś before c ch, ṣ before ṭ ṭh, s before t th, *f* before p ph. Before a voiced sound it is r, and aḥ is o. *kṣ*, power, is a joined pair, not a letter.
+- **Vowels join as in Sanskrit:** a + i = e, a + u = o, a + e = ai, a + o = au, and a vowel that meets itself is long. A long ā joins as a does.
 - **Sutra 1:** a + i + ṁ or a + u + ṁ, all at once as a whole word, is **aiṁ** or **auṁ**. If e or o was made first, it is *eṁ* or *oṁ*.
+
+| Added letter | Sound |
+|---|---|
+| ʔ, q | the catch in *uh-oh*; a k further back |
+| γ, ġ, ʕ | Modern Greek gamma; Arabic ghayn; Arabic and Hebrew ayin |
+| ṯ ṯh ḏ ḏh ṉ | t, d and n at the gum, as in old Malayalam and Tamil |
+| ḻ, ṟ, ḷ | Tamil ழ, ற, ள |
+| w | with both lips, as in *wet* (v is lip and teeth) |
+| ž, ẓ, z | voiced ś, ṣ, s |
+| ħ | a tight h, as in Arabic and Hebrew |
+| ĭ, ŭ, ă, ĕ, ŏ | i, u, a, e, o of half a beat |
+
+The meanings come from the Paratrimshika and the Tantraloka. Which passage says what is in [sounds](language/alphabet.md).
 
 </details>
 
@@ -52,7 +67,9 @@ The p row is a ladder and does not follow the elements.
 <summary><b>Finer rules for roots</b></summary>
 
 - **Sounds allowed:** 44 as the first or last consonant, 16 vowels, and 43 in the middle of CVCVC (all but y, because y marks an infix). A nasal may stand anywhere.
-- **Only the last consonant shifts for grammar:** voice, breath, nose, hardening. A shifted form never gets a meaning of its own: *gug* is always "*guk*, voiced".
+- **Most roots are CVC.** CVCVC is for special purposes. The five layers are *annamaya, pranamaya, manomaya, jnanamaya, anandamaya*; the last two are optional, and the fifth is for the most abstract ideas.
+- **A dictionary needs one entry for each root,** its meaning as a noun.
+- **Only the last consonant shifts for grammar:** voice on or off, breath on or off, nose, hardening. A shifted form never gets a meaning of its own: *gug* is always "*guk*, voiced".
 - **Root vowels never shift,** so *gik* and *gīk* are two different roots.
 - The five places can also hold a set of three (doshas, gunas; ojas, prana and tejas) or of five (elements, senses).
 
@@ -100,7 +117,9 @@ One line builds them all: the vowel, short or long; then the same with a in fron
 
 - **h** holds two vowels apart where they would melt.
 - *ar, ār, al, āl* take ŭ before ṁ: *kârŭṅguk*.
-- **Two grades at once:** use the vowel twice, joined by a glide (y for a i ĕ, v for u ŏ, r for r̥, l for l̥). *kū̂vāu-*, I want to be ...ed. The first takes in the second.
+- **Two grades at once:** use the vowel twice, joined by a glide (y for a i ĕ, v for u ŏ, r for r̥, l for l̥). *kū̂vāu-*, I want to be ...ed. The first takes in the second: *wants* (*to be heated*).
+- The pitch is written once, on the first vowel.
+- The names are Aim's own. In Sanskrit, *guna* turns i into e; here it makes i long.
 
 </details>
 
@@ -116,6 +135,7 @@ One line builds them all: the vowel, short or long; then the same with a in fron
 <details>
 <summary><b>When pitch is needed, and respect</b></summary>
 
+- The pitches are the Veda's: *dirgha svarita* â, *anudatta* a̱, *svarita* à, and *udatta*, raised and unmarked. The long fall is a kind of fall. It does not make the vowel longer.
 - Pitch may be left out in ordinary verbs and nouns: *kuntuṅguk*, I heat him, her or it. Using it is much preferred.
 - **It is required** on describers, extra persons and hollow roots.
 - **Respect has three signs.** Pitch honours everyone, the listener too. "Many" for one person honours the one talked about: *kûndûṅguk*, I heat him (honoured). A suffix is kept for the favour of a king or a god.
@@ -126,6 +146,17 @@ One line builds them all: the vowel, short or long; then the same with a in fron
 **(not) - subject - object - (extra persons) - (auxiliary) - (prefix) - root, with any infix - (suffix)**
 
 The subject and object are always there (ħ- can take the subject's place). What is in brackets is optional.
+
+<details>
+<summary><b>Finer rules for the verb</b></summary>
+
+- **Every piece in front of the root is joined with ṁ,** except ʕa- (not).
+- **A passive moves the object up** into the subject's place, and h fills the place it left.
+- **One auxiliary at a time.** It is a root.
+- When *ati* sends the action to someone else, the noun for that person takes the case of i, "for".
+- **A form without a person** (having done, while doing) always leans on a whole verb in the same sentence.
+
+</details>
 
 ### 6. The patterns
 | To say | Build | Example |
@@ -155,8 +186,8 @@ The subject's vowel is time seen from now. The object's vowel is time seen from 
 |---|---|---|
 | the same vowel twice | the plain tense | **tŏ̂ṁhŏṅguk**, he has been heating |
 | a, l̥ | had done | **kântl̥̱ṅguk**, I had heated her |
-| i, l̥ | will have done | |
-| a, i | was going to do | |
+| i, l̥ | will have done | **kîntl̥̱ṅguk**, I will have heated her |
+| a, i | was going to do | **kânti̱ṅguk**, I was going to heat her |
 | ĕ, ĕ | would do | **tĕ̂ṁhĕṅguk**, he would heat |
 | ĕ, l̥ | would have done | **tĕ̂ṁhl̥ṅguk**, he would have heated |
 | i, r̥ | shall do, on the day set (*luṭ*) | **kîntr̥̱ṅguk**, I shall heat her |
@@ -173,6 +204,7 @@ For an "if" that is not real, both verbs take ĕ.
 - **Anyone may stand after ħ:** *ħiñcu̱ṅguk*, heat!; *ħiṅgûṅguk*, let us heat.
 - What it is done to comes next, with u: *ħiñcu̱ntùṅguk*, heat it! For "do not", put ʕa- in front.
 - **The person keeps its own time and voice:** *ħl̥ntâṅguk*, he should have heated; *ħŏntā̂uṅguk*, may he be heated.
+- Its grade is force (please, must), respect (up, down) or prayer, on any of the seven: *ħŏ*, may you prosper; *ħāho*, the same as a prayer.
 - **Three kinds of wanting:** he wants to, *guna* on the subject; if only he would, *ħĕ*; let him, *ħi*.
 
 </details>
@@ -192,17 +224,19 @@ For an "if" that is not real, both verbs take ĕ.
 
 - One ending says number (consonant), gender (pitch) and case (vowel).
 - "I" and "you" work too: *guṅkŭkâ*, I, the heat.
-- An adjective can agree in number: *guṅkŭdo*, hot, of many.
+- An adjective can agree in number: *guṅkŭdo*, hot, of many. Pitch is optional, as in any noun.
+- "Than" is the case of ĕ, "from".
+- The grades of the other five case vowels are free.
 
 </details>
 
 <details>
 <summary><b>For poetry: extra persons and hollow roots</b></summary>
 
-- **Extra persons** follow the object, and their vowel is a case: *kûntu̱ntîṅguk*, I heat her for him.
+- **Extra persons** follow the object, and their vowel is a case: *kûntu̱ntîṅguk*, I heat her for him. Only i r̥ l̥ ĕ ŏ are used, because a and u belong to the subject and object.
 - **A hollow root** such as g-k can be a person. It takes the person's vowel and pitch, then its nasal and ŭ: *gâṅkŭnta̱ṅkat*, the heat did her.
 - It means the idea shared by every root with those consonants. Only CVC roots do this.
-- **Number is on its last consonant:** breath for two, voice for many. *gâṅkŭ-*, *gâṅkhŭ-*, *gâṅgŭ-*.
+- **Number is on its last consonant:** breath for two, voice for many. *gâṅkŭ-*, *gâṅkhŭ-*, *gâṅgŭ-*. A root that ends in a nasal, a holder or a hiss needs a noun beside the verb for this.
 
 </details>
 
@@ -219,17 +253,19 @@ A whole root can do any of these four jobs. "What it adds" is about whole roots.
 <details>
 <summary><b>Finer rules for joining</b></summary>
 
-- **Every suffix ends in a vowel.** That is how you tell a suffix from a root with a prefix.
+- **Prefix or suffix?** Both put a nasal in the middle. A root ends in a consonant and a suffix in a vowel, so *guṅkat* is *gu-* + kat, and *guṅkati* is guk + *-ati*. Both at once: *saṅguṅka*.
+- **A root that ends in a nasal takes one too:** kan + a = *kanna*. Alone it is *kană*.
 - A root that ends in a holder or a hiss adds n after it: *kalna, kasna, karṇa, kaṣṇa*. s stays s.
-- **An infix has ĭ at each end,** which becomes y beside a vowel. Where two vowels would meet it has h.
+- **An infix** is CVC or VCV, up to CVCVC or VCVCV, and may be a root itself. It has ĭ at each end, which becomes y beside a vowel. Where two vowels would meet it has h.
 
 | Infix in *guk* | Changes the body | Changes the breath |
 |---|---|---|
 | *tap* | **gĭtapyuk** | **guytapĭkkă** |
 | *ata* | **gyatahuk** | **guhataykkă** |
 
-- A long root has two more slots, for mind and wisdom: *gutĭkapyak*, *gutaykapĭkkă*. Every slot can be filled at once. **Bliss is closed to infixes.**
+- **A long root has two more slots:** mind, *gutĭkapyak* and *gutyatahak*; wisdom, *gutaykapĭkkă* and *gutahataykkă*. Several can be filled at once: *gĭtapyuhataykkă*. **Bliss is closed to infixes.**
 - **A word that ends in a consonant is said with ă:** *guk* is said *gukă*. If the last syllable is heavy, the consonant doubles: *gūk* is said *gūkkă*. Most tables leave this out.
+- **Heavy means** a long or joined vowel, a half-beat vowel, or a glide before the last consonant. A breathed sound doubles as kkh. ṁ and ḥ take no ă.
 
 </details>
 
@@ -349,13 +385,21 @@ Everything the machine can say, under the name a grammar book would use.
 | very; more; less; most | the higher grades of r̥ | **guṅkŭtară; guṅkŭtārră; guṅkŭtrā; guṅkŭtārā** |
 | **noun inside the verb** (incorporation) | a hollow root as a person | **gâṅkŭnta̱ṅkat**, the heat did her |
 | its number: one, two, many | breath or voice on its last consonant | **gâṅkŭ-, gâṅkhŭ-, gâṅgŭ-** |
+| **indirect object, instrument** inside the verb | an extra person | **kûntu̱ntîṅguk**, I heat her for him |
+| **honorific** | pitch; "many" for one person | **kûndûṅguk**, I heat him (honoured) |
+
+**Panini's ten tenses and moods (*lakara*)**
+
+| *laṭ* | *laṅ* | *lṛṭ* | *luṅ* | *liṭ* | *lṛṅ* | *luṭ* | *loṭ* | *liṅ* | *leṭ* |
+|---|---|---|---|---|---|---|---|---|---|
+| u, u | a, a | i, i | r̥, r̥ | l̥, l̥ | ĕ, ĕ | i, r̥ | ħi | ħl̥, ħĕ; blessing ħŏ | ħa |
 
 ### 11. Still open
 - **Sounds to choose:** the auxiliaries (motion and others), and the suffixes (question, maybe, how I know, because, if, royal and divine favour).
 - **Meanings to choose:** what shifting a root's last consonant does, the added sounds, and then the roots themselves.
 - **No place yet:** two "he"s kept apart (nearer and further, as in Cree); someone, something.
 - **Small points:** the *a* that lets a whole root stand as a prefix, suffix or auxiliary; ḥ and ṁ before the deep row, and ḥ before the gum row.
-- **Free for new work:** ḥ ʔ q γ ġ, copying a syllable, and gh jh dh ṅ ñ n in a person's place.
+- **Free for new work:** ḥ ʔ q γ ġ, copying a syllable, the grades of five case vowels, and gh jh dh ṅ ñ n in a person's place.
 - **Not tested yet:** people's ears. The word tests are by computer, with small sets of sounds.
 
 More: [sounds](language/alphabet.md) · [roots](language/roots.md) · [joints](language/sutras.md) · [verbs](language/verbs.md) · [vowel pairs](language/vowel-pairs.md) · [nouns](language/nouns.md) · [every change and why](language/history.md) · [ideas not accepted yet](language/claude-proposals/README.md)
