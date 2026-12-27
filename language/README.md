@@ -43,7 +43,9 @@ Half a beat is a trace. ĕ and ŏ take half a beat, e and o one, ai and au two. 
 
 Before another vowel, a long vowel joins as in Sanskrit (ā + i = e, ā + u = o). No glide is added. Known cost: e can come from a or ā with i or ī, and o from a or ā with u or ū, so the length is not heard after joining. Sutra 1 names short a, so ā + i + ṁ gives eṁ.
 
-**The alphabet (27 December 2026).** 67 sounds in one grid: the whole Sanskrit alphabet and 17 more. See [alphabet.md](alphabet.md).
+**The alphabet (27 December 2026).** 70 sounds in one grid: the whole Sanskrit alphabet and 21 more. See [alphabet.md](alphabet.md).
+
+**Grammar by shifting (27 December 2026).** Moving a consonant across its row, or changing a vowel, is a grammatical operation. See [shifts.md](shifts.md).
 
 ## The name
 
