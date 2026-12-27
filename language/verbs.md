@@ -9,7 +9,7 @@
 | Slot | Shape | Must it be filled? |
 |---|---|---|
 | **not** | ʕa **(reading)** | only to say no |
-| **subject** | consonant + vowel | **always**. An empty subject is not allowed |
+| **subject** | consonant + vowel | **always**. An empty subject is not allowed. In a command it is *hi-* (section 8) |
 | **object** | consonant + vowel | **always**. With no object, its consonant is ʔ |
 | **extra persons** | as the subject and object | optional, for poetry or emphasis (section 12) |
 | **auxiliary** | a root | optional, one at a time |
@@ -80,7 +80,7 @@ The seven vowels a, i, u, r̥, l̥, ĕ, ŏ (the Semitic shift) are the seven ten
 | **ĕ** | a with i, will at the source | **optative**: may it be. Compare Sanskrit *bhavet* | *liṅ* |
 | **ŏ** | a with u, unfolding from a source | **periphrastic** | *luṭ*, if the periphrastic future is meant **(reading)** |
 
-Nothing here has to be learned by heart: each tense is what its vowel already means. Of Panini's ten *lakaras*, seven are these. The command (*loṭ*) is a prefix in Aim, and the conditional (*lṛṅ*) a suffix. The Vedic *leṭ* is left out.
+Nothing here has to be learned by heart: each tense is what its vowel already means. Of Panini's ten *lakaras*, seven are these. The command (*loṭ*) is *hi-* in the subject's place (section 8), and the conditional (*lṛṅ*) a suffix. The Vedic *leṭ* is left out.
 
 ### Two vowels, two points in time
 The vowels of the subject and object **need not agree.** The subject's vowel says **when, seen from now.** The object's vowel says **when, seen from that moment.**
@@ -168,7 +168,21 @@ One vowel holds one grade. To say two things, such as "wants to" and passive, **
 **ʕ at the very front,** like the Sanskrit augment *a-*: ʕa + the whole verb **(reading)**. ʕ does this and nothing else, so no ṁ is needed after it.
 
 ## 8. Commands
-A **prefix** marks a command. Which one is not settled yet.
+**hi- takes the subject's place** (28 December 2026). A command is always to "you", so the person does not need to be said.
+
+**hi + ṁ + object + ṁ + root**
+
+| To whom | Pieces | Word |
+|---|---|---|
+| gender not said | hi + ṁ + tu + ṁ + guk | **hintuṅguk**, heat it! |
+| a woman | hi̱ + ṁ + tù + ṁ + guk | **hi̱ntùṅguk**, heat it! |
+| a man | hî + ṁ + tù + ṁ + guk | **hîntùṅguk**, heat it! |
+| a woman, not | ʕa + hi̱ + ṁ + tù + ṁ + guk | **ʕahi̱ntùṅguk**, do not heat it! |
+
+- **Why hi-:** h is release and i is will, so it releases the will. Sanskrit has *-hi* in the same job, as in *śṛṇuhi*, hear!\*
+- **The pitch still shows the gender,** as on any person **(reading)**. It is also what makes a command respectful (section 3).
+- **"Let us" and "let them" are not commands to "you".** They keep their subject and use the wish vowel ĕ (section 4): *gĕ̂ntùṅguk*, may we (m.) heat it **(reading)**.
+- *hi-* cannot be taken for a person, because no person begins with h.
 
 ## 9. Optional suffixes
 Uncertainty, questions, **royal and divine favour**, how the speaker knows (evidentiality), because (causal) and if (conditional).
@@ -297,7 +311,7 @@ a and u are not used, because the doer and the one it is done to have their own 
 - A hollow root is a third person. It does not show its number; a noun beside the verb can **(reading)**.
 
 ## 13. Still open
-The sounds of the auxiliary roots, the command prefix and the six kinds of suffix.
+The sounds of the auxiliary roots, the six kinds of suffix, and how a command shows that it is to more than one person.
 
 Proposals for these, and problems found in testing, are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
 

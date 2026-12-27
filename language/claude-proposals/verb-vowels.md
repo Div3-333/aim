@@ -5,19 +5,15 @@
 ## 1. Free places in the person rows
 gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be: *we* with or without you; someone, something; the further person, as in Cree; oneself.
 
-## 2. The command prefix: hi-
-**h is release and i is will, so *hi-* releases the will.** That is what a command does. Both meanings are already decided, so there is nothing new to learn. Sanskrit has the same sound in this job: *-hi* is a command ending, as in *śṛṇuhi*, hear!\*
+## 2. A command to more than one person
+*hi-* has no column, so it does not show number. **Proposal: say it with a call, when it matters.** The call already has a number and a gender ([nouns.md](../nouns.md)), and people often call out before a command. With *kat* standing in for "friend":
 
-| Who and what | Pieces | Word |
-|---|---|---|
-| you (f., one), it: heat it! | cu̱ + ṁ + tù + ṁ + hi + ṁ + guk | **cu̱ntùṁhiṅguk** |
+| To | Word |
+|---|---|
+| one friend (f.) | kantŭtĭ̱, hi̱ntùṅguk! |
+| many friends (f.) | kantŭdĭ̱, hi̱ntùṅguk! |
 
-- The subject is still said, so a command can also be for us or for them: *let us*, *let them*.
-- *hi-* cannot be taken for a person, because no person begins with h.
-
-Tested in place of *ti-* in `verb.py nasals`, with ă heard as a full a: no word had two readings.
-
-\* General knowledge; still needs a cited source.
+No new sound is needed, and *hi-* stays one form.
 
 ## How it was tested
 `python3 language/claude-proposals/tests/verb.py`
@@ -64,6 +60,7 @@ Tested in place of *ti-* in `verb.py nasals`, with ă heard as a full a: no word
 | verbs and nouns without pitch | 592,794 | **0** | **0** |
 | extra persons and hollow roots | 1,572,528 | not run | **0** |
 
+- **Commands:** with h as a tenth person consonant and ă heard as a full a: every subject with every object 1,488,000 words, all slots 833,857, and without pitch 709,704. **0** with two readings.
 - **40 vowel forms x 27 people = 1,080 different subjects.** r̥ and l̥ have five forms each, the other vowels six.
 - **Included:** not, auxiliary, prefix, suffix, infixes in slots 1 and 2, forms without a person, and bare words with one prefix.
 - **Assumed:** an auxiliary is a whole root with a linking a, and a prefix is only CV. If a whole root is also used as a prefix, the two slots look the same.

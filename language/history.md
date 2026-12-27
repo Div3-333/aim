@@ -113,6 +113,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | a closing ă always doubles the consonant before it: *gukkă* | the founder: only in a heavy syllable, so that hardening can stay | `ca5a951` |
 | ă doubles only a heavy ending: *gukă*, but *guytapĭkkă* | the founder: one rule for all. A closing ă doubles the consonant before it, a joining ă the one after it | `2b8b07f` |
 | ar, ār, al and āl take ŭ at the end of a word | ă does this now, and ŭ is kept for grammar | `cfeb0f2` |
+| a command is a prefix beside a full subject | the founder: the subject of a command is always "you", so *hi-* takes its place | `df407dc` |
 | **current** | | see [verbs.md](verbs.md) |
 
 ## Nouns
