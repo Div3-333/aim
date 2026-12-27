@@ -2,22 +2,23 @@
 
 **Not accepted. These are Claude's ideas, kept here until the founder says yes.** What is decided is in [verbs.md](../verbs.md).
 
-## 1. Whom a describer goes with
-Only the object's place is left in a describer. **So let it go with the one it happens to,** as the Sanskrit *-ta* participle does: *gata*, gone; *kṛta*, done.
+## 1. Should the vowel at the end carry a grade too?
+The founder asked whether the grade should agree on both vowels. **Proposal: no agreement, and one exception.**
 
-| Form | Goes with | Example |
+- **With a person: no.** The person already carries the grade. Saying it twice adds nothing to hear and one more thing to get wrong.
+- **Without a person: yes, there.** *kakanta* has no person, so "having **been** done" has nowhere else to put the passive:
+
+| Form of *kat* | Vowel at the end | Meaning |
 |---|---|---|
-| any plain grade | the one it happens to | *tâguṅka*, he who was heated |
-| *adhika* causative | the one who makes it happen | *tāʔaguṅka* with the long fall, he who heated |
+| kakanta | a | having done |
+| kakant**āʔa** | a, passive | having **been** done |
+| kakant**u** | u | while doing |
+| kakant**āu** | u, passive | while **being** done |
 
-The grades do the rest of the work, and no new ending is needed. (*guk* is only a stand-in for "heat".)
+One rule covers both: **the grade stands on the person; if there is no person, on the last vowel.**
+Grades that end in r or l cannot stand there, so r̥ and l̥ have no passive at the end.
 
-## 2. Which *adhika* is which
-The heavy side shows where the force is:
-- **āi, a is heavy: causative.** a is the source, so this person makes it happen.
-- **aī, the vowel is heavy: passive.** The weight is away from the source, so it happens to this person.
-
-## 3. The other grades
+## 2. The other grades
 
 | Grade | On the subject | On the object |
 |---|---|---|
@@ -26,13 +27,13 @@ The heavy side shows where the force is:
 | *vriddhi*, "growth" | **strongly**, again and again | |
 | *ati*, "beyond" | **switch reference**: the next verb has another subject | |
 
-## 4. A turned *adhika* for r̥ and l̥
-They have only ār and āl, so one of passive and causative cannot be said in those two tenses. **Turn the letters round: rā and lā.** Sanskrit also swaps r̥ and ra. The test below includes them. The cost is three consonants together when the object has one: *kaṅkrāṅguk*.
+## 3. A turned *adhika* for r̥ and l̥
+ār and āl are passive by their shape, so these two tenses have no causative. **Turn the letters round: rā and lā.** Now the vowel comes last, as in the other causatives. Sanskrit also swaps r̥ and ra. The test below includes them. The cost is three consonants together when the object has one: *kaṅkrāṅguk*.
 
-## 5. ar and al before ṁ
+## 4. ar and al before ṁ
 They take ŭ: *kârŭṅguk*, because *kârṅguk* has three consonants together.
 
-## 6. Free places in the person rows
+## 5. Free places in the person rows
 gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be: *we* with or without you; someone, something; the further person, as in Cree; oneself.
 
 ## How it was tested

@@ -95,15 +95,23 @@ The same vowel twice means the plain tense. With no object, ʔ still carries the
 - These names are Aim's own. Sanskrit *guna* turns i into e; here it makes i long.
 
 **What they mean**
-- ***Adhika* is passive and causative:** one of its two forms for each.
+- ***Adhika* is passive and causative** (28 December 2026):
+
+| | Long part | a | i | u | ĕ | ŏ |
+|---|---|---|---|---|---|---|
+| **passive** | the a in front | āʔa | āi | āu | āʔĕ | āʔŏ |
+| **causative** | the vowel | aʔā | aī | aū | aʔe | aʔo |
+
+The founder gave the passive, *tāu-*. The causative is then the other form. r̥ and l̥ have only ār and āl, which by their shape are passive.
+
 - **The other grades** are for modals, switch reference (whether the next verb has the same subject), wanting to (desiderative) and doing strongly (intensive). Which is which is not settled yet.
 
 ## 6. Voice
 
 | | How |
 |---|---|
-| **passive** (*karmani*) | *adhika*. The object moves up to the subject's place, and ʔ fills the object's place |
-| **causative** | the other *adhika* |
+| **passive** (*karmani*) | *adhika* with the long a. The object moves up to the subject's place, and ʔ fills the object's place |
+| **causative** | *adhika* with the long vowel |
 | **middle, reflexive, motion and others** | one auxiliary root in the auxiliary slot |
 
 ## 7. Not
@@ -152,10 +160,17 @@ Not, auxiliary, prefix and suffix still work.
 | tù + kant + u | **tùkantu** | her |
 | da̱ + kant + i | **da̱kanti** | them (n.) |
 
+- **A describer goes with the doer,** unless its person carries the passive:
+
+| Word | Pieces | Meaning, if *guk* is "to heat" |
+|---|---|---|
+| **tâguṅka** | tâ + guk + a | he who **heated** |
+| **tā̂uguṅka** | t + āu with the long fall + guk + a | he who **was heated** |
+
 - The consonant agrees with the noun in person and number, and the pitch in gender.
 - The person is joined **without ṁ,** because it stands where the copied syllable stood.
 - *kakanta* and *kâkanta* differ only in pitch. So do *takanta*, the root takat with the suffix *-a*, and *tâkanta*, a describer.
-- The vowel at the end shows the tense, as above.
+- **The vowel at the end shows only the tense,** by which vowel it is. The grade stands on the person.
 
 ## 11. Built step by step
 The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix *pa-*.
@@ -168,18 +183,17 @@ The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix
 | I (m.), no object | kû + ṁ + ʔu + ṁ + guk | **kûṁʔuṅguk** |
 | you two (f.), them (n.) | chù + ṁ + du̱ + ṁ + guk | **chùndu̱ṅguk** |
 | the same, with an auxiliary and a prefix | chù + ṁ + du̱ + ṁ + gama + ṁ + pa + ṁ + guk | **chùndu̱ṅgamampaṅguk** |
-| she, *adhika* passive, no object | tàū + ṁ + ʔu + ṁ + guk | **tàūṁʔuṅguk** |
+| she, passive, no object | tā̀u + ṁ + ʔu + ṁ + guk | **tā̀uṁʔuṅguk** |
 | no person | gu + guk | **guguk** |
 | no person, with a vowel | gu + guk + a | **guguṅka** |
 | a describer, for him | tâ + guk + a | **tâguṅka** |
 
-*gama* is *gam* with a linking a, so that ṁ has a vowel to stand on. The linking a is [Claude's proposal](claude-proposals/joining.md). The passive uses aū here only as an example.
+*gama* is *gam* with a linking a, so that ṁ has a vowel to stand on. The linking a is [Claude's proposal](claude-proposals/joining.md).
 
 ## 12. Still open
-1. Whether a describer goes with the doer or with the one it is done to.
-2. Which *adhika* is passive and which is causative.
-3. Which grade is which: modal, switch reference, wanting, strongly.
-4. The sounds of the auxiliary roots, the command prefix and the six kinds of suffix.
+1. Whether the vowel at the end may carry a grade when there is no person.
+2. Which grade is which: modal, switch reference, wanting, strongly.
+3. The sounds of the auxiliary roots, the command prefix and the six kinds of suffix.
 
 Proposals for these, and problems found in testing, are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
 

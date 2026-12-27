@@ -6,6 +6,7 @@
 - Anyone can build a root on the spot, with nothing to memorise.
 - Each place in the root is a layer of being, from the body to bliss.
 - CVC roots can take prefixes, infixes and suffixes (see [sutras.md](sutras.md)).
+- **A root on its own is a noun** (28 December 2026). The pieces around it make it a verb (see [nouns.md](nouns.md)).
 - Only the last consonant shifts for grammar (see [shifts.md](shifts.md)).
 - Nine sounds are forbidden in a root, because they are kept for grammar. See "What a root may hold" below.
 

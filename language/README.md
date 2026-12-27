@@ -47,6 +47,8 @@ Before another vowel, a long vowel joins as in Sanskrit (ā + i = e, ā + u = o)
 
 **Grammar by shifting (27 December 2026).** Moving a consonant across its row, or changing a vowel, is a grammatical operation. See [shifts.md](shifts.md).
 
+**Nouns (28 December 2026).** The root on its own is the noun. The pieces around it make it a verb. See [nouns.md](nouns.md).
+
 **Verbs (28 December 2026).** Subject and object stand in front of the root. Their consonant shows person and number, their vowel tense and mood, and their pitch gender. See [verbs.md](verbs.md).
 
 **Roots (27 December 2026).** CVC, up to CVCVC. Each place is a layer of being, from body to bliss. See [roots.md](roots.md).
