@@ -5,22 +5,7 @@
 ## 1. Free places in the person rows
 gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be: *we* with or without you; someone, something; the further person, as in Cree; oneself.
 
-## 2. A new use for ĕ: would
-Wishing moved to *hĕ-*, so ĕ on a subject or object is free. **Proposal: ĕ is the conditional, "would".**
-
-- **It comes straight from the vowels.** ĕ is a with i, and in a verb a is the past and i is the future. The future seen from the past is exactly what "would" is: *he said he would come*.
-- **Sanskrit builds it the same way\*.** Its conditional (*lṛṅ*) is the future stem with the augment a- of the past: *abhaviṣyat*, it would be.
-- It fills the last open *lakara*. In Aim *lṛṅ* had only a suffix.
-
-| Word | Meaning |
-|---|---|
-| **tĕ̂ṁʔĕṅguk** | he would heat |
-| **tĕ̂ṁʔl̥ṅguk** | he would have heated (ĕ, then l̥, perfect) |
-
-- For an "if" that never happened, both verbs take ĕ: *if he **would** come, I **would** see him*. The first one is the condition.
-- For an "if" that may really happen, the suffix for "if" is still needed.
-
-## 3. *Adhika* and *ati* on h: respect
+## 2. *Adhika* and *ati* on h: respect
 *Guna* and *vriddhi* already show force. That leaves three forms for respect:
 
 | Grade | It means | From *hi* | To whom |
@@ -30,8 +15,6 @@ Wishing moved to *hĕ-*, so ĕ on a subject or object is free. **Proposal: ĕ is
 | *ati* | beyond | hāī | a king or a god: a prayer |
 
 *Ati* here is what you **ask** of a god. The suffix for royal and divine favour is what they **give**.
-
-\* General knowledge; still needs a cited source.
 
 ## How it was tested
 `python3 language/claude-proposals/tests/verb.py`

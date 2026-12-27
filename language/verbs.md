@@ -77,10 +77,10 @@ The seven vowels a, i, u, r̥, l̥, ĕ, ŏ (the Semitic shift) are the seven ten
 | **i** | will | **future** | *lṛṭ* |
 | **r̥** | a flash, all at once | **aorist**: it happened, once | *luṅ* |
 | **l̥** | stillness | **perfect**: it is done and stands | *liṭ* |
-| **ĕ** | a with i, will at the source | **open.** It was the optative, which is now *hĕ-* (section 8) | a proposal: [part 2](claude-proposals/verb-vowels.md) |
+| **ĕ** | a with i: the future (i) seen from the past (a) | **conditional**: would (28 December 2026) | *lṛṅ* |
 | **ŏ** | a with u, unfolding from a source | **periphrastic** | *luṭ*, if the periphrastic future is meant **(reading)** |
 
-Nothing here has to be learned by heart: each tense is what its vowel already means. Six of Panini's ten *lakaras* are in this table. The command (*loṭ*) is *hi-*, the wish and duty (*liṅ*) *hĕ-* and *hl̥-*, and the Vedic *leṭ* *ha-* (section 8), and the conditional (*lṛṅ*) a suffix.
+Nothing here has to be learned by heart: each tense is what its vowel already means. Seven of Panini's ten *lakaras* are in this table. The command (*loṭ*) is *hi-*, the wish and duty (*liṅ*) *hĕ-* and *hl̥-*, and the Vedic *leṭ* *ha-* (section 8).
 
 ### Two vowels, two points in time
 The vowels of the subject and object **need not agree.** The subject's vowel says **when, seen from now.** The object's vowel says **when, seen from that moment.**
@@ -91,12 +91,20 @@ The vowels of the subject and object **need not agree.** The subject's vowel say
 | a, past | l̥, perfect | had done |
 | i, future | l̥, perfect | will have done |
 | a, past | i, future | was going to do |
-| a, past | ĕ, optative | should have done, if only |
-| i, future | ĕ, optative | may yet do |
-
-The two rows with ĕ were written when ĕ was the optative. They wait for its new use.
+| ĕ, conditional | ĕ, conditional | would do |
+| ĕ, conditional | l̥, perfect | would have done |
 
 The same vowel twice means the plain tense. With no object, ʔ still carries the vowel.
+
+### Would, and if
+- **ĕ is "would"** because that is what its two parts say: *he said he would come* is the future, seen from the past. Sanskrit builds its conditional the same way: the future stem with the past augment a-, *abhaviṣyat*, it would be\*.
+- **For an "if" that is not real, both verbs take ĕ:** *if he would come, I would see him*. The first one is the condition **(reading)**.
+- For an "if" that may really happen, the suffix for "if" is used (section 9).
+
+| Word | Pieces | Meaning |
+|---|---|---|
+| **tĕ̂ṁʔĕṅguk** | tĕ̂ + ṁ + ʔĕ + ṁ + guk | he would heat |
+| **tĕ̂ṁʔl̥ṅguk** | tĕ̂ + ṁ + ʔl̥ + ṁ + guk | he would have heated |
 
 ## 5. The five grades
 **One line builds them all: the vowel, short or long; then the same with a in front, short or long.**
@@ -210,7 +218,7 @@ Each kind follows from what the vowel already means.
 | *guna* | gently | hī, please do |
 | *vriddhi* | firmly | hai, you must |
 
-*Adhika* and *ati* for respect are a proposal: [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md), part 3.
+*Adhika* and *ati* for respect are a proposal: [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md), part 2.
 
 ### The person after it keeps its own tense and voice
 
@@ -245,7 +253,7 @@ For "having done", "while doing" and the like:
 | **kakanti** | i, future | about to do, in order to do |
 | **kakantr̥** | r̥, aorist | on doing it, once |
 | **kakantl̥** | l̥, perfect | once it is done |
-| **kakantĕ** | ĕ | open, until ĕ has its new use (section 4) |
+| **kakantĕ** | ĕ, conditional | if one did it **(reading)** |
 | **kakantŏ** | ŏ, periphrastic | not settled |
 
 - **The nasal is what sets these apart from an ordinary root.** *kakat* has none; *kakanta* has one in front of its last consonant, so the listener knows a suffix has come.
@@ -354,7 +362,7 @@ a and u are not used, because the doer and the one it is done to have their own 
 - A hollow root is a third person. It does not show its number; a noun beside the verb can **(reading)**.
 
 ## 13. Still open
-The sounds of the auxiliary roots, the six kinds of suffix, the new use of ĕ (section 4), and *adhika* and *ati* on h (section 8).
+The sounds of the auxiliary roots, the six kinds of suffix, and *adhika* and *ati* on h (section 8).
 
 Proposals for these, and problems found in testing, are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
 
