@@ -2,28 +2,7 @@
 
 **Not accepted. These are Claude's ideas, kept here until the founder says yes.** What is decided is in [verbs.md](../verbs.md).
 
-## 1. Number and gender: which one gets the pitch?
-The founder asked (28 December 2026) whether it would be simpler to swap them: the consonant's column for gender, and the pitch for number (one: *anudatta*, two: *dirgha svarita*, many: *svarita*), so that nouns need no pitch.
-
-| | Now | Swapped |
-|---|---|---|
-| consonant's column | number | gender |
-| pitch | gender | number |
-| **a noun without pitch still tells you** | its number and case | its gender and case, but **not how many** |
-
-**Proposal: keep it as it is, and let a noun leave its pitch out.** Then a noun needs no pitch at all, unless the speaker wants to say the gender:
-
-| Word | Meaning |
-|---|---|
-| guṅkŭta | one heat, gender not said |
-| guṅkŭda | many heats, gender not said |
-| guṅkŭtâ | one heat, masculine |
-
-How many matters in nearly every sentence. Gender is mostly there to link words, and the verb and the describers already do that. *Udatta*, the raised pitch, already means "no gender said".
-
-Tested: nouns without pitch, alone, with a prefix and in compounds: 309,474 words, 0 with two readings.
-
-## 2. Free places in the person rows
+## 1. Free places in the person rows
 gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be: *we* with or without you; someone, something; the further person, as in Cree; oneself.
 
 ## How it was tested
@@ -48,6 +27,8 @@ gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be:
 | verbs | 372,812 | **0** |
 | describers | 345,276 | **0** |
 | nouns with a person as their suffix, with and without pitch | 309,474 | **0** |
+| verbs and nouns all without pitch, nouns with ŭ, describers with pitch | 592,146 | **0** |
+| the same, with describers without pitch too | 611,781 | 21, all describers, such as *takanta* |
 
 - **40 vowel forms x 27 people = 1,080 different subjects.** r̥ and l̥ have five forms each, the other vowels six.
 - **Included:** not, auxiliary, prefix, suffix, infixes in slots 1 and 2, forms without a person, and bare words with one prefix.

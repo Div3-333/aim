@@ -1,5 +1,5 @@
 """Two grades on one vowel, joined by its glide, and nouns with a person as their suffix (28 December 2026).
-Run: python3 language/claude-proposals/tests/stacks_nouns.py PART   (PART: verbs, describers or nouns). Letters as in verb.py.
+Run: python3 language/claude-proposals/tests/stacks_nouns.py PART   (PART: verbs, describers, nouns, or without pitch: plain = verbs and nouns, plaindescribers = describers too). Letters as in verb.py.
 Stack: the same vowel in two different grades, joined by its own glide: y for a, i, short e; v for u, short o; r and l for the vowels r and l.
 Noun: root with its nasal + half-beat u + person (consonant, vowel, pitch). The vowels r and l also get an ati here: a'ra', a'la'."""
 import collections as C,sys
@@ -15,6 +15,25 @@ def run(part):
         if W.setdefault(w,t)!=t:bad[w]=(W[w],t)
     P=[(c+pitch(s,g),(c,g)+k) for c in 'kKgcCjtTd' for k,s in ALL.items() for g in '123'];N=[('q'+s,('none',)+k) for k,s in ALL.items()]
     print('vowel forms',len(ALL),'different',len(set(ALL.values())),'| persons',len(P),'different',len({p for p,_ in P}))
+    if part.startswith('plain'):
+        Q=[(c+s,(c,)+k) for c in 'kKgcCjtTd' for k,s in ALL.items()];R=['guk','kat','tis','takat','jakat','ratis']
+        for r in R:
+            for f in ('','pa','ka'):
+                x=lambda w:pre(f,w) if f else w
+                add(x(r),'bare',f,r)
+                for k,z in ONE.items():add(x(suf(r)+Y(z)),'suffix',f,r,k);add(x(r[:2]+suf(r)+Y(z)),'no person',f,r,k)
+                for o,ko in Q:add(x(suf(r)+'Y'+Y(o)),'noun',f,r,ko)
+                for c in 'kKgcCjtTd':
+                    for g in ('','1','2','3'):add(x(suf(r)+'Y'+c+'Y'+g),'noun without case',f,r,c,g)
+                for i in (1,2):
+                    for y in ('pit','ata'):add(x(put(r[:i],y,r[i:])),'infix',f,r,i,y);add(x(suf(put(r[:i],y,r[i:]))+'YtY'),'noun without case',f,r,i,y)
+            for o,ko in Q[::3]+N:
+                for s,ks in Q[1::13]:add(pre(s,pre(o,r)),'verb',ks,ko,r)
+            for o,ko in (Q if part=='plaindescribers' else P[::9]):
+                for z in ('a','i','u'):add(Y(o)+suf(r)+z,'describer',ko,r,z)
+            for q in R:
+                add(r+'Y'+q,'compound',r,q)
+                for c in 'ktd':add(r+'Y'+suf(q)+'Y'+c+'Y','compound noun without case',r,q,c)
     if part=='verbs':
         for r in ('guk','ratis'):
             for o,ko in P[::11]+N:
@@ -22,7 +41,7 @@ def run(part):
                 for s,ks in P[3::17]:add(pre(s,y),'verb',ks,ko,r)
             for s,ks in P:add(pre(s,pre('qu',r)),'verb',ks,('none','u','shunya'),r)
     R=['guk','kat','tis','gar','nak','takat','jakat','ratis','yavat']
-    if part!='verbs':
+    if part in('describers','nouns'):
         for r in R:
             for f in ('','pa','ka'):
                 x=lambda w:pre(f,w) if f else w
@@ -55,4 +74,4 @@ def run(part):
     for w,(a,b) in bad.items():k[' = '.join(sorted({a[0],b[0]}))].append((w,a,b))
     print(part,f'| words {len(W):,} | two readings {len(bad):,}');[print('   ',len(l),n,l[:2]) for n,l in sorted(k.items(),key=lambda z:-len(z[1]))[:6]]
 if __name__=='__main__':
-    for p in sys.argv[1:] or ('verbs','describers','nouns'):run(p)
+    for p in sys.argv[1:] or ('verbs','describers','nouns','plain','plaindescribers'):run(p)

@@ -41,6 +41,8 @@ Aim has grammatical tone, with the pitches of the Veda. **A person's vowel falls
 | **everything without gender** | *udatta* | raised | not marked | roots, prefixes, auxiliaries, suffixes, ʔ of "no object" |
 
 - All three persons and all three numbers take gender, so "I" can be masculine, feminine or neuter.
+- **Gender may be left out** (28 December 2026), in verbs and in nouns. The vowel is then raised, like everything without gender: *kuntuṅguk*, I heat him, her or it.
+- **But saying it is much preferred.** It is the mark of respectful and literary speech. **It shows respect to the listener too,** even when the listener has no part in the sentence.
 - **Why masculine is not *udatta*:** then *kakanta* could be a form without a person, or a describer with "me" (section 10). Now a listener who hears a fall or a low pitch knows it is a person.
 - *Dirgha svarita* is a kind of fall here, not extra length. A short vowel stays short, so *shunya* and *guna* stay apart **(reading)**.
 - When a grade has two vowels, as in aʔa, the pitch is written on the first **(reading)**.
@@ -206,6 +208,7 @@ Not, auxiliary, prefix and suffix still work.
 
 - The consonant agrees with the noun in person and number, and the pitch in gender.
 - The person is joined **without ṁ,** because it stands where the copied syllable stood.
+- **A describer needs its pitch (Claude's finding, for the founder to confirm).** Without it, *kakanta* is both "having done" and a describer for me, and *takanta* is both a describer and the root takat with *-a*.
 - *kakanta* and *kâkanta* differ only in pitch. So do *takanta*, the root takat with the suffix *-a*, and *tâkanta*, a describer.
 - **The vowel at the end shows tense and grade, always.** Its grade is the same as the person's: passive with passive, plain with plain. One rule for every form, with or without a person.
 

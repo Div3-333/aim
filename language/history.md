@@ -100,6 +100,8 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | one grade on each vowel | the founder: two are possible, joined by a glide | `68de7b0` |
 | feminine is *svarita*, neuter is *anudatta* | the founder swapped them | `496b181` |
 | r̥ and l̥ have no *ati* | the founder accepted ārā and ālā | `496b181` |
+| gender must be said | the founder: optional, but much preferred, and a sign of respect | `5a837bb` |
+| the founder's question: gender in the consonant and number in the pitch, so that nouns need no pitch | not needed: a noun can leave its pitch out as things are | written up in `5a837bb` |
 | **current** | | see [verbs.md](verbs.md) |
 
 ## Nouns

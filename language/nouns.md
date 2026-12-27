@@ -28,6 +28,7 @@ A verb has its person in front. **A noun has the same person behind:** the same 
 | guṅk + ŭ + tha̱ | **guṅkŭtha̱** | two heats (f.) |
 | guṅk + ŭ + dà | **guṅkŭdà** | many heats (n.) |
 
+- **The pitch may be left out:** *guṅkŭta*, one heat, gender not said; *guṅkŭda*, many heats. With it, the speech is respectful and literary ([verbs.md](verbs.md), section 3).
 - **ŭ is Claude's addition (reading).** Without it three consonants meet: *guṅktâ*.
 - The k and c rows work too: *guṅkŭkâ*, "I, the heat". Nahuatl does this: *nitlācatl*, I am a person.
 - In front of a root a person makes a verb or a describer. Behind it, a noun.
@@ -46,8 +47,9 @@ In a verb the person's vowel is the tense. A noun has no tense, so there it is t
 | **ŏ** | a with u | **of** | the genitive | guṅkŭtŏ̂ |
 
 - **One suffix does it all:** the consonant is the number, the pitch is the gender, the vowel is the case.
+- **A noun with no case takes ŭ** in the place of the vowel (28 December 2026): *guṅkŭtŭ*, one heat, no case. This is for words that never change (indeclinables). The number, and the gender if wanted, can still be said.
 - **Calling someone** is the bare root **(reading)**.
 - In a verb, *ati* on the object says the action reaches someone else. The noun for that person stands in the case of i.
 - The grades of this vowel are free. They could split a case more finely: *in, into, out of, through*.
 
-**Still open:** whether a noun may leave its pitch out ([proposal](claude-proposals/verb-vowels.md)), and what the shifts of the last consonant do in a noun.
+**Still open:** what the shifts of the last consonant do in a noun.
