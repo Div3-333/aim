@@ -130,6 +130,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | the flavours of the four ways to join roots were Claude's proposal | the founder accepted them | `28a8e16` |
 | some lines were marked "(reading)", to be checked | the founder: the readings are correct | `28a8e16` |
 | a hollow root does not show number | the founder: voice or breath can show it. Which consonant is open | `28a8e16` |
+| number on a hollow root's first consonant (the founder's first thought) | *g-k* would also be many k-k: 468 of 1,144 forms had two readings. The founder chose the last consonant, with none | `f867a0c` |
 
 ## Nouns
 

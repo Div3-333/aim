@@ -14,7 +14,7 @@ def run(part,how):
         if W.setdefault(w,t)!=t:bad[w]=(W[w],t)
     g3=lambda n:'123'[n%3]
     P=[(c+pitch(s,g3(i+j)),('person',c,k,g3(i+j))) for i,c in enumerate('kKgcCjtTd') for j,(k,s) in enumerate(G.items())]
-    SK=['gk','kt','gr','tr','kl','jl','nr','mt','pr','ks','tk','gy','tv','dn']
+    SK=['gk','kt','gr','tr','kl','jl','nr','mt','pr','ks','tk','gy','tv','dn','gK','gg','kT','kd']  # last consonant: gK two, gg many of g-k
     def hollow(a,s,b):
         w=a+s+b
         return (suf(w) if how=='nasal' else w)+'Y'

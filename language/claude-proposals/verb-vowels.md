@@ -5,16 +5,6 @@
 ## 1. Free places in the person rows
 gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be: *we* with or without you; someone, something; the further person, as in Cree; oneself.
 
-## 2. Number on a hollow root
-The founder's idea: breath for two, voice for many. The question is which consonant carries it. Counted over every hollow root (44 first consonants, 26 plain last ones):
-
-| Shifted | One, two, many of k-k | Forms | With two readings |
-|---|---|---|---|
-| the first consonant | k-k, kh-k, g-k | 1,144 | 468: *g-k* is one g-k, or many k-k |
-| **the last consonant** | k-k, k-kh, k-g | 1,672 | **0** |
-
-**Proposal: the last one.** It is the only consonant that shifts for grammar anyway, and a shifted last consonant never has a meaning of its own. So g-k is *gâṅkŭ-* for one, *gâṅkhŭ-* for two, *gâṅgŭ-* for many. A root that ends in a nasal, a holder or a hiss cannot show number this way; a noun beside the verb can.
-
 ## How it was tested
 `python3 language/claude-proposals/tests/verb.py`
 
@@ -45,6 +35,7 @@ The founder's idea: breath for two, voice for many. The question is which conson
 | Pitch | Hollow root joins with | Words | With two readings |
 |---|---|---|---|
 | **kept** | **nasal + ŭ** (the rule) | 1,572,528 | **0** |
+| **kept** | **the same, with number on the last consonant** (g-kh, g-g, k-th, k-d added) | 2,514,048 | **0**, also with ă heard as a |
 | kept | ŭ alone | 1,556,976 | 15,552, such as *gârŭ-* |
 | left out | nasal + ŭ | 1,380,720 | 19,008, all an extra person against a prefix |
 

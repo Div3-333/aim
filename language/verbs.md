@@ -367,7 +367,9 @@ a and u are not used, because the doer and the one it is done to have their own 
 - Why the nasal: with ŭ alone, *gârŭ-* has two readings, the hollow root g-r with a, or "we" (g) with *vriddhi* of r̥. With it, g-r is **gârnŭ-**.
 - Only CVC roots for now. CVCVC has two vowels, and it is not clear which would carry the tense.
 - A hollow root is a third person.
-- **Number: breath for two, voice for many** (28 December 2026), as in the persons. The founder's first thought is to put it on the first consonant, "probably". There it has two readings: *g-k* is one g-k, or many k-k. Which consonant carries it is open; see [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md), section 2.
+- **Number is on the last consonant: breath for two, voice for many** (28 December 2026), as in the persons. g-k is **gâṅkŭ-** for one, **gâṅkhŭ-** for two, **gâṅgŭ-** for many.
+- Why the last one: only the last consonant shifts for grammar, and a shifted one never has a meaning of its own. On the first consonant *g-k* would be one g-k, or many k-k.
+- A root that ends in a nasal, a holder or a hiss cannot show number this way. A noun beside the verb can.
 
 ## 13. Still open
 The sounds of the auxiliary roots, of the six kinds of suffix, and of the *luṭ* suffix.

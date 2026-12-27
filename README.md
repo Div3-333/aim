@@ -5,7 +5,7 @@ A language for people trained in languages, built from the ground up. New words 
 ## The machine on one page
 **A root is an idea. What you put around it makes it a noun, a verb or a describer. Vowels do most of the work, and each vowel keeps one meaning everywhere.**
 
-*guk* below is only a stand-in, for "heat". The tables are the machine. The folded parts hold the finer rules.
+*guk* below is only a stand-in, for "heat". The tables are the machine, and the folded parts hold the finer rules. To look something up by its grammar name, go to section 10.
 
 **The name.** a (source) + i (will) + ṁ (joining) = **aiṁ**, the first act of making.
 
@@ -136,6 +136,8 @@ The subject and object are always there (ħ- can take the subject's place). What
 | **let, may, should** | ħ + who should act + root | **ħintûṅguk**, let him heat |
 | **he who did** | person + root + vowel | **tâguṅka**, he who heated |
 | **having done** | copy C and V + root + vowel | **guguṅka**, having heated |
+| **while doing** | the same, with u at the end | **guguṅku**, while heating |
+| **the next verb has a new subject** | *ati* on the subject | **tā̂ūṁhuṅguk** ..., he heats, and then someone else ... |
 | **a noun** | root + ŭ + person | **guṅkŭtâ**, one heat (m.), the doer |
 | no case; calling | end in ŭ; in ĭ | **guṅkŭtŭ**; **guṅkŭtĭ**, O heat! |
 | **an adjective; an adverb** | *guna* of ŏ; of r̥ | **guṅkŭto**, hot; **guṅkŭtr̥̄**, hotly |
@@ -194,7 +196,7 @@ For an "if" that is not real, both verbs take ĕ.
 - **Extra persons** follow the object, and their vowel is a case: *kûntu̱ntîṅguk*, I heat her for him.
 - **A hollow root** such as g-k can be a person. It takes the person's vowel and pitch, then its nasal and ŭ: *gâṅkŭnta̱ṅkat*, the heat did her.
 - It means the idea shared by every root with those consonants. Only CVC roots do this.
-- Breath on a consonant makes it two, and voice makes it many. Which consonant is still open.
+- **Number is on its last consonant:** breath for two, voice for many. *gâṅkŭ-*, *gâṅkhŭ-*, *gâṅgŭ-*.
 
 </details>
 
@@ -240,11 +242,100 @@ A whole root can do any of these four jobs. "What it adds" is about whole roots.
 ### 9. One verb, taken apart
 **kûntu̱ṅguk** = **k** I, one · **u** now · **^** masculine · *n* joint · **t** third person, one · **u** at that time · **low** feminine · *ṅ* joint · **guk** heat
 
-### 10. Still open
+### 10. Find it by its grammar name
+Everything the machine can say, under the name a grammar book would use.
+
+**Time**
+
+| Name | How | Example |
+|---|---|---|
+| **past** | a on subject and object | **kânta̱ṅguk**, I heated her |
+| **present** | u, u | **kûntu̱ṅguk**, I heat her |
+| **future** | i, i | **kînti̱ṅguk**, I will heat her |
+| **aorist**, once | r̥, r̥ | **kr̥̂ntr̥̱ṅguk**, I heated her, once |
+| **perfect** | l̥, l̥ | **kl̥̂ntl̥̱ṅguk**, I have heated her |
+| **continuing** | ŏ, ŏ | **tŏ̂ṁhŏṅguk**, he has been heating |
+| **conditional** | ĕ, ĕ | **tĕ̂ṁhĕṅguk**, he would heat |
+| **past perfect** | a, l̥ | **kântl̥̱ṅguk**, I had heated her |
+| **future perfect** | i, l̥ | **kîntl̥̱ṅguk**, I will have heated her |
+| **future in the past** | a, i | **kânti̱ṅguk**, I was going to heat her |
+| **conditional perfect** | ĕ, l̥ | **tĕ̂ṁhl̥ṅguk**, he would have heated |
+| **far future** (*luṭ*) | a suffix on a noun | sound still open |
+
+**What happens to the action**
+
+| Name | How | Example |
+|---|---|---|
+| **passive** | *adhika*, long a, on the subject | **tā̱uṁhuṅguk**, she is heated |
+| **causative** | *adhika*, long vowel, on the subject | **kâūntu̱ṅguk**, I have her heated |
+| **desiderative**, wants to | *guna* on the subject | **tū̂ṁhuṅguk**, he wants to heat |
+| **intensive**, strongly, again and again | *vriddhi* on the subject | **kâuntu̱ṅguk**, I heat her strongly |
+| **completive**, wholly | *vriddhi* on the object | **kûnta̱uṅguk**, I heat her right through |
+| **ability**, can | *guna* on the object | **kûntū̱ṅguk**, I can heat her |
+| **applicative**, for someone | *ati* on the object | **kûntā̱ūṅguk**, I heat it for her |
+| **negative** | ʕa- in front | **ʕakûntu̱ṅguk**, I do not heat her |
+| **no object** (intransitive) | h as the object | **kûṁhuṅguk**, I heat |
+| **middle, reflexive, each other, motion** | an auxiliary | sounds still open |
+
+**Willing**
+
+| Name | How | Example |
+|---|---|---|
+| **imperative** | ħi | **ħiñcu̱ṅguk**, heat! |
+| **permissive** | ħu | **ħuntûṅguk**, he may heat |
+| **obligation**, should | ħl̥ | **ħl̥ntuṅguk**, he, she or it should heat |
+| **optative**, if only | ħĕ | **ħĕntûṅguk**, if only he would heat |
+| **benedictive**, a blessing | ħŏ | **ħŏntā̂uṅguk**, may he be heated |
+| **subjunctive**, shall | ħa | **ħantûṅguk**, he shall heat |
+| **injunctive**, at once | ħr̥ | **ħr̥ntûṅguk**, let him heat now! |
+| please; must | *guna*; *vriddhi* of ħ | **ħīntûṅguk**; **ħaintûṅguk** |
+| respectfully; to a friend; a prayer | *adhika*, two forms; *ati* of ħ | **ħāintûṅguk**; **ħaīntûṅguk**; **ħāīntûṅguk** |
+
+**Linking one action to the next**
+
+| Name | How | Example |
+|---|---|---|
+| **having done** | copied syllable, a at the end | **guguṅka**, having heated |
+| **while doing** | the same, u | **guguṅku**, while heating |
+| **about to, in order to** | the same, i | **guguṅki**, in order to heat |
+| **on doing, once** | the same, r̥ | **guguṅkr̥**, on heating |
+| **once it is done** | the same, l̥ | **guguṅkl̥**, once it is heated |
+| **if one did** | the same, ĕ | **guguṅkĕ**, if one heated |
+| **having been doing** | the same, ŏ | **guguṅkŏ**, having been heating |
+| having been done; while being done | the same, passive | **guguṅkāha**; **guguṅkāu** |
+| **switch reference**: the next verb has a new subject | *ati* on the subject | **tā̂ūṁhuṅguk** ..., he heats, and then someone else ... |
+| **an "if" that is not real** | ĕ in both verbs | *if he would come, I would see him* |
+| **if** (it may happen), **because** | a suffix | sounds still open |
+| **question, maybe, how I know** (evidential) | a suffix | sounds still open |
+| **active participle** | person + root + vowel | **tâguṅka**, he who heated |
+| **passive participle** | the same, passive on both | **tā̂uguṅkāha**, he who was heated |
+
+**Nouns and describers**
+
+| Name | How | Example |
+|---|---|---|
+| **nominative**, the doer | a | **guṅkŭtâ** |
+| **accusative**, done to | u | **guṅkŭtû** |
+| **dative**, for, to | i | **guṅkŭtî** |
+| **instrumental**, with | r̥ | **guṅkŭtr̥̂** |
+| **locative**, in, on, at | l̥ | **guṅkŭtl̥̂** |
+| **ablative**, from, than | ĕ | **guṅkŭtĕ̂** |
+| **genitive**, of | ŏ | **guṅkŭtŏ̂** |
+| **vocative**, calling | ĭ | **guṅkŭtĭ** |
+| **indeclinable**, no case | ŭ | **guṅkŭtŭ** |
+| **singular, dual, plural** | t, th, d (and k, c rows) | **guṅkŭta, guṅkŭtha, guṅkŭda** |
+| **adjective** | *guna* of ŏ | **guṅkŭto**, hot |
+| very; more; less; most | the higher grades of ŏ | **guṅkŭtahŏ; guṅkŭtāhŏ; guṅkŭtaho; guṅkŭtāho** |
+| **adverb** | *guna* of r̥ | **guṅkŭtr̥̄**, hotly |
+| very; more; less; most | the higher grades of r̥ | **guṅkŭtară; guṅkŭtārră; guṅkŭtrā; guṅkŭtārā** |
+| **noun inside the verb** (incorporation) | a hollow root as a person | **gâṅkŭnta̱ṅkat**, the heat did her |
+| its number: one, two, many | breath or voice on its last consonant | **gâṅkŭ-, gâṅkhŭ-, gâṅgŭ-** |
+
+### 11. Still open
 - **Sounds to choose:** the auxiliaries (middle, oneself, each other, motion), the suffixes (question, maybe, how I know, because, if, royal and divine favour) and *luṭ*.
 - **Meanings to choose:** what shifting a root's last consonant does, the added sounds, and then the roots themselves.
 - **No place yet:** two "he"s kept apart (nearer and further, as in Cree); someone, something.
-- **Small points:** which consonant of a hollow root shows number; the *a* that lets a whole root stand as a prefix, suffix or auxiliary; ḥ and ṁ before the deep row, and ḥ before the gum row.
+- **Small points:** the *a* that lets a whole root stand as a prefix, suffix or auxiliary; ḥ and ṁ before the deep row, and ḥ before the gum row.
 - **Free for new work:** ḥ ʔ q γ ġ, and gh jh dh ṅ ñ n in a person's place.
 - **Not tested yet:** people's ears. The word tests are by computer, with small sets of sounds.
 
