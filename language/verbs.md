@@ -187,7 +187,7 @@ Not, auxiliary, prefix and suffix still work.
 **A root built as *kakat* is the same word** as *kat* reduplicated, with the same meaning, just as *gug* is *guk* voiced. So it needs no ban, but it never gets a meaning of its own. *kukat* is a different root, because its two vowels differ.
 
 ### Describers: adjectives and participles
-**These belong to the higher register.** Everyday speech uses a noun with an adjective or adverb suffix instead, which is still to be decided ([nouns.md](nouns.md)).
+**These belong to the higher register.** Everyday speech uses a noun as an adjective or adverb instead ([nouns.md](nouns.md)).
 
 **Drop the subject. Keep the object, in place of the copied syllable.** The rest is the same: the nasal, and a vowel at the end.
 
