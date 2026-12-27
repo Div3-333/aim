@@ -25,7 +25,9 @@ The places are decided. What each consonant, vowel and grade **means** is not.
 | passive, causative | *adhika* |
 | middle, oneself, motion (towards here, away) | an auxiliary root |
 | wanting to, strongly, modals, switch reference | the other grades |
-| "having done", "while doing" | no subject or object, and reduplication |
+| "having done", "while doing" | no subject or object, reduplication, and a vowel for the tense |
+| adjectives and participles | the object, the root with its nasal, and a vowel |
+| "had done", "will have done" | two vowels that need not agree |
 | asking, how one knows, respect, because, if | suffixes |
 | commands | a prefix |
 

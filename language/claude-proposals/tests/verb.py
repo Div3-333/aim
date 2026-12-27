@@ -3,7 +3,8 @@ Run: python3 language/claude-proposals/tests/verb.py PART   (PART: people = ever
 anysuffix, vowelsuffix = slots again, with suffixes of any shape, or only ones that end in a vowel;
 nasals = vowelsuffix with roots and infixes that have a nasal alone in the middle)
 Letters: K C T = kh ch th; 9 5 n m M = the nasal before the k, c, t, p row and before the rest; ' = long; R L = the vowels r and l; E O = short e and o, e o = one beat;
-q = glottal stop; A = ayin; I Y = half-beat i and u; 1 2 3 = raised, falling and low pitch, written after the first vowel."""
+q = glottal stop; A = ayin; I Y = half-beat i and u; 1 2 3 = long fall, fall and low pitch (masculine, feminine, neuter), written after the first vowel;
+every other vowel is raised and not marked. The part describers = participles against every other kind of word; describers-flat = the same with the pitches taken away."""
 import collections as C,re,sys
 def grades():
     G={}
@@ -31,6 +32,27 @@ def run(part):
         for o in PEOPLE+NOBODY:
             y=pre(o,'guk')
             for s in PEOPLE:add(pre(s,y),s,o)
+    elif part.startswith('describers'):
+        flat=(lambda w:re.sub('[123]','',w)) if part.endswith('flat') else (lambda w:w)
+        V=[g for g in G.values() if g[-1] not in 'rl'];Z=V[::5]+['i','u'];R=['guk','kat','tis','nak','gar','takat','jakat','kagat','gutak','ta9uk']
+        join=lambda f,w:f+('Y' if f[-1] in 'rl' else '')+w
+        def front(w):
+            for a in ('','gama'):
+                for p in ('','pa','ta'):
+                    x=pre(p,w) if p else w
+                    yield (pre(a,x) if a else x),(a,p)
+        for r in R:
+            for w,t in [(r,(r,))]+[(put(r[:n],x,r[n:]),(r,n,x)) for n in (1,2) for x in ('pit','ata')]:
+                for z in Z:
+                    for x,f in front(suf(w)+z):add(flat(x),'word with a suffix',f,*t,z)
+                    if len(t)==1:
+                        for x,f in front(r[:2]+suf(r)+z):add(flat(x),'no person',f,r,z)
+                    for o in PEOPLE[::23]+PEOPLE[:6]+NOBODY[::6]:
+                        for x,f in front(join(o,suf(w)+z)):
+                            add(flat(x),'participle',f,o,*t,z)
+                            if len(t)==1 and z in V[:2]:add(flat('Aa'+x),'not','participle',f,o,*t,z)
+            for o in PEOPLE[::83]+NOBODY[::9]:
+                for q in PEOPLE[::29]:add(flat(pre(q,pre(o,r))),'verb',q,o,r);add(flat(pre(q,pre(o,suf(r)+'a'))),'verb',q,o,r,'a')
     else:
         roots=['guk','kat','tis','gutak','kukat','tatis','nak']+(['pak','gug','pis','tisat','pakit'] if 'suffix' in part else ['pak','gumat','mat','tinak','ku9as','ta5is','pamun','namit'] if part=='nasals' else []);roots=[r for r in roots if len(r)==3 or r[:2]!=r[2:4]];Z=('a','at','ik') if part=='anysuffix' else ('a','ati');AUX=['','gama','tasa'];PRE=['','pa','ti'];S=PEOPLE[::41 if part not in('anysuffix','vowelsuffix','nasals') else 83];O=PEOPLE[5::67 if part not in('anysuffix','vowelsuffix','nasals') else 151]+NOBODY[::9]
         def stems(r,redup=False):
@@ -66,4 +88,4 @@ def run(part):
     print(part,f'| words {len(W):,} | two readings {len(bad):,}');[print('   ',len(l),n,l[:2]) for n,l in sorted(k.items(),key=lambda z:-len(z[1]))[:7]]
     hard=[w for w in W if re.search(f'[^{VOW}]{{3}}',w)];print('    three consonants together:',len(hard),hard[:3])
 if __name__=='__main__':
-    for p in sys.argv[1:] or ('people','slots','anysuffix','vowelsuffix','nasals'):run(p)
+    for p in sys.argv[1:] or ('people','slots','anysuffix','vowelsuffix','nasals','describers'):run(p)

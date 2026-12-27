@@ -93,4 +93,5 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | the vowels of the subject and object, five grades, with no meanings yet | the founder added the whole system around it: persons, number, gender by pitch, tenses, voice, not, auxiliaries, forms without a person | `80e67f3` |
 | the seven tenses, not yet matched to vowels | the founder accepted the pairs | `63b1a81` |
 | Claude's reading: the copied syllable takes a tense vowel (*kat*, *kukat*), and long roots may not repeat their first consonant | the founder: it copies the root's own vowel (*kakat*), and a root built that way simply means the same | `d97b7de` |
+| masculine is *udatta* | the founder: *kakanta* would be both "having done" and a describer. Masculine became *dirgha svarita*, and everything without gender is *udatta* | `7486c5e` |
 | **current** | | see [verbs.md](verbs.md) |

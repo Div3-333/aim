@@ -2,19 +2,15 @@
 
 **Not accepted. These are Claude's ideas, kept here until the founder says yes.** What is decided is in [verbs.md](../verbs.md).
 
-## 1. The object's vowel: a second point in time
-The subject's vowel says **when, seen from now.** Let the object's vowel say **when, seen from that moment.** Two vowels then build what other languages need many tenses for:
+## 1. Whom a describer goes with
+Only the object's place is left in a describer. **So let it go with the one it happens to,** as the Sanskrit *-ta* participle does: *gata*, gone; *kṛta*, done.
 
-| Subject | Object | Together |
+| Form | Goes with | Example |
 |---|---|---|
-| u, present | u, present | is doing |
-| a, past | l̥, perfect | had done |
-| i, future | l̥, perfect | will have done |
-| a, past | i, future | was going to do |
-| a, past | ĕ, optative | should have done, if only |
-| i, future | ĕ, optative | may yet do |
+| any plain grade | the one it happens to | *tâguṅka*, he who was heated |
+| *adhika* causative | the one who makes it happen | *tāʔaguṅka* with the long fall, he who heated |
 
-The same vowel twice means plain tense. This is where tense and mood mix, as the founder wanted. With no object, ʔ still carries the vowel.
+The grades do the rest of the work, and no new ending is needed. (*guk* is only a stand-in for "heat".)
 
 ## 2. Which *adhika* is which
 The heavy side shows where the force is:
@@ -34,7 +30,7 @@ The heavy side shows where the force is:
 They have only ār and āl, so one of passive and causative cannot be said in those two tenses. **Turn the letters round: rā and lā.** Sanskrit also swaps r̥ and ra. The test below includes them. The cost is three consonants together when the object has one: *kaṅkrāṅguk*.
 
 ## 5. ar and al before ṁ
-They take ŭ: *kárŭṅguk*, because *kárṅguk* has three consonants together.
+They take ŭ: *kârŭṅguk*, because *kârṅguk* has three consonants together.
 
 ## 6. Free places in the person rows
 gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be: *we* with or without you; someone, something; the further person, as in Cree; oneself.
@@ -48,6 +44,8 @@ gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be:
 | all slots, a sample of the people | 454,037 | **0** |
 | more roots and suffixes | 244,420 | **0** |
 | roots and infixes with a nasal in the middle | 778,021 | **0** |
+| describers against forms without a person, words with a suffix, and verbs | 198,580 | **0** |
+| the same with the pitches taken away | 186,100 | 6,240: pitch is doing the work |
 | `middle_nasal.py`: every small root, no verb slots, compounds without ŭ | 386,946 | 5,562, such as *kantak* |
 | the same, with ŭ in every compound (now the rule) | 394,452 | **0** |
 

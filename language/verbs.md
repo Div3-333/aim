@@ -31,17 +31,20 @@
 | **no object** | **ʔ** | | |
 
 ## 3. Gender: the pitch of the vowel
-Aim has grammatical tone, with the three pitches of the Veda.
+Aim has grammatical tone, with the pitches of the Veda. **A person's vowel falls or is low. Every other vowel is raised.**
 
-| Gender | Pitch | Sound | Written | Example: 3rd person, one, with u |
+| | Pitch | Sound | Written | 3rd person, one, with u |
 |---|---|---|---|---|
-| masculine | *udatta* | raised | á | **tú** |
-| feminine | *svarita* | falling | à | **tù** |
-| neuter | *anudatta* | low | a̱ | **tu̱** |
+| **masculine** | *dirgha svarita* | the long fall | â | **tû** |
+| **feminine** | *svarita* | the fall | à | **tù** |
+| **neuter** | *anudatta* | low | a̱ | **tu̱** |
+| **everything without gender** | *udatta* | raised | not marked | roots, prefixes, auxiliaries, suffixes, ʔ of "no object" |
 
 - All three persons and all three numbers take gender, so "I" can be masculine, feminine or neuter.
+- **Why masculine is not *udatta*:** then *kakanta* could be a form without a person, or a describer with "me" (section 10). Now a listener who hears a fall or a low pitch knows it is a person.
+- *Dirgha svarita* is a kind of fall here, not extra length. A short vowel stays short, so *shunya* and *guna* stay apart **(reading)**.
 - When a grade has two vowels, as in aʔa, the pitch is written on the first **(reading)**.
-- The accent marks are Claude's choice, after the usual way of writing Sanskrit accents*.
+- The accent marks are Claude's choice.
 
 ## 4. Tense: which vowel
 The seven vowels a, i, u, r̥, l̥, ĕ, ŏ (the Semitic shift) are the seven tenses:
@@ -58,7 +61,19 @@ The seven vowels a, i, u, r̥, l̥, ĕ, ŏ (the Semitic shift) are the seven ten
 
 Nothing here has to be learned by heart: each tense is what its vowel already means. Of Panini's ten *lakaras*, seven are these. The command (*loṭ*) is a prefix in Aim, and the conditional (*lṛṅ*) a suffix. The Vedic *leṭ* is left out.
 
-The vowels of the subject and object **need not agree**, so one word can mix two of these.
+### Two vowels, two points in time
+The vowels of the subject and object **need not agree.** The subject's vowel says **when, seen from now.** The object's vowel says **when, seen from that moment.**
+
+| Subject | Object | Together |
+|---|---|---|
+| u, present | u, present | is doing |
+| a, past | l̥, perfect | had done |
+| i, future | l̥, perfect | will have done |
+| a, past | i, future | was going to do |
+| a, past | ĕ, optative | should have done, if only |
+| i, future | ĕ, optative | may yet do |
+
+The same vowel twice means the plain tense. With no object, ʔ still carries the vowel.
 
 ## 5. The five grades
 **One line builds them all: the vowel, short or long; then the same with a in front, short or long.**
@@ -124,24 +139,44 @@ Not, auxiliary, prefix and suffix still work.
 
 **A root built as *kakat* is the same word** as *kat* reduplicated, with the same meaning, just as *gug* is *guk* voiced. So it needs no ban, but it never gets a meaning of its own. *kukat* is a different root, because its two vowels differ.
 
+### Describers: adjectives and participles
+**Drop the subject. Keep the object, in place of the copied syllable.** The rest is the same: the nasal, and a vowel at the end.
+
+**person + root with its nasal + vowel**
+
+| Pieces | Word | It goes with |
+|---|---|---|
+| ka + kant + a | **kakanta** | no one: having done |
+| kâ + kant + a | **kâkanta** | me (m.) |
+| jâ + kant + a | **jâkanta** | you all (m.) |
+| tù + kant + u | **tùkantu** | her |
+| da̱ + kant + i | **da̱kanti** | them (n.) |
+
+- The consonant agrees with the noun in person and number, and the pitch in gender.
+- The person is joined **without ṁ,** because it stands where the copied syllable stood.
+- *kakanta* and *kâkanta* differ only in pitch. So do *takanta*, the root takat with the suffix *-a*, and *tâkanta*, a describer.
+- The vowel at the end shows the tense, as above.
+
 ## 11. Built step by step
 The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix *pa-*.
 
 | Who and what | Pieces | Word |
 |---|---|---|
-| I (m.), her, present | kú + ṁ + tù + ṁ + guk | **kúntùṅguk** |
-| the same, not | ʕa + kú + ṁ + tù + ṁ + guk | **ʕakúntùṅguk** |
-| I (m.), no object | kú + ṁ + ʔu + ṁ + guk | **kúṁʔuṅguk** |
+| I (m.), her, present | kû + ṁ + tù + ṁ + guk | **kûntùṅguk** |
+| I (m.), her, had done | kâ + ṁ + tl̥̀ + ṁ + guk | **kântl̥̀ṅguk** |
+| the same, not | ʕa + kû + ṁ + tù + ṁ + guk | **ʕakûntùṅguk** |
+| I (m.), no object | kû + ṁ + ʔu + ṁ + guk | **kûṁʔuṅguk** |
 | you two (f.), them (n.) | chù + ṁ + du̱ + ṁ + guk | **chùndu̱ṅguk** |
 | the same, with an auxiliary and a prefix | chù + ṁ + du̱ + ṁ + gama + ṁ + pa + ṁ + guk | **chùndu̱ṅgamampaṅguk** |
 | she, *adhika* passive, no object | tàū + ṁ + ʔu + ṁ + guk | **tàūṁʔuṅguk** |
 | no person | gu + guk | **guguk** |
 | no person, with a vowel | gu + guk + a | **guguṅka** |
+| a describer, for him | tâ + guk + a | **tâguṅka** |
 
 *gama* is *gam* with a linking a, so that ṁ has a vowel to stand on. The linking a is [Claude's proposal](claude-proposals/joining.md). The passive uses aū here only as an example.
 
 ## 12. Still open
-1. What the vowel of the **object** shows, if the subject's vowel shows the tense.
+1. Whether a describer goes with the doer or with the one it is done to.
 2. Which *adhika* is passive and which is causative.
 3. Which grade is which: modal, switch reference, wanting, strongly.
 4. The sounds of the auxiliary roots, the command prefix and the six kinds of suffix.
