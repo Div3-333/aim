@@ -87,22 +87,23 @@ The same vowel twice means the plain tense. With no object, ʔ still carries the
 | **u** | u | ū | au | āu, aū | āū |
 | **ĕ** | ĕ | e | aʔĕ | āʔĕ, aʔe | āʔe |
 | **ŏ** | ŏ | o | aʔŏ | āʔŏ, aʔo | āʔo |
-| **r̥** | r̥ | r̥̄ | ar | ār | none |
-| **l̥** | l̥ | l̥̄ | al | āl | none |
+| **r̥** | r̥ | r̥̄ | ar | ār, rā | none |
+| **l̥** | l̥ | l̥̄ | al | āl, lā | none |
 
-- a, ĕ and ŏ would lose themselves beside the a, so ʔ holds them apart. r̥ and l̥ become plain r and l after a.
+- a, ĕ and ŏ would lose themselves beside the a, so ʔ holds them apart. r̥ and l̥ become plain r and l beside a. Their second *adhika* turns the letters round: **rā, lā** (28 December 2026).
+- **ar, ār, al, āl take ŭ after them** before ṁ, before a root, and at the end of a word: *kârŭṅguk*, *kakantarŭ*. The r and l then never crash into the next consonant.
 - **(reading)** The founder's *e and *o are taken as ĕ and ŏ, and his iA as aī, to match his aU.
 - These names are Aim's own. Sanskrit *guna* turns i into e; here it makes i long.
 
 **What they mean**
 - ***Adhika* is passive and causative** (28 December 2026):
 
-| | Long part | a | i | u | ĕ | ŏ |
-|---|---|---|---|---|---|---|
-| **passive** | the a in front | āʔa | āi | āu | āʔĕ | āʔŏ |
-| **causative** | the vowel | aʔā | aī | aū | aʔe | aʔo |
+| | Long part | a | i | u | ĕ | ŏ | r̥ | l̥ |
+|---|---|---|---|---|---|---|---|---|
+| **passive** | the a in front | āʔa | āi | āu | āʔĕ | āʔŏ | ār | āl |
+| **causative** | the vowel | aʔā | aī | aū | aʔe | aʔo | rā | lā |
 
-The founder gave the passive, *tāu-*. The causative is then the other form. r̥ and l̥ have only ār and āl, which by their shape are passive.
+The founder gave the passive, *tāu-*. The causative is then the other form.
 
 - **The other grades** are for modals, switch reference (whether the next verb has the same subject), wanting to (desiderative) and doing strongly (intensive). Which is which is not settled yet.
 
@@ -140,7 +141,15 @@ For "having done", "while doing" and the like:
 | **kakantŏ** | ŏ, periphrastic | not settled |
 
 - **The nasal is what sets these apart from an ordinary root.** *kakat* has none; *kakanta* has one in front of its last consonant, so the listener knows a suffix has come.
-- The grades that end in r or l (ar, ār, al, āl) cannot stand here, because a suffix ends in a vowel.
+- **The last vowel also shows the grade,** always (28 December 2026):
+
+| Form of *kat* | Vowel at the end | Meaning |
+|---|---|---|
+| kakant**a** | a | having done |
+| kakant**āʔa** | a, passive | having been done |
+| kakant**aʔā** | a, causative | having made someone do |
+| kakant**āu** | u, passive | while being done |
+
 - The rule is the founder's. The English meanings are Claude's glosses of it.
 
 Not, auxiliary, prefix and suffix still work.
@@ -165,12 +174,12 @@ Not, auxiliary, prefix and suffix still work.
 | Word | Pieces | Meaning, if *guk* is "to heat" |
 |---|---|---|
 | **tâguṅka** | tâ + guk + a | he who **heated** |
-| **tā̂uguṅka** | t + āu with the long fall + guk + a | he who **was heated** |
+| **tā̂uguṅkāʔa** | t + āu with the long fall + guk + āʔa | he who **was heated** |
 
 - The consonant agrees with the noun in person and number, and the pitch in gender.
 - The person is joined **without ṁ,** because it stands where the copied syllable stood.
 - *kakanta* and *kâkanta* differ only in pitch. So do *takanta*, the root takat with the suffix *-a*, and *tâkanta*, a describer.
-- **The vowel at the end shows only the tense,** by which vowel it is. The grade stands on the person.
+- **The vowel at the end shows tense and grade, always.** Its grade is the same as the person's: passive with passive, plain with plain. One rule for every form, with or without a person.
 
 ## 11. Built step by step
 The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix *pa-*.
@@ -191,9 +200,8 @@ The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix
 *gama* is *gam* with a linking a, so that ṁ has a vowel to stand on. The linking a is [Claude's proposal](claude-proposals/joining.md).
 
 ## 12. Still open
-1. Whether the vowel at the end may carry a grade when there is no person.
-2. Which grade is which: modal, switch reference, wanting, strongly.
-3. The sounds of the auxiliary roots, the command prefix and the six kinds of suffix.
+1. Which grade is which: modal, switch reference, wanting, strongly.
+2. The sounds of the auxiliary roots, the command prefix and the six kinds of suffix.
 
 Proposals for these, and problems found in testing, are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
 

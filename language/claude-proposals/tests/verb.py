@@ -4,13 +4,14 @@ anysuffix, vowelsuffix = slots again, with suffixes of any shape, or only ones t
 nasals = vowelsuffix with roots and infixes that have a nasal alone in the middle)
 Letters: K C T = kh ch th; 9 5 n m M = the nasal before the k, c, t, p row and before the rest; ' = long; R L = the vowels r and l; E O = short e and o, e o = one beat;
 q = glottal stop; A = ayin; I Y = half-beat i and u; 1 2 3 = long fall, fall and low pitch (masculine, feminine, neuter), written after the first vowel;
-every other vowel is raised and not marked. The part describers = participles against every other kind of word; describers-flat = the same with the pitches taken away."""
+every other vowel is raised and not marked. The part describers = participles against every other kind of word; describers-flat = the same with the pitches taken away;
+lastvowel = describers with all 40 vowel forms at the end."""
 import collections as C,re,sys
 def grades():
     G={}
     for v,(s,l) in {'a':("a","a'"),'i':("i","i'"),'u':("u","u'"),'E':('E','e'),'O':('O','o'),'R':('R',"R'"),'L':('L',"L'")}.items():
         j='q' if v in 'aEO' else '';G[v,'shunya'],G[v,'guna']=s,l
-        if v in 'RL':G[v,'vriddhi'],G[v,'adhika']='a'+v.lower(),"a'"+v.lower();G[v,'adhika, turned (proposed)']=v.lower()+"a'";continue
+        if v in 'RL':G[v,'vriddhi'],G[v,'adhika']='a'+v.lower(),"a'"+v.lower();G[v,'adhika, turned']=v.lower()+"a'";continue
         G[v,'vriddhi'],G[v,'adhika'],G[v,'adhika, turned'],G[v,'ati']='a'+j+s,"a'"+j+s,'a'+j+l,"a'"+j+l
     return G
 G=grades();VOW="aiuRLEOeoIY'123";isv=lambda c:c in VOW
@@ -32,9 +33,9 @@ def run(part):
         for o in PEOPLE+NOBODY:
             y=pre(o,'guk')
             for s in PEOPLE:add(pre(s,y),s,o)
-    elif part.startswith('describers'):
+    elif part.startswith('describers') or part=='lastvowel':
         flat=(lambda w:re.sub('[123]','',w)) if part.endswith('flat') else (lambda w:w)
-        V=[g for g in G.values() if g[-1] not in 'rl'];Z=V[::5]+['i','u'];R=['guk','kat','tis','nak','gar','takat','jakat','kagat','gutak','ta9uk']
+        V=[g+('Y' if g[-1] in 'rl' else '') for g in G.values()];Z=V if part=='lastvowel' else V[::5]+['i','u']+V[-9:];R=['guk','kat','tis','gar','takat','jakat'] if part=='lastvowel' else ['guk','kat','tis','nak','gar','takat','jakat','kagat','gutak','ta9uk']
         join=lambda f,w:f+('Y' if f[-1] in 'rl' else '')+w
         def front(w):
             for a in ('','gama'):
@@ -75,7 +76,7 @@ def run(part):
                     for o in O:
                         y=pre(o,x)
                         for s in S:add(pre(s,y),'verb',s,o,f,*t);add('Aa'+pre(s,y),'not','verb',s,o,f,*t)
-            for v in ['']+[g for g in G.values() if g[-1] not in 'rl']:
+            for v in ['']+[g+('Y' if g[-1] in 'rl' else '') for g in G.values()]:
                 for x,f in front(r[:2]+(suf(r)+v if v else r)):add(x,'no person',v,f,r);add('Aa'+x,'not','no person',v,f,r)
         for a in roots:
             for b in roots:add(a+'Y'+b,'compound',a,b)
@@ -88,4 +89,4 @@ def run(part):
     print(part,f'| words {len(W):,} | two readings {len(bad):,}');[print('   ',len(l),n,l[:2]) for n,l in sorted(k.items(),key=lambda z:-len(z[1]))[:7]]
     hard=[w for w in W if re.search(f'[^{VOW}]{{3}}',w)];print('    three consonants together:',len(hard),hard[:3])
 if __name__=='__main__':
-    for p in sys.argv[1:] or ('people','slots','anysuffix','vowelsuffix','nasals','describers'):run(p)
+    for p in sys.argv[1:] or ('people','slots','anysuffix','vowelsuffix','nasals','describers','lastvowel'):run(p)

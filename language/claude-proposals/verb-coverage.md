@@ -8,7 +8,7 @@
 |---|---|---|
 | who does it | all but Tibetan, Old Javanese and modern Malayalam | subject consonant |
 | whom it is done to | Nahuatl, Zulu, Hebrew, Cree | object consonant |
-| tense, mood, aspect | all, in different amounts | vowels of the subject and object: 38 forms on each |
+| tense, mood, aspect | all, in different amounts | vowels of the subject and object: 40 forms on each |
 | a prefix that changes the idea | Sanskrit, Greek, Latin | (prefix) |
 | a piece inside the root | Old Javanese | infix, in four slots |
 | the Semitic shift and ablaut | Hebrew; Sanskrit, Greek | which vowel, and its grade |
