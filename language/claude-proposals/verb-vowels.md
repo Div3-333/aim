@@ -30,6 +30,14 @@ gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be:
 | verbs and nouns all without pitch, nouns with ŭ and ĭ, describers with pitch | 592,794 | **0** |
 | the same, with describers without pitch too | 611,781 | 21, all describers, such as *takanta* |
 
+- **Extra persons and hollow roots:** `python3 language/claude-proposals/tests/extra_slots.py PART JOIN`. A sample of persons, 14 hollow roots, up to two extra persons, and prefixes that look like persons (*ti-*, *ka-*).
+
+| Pitch | Hollow root joins with | Words | With two readings |
+|---|---|---|---|
+| **kept** | **nasal + ŭ** (the rule) | 1,572,528 | **0** |
+| kept | ŭ alone | 1,556,976 | 15,552, such as *gârŭ-* |
+| left out | nasal + ŭ | 1,380,720 | 19,008, all an extra person against a prefix |
+
 - **40 vowel forms x 27 people = 1,080 different subjects.** r̥ and l̥ have five forms each, the other vowels six.
 - **Included:** not, auxiliary, prefix, suffix, infixes in slots 1 and 2, forms without a person, and bare words with one prefix.
 - **Assumed:** an auxiliary is a whole root with a linking a, and a prefix is only CV. If a whole root is also used as a prefix, the two slots look the same.

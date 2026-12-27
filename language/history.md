@@ -104,6 +104,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | the founder's question: gender in the consonant and number in the pitch, so that nouns need no pitch | not needed: a noun can leave its pitch out as things are | written up in `5a837bb` |
 | respect is one of the optional suffixes | the founder: pitch honours everyone, the plural honours the one talked about, and the suffix is kept for royal and divine favour | `1a9a2c0` |
 | a verb takes a subject and an object only, each a consonant and a vowel | the founder: extra persons and hollow roots are allowed, for poetry and emphasis | `1a9a2c0` |
+| 71 sounds, and a word may end in a bare consonant | the founder: that sounds abrupt. ă, an a of half a beat, is added, so 72 sounds | `6d911b5` |
 | **current** | | see [verbs.md](verbs.md) |
 
 ## Nouns

@@ -90,3 +90,4 @@ Five sounds can **point to** a teaching, as *huṣam* does. They cannot **hold**
 2. **Prefixes, suffixes and infixes** are in [sutras.md](../sutras.md). Sutra 4 was settled on 27 December 2026.
 3. **Roots ending in a holder or a hiss** still need their own shifts.
 4. **How far the long root shifts.** Proposal: V1 carries time and C3 carries grammar, so that both stay in the same kind of place at any length.
+5. **Roots with the same consonants.** A hollow root means the idea its family shares ([verbs.md](../verbs.md), section 12), and up to 16 roots share one. Proposal: when roots are given meanings, keep those with the same consonants close in idea. Semitic roots work this way*: k-t-b is writing, and the vowels make a book or a writer.

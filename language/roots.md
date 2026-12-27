@@ -17,6 +17,7 @@ Ideas for how to read the places are in [claude-proposals/roots.md](claude-propo
 | | Rule | Why |
 |---|---|---|
 | **Never** | ṁ, ḥ, ĭ, ŭ | they join things |
+| **Never** | ă | it only helps the voice at the end of a word |
 | **Never** | the deep row: ʔ q γ ġ ʕ | kept for grammar |
 | **Not as C2 of CVCVC** | y | y is what ĭ becomes at the edge of an infix |
 | **Allowed** | a nasal anywhere, also alone in the middle (since 28 December 2026) | a lone nasal no longer marks a suffix |

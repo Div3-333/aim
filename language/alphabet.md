@@ -1,6 +1,6 @@
 # The alphabet
 
-71 sounds: the whole Sanskrit alphabet, and 22 added to it. **Added sounds are in bold.**
+72 sounds: the whole Sanskrit alphabet, and 23 added to it. **Added sounds are in bold.**
 
 **Decided:** the sounds, their places in the grid, the lengths, and the use of sandhi for ḥ and ṁ (27 December 2026).
 **Meanings:** those of the Sanskrit sounds come from the mantra books; the short English words are Claude's glosses. Of the added sounds only ħ has an accepted meaning, constriction. Ideas for them are in [claude-proposals/added-sounds.md](claude-proposals/added-sounds.md).
@@ -11,7 +11,7 @@ A long vowel is the same meaning, sustained.
 
 | | Half a beat | One beat | Two beats: sustained |
 |---|---|---|---|
-| source | | a अ source, beginning | ā आ source, sustained |
+| source | **ă** | a अ source, beginning | ā आ source, sustained |
 | will | **ĭ** | i इ the will to create | ī ई the will, sustained |
 | expansion | **ŭ** | u उ expansion | ū ऊ thins out, dissolves |
 | spark | | r̥ ऋ a flash | r̥̄ ॠ the spark, sustained |
@@ -23,6 +23,7 @@ A long vowel is the same meaning, sustained.
 - In aiṁ and auṁ, sutra 1 goes straight to the sustained form.
 - This differs from Sanskrit, where e and o take two beats.
 - ŭ is the Tamil kutriyalugaram, and ĭ is its partner, the kutriyalikaram: a u and an i of half a beat.*
+- **ă is an a of half a beat (28 December 2026). It is only there to help the voice.** Every word that ends in a consonant is said with ă after it: *guk* is said **gukă**. See [sutras.md](sutras.md), "The end of a word". It carries no meaning, and is forbidden in a root.
 - ĭ and ŭ are kept for joining, and are forbidden in a root. ĕ and ŏ are allowed, as Dravidian roots have them.
 
 ## Pitch (decided 28 December 2026)

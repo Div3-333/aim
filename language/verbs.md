@@ -257,7 +257,19 @@ The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix
 **For poetry and emphasis.** Plain speech keeps to a subject and an object, and puts the rest in nouns.
 
 ### Extra persons
-**A verb may take more persons after the object, where it makes sense:** the one it is done for, or the thing it is done with.
+**A verb may take more persons after the object, where it makes sense.** The subject's and object's vowels show time. **An extra person's vowel shows its case, exactly as in a noun** ([nouns.md](nouns.md)):
+
+| Vowel | Role | He, as an extra person |
+|---|---|---|
+| i | for, to | tî |
+| r̥ | with, by means of | tr̥̂ |
+| l̥ | in, on, at | tl̥̂ |
+| ĕ | from | tĕ̂ |
+| ŏ | of | tŏ̂ |
+
+a and u are not used, because the doer and the one it is done to have their own places.
+
+**kû + ṁ + tu̱ + ṁ + tî + ṁ + guk = kûntu̱ntîṅguk,** I (m.) heat her **for him**.
 
 ### Roots as persons
 **A hollow root may stand in a person's place.** Take the two consonants of a root, such as g-k, and leave the middle open. **The vowel that a person would have goes in the middle,** with the full power of both shifts:
@@ -270,15 +282,21 @@ The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix
 - So the thing itself becomes the subject or the object, with its own tense, grade and pitch.
 - **A hollow root in a person's place always has a pitch** (28 December 2026). This keeps it apart from a prefix, which is raised. Extra persons follow the same rule **(reading)**: without pitch, *ti* could be "for him" or a prefix.
 - This does not break the rule that a root's vowels are never touched. That rule is about the root the verb is built on. A hollow root has no vowel of its own.
-
 - **A hollow root means the idea that its whole family shares** (28 December 2026). *guk*, *gik* and *gāk* all become g-k, so g-k is what they have in common. If the exact root matters, say it as a noun beside the verb.
 - **This is for poetry, metre and literature only.** That is why a wider meaning is no problem: everyday speech uses the full noun, which is exact.
 
-How the extra persons show their role, and how a hollow root joins, are proposals: [claude-proposals/extra-slots.md](claude-proposals/extra-slots.md).
+**How it joins: as a noun does, with its nasal and ŭ.** *gak* becomes **gaṅkŭ-**, as *guk* becomes *guṅkŭ-* in a noun.
+
+| Pieces | Word | Meaning, if g-k is heat and *kat* is to do |
+|---|---|---|
+| gâṅkŭ + ṁ + ta̱ + ṁ + kat | **gâṅkŭnta̱ṅkat** | the heat did her |
+| kû + ṁ + tu̱ + ṁ + gr̥̂ṅkŭ + ṁ + kat | **kûntu̱ṅgr̥̂ṅkŭṅkat** | I (m.) do her **with heat** |
+
+- Why the nasal: with ŭ alone, *gârŭ-* has two readings, the hollow root g-r with a, or "we" (g) with *vriddhi* of r̥. With it, g-r is **gârnŭ-**.
+- Only CVC roots for now **(reading)**. CVCVC has two vowels, and it is not clear which would carry the tense.
+- A hollow root is a third person. It does not show its number; a noun beside the verb can **(reading)**.
 
 ## 13. Still open
-How extra persons show their role, and how hollow roots join (section 12).
-
 The sounds of the auxiliary roots, the command prefix and the six kinds of suffix.
 
 Proposals for these, and problems found in testing, are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).

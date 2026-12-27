@@ -17,6 +17,22 @@ So wherever one is heard, it is grammar and not part of the idea. Four of them h
 
 **Free for new jobs:** ḥ, q, γ and ġ. (ḥ marked infixes in earlier forms of sutra 4.)
 
+## The end of a word (decided 28 December 2026)
+*Every word that ends in a consonant is said with ă, an a of half a beat.*
+
+| Written | Said |
+|---|---|
+| guk | **gukă** |
+| kûntu̱ṅguk | **kûntu̱ṅgukă** |
+| guṅka | guṅka: it already ends in a vowel |
+
+- **Why:** a bare consonant at the end sounds abrupt.
+- **ă has no meaning.** It always comes, so it tells the listener nothing new. These pages leave it out in writing for the same reason **(reading)**.
+- **It is not the suffix *-a*.** A suffix also puts a nasal in the root: *guk* with *-a* is *guṅka*, and never *guka*. So even if ă is heard as a full a, the words stay apart.
+- ṁ and ḥ are not counted as consonants here **(reading)**. In Sanskrit they belong to the vowel before them, so *aiṁ* stays *aiṁ*.
+- Inside a compound nothing changes: ŭ is the join there.
+- ă is forbidden in a root, like the nine sounds above.
+
 ## Sutra 1. The first words
 See [README.md](README.md): a + i + ṁ, all at once, is **aiṁ**; a + u + ṁ is **auṁ**.
 
