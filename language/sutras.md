@@ -44,7 +44,7 @@ Every other syllable is light, and its consonant stays single:
 - **Hardening stays a possible shift,** because a light root can show it: *gukă* against *gukkă*. A heavy root cannot, because *gūkkă* is doubled anyway.
 - **ă has no meaning.** It always comes, so it tells the listener nothing new. Most tables on these pages leave out the closing ă and its doubling for the same reason **(reading)**: *guk* is written, *gukă* is said.
 - **A sound with breath doubles as in Sanskrit:** kh becomes kkh **(reading)**.
-- **It is not the suffix *-a*.** *guk* with *-a* is *guṅka*. *kan* with *-a* is *kana*, and alone it is *kană*: here only the length of the last vowel differs.
+- **It is not the suffix *-a*.** *guk* with *-a* is *guṅka*. *kan* with *-a* is *kanna*, and alone it is *kană*.
 - ṁ and ḥ are not counted as consonants here **(reading)**. In Sanskrit they belong to the vowel before them, so *aiṁ* stays *aiṁ*.
 - **ŭ stays where grammar is joined on:** before the person of a noun (*guṅkŭta*), after a hollow root (*gâṅkŭ-*), and after ar and al before ṁ (*kârŭṅguk*) **(reading)**. At the end of a word it means a noun without case.
 - ă is forbidden in a root, like the nine sounds above.
@@ -53,7 +53,7 @@ Every other syllable is light, and its consonant stays single:
 See [README.md](README.md): a + i + ṁ, all at once, is **aiṁ**; a + u + ṁ is **auṁ**.
 
 ## Sutra 2. The suffix (the founder's second form, 28 December 2026)
-*Before a suffix, a nasal goes in just in front of the root's last consonant, unless that consonant is itself a nasal. The consonant itself stays as it is. Every suffix ends in a vowel.*
+*Before a suffix, a nasal goes in just in front of the root's last consonant. The consonant itself stays as it is. Every suffix ends in a vowel.*
 
 | Root | With the nasal | With a suffix, here -a |
 |---|---|---|
@@ -61,10 +61,10 @@ See [README.md](README.md): a + i + ṁ, all at once, is **aiṁ**; a + u + ṁ 
 | gug | gu**ṅ**g | guṅg-a |
 | gut | gu**n**t | gunt-a |
 | gup | gu**m**p | gump-a |
-| kan | kan, no second nasal | kan-a |
+| kan | ka**n**n | kann-a |
 
 - **The nasal takes the row of the consonant after it,** as ṁ does everywhere.
-- **A root that ends in a nasal takes no second one** (28 December 2026): *kana*, not *kanna*. The full vowel at the end shows the suffix: *kana* with one, *kană* without. In a heavy syllable the bare root is also doubled: *gānnă* against *gāna*.
+- **A root that ends in a nasal takes one too** (28 December 2026): *kanna*, against *kană* for the bare root. If the root is heavy, the bare form is doubled as well, and only the last vowel differs: *gānna* with the suffix, *gānnă* without.
 - **Why it changed:** in the first form the last consonant *became* the nasal, so *guk* and *gug* both gave *guṅ-*. Now the shift is kept.
 - Sanskrit does the same inside some roots: *yuj*, join, gives *yuñj-*. Indo-European has this nasal infix too (general knowledge; still needs a cited source).
 - **Why a suffix ends in a vowel** (decided 28 December 2026): a nasal and a consonant are also the sign of a prefix (sutra 3). *guṅkat* could be guk with *-at*, or *gu-* on the root kat. *guṅkati* can only be guk with *-ati*, because every root ends in a consonant and *kati* does not.

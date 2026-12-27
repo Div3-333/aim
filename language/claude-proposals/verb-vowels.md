@@ -5,6 +5,20 @@
 ## 1. Free places in the person rows
 gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be: *we* with or without you; someone, something; the further person, as in Cree; oneself.
 
+## 2. The command prefix: hi-
+**h is release and i is will, so *hi-* releases the will.** That is what a command does. Both meanings are already decided, so there is nothing new to learn. Sanskrit has the same sound in this job: *-hi* is a command ending, as in *śṛṇuhi*, hear!\*
+
+| Who and what | Pieces | Word |
+|---|---|---|
+| you (f., one), it: heat it! | cu̱ + ṁ + tù + ṁ + hi + ṁ + guk | **cu̱ntùṁhiṅguk** |
+
+- The subject is still said, so a command can also be for us or for them: *let us*, *let them*.
+- *hi-* cannot be taken for a person, because no person begins with h.
+
+Tested in place of *ti-* in `verb.py nasals`, with ă heard as a full a: no word had two readings.
+
+\* General knowledge; still needs a cited source.
+
 ## How it was tested
 `python3 language/claude-proposals/tests/verb.py`
 
@@ -42,22 +56,13 @@ gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be:
 
 | Part | Words | ă heard as itself | ă heard as a |
 |---|---|---|---|
-| every small root, bare, hardened, with a suffix and in compounds | 136,032 | 72, all heavy roots with hardening | 6,654 of 129,402, nearly all roots that end in a nasal, such as *kană* and *kana* |
+| every small root, bare, hardened, with a suffix and in compounds | 136,032 | 72, all heavy roots with hardening | 5,128 of 130,936, mostly heavy roots that end in a nasal, such as *gānnă* and *gānna* |
 | verbs, all slots | 454,541 | **0** | **0** |
-| nasals in the middle | 779,101 | **0** | 3,299 of 775,802: the root *pamun* with and without *-a* |
+| nasals in the middle | 779,101 | **0** | **0** |
 | describers, all vowel forms at the end | 446,352 | **0** | **0** |
 | nouns | 309,474 | **0** | **0** |
 | verbs and nouns without pitch | 592,794 | **0** | **0** |
 | extra persons and hollow roots | 1,572,528 | not run | **0** |
-
-**Proposal for the roots that end in a nasal:** leave out the suffix's nasal only when the last syllable is heavy. Then a bare root and one with a suffix always differ in more than the last vowel:
-
-| | Bare | With *-a* |
-|---|---|---|
-| light, *kan* | kană | **kanna** |
-| heavy, *gān* | gānnă | **gāna** |
-
-The cost: *kanna* is then close to *kan* with hardening, *kannă*.
 
 - **40 vowel forms x 27 people = 1,080 different subjects.** r̥ and l̥ have five forms each, the other vowels six.
 - **Included:** not, auxiliary, prefix, suffix, infixes in slots 1 and 2, forms without a person, and bare words with one prefix.

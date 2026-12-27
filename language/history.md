@@ -56,7 +56,8 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | a suffix may end in a consonant | *guṅkat* had two readings; the founder accepted that every suffix ends in a vowel | `bb160e9` |
 | a nasal may not stand alone in the middle of a root | the founder lifted the ban, after a test: a lone nasal no longer marks a suffix | `bb160e9` |
 | every root takes the nasal before a suffix, so kan gives *kanna* | the founder: not when the last consonant is a nasal. *kanna* was too close to a doubled *kannă* | `2b8b07f` |
-| **current:** guk gives guṅk-, gug gives guṅg- | | see [sutras.md](sutras.md) |
+| a root that ends in a nasal takes no second one: *kana* | the founder brought the nasal back. Once *kan* alone became *kană*, *kana* was too close to it | `59aaf14` |
+| **current:** guk gives guṅk-, gug gives guṅg-, kan gives kann- | | see [sutras.md](sutras.md) |
 
 ## Sounds and vowels
 
