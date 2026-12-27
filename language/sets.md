@@ -5,51 +5,66 @@
 ## The rule
 1. **The row of C1 chooses the set.** Each row of the grid has its own level or quality ([alphabet.md](alphabet.md)), and C1 is the physical base of the root.
 2. **The length chooses three or five.** CVC is read by a set of three, CVCVC by a set of five.
-3. **The places hold the members in order,** from the heaviest to the finest.
+3. **The places hold the members in order,** from the heaviest to the finest, or in the order they happen.
 4. **An infix changes the member in its slot** ([sutras.md](sutras.md), sutra 4). The last member is closed.
 
 **Why it always works:** every root has one C1, and every C1 is in one group: 30 stops and nasals in six rows, 8 holders and 6 hisses make the 44 sounds that can start a root. An infix goes in after C1 and only the last consonant shifts, so grammar never changes the set.
 
 **The five layers stay underneath** (Claude's reading). The first place is always the body and the last the finest. The set says what those layers are made of.
 
+## Sets of three, on CVC
+The founder accepted the full table on 28 December 2026.
+
+| C1 is in | CVC: a set of three | C1 | V1 | C2 |
+|---|---|---|---|---|
+| **k** things | **doshas** | *kapha* | *vata* | *pitta* |
+| **c** qualities | **gunas** | *tamas*, mass | *rajas*, movement | *sattva*, clarity |
+| **ṭ** doing | **powers** | *iccha*, will | *jnana*, knowing | *kriya*, doing |
+| **t** sensing | **states** | waking | dream | deep sleep |
+| **p** the inner person | **inner organ** | *manas*, mind | *ahamkara*, "I" | *buddhi*, understanding |
+| **gum** ṯ ṯh ḏ ḏh ṉ | **channels** (*nadi*) | *ida* | *pingala* | *sushumna* |
+| **holders** y r l v, ḻ ṟ ḷ w | **essences** | *ojas* | *prana* | *tejas* |
+| **hisses** ś ṣ s, ž ẓ z | **acts** | creation | sustaining | dissolution |
+
 ## Sets of five, on CVCVC
 
-| C1 is in | The row's level | Set | C1 | V1 | C2 | V2 | C3 |
-|---|---|---|---|---|---|---|---|
-| **k** row | things | **elements** (*mahabhuta*) | earth | water | fire | air | space |
-| **c** row | qualities | **subtle qualities** (*tanmatra*) | smell | taste | form | texture | sound |
-| **ṭ** row | doing | **powers of action** (*karmendriya*) | bring forth | let out | go | grasp | speak |
-| **t** row | sensing | **senses** (*jnanendriya*) | smelling | tasting | seeing | feeling | hearing |
-| **p** row | the inner person | **inner organ** (*antahkarana-panchaka*) | order still open | | | | |
+| C1 is in | CVCVC: a set of five | C1 | V1 | C2 | V2 | C3 |
+|---|---|---|---|---|---|---|
+| **k** things | **elements** | earth | water | fire | air | space |
+| **c** qualities | **subtle qualities** | smell | taste | form | texture | sound |
+| **ṭ** doing | **powers of action** | bring forth | let out | go | grasp | speak |
+| **t** sensing | **senses** | smelling | tasting | seeing | feeling | hearing |
+| **p** the inner person | **inner organ** | *manas*, mind | *ahamkara*, "I" | *buddhi*, understanding | *citta*, memory | *antahkarana*, the whole |
+| **gum** ṯ ṯh ḏ ḏh ṉ | **channels** (*nadi*) | *gandhari* | *hastijihva* | *ida* | *pingala* | *sushumna* |
+| **holders** y r l v, ḻ ṟ ḷ w | **breaths** | *apana* | *prana* | *udana* | *vyana* | *samana* |
+| **hisses** ś ṣ s, ž ẓ z | **acts** | creation | sustaining | dissolution | veiling | unveiling |
 
-- **The first four are the columns of the grid,** so there is nothing new to learn: the row's own five sounds are its five members.
-- **The p row gives the inner organ:** the founder's own example. Its members are *manas* (mind), *ahamkara* (the sense of "I"), *buddhi* (understanding), *citta* (memory) and *antahkarana* (the inner organ as a whole).
+## Why each row has its set
 
-## Sets of three, on CVC
-
-| Set | C1 | V1 | C2 |
-|---|---|---|---|
-| **doshas** | *kapha* | *vata* | *pitta* |
-| **gunas** | *tamas*, mass | *rajas*, movement | *sattva*, clarity |
-| **essences** | *ojas* | *prana* | *tejas* |
-
-## Sets the founder added (28 December 2026)
-
-| Set | On CVC | On CVCVC |
+| Row | Three | Five |
 |---|---|---|
-| **the acts** | creation, sustaining, dissolution | creation, sustaining, dissolution, veiling, unveiling |
-| **the breaths** (*prana*) | | *prana, apana, samana, vyana, udana* |
-| **the channels** (*nadi*) | | five |
+| **k** | the doshas are the body's own matter | the row's own five sounds |
+| **c** | *guna* means "quality" | the row's own five sounds |
+| **ṭ** | will and knowing lead to doing | the row's own five sounds |
+| **t** | the senses are turned outwards, turned inwards, at rest | the row's own five sounds |
+| **p** | the row's first three sounds, p ph b | the same three, then memory and the whole |
+| **gum** | the row is a passage between two others | the same, with two more channels in front |
+| **holders** | they hold and move life | the same |
+| **hisses** | ś, the veil, is one of the acts | the short set, then veiling and unveiling |
 
-The acts are one set at two lengths: the short root stops at dissolution.
-
-**Still open:** the rows that choose the sets of three, the rows of the added sets, and the order of the inner organ, the breaths and the channels. A full table is proposed in [claude-proposals/sets.md](claude-proposals/sets.md).
+- **Heaviest to finest** is the order everywhere but in the powers and the acts, which follow each other in time.
+- **The breaths follow the elements:** *apana* earth, *prana* water, *udana* fire, *vyana* wind, *samana* space.
+- ***Sushumna*,** the middle channel, comes last as the finest.
 
 ## Examples
 The roots are stand-ins. No meaning is decided.
 
 | Root | C1 | Length | Read by |
 |---|---|---|---|
+| guk | k row | CVC | doshas: g *kapha*, u *vata*, k *pitta* |
+| pat | p row | CVC | the inner organ, three |
+| sat | hisses | CVC | the acts |
+| sakat | hisses | CVCVC | the five acts |
 | kakat | k row | CVCVC | elements: k earth, a water, k fire, a air, t space |
 | takat | t row | CVCVC | senses |
 | pakat | p row | CVCVC | the inner organ |
@@ -65,7 +80,9 @@ The roots are stand-ins. No meaning is decided.
 | inner organ, three | Samkhya Karika 33 | yes |
 | inner organ, four | Vedanta Paribhasha, quoted in the *Vachaspatyam* | yes |
 | inner organ, five | *Dasbodh*, as listed in a Marathi study of Ramdas (Marathi Wikisource) | the study, not the verses |
-| breaths | Prashna Upanishad 3 | yes, in part |
-| channels | Dhyanabindu Upanishad 52 and others list **ten**: *ida, pingala, sushumna, gandhari, hastijihva* and five more. No text naming exactly five has been found | yes |
+| breaths | Prashna Upanishad 3 for the five; 3.8 for their elements. Chandogya 6.5.4: breath is made of water | 3.8 still to be checked; the rest yes |
+| powers | Lalita Sahasranama: *iccha, jnana, kriya* | yes |
+| states | Mandukya Upanishad 3 to 5 | in part |
+| channels | Dhyanabindu Upanishad 52 and others list **ten**: *ida, pingala, sushumna, gandhari, hastijihva* and five more. No text naming exactly five has been found, so Aim takes the first five | yes |
 | acts | Shaiva tradition, *panchakritya* | general knowledge; still needs a cited source |
 | elements, subtle qualities, actions, senses | the grid ([alphabet.md](alphabet.md)) | see there |
