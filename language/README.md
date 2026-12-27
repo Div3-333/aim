@@ -43,6 +43,8 @@ Before another vowel, a long vowel joins as in Sanskrit (ā + i = e, ā + u = o)
 
 **The alphabet (27 December 2026).** The whole Sanskrit alphabet, with meanings from the mantra books: [alphabet.md](alphabet.md).
 
+**The added sounds (27 December 2026).** Fifteen sounds from the other languages join it. Their meanings are proposed: [added-sounds.md](added-sounds.md).
+
 ## The name
 
 | Part | Meaning | Status |
