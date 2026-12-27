@@ -30,7 +30,11 @@ Read in Sanskrit Wikisource copies. Translations are ours.
 | aiṁ | Woodroffe, Hymns to the Goddess (note) | the *vagbhava*, the seed of speech, of Sarasvati | yes: a fitting name for a language |
 
 ### Three things to settle
-1. **a + i is e in Sanskrit, not ai.** Tantraloka 3.94 to 96 says the same: a meets i once and gives e; a meets that again and gives ai. Proposal: in Aim, meaning vowels never melt. a + i stays **ai**, so a listener can always hear both parts. (Old Latin and Greek also had ai.)
+1. **a + i is e in Sanskrit, not ai.** Tantraloka 3.94 to 96 says the same: a meets i once and gives e; a meets that again and gives ai. Two proposals:
+   - **Sutra 1 (the founder's):** vowels join as in Sanskrit, a + i = e and a + u = o. In a one-syllable word that starts with a vowel and ends in ṁ, the vowel takes its fullest grade (vriddhi): a + i + ṁ = **aiṁ**, a + u + ṁ = **auṁ**.
+     Panini's grammar also opens with vriddhi (1.1.1).
+     Open points: it must act only on **joined** vowels, or i + ṁ would also give aiṁ and the two would sound the same. With "starts with a vowel" it covers two words. Without it, it covers every seed word (k + a + i + ṁ = kaiṁ), so it is a rule and not a list.
+   - **No melting:** a + i is always said ai. No extra rule, but no e or o from joining either.
 2. **i or u for expansion.** Proposal: i is the will to create, u is the opening out. Then a, i, u read as source, will, unfolding.
 3. **Masculine and feminine.** Proposal: two energies in the meaning of roots, not a gender every noun must carry. Sanskrit fits (deva, devī), but in Latin, Greek and Hebrew -a is often the feminine ending.
 
