@@ -93,6 +93,6 @@ Five sounds can **point to** a teaching, as *huṣam* does. They cannot **hold**
 
 ## To settle
 1. **Can people guess it?** *Heat, as a thing* could be a fire, the sun or a fever. A root built on the spot narrows the meaning down and does not fix it. Test: one person builds a root, another says what it means.
-2. **Infixes.** Prefixes and suffixes are settled by sutras 2 and 3 in [sutras.md](sutras.md). Infixes are proposed there.
+2. **Prefixes, suffixes and infixes** are in [sutras.md](sutras.md). The exact form of sutra 4 still needs a yes.
 3. **Roots ending in a holder or a hiss** still need their own shifts.
 4. **How far the long root shifts.** Proposal: V1 carries time and C3 carries grammar, so that both stay in the same kind of place at any length.
