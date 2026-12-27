@@ -15,8 +15,9 @@ So wherever one is heard, it is grammar and not part of the idea. These have a j
 | ħ | willing: let, may, should ([verbs.md](verbs.md), section 8) |
 | ʕ | not, at the front of a verb ([verbs.md](verbs.md)) |
 | ŭ | the join before the person of a noun, and the vowel of a noun without case ([nouns.md](nouns.md)) |
+| q γ ġ ʔ | how the speaker stands: asks, knows, is unsure, gives a reason ([verbs.md](verbs.md), section 9) |
 
-**Free for new jobs:** ḥ, ʔ, q, γ and ġ. (h took over from ʔ on 28 December 2026, because ʔ sounded choppy.) (ḥ marked infixes in earlier forms of sutra 4.)
+**Free for a new job:** ḥ. (h took over from ʔ on 28 December 2026, because ʔ sounded choppy.) (ḥ marked infixes in earlier forms of sutra 4.)
 
 ## The half-beat ă (decided 28 December 2026)
 *ă closes every word that ends in a consonant, and joins two whole roots.*

@@ -4,10 +4,11 @@
 
 ## 1. The shape
 
-**(not) - subject - object - (extra persons) - (auxiliary) - (prefix) - ro(infix)ot - (suffix)**
+**(how the speaker stands) - (not) - subject - object - (extra persons) - (auxiliary) - (prefix) - ro(infix)ot - (suffix)**
 
 | Slot | Shape | Must it be filled? |
 |---|---|---|
+| **how the speaker stands** | q, γ, ġ or ʔ + vowel | optional: asks, knows, is unsure, gives a reason (section 9) |
 | **not** | ʕa | only to say no |
 | **subject** | consonant + vowel | **always**. An empty subject is not allowed. For let, may and should it is *ħi-* (section 8) |
 | **object** | consonant + vowel | **always**. With no object, its consonant is h |
@@ -17,19 +18,62 @@
 | **root** | CVC or CVCVC, with infixes (sutra 4) | always. **Its vowels are never touched** here. A root in a person's place is different (section 12) |
 | **suffix** | as in sutra 2; it ends in a vowel | optional |
 
-- Each piece in front of the root is joined with ṁ (sutra 3), which takes the shape of the sound after it.
+- Each piece in front of the root is joined with ṁ (sutra 3), which takes the shape of the sound after it. The deep sounds (ʕ, q, γ, ġ, ʔ) join without it.
 - **The person stands in front of the root** (27 December 2026). A prefix leaves the root whole.
 - A suffix keeps the last consonant too, since the second form of sutra 2: *guk* + *-a* = *guṅka*, *gug* + *-a* = *guṅga*.
 
 ## 2. Who: the consonant of the subject and object
 **The row says the person. The column says the number.**
 
-| | One: unvoiced | Two: aspirated | Many: voiced |
-|---|---|---|---|
-| **1st**, I and we: the k row | **k** | **kh** | **g** |
-| **2nd**, you: the c row | **c** | **ch** | **j** |
-| **3rd**, he, she, it, they: the t row | **t** | **th** | **d** |
-| **no object** | **h** | | |
+| | One | Two | Many | **The other** |
+|---|---|---|---|---|
+| **I, we** | k | kh | g | **gh** |
+| **you** | c | ch | j | **jh** |
+| **he, she, it, they** | t | th | d | **dh** |
+| **who, which** | ṭ | ṭh | ḍ | **ḍh**, who else |
+| **someone, any** | p | ph | b | **bh**, someone else |
+| **no one** | h | | | |
+
+The first three columns are unvoiced, breathed and voiced. The fourth is voiced **and** breathed. The fourth column and the last two rows were decided on 28 December 2026.
+
+### The other one: the fourth column
+**When two people of the same kind are in the story, the second one takes voice and breath together.** Cree calls this the further person, or obviative\*. The row stays, so the person is still heard.
+
+| Word | Pieces | Meaning |
+|---|---|---|
+| **tûndhûṅguk** | tû + ṁ + dhû + ṁ + guk | he heats the other one |
+| **dhûntûṅguk** | dhû + ṁ + tû + ṁ + guk | the other one heats him |
+| **kûndhûṅguk** | kû + ṁ + dhû + ṁ + guk | I heat the other one |
+
+- **Name each one once,** with the same consonants on the nouns: the first with t, the other with dh (*guṅkŭtâ, guṅkŭdhû*). After that the verb alone is enough. A third person needs a noun.
+- **It does not show number.** "The other" may be one, two or many. A noun can say how many. Plains Cree is the same: its further person does not show number\*.
+- **gh and jh** are the other of us, and the other of you (Claude's reading): *cûñjhûṅguk*, you heat the other one of you.
+- **It works with *ati*.** *Ati* on the subject warns that the next verb has a new subject, and the fourth column says who that is.
+- The founder chose a column. ChatGPT had proposed a row ([person-rows.md](chatgpt-proposals/person-rows.md)).
+
+### Who and which: the ṭ row
+**ṭ points at someone the sentence is about to identify.** Alone it links, and with *qa-* in front it asks:
+
+| | Links (relative) | Asks |
+|---|---|---|
+| as the subject | **ṭûntu̱ṅguk**, who heats her | **qaṭûntu̱ṅguk**, who heats her? |
+| as the object | **kûṇṭûṅguk**, whom I heat | **qakûṇṭûṅguk**, whom do I heat? |
+
+- The founder left the choice between question and relative to Claude. One row does both, as *who* does in English and *quis, qui* nearly do in Latin\*.
+- "He who heated" can still be a describer: *tâguṅka* (section 10). The ṭ row is needed when the one described is not the doer.
+
+### Someone and any: the p row
+
+| Word | Meaning |
+|---|---|
+| **pûntu̱ṅguk** | someone heats her |
+| **tûmpùṅguk** | he heats something |
+| **bhûntu̱ṅguk** | someone else heats her |
+| **ʕapûntu̱ṅguk** | no one heats her (not + anyone) |
+
+- **"Some" and "any" are one form.** After *not*, *if* or a question it is "any", as nothing definite is meant.
+- Neuter pitch is "something", the other two are "someone".
+- p is a person of unknown name. h is no one at all.
 
 ### Respect: the plural for one person (28 December 2026)
 **Use the "many" consonant for one person to honour the one you are talking about.** It works in the subject and in the object.
@@ -104,7 +148,7 @@ The same vowel twice means the plain tense. With no object, h still carries the 
 ### Would, and if
 - **ĕ is "would"** because that is what its two parts say: *he said he would come* is the future, seen from the past. Sanskrit builds its conditional the same way: the future stem with the past augment a-, *abhaviṣyat*, it would be\*.
 - **For an "if" that is not real, both verbs take ĕ:** *if he would come, I would see him*. The first one is the condition.
-- For an "if" that may really happen, the suffix for "if" is used (section 9).
+- For an "if" that may really happen, *ġa-* is used (section 9).
 
 | Word | Pieces | Meaning |
 |---|---|---|
@@ -120,14 +164,15 @@ The same vowel twice means the plain tense. With no object, h still carries the 
 | **a in front** | none | none | short | **long**, or short | long |
 | **the vowel** | short | long | short | short, or **long** | long |
 | **a** | a | ā | aha | āha, ahā | āhā |
-| **i** | i | ī | ai | āi, aī | āī |
-| **u** | u | ū | au | āu, aū | āū |
+| **i** | i | ī | ai | āi, aī | āhī |
+| **u** | u | ū | au | āu, aū | āhū |
 | **ĕ** | ĕ | e | ahĕ | āhĕ, ahe | āhe |
 | **ŏ** | ŏ | o | ahŏ | āhŏ, aho | āho |
 | **r̥** | r̥ | r̥̄ | ar | ār, rā | ārā |
 | **l̥** | l̥ | l̥̄ | al | āl, lā | ālā |
 
-- a, ĕ and ŏ would lose themselves beside the a, so h holds them apart. r̥ and l̥ become plain r and l beside a. Their second *adhika* turns the letters round, **rā, lā**, and their *ati* is long on both sides, **ārā, ālā** (28 December 2026).
+- ***Ati* always has h in the middle:** ā + h + the long vowel (the founder, 28 December 2026; it was *āī, āū*). Only r̥ and l̥ use their own r and l.
+- a, ĕ and ŏ would lose themselves beside the a, so h holds them apart in the other grades too. r̥ and l̥ become plain r and l beside a. Their second *adhika* turns the letters round, **rā, lā**, and their *ati* is long on both sides, **ārā, ālā** (28 December 2026).
 - **ar, ār, al, āl take ŭ after them** before ṁ and before a root: *kârŭṅguk*. At the end of a word they take ă, as every consonant does: *hakantară*, and *hakantārră* where the vowel is long. The r and l then never crash into the next consonant.
 - The founder's *e and *o are taken as ĕ and ŏ, and his iA as aī, to match his aU.
 - These names are Aim's own. Sanskrit *guna* turns i into e; here it makes i long.
@@ -232,10 +277,10 @@ Each kind follows from what the vowel already means.
 | *vriddhi* | force: firmly | **ħai** | you must |
 | *adhika*, long a | respect: upwards | **ħāi** | to someone above you: I ask you, sir |
 | *adhika*, long vowel | its mirror: downwards | **ħaī** | to a child or a close friend: go on, do it |
-| *ati* | respect: beyond | **ħāī** | to a king or a god: a prayer |
+| *ati* | respect: beyond | **ħāhī** | to a king or a god: a prayer |
 
 - Every vowel of ħ has these forms: *ħŏ*, may you prosper; *ħāho*, the same as a prayer.
-- ***ħāī* is what you ask of a god. The suffix for royal and divine favour (section 9) is what they give.**
+- ***ħāhī* is what you ask of a god. The suffix for royal and divine favour (section 9) is what they give.**
 
 ### The person after it keeps its own tense and voice
 
@@ -252,10 +297,38 @@ Each kind follows from what the vowel already means.
 | **if only** (wish) | the speaker | ħĕ | ħĕntûṅguk, if only he would heat |
 | **let him** (command) | the speaker, and expects it to happen | ħi | ħintûṅguk, let him heat |
 
-## 9. Optional suffixes
-Uncertainty, questions, **royal and divine favour**, how the speaker knows (evidentiality), because (causal) and if (conditional).
+## 9. How the speaker stands: q, γ, ġ, ʔ (28 December 2026)
+Four deep sounds stand at the very front, each with a vowel, **as ħ does for willing.** The founder left their use to Claude. Giving the four one family of work is Gemini's idea ([discourse-row.md](gemini-proposals/discourse-row.md)).
 
-The suffix for royal and divine favour (28 December 2026) is for what a king or a god grants. Everyday respect does not need a suffix: pitch and the plural do it (section 2).
+| | The speaker | **a**, source | **i**, will | **u**, unfolding |
+|---|---|---|---|---|
+| **q** | asks | **qa**, is it so? | **qi**, will you, please? | **qu**, I wonder |
+| **γ** | says how it is known | **γa**, I saw it | **γi**, I expect so | **γu**, I am told |
+| **ġ** | is not sure | **ġa**, if | **ġi**, in case | **ġu**, maybe |
+| **ʔ** | gives the reason | **ʔa**, because | **ʔi**, so that | **ʔu**, and so |
+
+- **The vowel keeps its meaning.** a is the source: what I saw myself, the cause, the condition the rest hangs on. i looks ahead. u opens out: hearsay spreads, a result follows.
+- **The other four vowels may be used too,** and mean what they always mean: *γr̥*, I have just realised; *γl̥*, it is well known.
+- **The grades are those of ħ** (section 8): *qī*, asked gently; *qāi*, asked with respect.
+
+| Word | Meaning |
+|---|---|
+| **qakûntu̱ṅguk** | do I heat her? |
+| **γutûntu̱ṅguk** | he heats her, I am told |
+| **ġatûntu̱ṅguk** | if he heats her |
+| **ġutûntu̱ṅguk** | maybe he heats her |
+| **ʔatûntu̱ṅguk** | because he heats her |
+| **ʔitûntu̱ṅguk** | so that he heats her |
+| **γuʕatûntu̱ṅguk** | he does not heat her, I am told |
+| **ʔahaguṅka** | because of having heated |
+
+- **Order:** how the speaker stands, then not, then ħ or the subject.
+- **No ṁ after them,** as with ʕa-. No root holds a deep sound, so a listener always knows them.
+- **Why in front:** these were going to be suffixes. In front they stand beside ʕ and ħ, so everything the speaker adds is in one place, and the listener knows from the first sound that a question is coming.
+- For an "if" that is not real, both verbs take ĕ (section 4).
+
+### Royal and divine favour
+What a king or a god grants still has a suffix of its own, and its sound is open. Everyday respect does not need one: pitch and the plural do it (section 2).
 
 ## 10. Forms without a person
 For "having done", "while doing" and the like. **They are participles with h in the person's place** (28 December 2026): h is "no one here", as it is for an empty object.
@@ -377,7 +450,7 @@ a and u are not used, because the doer and the one it is done to have their own 
 - A root that ends in a nasal, a holder or a hiss cannot show number this way. A noun beside the verb can.
 
 ## 13. Still open
-The sounds of the auxiliary roots, and of the six kinds of suffix.
+The sounds of the auxiliary roots, and of the suffix for royal and divine favour.
 
 Proposals for these, and problems found in testing, are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
 

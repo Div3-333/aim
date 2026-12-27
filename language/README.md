@@ -55,6 +55,8 @@ Before another vowel, a long vowel joins as in Sanskrit (ā + i = e, ā + u = o)
 
 **Roots (27 December 2026).** CVC, up to CVCVC. Each place is a layer of being, from body to bliss. See [roots.md](roots.md).
 
+**Persons (28 December 2026).** Five rows (I, you, he or she, who, someone) and four columns (one, two, many, the other one). q γ ġ ʔ in front say how the speaker stands. See [verbs.md](verbs.md), sections 2 and 9.
+
 **Sets (28 December 2026).** The row of the first consonant says which set of three or five a root is read by. See [sets.md](sets.md).
 
 **Sutras 2 and 3 (27 December 2026).** A nasal before the root marks a prefix; a nasal in front of its last consonant marks a suffix. **Sutra 4:** an infix goes in after the layer it changes, and ĭ or h at its edges shows where it is. See [sutras.md](sutras.md).

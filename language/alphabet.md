@@ -50,7 +50,7 @@ The p row is a ladder and does not follow the elements.
 **Decided for now:** x and f are not letters of their own. They are heard only before k kh and p ph, and always mean release.
 
 **The added rows**
-- **The whole deep row is kept for grammar,** with ṁ and ḥ, and is forbidden in a root (27 December 2026). Only ʕ has a job so far.
+- **The whole deep row is kept for grammar,** with ṁ and ḥ, and is forbidden in a root (27 December 2026). ʕ is "not", and the other four say how the speaker stands (28 December 2026, [verbs.md](verbs.md), section 9).
 - **ʔ** is the catch in *uh-oh*. It used to mark an empty place in grammar. The founder found it choppy, and gave that work to h (28 December 2026).
 - **γ** is Modern Greek gamma, made where k is made. **ġ** is Arabic ghayn, made further back, close to a French r*. In PHOIBLE, 36 of 3,020 sound lists have both ɣ and ʁ.
 - **ṯ** is the old Malayalam t, the sound of doubled ṟ in Tamil. **ḏ** is the sound in ku**nd**ram (குன்றம்).

@@ -31,6 +31,15 @@ A verb has its person in front. **A noun has the same person behind:** the same 
 - **The pitch may be left out:** *guṅkŭta*, one heat, gender not said; *guṅkŭda*, many heats. With it, the speech is respectful and literary ([verbs.md](verbs.md), section 3).
 - **Why ŭ:** without it three consonants meet: *guṅktâ*.
 - The k and c rows work too: *guṅkŭkâ*, "I, the heat". Nahuatl does this: *nitlācatl*, I am a person.
+- **All five person rows and the fourth column work here** (28 December 2026):
+
+| Word | Meaning |
+|---|---|
+| **guṅkŭdhâ** | the other heat |
+| **guṅkŭṭâ** | which heat; with *qa-* in front, *qaguṅkŭṭâ*, which heat? |
+| **guṅkŭpâ** | some heat, any heat |
+| **guṅkŭbhâ** | some other heat |
+
 - In front of a root a person makes a verb or a describer. Behind it, a noun.
 
 ## Case: the vowel of the person (decided 28 December 2026)

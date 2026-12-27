@@ -29,7 +29,11 @@ The places are decided. What each consonant, vowel and grade **means** is not.
 | "having done", "while doing" | h in the person's place, and a vowel on each side of the root |
 | adjectives and participles | the object, the root with its nasal, and a vowel |
 | "had done", "will have done" | two vowels that need not agree |
-| asking, how one knows, royal and divine favour, because, if | suffixes |
+| asking, how one knows, maybe, because, if | q, γ, ġ, ʔ in front of the verb |
+| royal and divine favour | a suffix |
+| someone, something | the p row |
+| who, which | the ṭ row |
+| nearer and further person | the fourth column: gh, jh, dh |
 | respect | pitch, and the plural for one person |
 | commands, let, may, should | *ħi-* in place of the subject, and who should act after it |
 | for or to someone | *ati* on the object, or an extra person |
@@ -39,13 +43,11 @@ The places are decided. What each consonant, vowel and grade **means** is not.
 
 | What | Seen in | Room |
 |---|---|---|
-| **someone, something** | Nahuatl *tē-, tla-* | the free sounds of the person rows |
-| **nearer and further person** | Cree | the free sounds of the person rows |
 | **noun classes beyond three genders** | Zulu | not needed if three genders are enough |
 | **putting the place or the thing first** | Old Javanese | the passive covers the thing; the place is open |
 
 ## Tools that are still free
 - the shifts of the last consonant: voice, breath, nose, hardening
-- ḥ, ʔ, q, γ, ġ
-- gh, jh, dh, ṅ, ñ, n in the subject and object
+- ḥ, and copying a syllable
+- the nasals ṅ ñ n ṇ m in the subject and object
 - the infix

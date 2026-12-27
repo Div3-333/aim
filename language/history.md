@@ -124,6 +124,9 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | the last vowel of a describer repeats the person's grade (*tā̂uguṅkāha*) | it is the object's vowel now, so that every stem and tense has a participle (*tā̂haguṅka*) | `9a4b2ad` |
 | a form without a person has one vowel | the founder: both, joined by a glide (*kakantayāha*) | `9a4b2ad` |
 | a form without a person copies the first syllable (*kakanta*), and joins two vowels with a glide (*kakantayāha*) | the founder: put h in the person's place (*hakanta*, *hakantāha*). One shape for every participle, and the copied syllable and two extra rules are gone | `4bbfad3` |
+| *ati* of i and u is *āī, āū* | the founder: put h inside it (*āhī, āhū*), so every *ati* sounds alike and stands clear of *adhika* | `f568ce8` |
+| question, maybe, how I know, because and if are suffixes, with no sounds yet | the founder left the four free deep sounds to Claude. They stand in front, beside ʕ and ħ, each with a vowel | `f568ce8` |
+| three person rows and three columns | the founder: voice with breath is "the other one", the ṭ row is who (relative, or question with *qa-*), the p row is someone or any. ChatGPT had proposed the ṭ row for "the other" and p for someone; Gemini had proposed q or ḥ in front | `f568ce8` |
 | **current** | | see [verbs.md](verbs.md) |
 
 ## Settled on 28 December 2026, after a full reread
