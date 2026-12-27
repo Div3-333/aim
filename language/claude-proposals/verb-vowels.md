@@ -5,45 +5,33 @@
 ## 1. Free places in the person rows
 gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be: *we* with or without you; someone, something; the further person, as in Cree; oneself.
 
-## 2. Seven kinds of willing
-The founder decided that shifts and ablaut choose the kind of willing ([verbs.md](../verbs.md), section 8). **Proposal: each vowel has a job, and none has two.**
+## 2. A new use for ĕ: would
+Wishing moved to *hĕ-*, so ĕ on a subject or object is free. **Proposal: ĕ is the conditional, "would".**
 
-### The vowel of h says which kind
-Each one follows from what the vowel already means.
+- **It comes straight from the vowels.** ĕ is a with i, and in a verb a is the past and i is the future. The future seen from the past is exactly what "would" is: *he said he would come*.
+- **Sanskrit builds it the same way\*.** Its conditional (*lṛṅ*) is the future stem with the augment a- of the past: *abhaviṣyat*, it would be.
+- It fills the last open *lakara*. In Aim *lṛṅ* had only a suffix.
 
-| | The vowel means | Kind | English | In Sanskrit |
-|---|---|---|---|---|
-| **hi** | will | command | do! let him | *loṭ* |
-| **hu** | opening out | permission | may, is allowed to | *loṭ*, *liṅ* |
-| **hl̥** | stillness, what stands | duty, a standing rule | should | *vidhi-liṅ* |
-| **hĕ** | will at its source | wish | would that, if only | *liṅ* |
-| **hŏ** | growth | blessing | may you prosper | *āśīr-liṅ* |
-| **ha** | source | intention, from the speaker | shall | *leṭ* |
-| **hr̥** | a flash | at once, with no time said | now! | the injunctive |
+| Word | Meaning |
+|---|---|
+| **tĕ̂ṁʔĕṅguk** | he would heat |
+| **tĕ̂ṁʔl̥ṅguk** | he would have heated (ĕ, then l̥, perfect) |
 
-The Sanskrit names are general knowledge and still need a cited source.
+- For an "if" that never happened, both verbs take ĕ: *if he **would** come, I **would** see him*. The first one is the condition.
+- For an "if" that may really happen, the suffix for "if" is still needed.
 
-### The grade of h says how strongly
-| Grade | Force | From *hi* |
-|---|---|---|
-| *shunya* | plain | hi, do |
-| *guna*, "wants to" in the verb | gently | hī, please do |
-| *vriddhi*, "strongly" in the verb | firmly | hai, you must |
+## 3. *Adhika* and *ati* on h: respect
+*Guna* and *vriddhi* already show force. That leaves three forms for respect:
 
-*Adhika* and *ati* stay free here.
+| Grade | It means | From *hi* | To whom |
+|---|---|---|---|
+| *adhika*, long a | surplus: upwards | hāi | someone above you: I ask you, sir |
+| *adhika*, long vowel | its mirror: downwards | haī | a child or a close friend: go on, do it |
+| *ati* | beyond | hāī | a king or a god: a prayer |
 
-### The person after it keeps its own vowel
-It still shows time and voice, so the two combine:
+*Ati* here is what you **ask** of a god. The suffix for royal and divine favour is what they **give**.
 
-| Word | Pieces | Meaning |
-|---|---|---|
-| **hl̥ntuṅguk** | hl̥ + ṁ + tu + ṁ + guk | he, she or it should heat |
-| **hl̥ntâṅguk** | hl̥ + ṁ + tâ + ṁ + guk | he **should have** heated |
-| **hŏntā̂uṅguk** | hŏ + ṁ + tā̂u + ṁ + guk | may he **be heated** (passive) |
-
-### What this changes
-- ĕ on an ordinary subject was the optative. It could now mean only that something is *possible*, and leave wishing to *hĕ*.
-- *Guna* on the object was "can, must". "Must" could move here, and leave "can".
+\* General knowledge; still needs a cited source.
 
 ## How it was tested
 `python3 language/claude-proposals/tests/verb.py`

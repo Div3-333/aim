@@ -115,6 +115,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | ar, ār, al and āl take ŭ at the end of a word | ă does this now, and ŭ is kept for grammar | `cfeb0f2` |
 | a command is a prefix beside a full subject | the founder: the subject of a command is always "you", so *hi-* takes its place | `df407dc` |
 | *hi-* takes the subject's place and always means "you" | the founder: any person may stand after it, so that one form does let, may and should | `bcb2483` |
+| ĕ on a person is the optative, and *guna* on the object is "can, must" | *hĕ-* now wishes and *hai-* means must. ĕ is free for a new use, and *guna* on the object is ability only | `f2f5208` |
 | **current** | | see [verbs.md](verbs.md) |
 
 ## Nouns

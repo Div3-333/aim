@@ -77,10 +77,10 @@ The seven vowels a, i, u, r̥, l̥, ĕ, ŏ (the Semitic shift) are the seven ten
 | **i** | will | **future** | *lṛṭ* |
 | **r̥** | a flash, all at once | **aorist**: it happened, once | *luṅ* |
 | **l̥** | stillness | **perfect**: it is done and stands | *liṭ* |
-| **ĕ** | a with i, will at the source | **optative**: may it be. Compare Sanskrit *bhavet* | *liṅ* |
+| **ĕ** | a with i, will at the source | **open.** It was the optative, which is now *hĕ-* (section 8) | a proposal: [part 2](claude-proposals/verb-vowels.md) |
 | **ŏ** | a with u, unfolding from a source | **periphrastic** | *luṭ*, if the periphrastic future is meant **(reading)** |
 
-Nothing here has to be learned by heart: each tense is what its vowel already means. Of Panini's ten *lakaras*, seven are these. The command (*loṭ*) is *hi-* (section 8), and the conditional (*lṛṅ*) a suffix. The Vedic *leṭ* is left out.
+Nothing here has to be learned by heart: each tense is what its vowel already means. Six of Panini's ten *lakaras* are in this table. The command (*loṭ*) is *hi-*, the wish and duty (*liṅ*) *hĕ-* and *hl̥-*, and the Vedic *leṭ* *ha-* (section 8), and the conditional (*lṛṅ*) a suffix.
 
 ### Two vowels, two points in time
 The vowels of the subject and object **need not agree.** The subject's vowel says **when, seen from now.** The object's vowel says **when, seen from that moment.**
@@ -93,6 +93,8 @@ The vowels of the subject and object **need not agree.** The subject's vowel say
 | a, past | i, future | was going to do |
 | a, past | ĕ, optative | should have done, if only |
 | i, future | ĕ, optative | may yet do |
+
+The two rows with ĕ were written when ĕ was the optative. They wait for its new use.
 
 The same vowel twice means the plain tense. With no object, ʔ still carries the vowel.
 
@@ -131,7 +133,7 @@ The founder gave the passive, *tāu-*. The causative is then the other form.
 | Grade | On the subject | On the object |
 |---|---|---|
 | *shunya* | plain | plain |
-| *guna*, held longer | **wants to** | **can, must** |
+| *guna*, held longer | **wants to** | **can**: ability only. "Must" is *hai-* (section 8) |
 | *vriddhi*, "growth" | **does it strongly**, again and again | it is affected **wholly**: eat *up*, burn *down* |
 | *ati*, "beyond" | **the next verb has a new subject** | the action goes on **to someone else**: for him, to her |
 
@@ -182,10 +184,48 @@ One vowel holds one grade. To say two things, such as "wants to" and passive, **
 | not | ʕa + hi + ṁ + cu̱ + ṁ + tù + ṁ + guk | **ʕahiñcu̱ntùṅguk**, do not heat it! |
 
 - **All three persons, numbers and genders** can stand there, so one form does the work of let, may and should.
-- **The Semitic shift and ablaut choose the kind of willing.** Which vowel does what is a proposal: [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md), part 2.
 - **Why hi-:** h is release and i is will, so it releases the will. Sanskrit has *-hi* for commands, as in *śṛṇuhi*, hear!\*
 - **hi- has no pitch of its own.** It is not a person. The person after it has one, and keeps it when a second person follows **(reading)**.
 - **What it is done to** comes next, as an extra person with the vowel u, which is "what it is done to" in a noun too **(reading)**. Unlike the other extra persons, this one is everyday speech.
+
+### The vowel of h: which kind of willing (decided 28 December 2026)
+Each kind follows from what the vowel already means.
+
+| | The vowel means | Kind | English | In Sanskrit\* |
+|---|---|---|---|---|
+| **hi** | will | command | do! let him | *loṭ* |
+| **hu** | opening out | permission | may, is allowed to | *loṭ*, *liṅ* |
+| **hl̥** | stillness, what stands | duty, a standing rule | should | *vidhi-liṅ* |
+| **hĕ** | will at its source | wish | would that, if only | *liṅ* |
+| **hŏ** | growth | blessing | may you prosper | *āśīr-liṅ* |
+| **ha** | source | intention, from the speaker | shall | *leṭ* |
+| **hr̥** | a flash | at once, with no time said | now! | the injunctive |
+
+### The grade of h: how strongly, and with how much respect
+**The five grades show degree, respect, or both** (28 December 2026).
+
+| Grade | Force | From *hi* |
+|---|---|---|
+| *shunya* | plain | hi, do |
+| *guna* | gently | hī, please do |
+| *vriddhi* | firmly | hai, you must |
+
+*Adhika* and *ati* for respect are a proposal: [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md), part 3.
+
+### The person after it keeps its own tense and voice
+
+| Word | Pieces | Meaning |
+|---|---|---|
+| **hl̥ntuṅguk** | hl̥ + ṁ + tu + ṁ + guk | he, she or it should heat |
+| **hl̥ntâṅguk** | hl̥ + ṁ + tâ + ṁ + guk | he **should have** heated |
+| **hŏntā̂uṅguk** | hŏ + ṁ + tā̂u + ṁ + guk | may he **be heated** |
+
+### Three kinds of wanting, kept apart
+| | Who wants it | How | Example |
+|---|---|---|---|
+| **wants to** (desiderative) | the one who acts | *guna* on the subject (section 5) | tū̂ṁʔuṅguk, he wants to heat |
+| **if only** (wish) | the speaker | hĕ | hĕntûṅguk, if only he would heat |
+| **let him** (command) | the speaker, and expects it to happen | hi | hintûṅguk, let him heat |
 
 ## 9. Optional suffixes
 Uncertainty, questions, **royal and divine favour**, how the speaker knows (evidentiality), because (causal) and if (conditional).
@@ -205,7 +245,7 @@ For "having done", "while doing" and the like:
 | **kakanti** | i, future | about to do, in order to do |
 | **kakantr̥** | r̥, aorist | on doing it, once |
 | **kakantl̥** | l̥, perfect | once it is done |
-| **kakantĕ** | ĕ, optative | so that it may be done |
+| **kakantĕ** | ĕ | open, until ĕ has its new use (section 4) |
 | **kakantŏ** | ŏ, periphrastic | not settled |
 
 - **The nasal is what sets these apart from an ordinary root.** *kakat* has none; *kakanta* has one in front of its last consonant, so the listener knows a suffix has come.
@@ -314,7 +354,7 @@ a and u are not used, because the doer and the one it is done to have their own 
 - A hollow root is a third person. It does not show its number; a noun beside the verb can **(reading)**.
 
 ## 13. Still open
-The sounds of the auxiliary roots, the six kinds of suffix, and what each vowel of *hi-* means (section 8).
+The sounds of the auxiliary roots, the six kinds of suffix, the new use of ĕ (section 4), and *adhika* and *ati* on h (section 8).
 
 Proposals for these, and problems found in testing, are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
 
