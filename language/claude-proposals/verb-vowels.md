@@ -2,18 +2,26 @@
 
 **Not accepted. These are Claude's ideas, kept here until the founder says yes.** What is decided is in [verbs.md](../verbs.md).
 
-## 1. *Vriddhi* and *ati* on the object
-On the subject the grades speak about the doer. On the object they can say the same things about the one it is done to:
+## 1. Number and gender: which one gets the pitch?
+The founder asked (28 December 2026) whether it would be simpler to swap them: the consonant's column for gender, and the pitch for number (one: *anudatta*, two: *dirgha svarita*, many: *svarita*), so that nouns need no pitch.
 
-| Grade | On the subject | So on the object |
+| | Now | Swapped |
 |---|---|---|
-| *vriddhi*, "growth" | the doer does it strongly | the object is affected **wholly**: eat *up*, burn *down* |
-| *ati*, "beyond" | the action goes on to a new subject | the action goes on **to someone else**: for him, to her |
+| consonant's column | number | gender |
+| pitch | gender | number |
+| **a noun without pitch still tells you** | its number and case | its gender and case, but **not how many** |
 
-The second one fills a gap: "for someone" had no place in the verb ([verb-coverage.md](verb-coverage.md)). Zulu has *-el-* for it, Nahuatl *-lia*. The noun it is for then stands in the case of i, "for" ([nouns.md](nouns.md)).
+**Proposal: keep it as it is, and let a noun leave its pitch out.** Then a noun needs no pitch at all, unless the speaker wants to say the gender:
 
-## 1b. *Ati* for r̥ and l̥
-*Ati* is long on both sides. For r̥ and l̥ that gives **ārā** and **ālā**: the long a of ār and the long a of rā at once. Then every vowel has all six forms, and no tense lacks a new subject. The tests below include them.
+| Word | Meaning |
+|---|---|
+| guṅkŭta | one heat, gender not said |
+| guṅkŭda | many heats, gender not said |
+| guṅkŭtâ | one heat, masculine |
+
+How many matters in nearly every sentence. Gender is mostly there to link words, and the verb and the describers already do that. *Udatta*, the raised pitch, already means "no gender said".
+
+Tested: nouns without pitch, alone, with a prefix and in compounds: 309,474 words, 0 with two readings.
 
 ## 2. Free places in the person rows
 gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be: *we* with or without you; someone, something; the further person, as in Cree; oneself.
@@ -39,7 +47,7 @@ gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be:
 |---|---|---|
 | verbs | 372,812 | **0** |
 | describers | 345,276 | **0** |
-| nouns with a person as their suffix | 206,280 | **0** |
+| nouns with a person as their suffix, with and without pitch | 309,474 | **0** |
 
 - **40 vowel forms x 27 people = 1,080 different subjects.** r̥ and l̥ have five forms each, the other vowels six.
 - **Included:** not, auxiliary, prefix, suffix, infixes in slots 1 and 2, forms without a person, and bare words with one prefix.

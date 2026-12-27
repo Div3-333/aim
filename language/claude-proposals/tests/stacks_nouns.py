@@ -42,7 +42,12 @@ def run(part):
             for f in ('','pa','ka'):
                 for o,ko in P:
                     w=suf(r)+'Y'+Y(o);add(pre(f,w) if f else w,'noun',f,r,ko)
+            for c in 'kKgcCjtTd':
+                for k,z in ALL.items():
+                    for f in ('','pa','ka'):w=suf(r)+'Y'+c+Y(z);add(pre(f,w) if f else w,'noun, no pitch',f,r,c,k)
             for q in R[:4]:
+                for c in 'kKgcCjtTd':
+                    for k,z in ALL.items():add(r+'Y'+suf(q)+'Y'+c+Y(z),'compound noun, no pitch',r,q,c,k)
                 for o,ko in P[::7]:add(r+'Y'+suf(q)+'Y'+Y(o),'compound noun',r,q,ko)
             for o,ko in P[::7]:
                 for z in ('a','i'):add(Y(o)+suf(r)+z,'describer',ko,r,z)

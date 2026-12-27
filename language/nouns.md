@@ -7,7 +7,7 @@ A verb puts all its grammar in the pieces around the root and never touches the 
 | Word | What is around the root | Meaning, if *guk* is "heat" |
 |---|---|---|
 | **guk** | nothing | heat |
-| **kûntùṅguk** | subject and object | I (m.) heat her |
+| **kûntu̱ṅguk** | subject and object | I (m.) heat her |
 | **guguṅka** | the copied syllable, and a vowel | having heated |
 | **tâguṅka** | a person, and a vowel | he who heated |
 
@@ -25,14 +25,29 @@ A verb has its person in front. **A noun has the same person behind:** the same 
 |---|---|---|
 | guk | **guk** | heat, nothing more said |
 | guṅk + ŭ + tâ | **guṅkŭtâ** | one heat (m.) |
-| guṅk + ŭ + thà | **guṅkŭthà** | two heats (f.) |
-| guṅk + ŭ + da̱ | **guṅkŭda̱** | many heats (n.) |
+| guṅk + ŭ + tha̱ | **guṅkŭtha̱** | two heats (f.) |
+| guṅk + ŭ + dà | **guṅkŭdà** | many heats (n.) |
 
 - **ŭ is Claude's addition (reading).** Without it three consonants meet: *guṅktâ*.
 - The k and c rows work too: *guṅkŭkâ*, "I, the heat". Nahuatl does this: *nitlācatl*, I am a person.
 - In front of a root a person makes a verb or a describer. Behind it, a noun.
 
-## Case
-**To be decided.** The founder's plan is a second suffix after the person. A proposal that needs no second suffix is in [claude-proposals/noun-case.md](claude-proposals/noun-case.md).
+## Case: the vowel of the person (decided 28 December 2026)
+In a verb the person's vowel is the tense. A noun has no tense, so there it is the **case.** Aim's seven vowels are Panini's seven cases, and no second suffix is needed.
 
-**Also open:** what the shifts of the last consonant do in a noun.
+| Vowel | It means | Case | Panini's role | *guk*, one, m. |
+|---|---|---|---|---|
+| **a** | source | **the doer** | *kartr̥* | guṅkŭtâ |
+| **u** | unfolding | **what it is done to** | *karman* | guṅkŭtû |
+| **i** | will, aim | **for, to** | *sampradana* | guṅkŭtî |
+| **r̥** | a flash, fire at work | **with, by means of** | *karana* | guṅkŭtr̥̂ |
+| **l̥** | stillness, earth | **in, on, at** | *adhikarana* | guṅkŭtl̥̂ |
+| **ĕ** | a with i | **from** | *apadana* | guṅkŭtĕ̂ |
+| **ŏ** | a with u | **of** | the genitive | guṅkŭtŏ̂ |
+
+- **One suffix does it all:** the consonant is the number, the pitch is the gender, the vowel is the case.
+- **Calling someone** is the bare root **(reading)**.
+- In a verb, *ati* on the object says the action reaches someone else. The noun for that person stands in the case of i.
+- The grades of this vowel are free. They could split a case more finely: *in, into, out of, through*.
+
+**Still open:** whether a noun may leave its pitch out ([proposal](claude-proposals/verb-vowels.md)), and what the shifts of the last consonant do in a noun.

@@ -26,7 +26,7 @@ A long vowel is the same meaning, sustained.
 - ĭ and ŭ are kept for joining, and are forbidden in a root. ĕ and ŏ are allowed, as Dravidian roots have them.
 
 ## Pitch (decided 28 December 2026)
-Aim has grammatical tone. The vowel of a person falls or is low: *dirgha svarita* â for masculine, *svarita* à for feminine, *anudatta* a̱ for neuter. Every other vowel is *udatta*, raised, and is not marked. See [verbs.md](verbs.md).
+Aim has grammatical tone. The vowel of a person falls or is low: *dirgha svarita* â for masculine, *anudatta* a̱ for feminine, *svarita* à for neuter. Every other vowel is *udatta*, raised, and is not marked. See [verbs.md](verbs.md).
 
 ## Stops, with ḥ and ṁ worked out for each row
 ḥ (*visarga*) is release. ṁ (*anusvara*) is joining. Each takes the shape of the row that follows it, as in Sanskrit sandhi, so these are not extra letters.

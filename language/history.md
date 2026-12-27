@@ -98,4 +98,13 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | r̥ and l̥ have one *adhika*, so no causative | the founder accepted rā and lā | `1969064` |
 | the vowel at the end shows only tense; Claude proposed a grade there only without a person | the founder: always. One exception less | `1969064` |
 | one grade on each vowel | the founder: two are possible, joined by a glide | `68de7b0` |
+| feminine is *svarita*, neuter is *anudatta* | the founder swapped them | `496b181` |
+| r̥ and l̥ have no *ati* | the founder accepted ārā and ālā | `496b181` |
 | **current** | | see [verbs.md](verbs.md) |
+
+## Nouns
+
+| Version | Why it changed | Commit |
+|---|---|---|
+| the person as a suffix, then a second suffix for case (the founder's plan) | the founder agreed that the person's vowel can carry the case, so one suffix is enough | `496b181` |
+| **current** | | see [nouns.md](nouns.md) |

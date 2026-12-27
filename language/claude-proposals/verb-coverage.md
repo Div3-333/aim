@@ -30,12 +30,12 @@ The places are decided. What each consonant, vowel and grade **means** is not.
 | "had done", "will have done" | two vowels that need not agree |
 | asking, how one knows, respect, because, if | suffixes |
 | commands | a prefix |
+| for or to someone | *ati* on the object |
 
 ## It has no place yet
 
 | What | Seen in | Room |
 |---|---|---|
-| **for or to someone** (a third person in the verb) | Zulu *-el-*, Nahuatl *-lia*, Old Javanese *-akĕn* | an auxiliary root, or an infix |
 | **each other** | Nahuatl, Zulu | an auxiliary root |
 | **someone, something** | Nahuatl *tē-, tla-* | the free sounds of the person rows |
 | **nearer and further person** | Cree | the free sounds of the person rows |

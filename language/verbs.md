@@ -36,8 +36,8 @@ Aim has grammatical tone, with the pitches of the Veda. **A person's vowel falls
 | | Pitch | Sound | Written | 3rd person, one, with u |
 |---|---|---|---|---|
 | **masculine** | *dirgha svarita* | the long fall | â | **tû** |
-| **feminine** | *svarita* | the fall | à | **tù** |
-| **neuter** | *anudatta* | low | a̱ | **tu̱** |
+| **feminine** | *anudatta* | low | a̱ | **tu̱** |
+| **neuter** | *svarita* | the fall | à | **tù** |
 | **everything without gender** | *udatta* | raised | not marked | roots, prefixes, auxiliaries, suffixes, ʔ of "no object" |
 
 - All three persons and all three numbers take gender, so "I" can be masculine, feminine or neuter.
@@ -87,10 +87,10 @@ The same vowel twice means the plain tense. With no object, ʔ still carries the
 | **u** | u | ū | au | āu, aū | āū |
 | **ĕ** | ĕ | e | aʔĕ | āʔĕ, aʔe | āʔe |
 | **ŏ** | ŏ | o | aʔŏ | āʔŏ, aʔo | āʔo |
-| **r̥** | r̥ | r̥̄ | ar | ār, rā | none |
-| **l̥** | l̥ | l̥̄ | al | āl, lā | none |
+| **r̥** | r̥ | r̥̄ | ar | ār, rā | ārā |
+| **l̥** | l̥ | l̥̄ | al | āl, lā | ālā |
 
-- a, ĕ and ŏ would lose themselves beside the a, so ʔ holds them apart. r̥ and l̥ become plain r and l beside a. Their second *adhika* turns the letters round: **rā, lā** (28 December 2026).
+- a, ĕ and ŏ would lose themselves beside the a, so ʔ holds them apart. r̥ and l̥ become plain r and l beside a. Their second *adhika* turns the letters round, **rā, lā**, and their *ati* is long on both sides, **ārā, ālā** (28 December 2026).
 - **ar, ār, al, āl take ŭ after them** before ṁ, before a root, and at the end of a word: *kârŭṅguk*, *kakantarŭ*. The r and l then never crash into the next consonant.
 - **(reading)** The founder's *e and *o are taken as ĕ and ŏ, and his iA as aī, to match his aU.
 - These names are Aim's own. Sanskrit *guna* turns i into e; here it makes i long.
@@ -111,8 +111,8 @@ The founder gave the passive, *tāu-*. The causative is then the other form.
 |---|---|---|
 | *shunya* | plain | plain |
 | *guna*, held longer | **wants to** | **can, must** |
-| *vriddhi*, "growth" | **does it strongly**, again and again | open |
-| *ati*, "beyond" | **the next verb has a new subject** | open |
+| *vriddhi*, "growth" | **does it strongly**, again and again | it is affected **wholly**: eat *up*, burn *down* |
+| *ati*, "beyond" | **the next verb has a new subject** | the action goes on **to someone else**: for him, to her |
 
 ### Two grades at once
 One vowel holds one grade. To say two things, such as "wants to" and passive, **use the vowel twice, joined by a glide** (28 December 2026):
@@ -129,7 +129,7 @@ One vowel holds one grade. To say two things, such as "wants to" and passive, **
 | Pieces | Subject | Meaning |
 |---|---|---|
 | k + ū + v + āu, with the long fall | **kū̂vāu-** | I (m.) want to be ...ed (present) |
-| t + ī + y + aī, with the fall | **tī̀yaī-** | she will want to make someone ... |
+| t + ī + y + aī, low | **tī̱yaī-** | she will want to make someone ... |
 
 - The first grade takes in the second: *wants* (*to be heated*). The other order says that the wanting itself is passive **(reading)**.
 - The glides follow Sanskrit, where i becomes y, u becomes v, r̥ becomes r and l̥ becomes l. y for a is Claude's choice **(reading)**.
@@ -194,8 +194,8 @@ Not, auxiliary, prefix and suffix still work.
 | ka + kant + a | **kakanta** | no one: having done |
 | kâ + kant + a | **kâkanta** | me (m.) |
 | jâ + kant + a | **jâkanta** | you all (m.) |
-| tù + kant + u | **tùkantu** | her |
-| da̱ + kant + i | **da̱kanti** | them (n.) |
+| tu̱ + kant + u | **tu̱kantu** | her |
+| dà + kant + i | **dàkanti** | them (n.) |
 
 - **A describer goes with the doer,** unless its person carries the passive:
 
@@ -214,13 +214,13 @@ The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix
 
 | Who and what | Pieces | Word |
 |---|---|---|
-| I (m.), her, present | kû + ṁ + tù + ṁ + guk | **kûntùṅguk** |
-| I (m.), her, had done | kâ + ṁ + tl̥̀ + ṁ + guk | **kântl̥̀ṅguk** |
-| the same, not | ʕa + kû + ṁ + tù + ṁ + guk | **ʕakûntùṅguk** |
+| I (m.), her, present | kû + ṁ + tu̱ + ṁ + guk | **kûntu̱ṅguk** |
+| I (m.), her, had done | kâ + ṁ + tl̥̱ + ṁ + guk | **kântl̥̱ṅguk** |
+| the same, not | ʕa + kû + ṁ + tu̱ + ṁ + guk | **ʕakûntu̱ṅguk** |
 | I (m.), no object | kû + ṁ + ʔu + ṁ + guk | **kûṁʔuṅguk** |
-| you two (f.), them (n.) | chù + ṁ + du̱ + ṁ + guk | **chùndu̱ṅguk** |
-| the same, with an auxiliary and a prefix | chù + ṁ + du̱ + ṁ + gama + ṁ + pa + ṁ + guk | **chùndu̱ṅgamampaṅguk** |
-| she, passive, no object | tā̀u + ṁ + ʔu + ṁ + guk | **tā̀uṁʔuṅguk** |
+| you two (f.), them (n.) | chu̱ + ṁ + dù + ṁ + guk | **chu̱ndùṅguk** |
+| the same, with an auxiliary and a prefix | chu̱ + ṁ + dù + ṁ + gama + ṁ + pa + ṁ + guk | **chu̱ndùṅgamampaṅguk** |
+| she, passive, no object | tā̱u + ṁ + ʔu + ṁ + guk | **tā̱uṁʔuṅguk** |
 | no person | gu + guk | **guguk** |
 | no person, with a vowel | gu + guk + a | **guguṅka** |
 | a describer, for him | tâ + guk + a | **tâguṅka** |
@@ -228,8 +228,7 @@ The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix
 *gama* is *gam* with a linking a, so that ṁ has a vowel to stand on. The linking a is [Claude's proposal](claude-proposals/joining.md).
 
 ## 12. Still open
-1. What *vriddhi* and *ati* mean on the object.
-2. The sounds of the auxiliary roots, the command prefix and the six kinds of suffix.
+The sounds of the auxiliary roots, the command prefix and the six kinds of suffix.
 
 Proposals for these, and problems found in testing, are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
 
