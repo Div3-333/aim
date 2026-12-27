@@ -23,7 +23,7 @@ A long vowel is the same meaning, sustained.
 - In aiṁ and auṁ, sutra 1 goes straight to the sustained form.
 - This differs from Sanskrit, where e and o take two beats.
 - ŭ is the Tamil kutriyalugaram, and ĭ is its partner, the kutriyalikaram: a u and an i of half a beat.*
-- **ă is an a of half a beat (28 December 2026). It is only there to help the voice.** It closes every word that ends in a consonant, and joins two roots, and the consonant beside it is doubled: *guk* is said **gukkă**, and tap + guk is **tapăgguk**. See [sutras.md](sutras.md), "The half-beat ă". It carries no meaning, and is forbidden in a root.
+- **ă is an a of half a beat (28 December 2026). It is only there to help the voice.** It closes every word that ends in a consonant, and joins two roots: *guk* is said **gukă**, and tap + guk is **tapăgguk**. See [sutras.md](sutras.md), "The half-beat ă". It carries no meaning, and is forbidden in a root.
 - ĭ and ŭ are kept for joining, and are forbidden in a root. ĕ and ŏ are allowed, as Dravidian roots have them.
 
 ## Pitch (decided 28 December 2026)

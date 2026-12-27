@@ -42,13 +42,22 @@ gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be:
 
 | Part | Words | ă heard as itself | ă heard as a |
 |---|---|---|---|
-| every small root, with compounds | 52,152 | **0** | 124 of 52,028: a prefix like *nana-* against the root nan |
+| every small root, bare, hardened, with a suffix and in compounds | 136,032 | 72, all heavy roots with hardening | 6,654 of 129,402, nearly all roots that end in a nasal, such as *kană* and *kana* |
 | verbs, all slots | 454,541 | **0** | **0** |
-| nasals in the middle | 779,101 | **0** | **0** |
+| nasals in the middle | 779,101 | **0** | 3,299 of 775,802: the root *pamun* with and without *-a* |
 | describers, all vowel forms at the end | 446,352 | **0** | **0** |
 | nouns | 309,474 | **0** | **0** |
 | verbs and nouns without pitch | 592,794 | **0** | **0** |
 | extra persons and hollow roots | 1,572,528 | not run | **0** |
+
+**Proposal for the roots that end in a nasal:** leave out the suffix's nasal only when the last syllable is heavy. Then a bare root and one with a suffix always differ in more than the last vowel:
+
+| | Bare | With *-a* |
+|---|---|---|
+| light, *kan* | kană | **kanna** |
+| heavy, *gān* | gānnă | **gāna** |
+
+The cost: *kanna* is then close to *kan* with hardening, *kannă*.
 
 - **40 vowel forms x 27 people = 1,080 different subjects.** r̥ and l̥ have five forms each, the other vowels six.
 - **Included:** not, auxiliary, prefix, suffix, infixes in slots 1 and 2, forms without a person, and bare words with one prefix.

@@ -1,9 +1,9 @@
-"""The half-beat a (28 December 2026): it closes a word and joins two roots, and a consonant beside it is doubled.
-Every root of a small alphabet: bare, reduplicated, with suffixes, prefixes and infixes, and in compounds.
+"""The half-beat a (28 December 2026): it closes a word (doubling the consonant before it only in a heavy syllable) and joins two roots (doubling the consonant after it).
+Every root of a small alphabet: bare, hardened, reduplicated, with suffixes, prefixes and infixes, and in compounds.
 Run: python3 language/claude-proposals/tests/final_a.py      (HEARD=a in front: the half-beat a is heard as a full a). Letters as in verb.py."""
 import collections as C,itertools as T
-from verb import HEARD,comp,end,pre,put,suf
-CON,V='kgtnr9','ai'
+from verb import HEARD,comp,dbl,end,pre,put,suf
+CON,V='kgtnr9',('a','i',"a'",'E')
 R=[a+v+b for a,v,b in T.product(CON,V,CON)];L=[a+v+b+w+c for a,v,b,w,c in T.product('ktn','ai','tnr','ai','ktn')]
 W={};bad={}
 def add(w,*t):
@@ -17,8 +17,12 @@ for r in R+L:
     for w,t in forms(r):
         add(w,*t)
         for p in PRE:add(pre(p,w),'prefix',p,*t)
+    red=r[:-1] if len(r)<5 else r[:2]
     if r[:2]!=r[2:4]:
-        for z in SUF[:2]:add(r[:2]+suf(r)+z,'no person',r,z)
+        for z in SUF[:2]:add(red+suf(r)+z,'no person',r,z)
+    h=r[:-1]+dbl(r[-1]);W.setdefault(h+HEARD,('hardened',r))
+    if W[h+HEARD]!=('hardened',r):bad[h+HEARD]=(W[h+HEARD],('hardened',r))
+    for z in SUF:add(suf(r)[:-1]+dbl(r[-1])+z if r[-1]!='r' else 'garrn'+r+z,'hardened with suffix',r,z)
     for n in range(1,len(r)):
         for x in ('tak','ata','nan'):
             for w,t in forms(put(r[:n],x,r[n:])):add(w,'infix',n,x,*t)

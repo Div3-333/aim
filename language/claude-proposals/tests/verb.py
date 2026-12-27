@@ -25,9 +25,12 @@ suf=lambda w:w+'n' if w[-1] in 'srlv' else w if w[-1] in '95nmM' else w[:-1]+nas
 def put(a,x,b):return a+('y' if isv(a[-1]) else 'I')+x+('y' if isv(b[0]) else 'I')+b if not isv(x[0]) else a+('q' if isv(a[-1]) else 'y')+x+('q' if isv(b[0]) else 'y')+b
 dbl=lambda c:c.lower()+c                                                          # K = kh doubles as kkh
 comp=lambda r,q:r+HEARD+dbl(q[0])+q[1:]                                            # tap + guk = tapXgguk
-def end(w):                                                                       # guk = gukkX, guytapIk = guytapIkkX
+def end(w):                                                                       # guk = gukX; heavy: gu'k = gu'kkX, guytapIk = guytapIkkX
     w=re.sub('([rl])Y$',r'\1',w)
-    return w if isv(w[-1]) else w[:-1]+dbl(w[-1])+HEARD
+    if isv(w[-1]):return w
+    return (w[:-1]+dbl(w[-1]) if heavy(w) else w)+HEARD
+def heavy(w):                                                                     # long or joined vowel, half-beat vowel, or a glide before the last consonant
+    return bool(re.search(f"('|a[iu]|[IYEO]|y)[^{VOW}]$",re.sub('[123]','',w)))
 def run(part):
     W={};bad={}
     def add(w,*t):

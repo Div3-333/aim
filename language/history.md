@@ -109,6 +109,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | respect is one of the optional suffixes | the founder: pitch honours everyone, the plural honours the one talked about, and the suffix is kept for royal and divine favour | `1a9a2c0` |
 | a verb takes a subject and an object only, each a consonant and a vowel | the founder: extra persons and hollow roots are allowed, for poetry and emphasis | `1a9a2c0` |
 | 71 sounds, and a word may end in a bare consonant | the founder: that sounds abrupt. ă, an a of half a beat, is added, so 72 sounds | `6d911b5` |
+| a closing ă always doubles the consonant before it: *gukkă* | the founder: only in a heavy syllable, so that hardening can stay | `ca5a951` |
 | ă doubles only a heavy ending: *gukă*, but *guytapĭkkă* | the founder: one rule for all. A closing ă doubles the consonant before it, a joining ă the one after it | `2b8b07f` |
 | ar, ār, al and āl take ŭ at the end of a word | ă does this now, and ŭ is kept for grammar | `cfeb0f2` |
 | **current** | | see [verbs.md](verbs.md) |

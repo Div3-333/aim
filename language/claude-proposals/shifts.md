@@ -54,7 +54,7 @@ The columns follow from them:
 
 Taking a move away undoes it: devoicing turns doing back into a state, and losing the breath removes the other person.
 
-**Hardening cannot be heard at the end of a word any more (28 December 2026).** ă doubles the last consonant of every word that ends in one ([sutras.md](../sutras.md)). It can still be heard before a suffix: *guṅkka* against *guṅka*. Either it is dropped as a shift, or it is used only there.
+**Where hardening can be heard (28 December 2026).** A light root shows it: *gukă* against *gukkă*. A heavy one does not, because its last consonant is doubled anyway: *gūkkă* is both ([sutras.md](../sutras.md)). Before a suffix it is always heard: *guṅkka* against *guṅka*.
 
 **Hardening** (doubling the last consonant): done **fully**, to the end. The sound is held, then released.
 
