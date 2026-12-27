@@ -8,6 +8,6 @@
 | [added-sounds.md](added-sounds.md) | meanings for the 21 added sounds |
 | [shifts.md](shifts.md) | what each shift means, and 100 forms from eight things |
 | [roots.md](roots.md) | reading the five places, the order of the old sets, how many roots, two examples |
-| [sutra-4-fixes.md](sutra-4-fixes.md) | small fixes for the founder's nasal form of sutra 4, with a test |
+| [sutra-4-fixes.md](sutra-4-fixes.md) | small fixes for the founder's hardened form of sutra 4, with a test |
 | [sutra-4.md](sutra-4.md) | two older versions of the infix, with a test |
 | [joining.md](joining.md) | suffixes and shifts, limits on sandhi, linking vowels, four ways to join two roots |

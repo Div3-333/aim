@@ -1,0 +1,62 @@
+# History: every version, and why it changed
+
+Nothing is thrown away. The code beside each version is a commit that holds it. To see it in full, open `https://github.com/Div3-333/aim/commit/` followed by the code.
+All of this happened on 27 December 2026.
+
+## Sutra 4, the infix
+Shown with *tap* and *ata* in the root *guk*. "Clashes" are test words with two readings. The tests grew stricter over time, so compare counts only inside one row.
+
+| | Whose | Slot 1, slot 2 | Vowel first | Clashes | Why it was replaced | Commit |
+|---|---|---|---|---|---|---|
+| 1 | founder | gtapḥk, gutapḥk | gatok, by sandhi | 206,656 of 894,752 | the root's vowel was removed, so *guk* and *gak* fell together; ḥ had no vowel to carry it; *gatok* looked like a root | `0247299` |
+| 2 | Claude | gtapuḥk, gutapuḥk | gataruk | 0 of 483,360 | the founder: "it produces unpronounceable words" | `0247299` |
+| 3 | Claude | gŭtappuk, gutappuk | gataʔuk, guʔatak | 0 of 1,017,632 | never accepted; slots 1 and 2 differ only in ŭ and u | `e24475d` |
+| 4 | ChatGPT | gatappuk, gutappuk | left open | 0 of 1,212,704 | it inspired form 5; the borrowed vowel, a, is not the root's own | `53328b1` |
+| 5 | founder | gutappuk, gutapuḥk | gatok, gvatak | 53,109 of 1,833,009 | long roots and infixes clashed, and vowels melted together | `a6281e6` |
+| 6 | founder | guḥtappuḥk, guḥtapuḥk | gaḥtoḥk, gḥvaḥtak | 21,789 of 1,869,351 | without the doubling, slots 1 and 2 were the same word (481,059 clashes); ḥ stood after a consonant; the founder had a better idea before it was written up | this page only |
+| 7 | founder | guḥtappuk, gutapuḥk | gataʔuk, guʔatak | 37,179 of 1,985,721 | replaced by the founder's nasal form, which had fewer clashes on the same test (30,534 against 38,148) | `8393ac3` |
+| 8 | founder | guntappuk, gutapuḥk | gataʔuk, gunnatak | 30,534 of 1,822,458 | a nasal before a consonant already marks a prefix (sutra 3), so it had two jobs | `7e69f78` |
+| **9** | **founder** | **guttappuk, gutapuḥk** | **gataʔuk, gunnatak** | 30,534 of 1,822,458 | **current** | see [sutras.md](sutras.md) |
+
+**The shapes, as the founder wrote them** (h is visarga, ? the glottal stop, n a nasal)
+
+| | Consonant first: slot 1, slot 2 | Vowel first: slot 1, slot 2 |
+|---|---|---|
+| 1 | CC(VCh)V[remove]C | C(VCV)[sandhi]VC |
+| 5 | C(VCVCC)VC, CV(CVCVh)C | C(VCV)VC, CV(VCV)C |
+| 6 | C(VhCVC)VhC, CV(hCVCVh)C | C(VhCV)VhC, ChV(VhCV)C |
+| 7 | C(VhCVC)VC, CV(CVCVh)C | C(VCV?)VC, CV(?VCV)C |
+| 8 | C(VnCVC)VC, CV(CVCVh)C | C(VCV?)VC, CV(nnVCV)C |
+| 9 | C(VC[harden]CVC)VC, CV(CVCVh)C | C(VCV?)VC, CV(nnVCV)C |
+
+What never changed: the four slots, the layer each one changes, and that bliss is closed to infixes.
+
+## Sutra 1
+
+| Version | Why it changed | Commit |
+|---|---|---|
+| any one-syllable word closed by ṁ takes the full vowel (*kaiṁ* too) | the founder: not when it starts with a consonant or has a single vowel | `4a09030` |
+| only words that begin with a joined vowel | the founder: only when a, i or u, and ṁ join all at once, so that *eṁ* and *oṁ* can exist | `13731f5` |
+| ai and au exist nowhere else, so a + e = e | Claude went too far; the founder kept Sanskrit's a + e = ai | `f318b8e` |
+| **current** | | `e1d35de` |
+
+## Sounds and vowels
+
+| Version | Why it changed | Commit |
+|---|---|---|
+| i is creation and expansion | expansion was given to u, so that each vowel has its own work | `13731f5` |
+| a long vowel stays whole before another vowel, with a glide (ā + i = āyi) | the founder: not needed | `fd7f68f` |
+| ĕ and ŏ one beat, e and o two | the founder: half a beat, one beat, and ai and au two | `c648842` |
+| x and f are letters | the founder: they are shapes of ḥ | `c648842` |
+| the deep row q, ħ, ʕ, ʔ; the gum row ṟ, ṉ | the founder set new rows: ʔ q γ ġ ʕ, and ṯ, ḏ, ṉ; ħ moved to the hisses and ṟ to the holders | `c648842` |
+| two gaps in the gum row, no partner for v, none for ṣ | the founder asked for a full grid: ṯh, ḏh, w and ẓ were added | `f4ffb5c` |
+| kṣ counted as a letter | the founder: it is a joined pair | `f4ffb5c` |
+| ʔ may start a root | the founder: ʔ, ṁ and ḥ are forbidden in a root | this page only |
+
+## Grammar and joining (all Claude's proposals)
+
+| Version | Why it changed | Commit |
+|---|---|---|
+| a, i and u swap to show past, future and present | the founder prefers ablaut here; to be rebuilt | `d3aab20` |
+| a compound joins with o when two consonants are the same | ŭ was clearer in the test of form 5 | `e24475d` |
+| every compound joins with ŭ | not needed after form 7; now only before a root that starts with a nasal | `a6281e6` |

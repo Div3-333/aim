@@ -80,4 +80,4 @@ Read in Sanskrit Wikisource copies. Translations are ours.
 The word is right: *homorganic* means made in the same place as its neighbour. ṁ becomes ṅ before k, ñ before c, n before t and m before p. At the end of a word there is no neighbour, so it rests as m. It is written **ṁ** so that it is never confused with the plain sound m, which will have its own meaning.
 
 ## Working together
-One question at a time, on its own branch. The founder decides, and only decisions go on these pages. Open ideas go in the folder of whoever made them. Older versions of every page are in the git history. The Grammar Atlas in the rest of this repository is the evidence: what real languages do.
+One question at a time, on its own branch. The founder decides, and only decisions go on these pages. Open ideas go in the folder of whoever made them. Every earlier version, with the reason it changed, is in [history.md](history.md). The Grammar Atlas in the rest of this repository is the evidence: what real languages do.

@@ -21,7 +21,7 @@ The founder chose Sanskrit sandhi here. Two limits are suggested:
 | **suffix** | guk + a + tap = guṅatap | a nasal, then a vowel | the second says what the first is for |
 | **infix** | g(tap)uk = gŭtappuk | a doubled consonant | the inner root changes one layer of the outer one |
 
-- **The linking o** (proposed): if a compound would bring two of the same consonant together, o goes between them: *tap + puk* = **tapopuk**. Otherwise it would look like an infix. Indo-European compounds link with *-o-* too\*.
+- **The linking o** (overtaken: see fix 3 in [sutra-4-fixes.md](sutra-4-fixes.md)): if a compound would bring two of the same consonant together, o goes between them: *tap + puk* = **tapopuk**. Otherwise it would look like an infix. Indo-European compounds link with *-o-* too\*.
 - **The linking a** (proposed): a prefix must end in a vowel to carry ṁ, and a suffix must start with one. When a whole root is used, a (source) fills the place.
 - How each kind of compound is read is still to be worked out.
 
