@@ -13,7 +13,7 @@ So wherever one is heard, it is grammar and not part of the idea. Four of them h
 | ĭ, or the y it becomes | the edge of an infix (sutra 4); at the end of a noun, a call ([nouns.md](nouns.md)) |
 | ʔ | the edge of an infix, where two vowels would meet (sutra 4); in a verb, "no object", and the a of a grade held apart ([verbs.md](verbs.md)) |
 | ʕ | not, at the front of a verb ([verbs.md](verbs.md)) |
-| ŭ | the end of a heavy last syllable (sutra 4), the join in every compound, and the vowel of a noun without case ([nouns.md](nouns.md)) |
+| ŭ | the join in every compound, and the vowel of a noun without case ([nouns.md](nouns.md)) |
 
 **Free for new jobs:** ḥ, q, γ and ġ. (ḥ marked infixes in earlier forms of sutra 4.)
 
@@ -30,6 +30,9 @@ So wherever one is heard, it is grammar and not part of the idea. Four of them h
 - **ă has no meaning.** It always comes, so it tells the listener nothing new. These pages leave it out in writing for the same reason **(reading)**.
 - **It is not the suffix *-a*.** A suffix also puts a nasal in the root: *guk* with *-a* is *guṅka*, and never *guka*. So even if ă is heard as a full a, the words stay apart.
 - ṁ and ḥ are not counted as consonants here **(reading)**. In Sanskrit they belong to the vowel before them, so *aiṁ* stays *aiṁ*.
+- **A heavy ending also doubles its consonant** (sutra 4, step 4): *guytapĭk* becomes **guytapĭkkă**. Here both are written, because the doubling changes the word.
+- **ar, ār, al and āl take ă at the end of a word too:** *kakantară*. They are not doubled **(reading)**. Before ṁ they keep ŭ: *kârŭṅguk*.
+- **ŭ is no longer used just to close a word.** It is kept for grammar: at the end of a word it always means a noun without case.
 - Inside a compound nothing changes: ŭ is the join there.
 - ă is forbidden in a root, like the nine sounds above.
 
@@ -123,7 +126,7 @@ The end of the word tells them apart: a root ends in a consonant, a suffix in a 
 | 1 | **Mark both ends of the infix with ĭ.** Where its own vowel would meet a vowel of the root, use ʔ instead | ĭtapĭ | ĭataʔ, ʔataĭ |
 | 2 | **Put it in its slot** | g + ĭtapĭ + uk, gu + ĭtapĭ + k | g + ĭataʔ + uk, gu + ʔataĭ + k |
 | 3 | **Where ĭ meets a vowel,** it lengthens to i and then glides to y: ĭ + V = yV, V + ĭ = Vy | gĭtapyuk, guytapĭk | gyataʔuk, guʔatayk |
-| 4 | **If the word ends in ĭ (or its y) and a consonant,** that syllable is heavy, so add ŭ | guytapĭkŭ | guʔataykŭ |
+| 4 | **If the word ends in ĭ (or its y) and a consonant,** that syllable is heavy, so double the consonant and add ă | guytapĭkkă | guʔataykkă |
 
 **The shapes for all four slots.** Slots 3 and 4 work like 1 and 2:
 
@@ -135,16 +138,16 @@ The end of the word tells them apart: a root ends in a consonant, a suffix in a 
 | Root | Slot | Infix | Put in | Word |
 |---|---|---|---|---|
 | guk | 1, body | tap | g + ĭtapĭ + uk | **gĭtapyuk** |
-| guk | 2, breath | tap | gu + ĭtapĭ + k | **guytapĭkŭ** |
+| guk | 2, breath | tap | gu + ĭtapĭ + k | **guytapĭkkă** |
 | gutak | 3, mind | kap | gut + ĭkapĭ + ak | **gutĭkapyak** |
-| gutak | 4, wisdom | kap | guta + ĭkapĭ + k | **gutaykapĭkŭ** |
+| gutak | 4, wisdom | kap | guta + ĭkapĭ + k | **gutaykapĭkkă** |
 | guk | 1, body | tapal | g + ĭtapalĭ + uk | **gĭtapalyuk** |
-| guk | 2, breath | tapal | gu + ĭtapalĭ + k | **guytapalĭkŭ** |
+| guk | 2, breath | tapal | gu + ĭtapalĭ + k | **guytapalĭkkă** |
 | guk | 1, body | ata | g + ĭataʔ + uk | **gyataʔuk** |
-| guk | 2, breath | ata | gu + ʔataĭ + k | **guʔataykŭ** |
+| guk | 2, breath | ata | gu + ʔataĭ + k | **guʔataykkă** |
 | gutak | 3, mind | ata | gut + ĭataʔ + ak | **gutyataʔak** |
-| gutak | 4, wisdom | ata | guta + ʔataĭ + k | **gutaʔataykŭ** |
-| guk | 1 and 2 | tap, ata | g + ĭtapĭ + u + ʔataĭ + k | **gĭtapyuʔataykŭ** |
+| gutak | 4, wisdom | ata | guta + ʔataĭ + k | **gutaʔataykkă** |
+| guk | 1 and 2 | tap, ata | g + ĭtapĭ + u + ʔataĭ + k | **gĭtapyuʔataykkă** |
 
 **What the listener hears:** a mark at each end, like a pair of brackets.
 

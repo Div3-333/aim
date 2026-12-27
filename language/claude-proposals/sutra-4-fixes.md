@@ -10,12 +10,12 @@ A y after ai or i, before a consonant, is hard to hear. So in slots 2 and 4 thes
 
 | Root | Word | Sounds like |
 |---|---|---|
-| gak, gaik | gaytapĭkŭ, gaiytapĭkŭ | both *gaitapĭkŭ* |
-| gik, gīk | giytapĭkŭ, gīytapĭkŭ | both *gītapĭkŭ* |
+| gak, gaik | gaytapĭkkă, gaiytapĭkkă | both *gaitapĭkkă* |
+| gik, gīk | giytapĭkkă, gīytapĭkkă | both *gītapĭkkă* |
 
 In writing they are always different. In speech, roots that differ only by a and ai, or by i and ī, meet in these two slots.
 
-**Gemini's answer** ([sutra-4-ear.md](../gemini-proposals/sutra-4-ear.md), part 1): use ʔ instead of y after a front vowel (i, ī, e, ai) and before a consonant. Then *gak* gives *gaytapĭkŭ* and *gaik* gives *gaiʔtapĭkŭ*. Tested in the test below: still 0 words with two readings of 2,896,920, and ay and ai no longer meet. **The founder: not now** (27 December 2026). Aim is for people trained in languages, who can hear ay and ai + y apart.
+**Gemini's answer** ([sutra-4-ear.md](../gemini-proposals/sutra-4-ear.md), part 1): use ʔ instead of y after a front vowel (i, ī, e, ai) and before a consonant. Then *gak* gives *gaytapĭkkă* and *gaik* gives *gaiʔtapĭkkă*. Tested in the test below: still 0 words with two readings of 2,896,920, and ay and ai no longer meet. **The founder: not now** (27 December 2026). Aim is for people trained in languages, who can hear ay and ai + y apart.
 
 ## How it was tested
 `python3 language/claude-proposals/tests/sutra4.py`

@@ -35,6 +35,8 @@ Shown with *tap* and *ata* in the root *guk*. "Clashes" are test words with two 
 | 11 | the same | C(VCV)?VC, CV(?VCV)C |
 | 12 | the same | C(iVCV?)VC, CV(?VCVi)C |
 
+**The ending (28 December 2026).** Form 12 closed a heavy last syllable with ŭ (*guytapĭkŭ*). The founder changed it to a doubled consonant and ă (*guytapĭkkă*): easier to say, and ŭ is kept for grammar. Last page with the old ending: `cfeb0f2`.
+
 What never changed: the four slots, the layer each one changes, and that bliss is closed to infixes.
 
 ## Sutra 1
@@ -105,6 +107,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | respect is one of the optional suffixes | the founder: pitch honours everyone, the plural honours the one talked about, and the suffix is kept for royal and divine favour | `1a9a2c0` |
 | a verb takes a subject and an object only, each a consonant and a vowel | the founder: extra persons and hollow roots are allowed, for poetry and emphasis | `1a9a2c0` |
 | 71 sounds, and a word may end in a bare consonant | the founder: that sounds abrupt. ă, an a of half a beat, is added, so 72 sounds | `6d911b5` |
+| ar, ār, al and āl take ŭ at the end of a word | ă does this now, and ŭ is kept for grammar | `cfeb0f2` |
 | **current** | | see [verbs.md](verbs.md) |
 
 ## Nouns

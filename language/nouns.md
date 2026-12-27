@@ -70,8 +70,8 @@ The higher grades of the same vowel show how much. Each grade keeps the meaning 
 | Grade | Meaning of the name | Adjective (ŏ) | | Adverb (r̥) | |
 |---|---|---|---|---|---|
 | *guna* | quality | **guṅkŭto** | hot | **guṅkŭtr̥̄** | hotly |
-| *vriddhi* | growth | **guṅkŭtaʔŏ** | very hot | **guṅkŭtarŭ** | very hotly |
-| *adhika*, long a | surplus | **guṅkŭtāʔŏ** | hotter | **guṅkŭtārŭ** | more hotly |
+| *vriddhi* | growth | **guṅkŭtaʔŏ** | very hot | **guṅkŭtară** | very hotly |
+| *adhika*, long a | surplus | **guṅkŭtāʔŏ** | hotter | **guṅkŭtāră** | more hotly |
 | *adhika*, long vowel | its mirror | **guṅkŭtaʔo** | less hot | **guṅkŭtrā** | less hotly |
 | *ati* | beyond | **guṅkŭtāʔo** | hottest | **guṅkŭtārā** | most hotly |
 
