@@ -231,7 +231,7 @@ Not, auxiliary, prefix and suffix still work.
 
 - The consonant agrees with the noun in person and number, and the pitch in gender.
 - The person is joined **without ṁ,** because it stands where the copied syllable stood.
-- **A describer always keeps its pitch** (28 December 2026). It is the one place where gender must be said. Without it, *kakanta* is both "having done" and a describer for me, and *takanta* is both a describer and the root takat with *-a*.
+- **A describer always keeps its pitch** (28 December 2026). So do hollow roots and extra persons (section 12). Without it, *kakanta* is both "having done" and a describer for me, and *takanta* is both a describer and the root takat with *-a*.
 - *kakanta* and *kâkanta* differ only in pitch. So do *takanta*, the root takat with the suffix *-a*, and *tâkanta*, a describer.
 - **The vowel at the end shows tense and grade, always.** Its grade is the same as the person's: passive with passive, plain with plain. One rule for every form, with or without a person.
 
