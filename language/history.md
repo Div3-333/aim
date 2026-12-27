@@ -46,6 +46,13 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | ai and au exist nowhere else, so a + e = e | Claude went too far; the founder kept Sanskrit's a + e = ai | `f318b8e` |
 | **current** | | `e1d35de` |
 
+## Sutra 2
+
+| Version | Why it changed | Commit |
+|---|---|---|
+| the last consonant **becomes** the nasal: guk and gug both give guṅ- | the shift on the last consonant was lost before a suffix. The founder put the nasal in front of it instead | `63b1a81` |
+| **current:** guk gives guṅk-, gug gives guṅg- | | see [sutras.md](sutras.md) |
+
 ## Sounds and vowels
 
 | Version | Why it changed | Commit |
@@ -80,4 +87,5 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 |---|---|---|
 | the root's first vowel shows tense, and its grade shows aspect; seven vowels, four grades (the founder) | five pairs of forms fell together, and the root's vowel lost its own meaning. On 28 December the founder moved the vowels to the subject and object, and added *adhika* | `a62d213` |
 | the vowels of the subject and object, five grades, with no meanings yet | the founder added the whole system around it: persons, number, gender by pitch, tenses, voice, not, auxiliaries, forms without a person | `80e67f3` |
+| the seven tenses, not yet matched to vowels | the founder accepted the pairs | `63b1a81` |
 | **current** | | see [verbs.md](verbs.md) |

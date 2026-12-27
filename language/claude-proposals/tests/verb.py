@@ -1,6 +1,7 @@
 """The whole verb (the founder's system, 28 December 2026): (not)-subject-object-(aux)-(prefix)-root-(suffix), and forms without a person.
 Run: python3 language/claude-proposals/tests/verb.py PART   (PART: people = every subject with every object; slots = all slots, with fewer people;
-norepeat = slots again, but no root repeats its first consonant as its second)
+norepeat = slots again, but no root repeats its first consonant as its second;
+anysuffix, vowelsuffix = norepeat again, with suffixes of any shape, or only ones that end in a vowel)
 Letters: K C T = kh ch th; 9 5 n m M = the nasal before the k, c, t, p row and before the rest; ' = long; R L = the vowels r and l; E O = short e and o, e o = one beat;
 q = glottal stop; A = ayin; I Y = half-beat i and u; 1 2 3 = raised, falling and low pitch, written after the first vowel."""
 import collections as C,re,sys
@@ -17,7 +18,7 @@ nas=lambda c:ROW.get(c,'M')
 pre=lambda p,w:p+('Y' if p[-1] in 'rl' else '')+nas(w[0])+w
 pitch=lambda s,g:re.sub(r"([aiuRLEOeo]'?)",lambda m:m[1]+g,s,count=1)
 PEOPLE=[c+pitch(s,g) for c in 'kKgcCjtTd' for s in G.values() for g in '123'];NOBODY=['q'+s for s in G.values()]
-SUF={'k':'9','g':'9','t':'n','s':'sn'}
+suf=lambda w:w+'n' if w[-1] in 'srlv' else w[:-1]+nas(w[-1])+w[-1]             # guk, gu9k-; tis, tisn-
 def put(a,x,b):return a+('y' if isv(a[-1]) else 'I')+x+('y' if isv(b[0]) else 'I')+b if not isv(x[0]) else a+('q' if isv(a[-1]) else 'y')+x+('q' if isv(b[0]) else 'y')+b
 end=lambda w:w+('Y' if re.search(f'I[^{VOW}]$|[^{VOW}]{{2}}$',w) else '')
 def run(part):
@@ -31,11 +32,11 @@ def run(part):
             y=pre(o,'guk')
             for s in PEOPLE:add(pre(s,y),s,o)
     else:
-        roots=['guk','kat','tis','gutak','kukat','tatis','nak'];roots=[r for r in roots if part!='norepeat' or len(r)==3 or r[0]!=r[2]];AUX=['','gama','tasa'];PRE=['','pa','ti'];S=PEOPLE[::41];O=PEOPLE[5::67]+NOBODY[::9]
+        roots=['guk','kat','tis','gutak','kukat','tatis','nak']+(['pak','gug','pis','tisat','pakit'] if 'suffix' in part else []);roots=[r for r in roots if part=='slots' or len(r)==3 or r[0]!=r[2]];Z=('a','at','ik') if part=='anysuffix' else ('a','ati');AUX=['','gama','tasa'];PRE=['','pa','ti'];S=PEOPLE[::41 if 'suffix' not in part else 83];O=PEOPLE[5::67 if 'suffix' not in part else 151]+NOBODY[::9]
         def stems(r,redup=False):
             yield r,(r,)
-            yield r[:-1]+SUF[r[-1]]+'a',(r,'suffix')
-            if not redup:yield put(r[:1],'pit',r[1:]),(r,'infix 1');yield put(r[:2],'ata',r[2:]),(r,'infix 2')
+            yield from ((suf(r)+z,(r,'suffix',z)) for z in Z)
+            if not redup:yield put(r[:1],'pit',r[1:]),(r,'infix 1');yield put(r[:2],'ata',r[2:]),(r,'infix 2');yield suf(put(r[:2],'pit',r[2:]))+Z[1],(r,'infix 2','suffix')
         def front(w):
             for a in AUX:
                 for p in PRE:
@@ -54,7 +55,7 @@ def run(part):
                     for x,f in front(r[0]+v+('Y' if v[-1] in 'rl' else '')+w):add(x,'no person',v,f,*t);add('Aa'+x,'not','no person',v,f,*t)
         for a in roots:
             for b in roots:add(a+b,'compound',a,b)
-        for c in '' if part=='norepeat' else 'gkt':
+        for c in '' if part!='slots' else 'gkt':
             for v in 'aiu':
                 for v2 in 'aiu':
                     for f in 'kts':add(c+v+c+v2+f,*(('bare word',c+v+c+v2+f)))
@@ -63,4 +64,4 @@ def run(part):
     print(part,f'| words {len(W):,} | two readings {len(bad):,}');[print('   ',len(l),n,l[:2]) for n,l in sorted(k.items(),key=lambda z:-len(z[1]))[:7]]
     hard=[w for w in W if re.search(f'[^{VOW}]{{3}}',w)];print('    three consonants together:',len(hard),hard[:3])
 if __name__=='__main__':
-    for p in sys.argv[1:] or ('people','slots','norepeat'):run(p)
+    for p in sys.argv[1:] or ('people','slots','norepeat','anysuffix','vowelsuffix'):run(p)

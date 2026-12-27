@@ -17,7 +17,8 @@
 | **suffix** | as in sutra 2 | optional |
 
 - Each piece in front of the root is joined with ṁ (sutra 3), which takes the shape of the sound after it.
-- **Why the person is in front:** a suffix turns the last consonant into a nasal (sutra 2), and its shift would be lost. A prefix leaves the root whole.
+- **The person stands in front of the root** (27 December 2026). A prefix leaves the root whole.
+- A suffix keeps the last consonant too, since the second form of sutra 2: *guk* + *-a* = *guṅka*, *gug* + *-a* = *guṅga*.
 
 ## 2. Who: the consonant of the subject and object
 **The row says the person. The column says the number.**
@@ -45,9 +46,17 @@ Aim has grammatical tone, with the three pitches of the Veda.
 ## 4. Tense: which vowel
 The seven vowels a, i, u, r̥, l̥, ĕ, ŏ (the Semitic shift) are the seven tenses:
 
-**perfect, aorist, past, present, future, periphrastic, optative.**
+| Vowel | It means | Tense | Sanskrit *lakara* |
+|---|---|---|---|
+| **a** | source, where it came from | **past** | *laṅ* |
+| **u** | unfolding | **present** | *laṭ* |
+| **i** | will | **future** | *lṛṭ* |
+| **r̥** | a flash, all at once | **aorist**: it happened, once | *luṅ* |
+| **l̥** | stillness | **perfect**: it is done and stands | *liṭ* |
+| **ĕ** | a with i, will at the source | **optative**: may it be. Compare Sanskrit *bhavet* | *liṅ* |
+| **ŏ** | a with u, unfolding from a source | **periphrastic** | *luṭ*, if the periphrastic future is meant **(reading)** |
 
-Which vowel is which tense is not settled yet.
+Nothing here has to be learned by heart: each tense is what its vowel already means. Of Panini's ten *lakaras*, seven are these. The command (*loṭ*) is a prefix in Aim, and the conditional (*lṛṅ*) a suffix. The Vedic *leṭ* is left out.
 
 The vowels of the subject and object **need not agree**, so one word can mix two of these.
 
@@ -99,11 +108,11 @@ For "having done", "while doing" and the like:
 The vowel can then show tense and grade, as it does in the subject **(reading)**. Not, auxiliary, prefix and suffix still work.
 
 ## 11. Built step by step
-The root *guk* is only a stand-in, and so are the vowel u (its tense is not settled), the auxiliary *gam* and the prefix *pa-*.
+The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix *pa-*.
 
 | Who and what | Pieces | Word |
 |---|---|---|
-| I (m.), her | kú + ṁ + tù + ṁ + guk | **kúntùṅguk** |
+| I (m.), her, present | kú + ṁ + tù + ṁ + guk | **kúntùṅguk** |
 | the same, not | ʕa + kú + ṁ + tù + ṁ + guk | **ʕakúntùṅguk** |
 | I (m.), no object | kú + ṁ + ʔu + ṁ + guk | **kúṁʔuṅguk** |
 | you two (f.), them (n.) | chù + ṁ + du̱ + ṁ + guk | **chùndu̱ṅguk** |
@@ -114,11 +123,10 @@ The root *guk* is only a stand-in, and so are the vowel u (its tense is not sett
 *gama* is *gam* with a linking a, so that ṁ has a vowel to stand on. The linking a is [Claude's proposal](claude-proposals/joining.md). The passive uses aū here only as an example.
 
 ## 12. Still open
-1. Which vowel is which tense.
-2. What the vowel of the **object** shows, if the subject's vowel shows the tense.
-3. Which *adhika* is passive and which is causative.
-4. Which grade is which: modal, switch reference, wanting, strongly.
-5. The sounds of the auxiliary roots, the command prefix and the six kinds of suffix.
+1. What the vowel of the **object** shows, if the subject's vowel shows the tense.
+2. Which *adhika* is passive and which is causative.
+3. Which grade is which: modal, switch reference, wanting, strongly.
+4. The sounds of the auxiliary roots, the command prefix and the six kinds of suffix.
 
 Proposals for these, and problems found in testing, are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
 

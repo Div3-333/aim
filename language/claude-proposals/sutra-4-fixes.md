@@ -3,6 +3,7 @@
 **Not accepted. These are Claude's ideas, kept here until the founder says yes.** The rule is in [sutras.md](../sutras.md). ĭ at the open end of a vowel-first infix was accepted on 27 December 2026 and is now part of it. So was the rule that ĭ never stands in a root.
 
 ## One small limit
+**A better way, since sutra 2 changed (28 December 2026):** if every suffix ends in a vowel, *tasnat* can only be the compound, and this limit is not needed. See [verb-vowels.md](verb-vowels.md).
 
 | Limit | Why |
 |---|---|

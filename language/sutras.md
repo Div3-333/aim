@@ -20,16 +20,20 @@ So wherever one is heard, it is grammar and not part of the idea. Four of them h
 ## Sutra 1. The first words
 See [README.md](README.md): a + i + ṁ, all at once, is **aiṁ**; a + u + ṁ is **auṁ**.
 
-## Sutra 2. The suffix (decided 27 December 2026)
-*In a root, a nasal never stands alone in the middle (C2 of C1V1C2V2C3). Before a suffix, the last consonant of the root becomes a nasal.*
+## Sutra 2. The suffix (the founder's second form, 28 December 2026)
+*Before a suffix, a nasal goes in just in front of the root's last consonant. The consonant itself stays as it is. In a root, a nasal never stands alone in the middle (C2 of C1V1C2V2C3).*
 
-| Root | Last consonant becomes | With a suffix, here -at |
+| Root | With the nasal | With a suffix, here -a |
 |---|---|---|
-| guk | guṅ | guṅ-at |
-| gut | gun | gun-at |
-| gup | gum | gum-at |
+| guk | gu**ṅ**k | guṅk-a |
+| gug | gu**ṅ**g | guṅg-a |
+| gut | gu**n**t | gunt-a |
+| gup | gu**m**p | gump-a |
 
-- **What the listener knows:** one nasal between two vowels means *this word has a suffix, and the root ends here*.
+- **The nasal takes the row of the consonant after it,** as ṁ does everywhere.
+- **Why it changed:** in the first form the last consonant *became* the nasal, so *guk* and *gug* both gave *guṅ-*. Now the shift is kept.
+- Sanskrit does the same inside some roots: *yuj*, join, gives *yuñj-*. Indo-European has this nasal infix too (general knowledge; still needs a cited source).
+- **Watch:** a nasal and a consonant are also the sign of a prefix (sutra 3). See "The two signals together".
 
 ## Sutra 3. The prefix (decided 27 December 2026)
 *A prefix joins its root through ṁ: prefix + ṁ + C1 + the rest of the root.*
@@ -45,16 +49,18 @@ See [README.md](README.md): a + i + ṁ, all at once, is **aiṁ**; a + u + ṁ 
 
 ## The two signals together
 
-| Heard in the middle | It means |
-|---|---|
-| a nasal, then a consonant | a prefix ends here |
-| a nasal, then a vowel | a suffix starts here |
-| no nasal | a bare root |
+| Heard | What follows the nasal | It means |
+|---|---|---|
+| saṅ-**guk** | a whole root, ending in a consonant | *sa-* is a prefix |
+| gu(ṅ)k-**a** | the root's last consonant, then a suffix | *-a* is a suffix |
+| guk | no nasal | a bare root |
 
-Both at once: *sa + guk + at* = **saṅguṅat**.
+Both at once: *sa + guk + a* = **saṅguṅka**.
+
+**One case is still open:** a suffix that ends in a consonant. *guṅkat* could be guk with *-at*, or *gu-* on the root kat. A proposal is in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
 
 ## Roots that end in a holder or a hiss (decided 27 December 2026)
-*They keep their sound and add n before a suffix. The n follows Sanskrit sandhi, such as RUKI.*
+*They keep their sound and add n after it, before a suffix. The n follows Sanskrit sandhi, such as RUKI.*
 
 | Root ends in | Becomes | With -a |
 |---|---|---|
@@ -133,6 +139,8 @@ The first test did find 480 clashes that have nothing to do with infixes: *tasna
 **Every earlier form,** with the reason it was replaced, is in [history.md](history.md).
 
 ## How sutras 2 and 3 were tested
+**This test is of the first form of sutra 2.** The second form (28 December 2026) is tested with the whole verb: `python3 language/claude-proposals/tests/verb.py vowelsuffix`, 218,560 words, 0 with two readings when every suffix ends in a vowel.
+
 `python3 language/tests/word_edges.py` builds every root, prefixed word and suffixed word from a small set of sounds, and counts the words with two readings.
 
 | Rules | Words | With two readings |

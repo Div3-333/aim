@@ -18,7 +18,7 @@ Ideas for how to read the places are in [claude-proposals/roots.md](claude-propo
 | **Never** | ṁ, ḥ, ĭ, ŭ | they join things |
 | **Never** | the deep row: ʔ q γ ġ ʕ | kept for grammar |
 | **Not as C2 of CVCVC** | y | y is what ĭ becomes at the edge of an infix |
-| **Not as C2 of CVCVC** | a nasal: ṅ ñ ṇ ṉ n m | sutra 2: a lone nasal in the middle marks a suffix |
+| **Not as C2 of CVCVC** | a nasal: ṅ ñ ṇ ṉ n m | sutra 2 |
 | **Allowed** | ĕ and ŏ | Dravidian roots have short e and o |
 | **Allowed** | every other vowel, long or joined, and every other consonant | see "Shifted sounds" |
 
