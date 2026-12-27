@@ -63,7 +63,7 @@ Two grades at once: join them with a glide, *kū̂vāu-*, I want to be ...
 | two ideas in one | root + ă + root | **tapăgguk** |
 | a prefix | prefix + ṁ + root | **saṅguk** |
 | an infix | goes in right after the layer it changes, and never touches bliss | **gĭtapyuk**, body; **guytapĭkkă**, breath |
-| more hot than | *adhika* of ŏ, with ĕ on the other noun | **guṅkŭtāhŏ**, hotter |
+| hotter than ... | *adhika* of ŏ, with ĕ on the other noun | **guṅkŭtāhŏ**, hotter |
 
 For poetry: extra persons after the object (*-tî-*, for him), and hollow roots such as g-k in a person's place.
 
