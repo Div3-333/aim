@@ -7,7 +7,7 @@
 - Each place in the root is a layer of being, from the body to bliss.
 - CVC roots can take prefixes, infixes and suffixes (see [sutras.md](sutras.md)).
 - Only the last consonant shifts for grammar (see [shifts.md](shifts.md)).
-- ʔ, ṁ and ḥ are forbidden in a root. They mark where something is joined (see [sutras.md](sutras.md)).
+- ʔ, ṁ, ḥ and ĭ are forbidden in a root. They mark where something is joined (see [sutras.md](sutras.md)).
 
 Ideas for how to read the places are in [claude-proposals/roots.md](claude-proposals/roots.md).
 

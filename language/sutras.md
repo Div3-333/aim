@@ -2,8 +2,8 @@
 
 Places in a root are named **C1 V1 C2 V2 C3**.
 
-## The three marks (decided 27 December 2026)
-*The glottal stop ʔ, anusvara ṁ and visarga ḥ are forbidden in a root.*
+## The four marks (decided 27 December 2026)
+*The glottal stop ʔ, anusvara ṁ, visarga ḥ and the half-beat ĭ are forbidden in a root.*
 
 So wherever one is heard, something has been joined:
 
@@ -126,7 +126,7 @@ Both at once: *sa + guk + at* = **saṅguṅat**.
 | one infix, two in a short root, prefixes, suffixes and compounds | 2,896,440 | 0 |
 | up to four infixes in one root, a smaller set of sounds | 1,269,608 | 0 |
 
-The first test did find 480 clashes that have nothing to do with infixes: *tasnat* could be the compound tas + nat, or tas with the suffix *-at*. That, and whether ĭ may stand in a root (the tests assume not), are still open: see [claude-proposals/sutra-4-fixes.md](claude-proposals/sutra-4-fixes.md). How it was tested is there too.
+The first test did find 480 clashes that have nothing to do with infixes: *tasnat* could be the compound tas + nat, or tas with the suffix *-at*. That is still open: see [claude-proposals/sutra-4-fixes.md](claude-proposals/sutra-4-fixes.md). How it was tested is there too.
 
 **Every earlier form,** with the reason it was replaced, is in [history.md](history.md).
 

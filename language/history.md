@@ -58,6 +58,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | two gaps in the gum row, no partner for v, none for ṣ | the founder asked for a full grid: ṯh, ḏh, w and ẓ were added | `f4ffb5c` |
 | kṣ counted as a letter | the founder: it is a joined pair | `f4ffb5c` |
 | 70 sounds | the founder added ĭ, so that infixes can be joined | `1f964e6` |
+| ĭ allowed in a root | the founder forbade it, so that ĭ always means an infix | `944b707` |
 | ʔ may start a root | the founder: ʔ, ṁ and ḥ are forbidden in a root | this page only |
 
 ## Grammar and joining (all Claude's proposals)

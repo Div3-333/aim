@@ -23,7 +23,7 @@ A long vowel is the same meaning, sustained.
 - In aiṁ and auṁ, sutra 1 goes straight to the sustained form.
 - This differs from Sanskrit, where e and o take two beats.
 - ŭ is the Tamil kutriyalugaram, and ĭ is its partner, the kutriyalikaram: a u and an i of half a beat.*
-- ĭ is used to join infixes (sutra 4).
+- ĭ is used to join infixes (sutra 4), and is forbidden in a root.
 
 ## Stops, with ḥ and ṁ worked out for each row
 ḥ (*visarga*) is release. ṁ (*anusvara*) is joining. Each takes the shape of the row that follows it, as in Sanskrit sandhi, so these are not extra letters.

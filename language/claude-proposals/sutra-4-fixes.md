@@ -1,15 +1,14 @@
 # Sutra 4: what is left to settle
 
-**Not accepted. These are Claude's ideas, kept here until the founder says yes.** The rule is in [sutras.md](../sutras.md). ĭ at the open end of a vowel-first infix was accepted on 27 December 2026 and is now part of it.
+**Not accepted. These are Claude's ideas, kept here until the founder says yes.** The rule is in [sutras.md](../sutras.md). ĭ at the open end of a vowel-first infix was accepted on 27 December 2026 and is now part of it. So was the rule that ĭ never stands in a root.
 
-## Two small limits
+## One small limit
 
-| | Limit | Why |
-|---|---|---|
-| 1 | **ĭ never stands in a root,** like ʔ, ṁ and ḥ | then ĭ always means an infix |
-| 2 | **A compound takes ŭ before a root that starts with a nasal:** tasŭnat | *tasnat* could be tas + nat, or tas with the suffix *-at*. This has nothing to do with infixes |
+| Limit | Why |
+|---|---|
+| **A compound takes ŭ before a root that starts with a nasal:** tasŭnat | *tasnat* could be tas + nat, or tas with the suffix *-at*. This has nothing to do with infixes |
 
-With these, **a root may start with a nasal.** The idea of forbidding that is no longer needed.
+With this, **a root may start with a nasal.** The idea of forbidding that is no longer needed.
 
 ## One thing to listen for
 A y after ai or i, before a consonant, is hard to hear. So in slots 2 and 4 these sound the same or nearly so:
@@ -28,7 +27,7 @@ In writing they are always different. In speech, roots that differ only by a and
 |---|---|---|---|
 | with ʔ only (form 11) | 2,849,784 | 47,136 | 0 |
 | with ĭ at the open end (now the rule) | 2,896,440 | 480, none with an infix | 1,296 |
-| **and with the two limits** | 2,896,920 | **0** | 1,296 |
+| **and with this limit** | 2,896,920 | **0** | 1,296 |
 | for comparison: by Sanskrit sandhi (form 10) | 2,712,768 | 131,088 | 0 |
 
 - **Sounds used:** t, s, y, and n at the start of roots and infixes; t, d, s, y at the end; a, i, u, ā, ai and o for the root's first vowel, and a, i, u for the others.
