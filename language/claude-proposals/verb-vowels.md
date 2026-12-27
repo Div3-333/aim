@@ -3,6 +3,8 @@
 **Not accepted. These are Claude's ideas, kept here until the founder says yes.** The forms are decided: see [verbs.md](../verbs.md).
 
 ## *Adhika*: which way the force goes
+**The founder has not decided yet** (28 December 2026).
+
 *Adhika* has a heavy side, and the heavy side can swap. So let it show **which way the action's force runs**:
 
 | Form | Heavy side | Force | Covers |

@@ -8,6 +8,7 @@
 | [added-sounds.md](added-sounds.md) | meanings for the added sounds (ĭ has none yet) |
 | [shifts.md](shifts.md) | what each shift means, and 100 forms from eight things |
 | [roots.md](roots.md) | reading the five places, the order of the old sets, how many roots, two examples |
+| [verb-coverage.md](verb-coverage.md) | what the verb covers from the seven families, and what has no place yet |
 | [verb-vowels.md](verb-vowels.md) | meanings for the vowels and grades of the subject and object, with a test |
 | [sutra-4-fixes.md](sutra-4-fixes.md) | one small limit left to settle around sutra 4, with a test |
 | [sutra-4.md](sutra-4.md) | two older versions of the infix, with a test |
