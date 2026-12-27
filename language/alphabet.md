@@ -55,7 +55,7 @@ The last row is a ladder and not the five elements:
 | v | व | water: flowing |
 
 k, kh, g and gh are the things themselves; l, v, r and y are what they do.
-**The sources differ on l and v.** Verse 7 lists air, fire, water, Indra, which would make l water and v earth. The seed sounds in the Shiva Svarodaya (209 to 212) give l to earth and v to water, and Tantraloka 3.79 ties ḷ to earth. Aim follows those two.
+**The sources differ on l and v.** Verse 7 lists air, fire, water, Indra, which would make l water and v earth. The seed sounds in the Shiva Svarodaya (209 to 212) give l to earth and v to water, and Tantraloka 3.79 ties ḷ to earth. **Decided (27 December 2026): l is earth and v is water.**
 
 ## ś ṣ s h kṣ: the five above
 The commentary on verse 7 names them, in order:
