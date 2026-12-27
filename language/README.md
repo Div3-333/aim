@@ -26,12 +26,20 @@ Status: first notes, 27 December 2026. Everything here is a proposal until it is
 - **What the listener gains:** a full ai or au closed by ṁ marks one of these first words. With a, i and u there are two: aiṁ and auṁ.
 - Panini's grammar opens with vriddhi too (1.1.1).
 
+**The first three vowels (27 December 2026).**
+
+| Vowel | Meaning | Energy |
+|---|---|---|
+| **a** | source, beginning | masculine |
+| **i** | the will to create, creation | feminine |
+| **u** | expansion, unfolding | dissolution |
+
 ## The name
 
 | Part | Meaning | Status |
 |---|---|---|
-| **a** | beginning, source; the masculine energy | proposed by the founder |
-| **i** | creation, expansion; the feminine energy | proposed by the founder |
+| **a** | beginning, source; the masculine energy | decided |
+| **i** | the will to create, creation; the feminine energy | decided |
 | **ṁ** | joining: the nasal that takes the place of the sound after it | proposed by the founder |
 | **aiṁ** | source and creation, joined: the first act of making | **decided:** the name, by sutra 1 |
 
@@ -45,13 +53,14 @@ Read in Sanskrit Wikisource copies. Translations are ours.
 | i | Ekakshara Kosha, 2 | i is Kama, desire; long ī is Lakshmi | partly: the goddess is the **long** ī |
 | i | Tantraloka 3.94 | *iccha*, the will, joined to a and ā. The usual reading is i | yes: the wish to create |
 | a and i | Tantraloka 3.190 to 191 | a and ā are the enjoyer, the god; iccha and the rest are the enjoyed, and so are his Shakti | yes: the masculine and feminine pair |
-| u | the usual name in this school is *unmesha*, opening out | expansion | **clash:** expansion sits on u, not i |
+| u | the usual name in this school is *unmesha*, opening out | expansion | yes, now that expansion is u's |
+| u | Ekakshara Kosha, 2 | u is Shankara (Shiva) | yes: Shiva is the one who dissolves |
+| u and m | the well known reading of a-u-m (not checked here yet) | dissolution is usually given to **m**, not u | **differs:** in Aim, ṁ joins |
 | aṁ | Ekakshara Kosha, 5 | aṁ is the highest Brahman | yes |
 | aiṁ | Woodroffe, Hymns to the Goddess (note) | the *vagbhava*, the seed of speech, of Sarasvati | yes: a fitting name for a language |
 
-### Two things to settle
-1. **i or u for expansion.** Proposal: i is the will to create, u is the opening out. Then a, i, u read as source, will, unfolding.
-2. **Masculine and feminine.** Proposal: two energies in the meaning of roots, not a gender every noun must carry. Sanskrit fits (deva, devī), but in Latin, Greek and Hebrew -a is often the feminine ending.
+### Still to settle
+1. **How the energies work.** Proposal: masculine, feminine and dissolution are energies in the meaning of roots, not genders every noun must carry. Sanskrit fits (deva, devī), but in Latin, Greek and Hebrew -a is often the feminine ending.
 
 ### The nasal
 The word is right: *homorganic* means made in the same place as its neighbour. ṁ becomes ṅ before k, ñ before c, n before t and m before p. At the end of a word there is no neighbour, so it rests as m. It is written **ṁ** so that it is never confused with the plain sound m, which will have its own meaning.
