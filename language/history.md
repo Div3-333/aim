@@ -81,7 +81,9 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 |---|---|---|
 | a, i and u swap to show past, future and present | the founder prefers ablaut here; to be rebuilt | `d3aab20` |
 | a compound joins with o when two consonants are the same | ŭ was clearer in the test of form 5 | `e24475d` |
-| every compound joins with ŭ | not needed after form 7; now only before a root that starts with a nasal | `a6281e6` |
+| every compound joins with ŭ | not needed after form 7; then only beside a nasal | `a6281e6` |
+| ŭ only after a nasal (Claude) | the founder: always, on 28 December. One rule instead of a special case | `d97b7de` |
+| **current:** ŭ in every compound | | see [sutras.md](sutras.md) |
 
 ## Verbs
 
@@ -90,4 +92,5 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | the root's first vowel shows tense, and its grade shows aspect; seven vowels, four grades (the founder) | five pairs of forms fell together, and the root's vowel lost its own meaning. On 28 December the founder moved the vowels to the subject and object, and added *adhika* | `a62d213` |
 | the vowels of the subject and object, five grades, with no meanings yet | the founder added the whole system around it: persons, number, gender by pitch, tenses, voice, not, auxiliaries, forms without a person | `80e67f3` |
 | the seven tenses, not yet matched to vowels | the founder accepted the pairs | `63b1a81` |
+| Claude's reading: the copied syllable takes a tense vowel (*kat*, *kukat*), and long roots may not repeat their first consonant | the founder: it copies the root's own vowel (*kakat*), and a root built that way simply means the same | `d97b7de` |
 | **current** | | see [verbs.md](verbs.md) |

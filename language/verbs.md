@@ -103,9 +103,12 @@ Uncertainty, questions, respect, how the speaker knows (evidentiality), because 
 ## 10. Forms without a person
 For "having done", "while doing" and the like:
 1. **Drop the subject and the object.**
-2. **Reduplicate, with a vowel:** the root's first consonant + a vowel, then the root **(reading)**. *guk* gives **guguk**.
+2. **Reduplicate:** copy the root's first consonant and **its own vowel** in front. *kat* gives **kakat**, *guk* gives **guguk**.
+3. **Add a vowel** at the end, as a suffix (sutra 2): *kakat* + *-a* = **kakanta** **(reading)**.
 
-The vowel can then show tense and grade, as it does in the subject **(reading)**. Not, auxiliary, prefix and suffix still work.
+Not, auxiliary, prefix and suffix still work.
+
+**A root built as *kakat* is the same word** as *kat* reduplicated, with the same meaning, just as *gug* is *guk* voiced. So it needs no ban, but it never gets a meaning of its own. *kukat* is a different root, because its two vowels differ.
 
 ## 11. Built step by step
 The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix *pa-*.
@@ -119,6 +122,7 @@ The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix
 | the same, with an auxiliary and a prefix | chù + ṁ + du̱ + ṁ + gama + ṁ + pa + ṁ + guk | **chùndu̱ṅgamampaṅguk** |
 | she, *adhika* passive, no object | tàū + ṁ + ʔu + ṁ + guk | **tàūṁʔuṅguk** |
 | no person | gu + guk | **guguk** |
+| no person, with a vowel | gu + guk + a | **guguṅka** |
 
 *gama* is *gam* with a linking a, so that ṁ has a vowel to stand on. The linking a is [Claude's proposal](claude-proposals/joining.md). The passive uses aū here only as an example.
 
@@ -126,7 +130,8 @@ The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix
 1. What the vowel of the **object** shows, if the subject's vowel shows the tense.
 2. Which *adhika* is passive and which is causative.
 3. Which grade is which: modal, switch reference, wanting, strongly.
-4. The sounds of the auxiliary roots, the command prefix and the six kinds of suffix.
+4. What the vowel at the end of a form without a person shows.
+5. The sounds of the auxiliary roots, the command prefix and the six kinds of suffix.
 
 Proposals for these, and problems found in testing, are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
 

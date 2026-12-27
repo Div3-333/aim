@@ -13,7 +13,7 @@ So wherever one is heard, it is grammar and not part of the idea. Four of them h
 | ĭ, or the y it becomes | the edge of an infix (sutra 4) |
 | ʔ | the edge of an infix, where two vowels would meet (sutra 4); in a verb, "no object", and the a of a grade held apart ([verbs.md](verbs.md)) |
 | ʕ | not, at the front of a verb ([verbs.md](verbs.md)) |
-| ŭ | the end of a heavy last syllable (sutra 4) |
+| ŭ | the end of a heavy last syllable (sutra 4), and the join in every compound |
 
 **Free for new jobs:** ḥ, q, γ and ġ. (ḥ marked infixes in earlier forms of sutra 4.)
 
@@ -59,6 +59,18 @@ See [README.md](README.md): a + i + ṁ, all at once, is **aiṁ**; a + u + ṁ 
 Both at once: *sa + guk + a* = **saṅguṅka**.
 
 The end of the word tells them apart: a root ends in a consonant, a suffix in a vowel.
+
+## Compounds (decided 28 December 2026)
+*Two whole roots side by side are always joined with ŭ.*
+
+| Roots | Compound |
+|---|---|
+| tap + guk | **tapŭguk** |
+| kan + tak | **kanŭtak** |
+| tas + nat | **tasŭnat** |
+
+- **Why:** without it, *kantak* could be kan + tak, or the prefix *ka-* on the root tak. ŭ is forbidden in a root, so between two roots it can only be a join.
+- One rule for every compound, and no two consonants ever crash together.
 
 ## Roots that end in a holder or a hiss (decided 27 December 2026)
 *They keep their sound and add n after it, before a suffix. The n follows Sanskrit sandhi, such as RUKI.*

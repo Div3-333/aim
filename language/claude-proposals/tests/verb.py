@@ -1,7 +1,6 @@
 """The whole verb (the founder's system, 28 December 2026): (not)-subject-object-(aux)-(prefix)-root-(suffix), and forms without a person.
 Run: python3 language/claude-proposals/tests/verb.py PART   (PART: people = every subject with every object; slots = all slots, with fewer people;
-norepeat = slots again, but no root repeats its first consonant as its second;
-anysuffix, vowelsuffix = norepeat again, with suffixes of any shape, or only ones that end in a vowel;
+anysuffix, vowelsuffix = slots again, with suffixes of any shape, or only ones that end in a vowel;
 nasals = vowelsuffix with roots and infixes that have a nasal alone in the middle)
 Letters: K C T = kh ch th; 9 5 n m M = the nasal before the k, c, t, p row and before the rest; ' = long; R L = the vowels r and l; E O = short e and o, e o = one beat;
 q = glottal stop; A = ayin; I Y = half-beat i and u; 1 2 3 = raised, falling and low pitch, written after the first vowel."""
@@ -33,7 +32,7 @@ def run(part):
             y=pre(o,'guk')
             for s in PEOPLE:add(pre(s,y),s,o)
     else:
-        roots=['guk','kat','tis','gutak','kukat','tatis','nak']+(['pak','gug','pis','tisat','pakit'] if 'suffix' in part else ['pak','gumat','mat','tinak','ku9as','ta5is','pamun','namit'] if part=='nasals' else []);roots=[r for r in roots if part=='slots' or len(r)==3 or r[0]!=r[2]];Z=('a','at','ik') if part=='anysuffix' else ('a','ati');AUX=['','gama','tasa'];PRE=['','pa','ti'];S=PEOPLE[::41 if part not in('anysuffix','vowelsuffix','nasals') else 83];O=PEOPLE[5::67 if part not in('anysuffix','vowelsuffix','nasals') else 151]+NOBODY[::9]
+        roots=['guk','kat','tis','gutak','kukat','tatis','nak']+(['pak','gug','pis','tisat','pakit'] if 'suffix' in part else ['pak','gumat','mat','tinak','ku9as','ta5is','pamun','namit'] if part=='nasals' else []);roots=[r for r in roots if len(r)==3 or r[:2]!=r[2:4]];Z=('a','at','ik') if part=='anysuffix' else ('a','ati');AUX=['','gama','tasa'];PRE=['','pa','ti'];S=PEOPLE[::41 if part not in('anysuffix','vowelsuffix','nasals') else 83];O=PEOPLE[5::67 if part not in('anysuffix','vowelsuffix','nasals') else 151]+NOBODY[::9]
         def stems(r,redup=False):
             yield r,(r,)
             yield from ((suf(r)+z,(r,'suffix',z)) for z in Z)
@@ -54,18 +53,17 @@ def run(part):
                     for o in O:
                         y=pre(o,x)
                         for s in S:add(pre(s,y),'verb',s,o,f,*t);add('Aa'+pre(s,y),'not','verb',s,o,f,*t)
-            for v in G.values():
-                for w,t in stems(r,True):
-                    for x,f in front(r[0]+v+('Y' if v[-1] in 'rl' else '')+w):add(x,'no person',v,f,*t);add('Aa'+x,'not','no person',v,f,*t)
+            for v in ['']+[g for g in G.values() if g[-1] not in 'rl']:
+                for x,f in front(r[:2]+(suf(r)+v if v else r)):add(x,'no person',v,f,r);add('Aa'+x,'not','no person',v,f,r)
         for a in roots:
-            for b in roots:add(a+b,'compound',a,b)
-        for c in '' if part!='slots' else 'gkt':
+            for b in roots:add(a+'Y'+b,'compound',a,b)
+        for c in 'gkt':
             for v in 'aiu':
                 for v2 in 'aiu':
-                    for f in 'kts':add(c+v+c+v2+f,*(('bare word',c+v+c+v2+f)))
+                    for f in 'kts':v!=v2 and add(c+v+c+v2+f,'bare word',c+v+c+v2+f)
     k=C.defaultdict(list)
     for w,(a,b) in bad.items():k[' = '.join(sorted({a[0],b[0]}))].append((w,a,b))
     print(part,f'| words {len(W):,} | two readings {len(bad):,}');[print('   ',len(l),n,l[:2]) for n,l in sorted(k.items(),key=lambda z:-len(z[1]))[:7]]
     hard=[w for w in W if re.search(f'[^{VOW}]{{3}}',w)];print('    three consonants together:',len(hard),hard[:3])
 if __name__=='__main__':
-    for p in sys.argv[1:] or ('people','slots','norepeat','anysuffix','vowelsuffix'):run(p)
+    for p in sys.argv[1:] or ('people','slots','anysuffix','vowelsuffix','nasals'):run(p)
