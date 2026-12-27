@@ -1,6 +1,6 @@
 # Aim: the language
 
-Status: first notes, 27 December 2026. The pages here hold what the founder has **decided**. Ideas that are not accepted yet are kept apart: [claude-proposals](claude-proposals/README.md) and [chatgpt-proposals](chatgpt-proposals/README.md).
+Status: first notes, 27 December 2026. The pages here hold what the founder has **decided**. Ideas that are not accepted yet are kept apart: [claude-proposals](claude-proposals/README.md), [chatgpt-proposals](chatgpt-proposals/README.md) and [gemini-proposals](gemini-proposals/README.md).
 
 **Goal.** A language for people, built from the ground up. A learner should be able to work out a new word from its parts and never have to learn word lists by heart. Machines are not the target.
 
