@@ -21,6 +21,8 @@ Status: first notes, 27 December 2026. Everything here is a proposal until it is
 | i + ṁ | iṁ | a single vowel |
 | k + a + i + ṁ | keṁ | starts with a consonant |
 
+- **ai and au exist nowhere else in Aim.** They appear only in a one-syllable word that starts with the two joined vowels and ends in ṁ. Everywhere else a + i is e and a + u is o.
+- **One step away from Sanskrit:** there, a + e gives ai and a + o gives au. In Aim they give e and o, because a + (a + i) is a longer a meeting i, which is e.
 - **What the difference means:** aiṁ is three first things meeting in one act. eṁ is e, a finished idea, with joining added after.
 - **What the listener gains:** the two never sound alike, so the word tells how it was built.
 - **What the fullest form means:** the source, a, added once more. Tantraloka 3.94 to 96 makes ai the same way.
