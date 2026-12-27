@@ -8,7 +8,7 @@ Status: first notes, 27 December 2026. Everything here is a proposal until it is
 
 ## Decided
 
-**Joining (27 December 2026).** Vowels join as in Sanskrit: a + i = e, a + u = o.
+**Joining (27 December 2026).** Vowels join as in Sanskrit: a + i = e, a + u = o, a + e = ai, a + o = au.
 
 **Sutra 1 (27 December 2026).** *When a, then i or u, then ṁ join all at once to make a whole word, the vowel takes its fullest form (vriddhi).*
 
@@ -21,10 +21,11 @@ Status: first notes, 27 December 2026. Everything here is a proposal until it is
 | i + ṁ | iṁ | a single vowel |
 | k + a + i + ṁ | keṁ | starts with a consonant |
 
-- **ai and au exist nowhere else in Aim.** They appear only in a one-syllable word that starts with the two joined vowels and ends in ṁ. Everywhere else a + i is e and a + u is o.
-- **One step away from Sanskrit:** there, a + e gives ai and a + o gives au. In Aim they give e and o, because a + (a + i) is a longer a meeting i, which is e.
+- **a + i is e everywhere else**, and a + u is o. Sutra 1 is the only thing that turns a + i or a + u into ai or au.
+- **a + e = ai and a + o = au, as in Sanskrit.** Here e or o was already made, and a is added to it. So ai always means the same thing: a, with a and i.
+- One pair sounds alike: a + e + ṁ is also aiṁ, and a + o + ṁ is also auṁ. The parts are nearly the same, so no rule is added for it.
 - **What the difference means:** aiṁ is three first things meeting in one act. eṁ is e, a finished idea, with joining added after.
-- **What the listener gains:** the two never sound alike, so the word tells how it was built.
+- **What the listener gains:** aiṁ and eṁ never sound alike, so the word tells how it was built.
 - **What the fullest form means:** the source, a, added once more. Tantraloka 3.94 to 96 makes ai the same way.
 - Panini's grammar opens with vriddhi too (1.1.1).
 
