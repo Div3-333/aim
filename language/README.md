@@ -10,20 +10,20 @@ Status: first notes, 27 December 2026. Everything here is a proposal until it is
 
 **Joining (27 December 2026).** Vowels join as in Sanskrit: a + i = e, a + u = o.
 
-**Sutra 1 (27 December 2026).** *In a one-syllable word that begins with a joined vowel and is closed by ṁ, that vowel takes its fullest form (vriddhi).*
+**Sutra 1 (27 December 2026).** *When a, then i or u, then ṁ join all at once to make a whole word, the vowel takes its fullest form (vriddhi).*
 
-| Parts | Joined | Sutra 1 | Word |
-|---|---|---|---|
-| a + i + ṁ | e | ai | **aiṁ** |
-| a + u + ṁ | o | au | **auṁ** |
-| k + a + i + ṁ | ke | does not act: starts with a consonant | keṁ (shape only, no meaning yet) |
-| i + ṁ | not joined | does not act: a single vowel | iṁ |
-| a + i, in a longer word | e | does not act | stays e |
+| How it is built | Word | Why |
+|---|---|---|
+| a + i + ṁ, all at once | **aiṁ** | sutra 1 |
+| a + u + ṁ, all at once | **auṁ** | sutra 1 |
+| a + i first, making e; then e + ṁ | **eṁ** | e was already made: ordinary joining |
+| a + u first, making o; then o + ṁ | **oṁ** | o was already made: ordinary joining |
+| i + ṁ | iṁ | a single vowel |
+| k + a + i + ṁ | keṁ | starts with a consonant |
 
-- **Why only joined vowels:** the full form of a plain i is also ai, so i + ṁ would sound the same as aiṁ.
-- **What it means:** the source, a, added once more. Tantraloka 3.94 to 96 makes ai the same way.
-- **Why not after a consonant:** the full form is kept for words made of vowels alone, before any consonant enters.
-- **What the listener gains:** a full ai or au closed by ṁ marks one of these first words. With a, i and u there are two: aiṁ and auṁ.
+- **What the difference means:** aiṁ is three first things meeting in one act. eṁ is e, a finished idea, with joining added after.
+- **What the listener gains:** the two never sound alike, so the word tells how it was built.
+- **What the fullest form means:** the source, a, added once more. Tantraloka 3.94 to 96 makes ai the same way.
 - Panini's grammar opens with vriddhi too (1.1.1).
 
 **The first three vowels (27 December 2026).**
@@ -33,6 +33,8 @@ Status: first notes, 27 December 2026. Everything here is a proposal until it is
 | **a** | source, beginning | masculine |
 | **i** | the will to create, creation | feminine |
 | **u** | expansion, unfolding | dissolution |
+
+**Long vowels (27 December 2026).** A long vowel is the same meaning, **sustained**: ā, ī, ū. As in Sanskrit, a vowel that meets itself becomes long (a + a = ā), so length is not a new thing to learn: the sound said again is the meaning kept going.
 
 ## The name
 
@@ -61,6 +63,8 @@ Read in Sanskrit Wikisource copies. Translations are ours.
 
 ### Still to settle
 1. **How the energies work.** Proposal: masculine, feminine and dissolution are energies in the meaning of roots, not genders every noun must carry. Sanskrit fits (deva, devī), but in Latin, Greek and Hebrew -a is often the feminine ending.
+
+2. **A long vowel before another vowel.** In Sanskrit ā + i is also e, so "sustained" would be lost: a listener could not tell it from a + i. Proposal: a sustained vowel does not melt. A glide steps in: ā + i = āyi, ā + u = āvu.
 
 ### The nasal
 The word is right: *homorganic* means made in the same place as its neighbour. ṁ becomes ṅ before k, ñ before c, n before t and m before p. At the end of a word there is no neighbour, so it rests as m. It is written **ṁ** so that it is never confused with the plain sound m, which will have its own meaning.
