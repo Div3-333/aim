@@ -47,6 +47,8 @@ Before another vowel, a long vowel joins as in Sanskrit (ā + i = e, ā + u = o)
 
 **Grammar by shifting (27 December 2026).** Moving a consonant across its row, or changing a vowel, is a grammatical operation. See [shifts.md](shifts.md).
 
+**Verbs (27 December 2026).** Who does it goes in front of the root. See [verbs.md](verbs.md).
+
 **Roots (27 December 2026).** CVC, up to CVCVC. Each place is a layer of being, from body to bliss. See [roots.md](roots.md).
 
 **Sutras 2 and 3 (27 December 2026).** A lone nasal in the middle marks a suffix; a nasal before a consonant marks a prefix. **Sutra 4:** an infix goes in after the layer it changes, and ĭ or ʔ at its edges shows where it is. See [sutras.md](sutras.md).
