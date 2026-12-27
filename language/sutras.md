@@ -7,11 +7,11 @@ Places in a root are named **C1 V1 C2 V2 C3**.
 
 So wherever one is heard, something has been joined:
 
-| Mark | It marks |
+| Heard | It marks |
 |---|---|
-| ṁ, in the shape of the next sound | a prefix (sutra 3) |
-| ḥ | an infix that starts with a consonant (sutra 4) |
-| ʔ | an infix that starts with a vowel (sutra 4) |
+| ṁ, in the shape of the next sound | a prefix (sutra 3), or an infix in slot 1 or 3 when a doubled consonant follows (sutra 4) |
+| ḥ | an infix in slot 2 or 4 (sutra 4) |
+| ʔ | an infix in slot 1 or 3 that starts with a vowel (sutra 4) |
 
 ## Sutra 1. The first words
 See [README.md](README.md): a + i + ṁ, all at once, is **aiṁ**; a + u + ṁ is **auṁ**.
@@ -43,7 +43,7 @@ See [README.md](README.md): a + i + ṁ, all at once, is **aiṁ**; a + u + ṁ 
 
 | Heard in the middle | It means |
 |---|---|
-| a nasal, then a consonant | a prefix ends here |
+| a nasal, then a consonant | a prefix ends here (for infixes, see sutra 4) |
 | a nasal, then a vowel | a suffix starts here |
 | no nasal | a bare root |
 
@@ -59,8 +59,8 @@ Both at once: *sa + guk + at* = **saṅguṅat**.
 | r | rṇ | karṇ-a |
 | ṣ | ṣṇ | kaṣṇ-a |
 
-## Sutra 4. The infix (the founder's glottal stop form, 27 December 2026)
-*An infix goes in right after the layer it changes. Visarga marks an infix that starts with a consonant; a glottal stop marks one that starts with a vowel.*
+## Sutra 4. The infix (the founder's nasal form, 27 December 2026)
+*An infix goes in right after the layer it changes, and a mark at its edge shows which layer that is.*
 
 ### Where it goes
 
@@ -77,51 +77,51 @@ Both at once: *sa + guk + at* = **saṅguṅat**.
 - It may itself be a root. Roots can be joined by compounding, prefixing, suffixing and infixing, and each way adds its own flavour.
 
 ### How it is built
-ḥ is visarga and ʔ is the glottal stop.
+ṁ is a nasal in the shape of the sound that follows it, ḥ is visarga and ʔ is the glottal stop.
 
 | The infix starts with | Slot | Shape | What to do |
 |---|---|---|---|
-| a consonant | 1 | C(VḥCVCC)VC | before the infix, put the root's vowel and ḥ; double the infix's last consonant |
+| a consonant | 1 | C(VṁCVCC)VC | before the infix, put the root's vowel and the nasal; double the infix's last consonant |
 | a consonant | 2 | CV(CVCVḥ)C | after the infix, put the root's vowel and ḥ |
 | a vowel | 1 | C(VCVʔ)VC | after the infix, put ʔ |
-| a vowel | 2 | CV(ʔVCV)C | before the infix, put ʔ |
+| a vowel | 2 | CV(nnVCV)C | before the infix, put a double nasal, nn |
 
 **In a long root** the same rules hold: slot 3 works like slot 1, and slot 4 like slot 2, with the vowel of their own pair (V2).
 
-The founder's shape for the first line is C(VḥCVC)VC, and his words add the doubling, so both are kept here.
+**The doubling must stay.** The founder's shape for the first line is C(VnCVC)VC, and his words add the doubling. Without it, *tap* in guk is *guntapuk*, which is also the prefix *gu-* on the root *tapuk*.
 
 ### Step by step
 
-| Root | Slot | Infix | Steps | Word | Said |
-|---|---|---|---|---|---|
-| guk | 1, body | tap | g + **uḥ** + tap**p** + uk | **guḥtappuk** | gustappuk |
-| guk | 2, breath | tap | gu + tap + **uḥ** + k | **gutapuḥk** | gutapuxk |
-| gutak | 3, mind | sir | gut + **aḥ** + sir**r** + ak | **gutaḥsirrak** | |
-| gutak | 4, wisdom | sir | guta + sir + **aḥ** + k | **gutasiraḥk** | gutasiraxk |
-| guk | 1, body | ata | g + ata + **ʔ** + uk | **gataʔuk** | |
-| guk | 2, breath | ata | gu + **ʔ** + ata + k | **guʔatak** | |
-| gutak | 3, mind | ata | gut + ata + **ʔ** + ak | **gutataʔak** | |
-| gutak | 4, wisdom | ata | guta + **ʔ** + ata + k | **gutaʔatak** | |
-
-ḥ sounds as the grid says: x before k, s before t, f before p, r before a voiced sound.
-
-### Where the mark stands
-
-| | Changes the **consonant** (slots 1, 3) | Changes the **vowel** (slots 2, 4) |
-|---|---|---|
-| starts with a consonant | ḥ **before** the infix | ḥ **after** the infix |
-| starts with a vowel | ʔ **after** the infix | ʔ **before** the infix |
+| Root | Slot | Infix | Steps | Word |
+|---|---|---|---|---|
+| guk | 1, body | tap | g + **un** + tap**p** + uk | **guntappuk** |
+| guk | 2, breath | tap | gu + tap + **uḥ** + k | **gutapuḥk**, said *gutapuxk* |
+| gutak | 3, mind | kap | gut + **aṅ** + kap**p** + ak | **gutaṅkappak** |
+| gutak | 4, wisdom | sir | guta + sir + **aḥ** + k | **gutasiraḥk**, said *gutasiraxk* |
+| guk | 1, body | ata | g + ata + **ʔ** + uk | **gataʔuk** |
+| guk | 2, breath | ata | gu + **nn** + ata + k | **gunnatak** |
+| gutak | 3, mind | ata | gut + ata + **ʔ** + ak | **gutataʔak** |
+| gutak | 4, wisdom | ata | guta + **nn** + ata + k | **gutannatak** |
 
 ### Sandhi
-The rule mentions Sanskrit sandhi where two vowels meet. With ʔ between them they never meet, so no vowel melts, and the length and grade of every vowel are kept.
+The rule mentions Sanskrit sandhi where two vowels meet. With ʔ or nn between them they never meet, so the length and grade of every vowel are kept.
+
+### How it sits with sutras 2 and 3
+
+| Heard in the middle | It means |
+|---|---|
+| a nasal, a consonant, and later a doubled consonant | an infix, slot 1 or 3 |
+| a nasal, a consonant, and no doubling | a prefix |
+| one nasal, then a vowel | a suffix |
+| a double nasal, then a vowel | an infix, slot 2 or 4, or a prefix before a root that starts with n |
+
+The last line is the one true overlap in short words: **gunnatak** is *ata* in guk, or *gu-* on the root *natak*.
 
 ### Does it work?
-**Yes for short infixes in short roots:** a CVC or VCV infix in a CVC root gave no word with two readings.
-**Nearly for the rest.** Of 1,985,721 test words, 37,179 had two readings, all with a long infix or a long root. Two small fixes bring this to zero, and a third makes the endings easier to say: see [claude-proposals/sutra-4-fixes.md](claude-proposals/sutra-4-fixes.md). They are not decided.
+**Yes for consonant-first infixes in short roots.** The rest needs a little help. Of 1,822,458 test words, 30,534 had two readings: the overlap above, and words with a long infix or a long root. The glottal stop form gave 38,148 on the same test. Small fixes bring both to zero: see [claude-proposals/sutra-4-fixes.md](claude-proposals/sutra-4-fixes.md). They are not decided.
 
 ### Earlier forms
-[Claude's two versions](claude-proposals/sutra-4.md), [ChatGPT's echo](chatgpt-proposals/sutra-4.md), and the founder's sandhi form, saved in the git history as `a6281e6`.
-A form with ḥ on both sides, C(VḥCVC)VḥC and CV(ḥCVCVḥ)C, was tested too. Without the doubling its slots 1 and 2 are the same word.
+[Claude's two versions](claude-proposals/sutra-4.md) and [ChatGPT's echo](chatgpt-proposals/sutra-4.md). The founder's glottal stop form is saved in the git history as `8393ac3`.
 
 ## How sutras 2 and 3 were tested
 `python3 language/tests/word_edges.py` builds every root, prefixed word and suffixed word from a small set of sounds, and counts the words with two readings.
