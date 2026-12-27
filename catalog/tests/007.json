@@ -1,0 +1,14 @@
+{
+  "s": "D",
+  "n": "Change sounds across word boundaries",
+  "l": [
+    "Sanskrit"
+  ],
+  "b": "deva + iti → deveti. The input to fusion can span two separate words.",
+  "r": [
+    "sa"
+  ],
+  "t": "",
+  "a": "Word structure",
+  "i": 7
+}

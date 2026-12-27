@@ -1,0 +1,20 @@
+{
+  "s": "D",
+  "n": "Include or exclude the listener",
+  "l": [
+    "Tamil",
+    "Telugu",
+    "Cree"
+  ],
+  "b": "Tamil nām includes the listener, nāṅkaḷ can exclude them. Both describe first-person groups.",
+  "r": [
+    "dr"
+  ],
+  "t": "",
+  "a": "Number and classification",
+  "i": 14,
+  "features": [
+    "GB028",
+    "39A"
+  ]
+}

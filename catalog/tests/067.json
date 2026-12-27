@@ -1,0 +1,15 @@
+{
+  "i": 67,
+  "n": "Reduce a transitive clause through antipassive morphology",
+  "t": "Achi",
+  "s": "U",
+  "a": "Voice",
+  "b": "Retain the agent and demote or suppress the patient. Check the agent’s marking and the verb’s transitivity.",
+  "m": "valency change → verb marking and argument remapping",
+  "z": "Omitting a recoverable object or using a generic object marker is insufficient evidence.",
+  "l": [],
+  "r": [],
+  "features": [
+    "GB148"
+  ]
+}

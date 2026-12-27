@@ -1,0 +1,162 @@
+{
+  "w1": {
+    "name": "WALS features",
+    "url": "https://wals.info/feature"
+  },
+  "g": {
+    "name": "Grambank",
+    "url": "https://grambank.clld.org/"
+  },
+  "k": {
+    "name": "Kiowa number",
+    "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110622713-020/html"
+  },
+  "ki": {
+    "name": "Horse and pole",
+    "url": "https://d-nb.info/1179171691/34#page=37"
+  },
+  "y": {
+    "name": "Evans on Kayardild",
+    "url": "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/7268ab62-4af6-4e1e-a41d-ff414d6f6c53/content#page=4"
+  },
+  "a": {
+    "name": "Auslan corpus",
+    "url": "https://www.benjamins.com/catalog/sll.12.1.03deb"
+  },
+  "e": {
+    "name": "Engagement typology",
+    "url": "https://www.cambridge.org/core/journals/language-and-cognition/article/grammar-of-engagement-ii-typology-and-diachrony/9B1FC777500066861F243236ACE9D291"
+  },
+  "sw": {
+    "name": "Haller on Tibetan",
+    "url": "https://sealang.net/archives/ltba/pdf/LTBA-32.2.45.pdf#page=1"
+  },
+  "cr": {
+    "name": "Plains Cree nouns",
+    "url": "https://sites.ualberta.ca/~arppe/Publications/ModelingTheNominalMorphologyOfPlainsCree.pdf#page=2"
+  },
+  "ci": {
+    "name": "Plains Cree direction",
+    "url": "https://pure.mpg.de/rest/items/item_407325_5/component/file_407324/content#page=30"
+  },
+  "na3": {
+    "name": "Nahuatl notes",
+    "url": "https://pages.ucsd.edu/~dkjordan/nahuatl/NahuatlGrammarNotes.pdf#page=3"
+  },
+  "ja1": {
+    "name": "Old Javanese",
+    "url": "https://www.aa.tufs.ac.jp/documents/training/ilc/textbooks/2015oldjavanese1.pdf#page=48"
+  },
+  "hi1": {
+    "name": "Hindi case",
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.00461/full"
+  },
+  "sa": {
+    "name": "Sandhi",
+    "url": "https://learnsanskrit.org/guide/core/sandhi/"
+  },
+  "la": {
+    "name": "Latin absolute",
+    "url": "https://dcc.dickinson.edu/grammar/latin/ablative-absolute"
+  },
+  "zu": {
+    "name": "Zulu agreement",
+    "url": "https://www.ulwaziprogramme.org/zulu-language/"
+  },
+  "he": {
+    "name": "Construct state",
+    "url": "https://uhg.readthedocs.io/en/latest/state_construct.html"
+  },
+  "ho": {
+    "name": "Homeric tmesis",
+    "url": "https://dcc.dickinson.edu/sv/grammar/monro/tmesis"
+  },
+  "ta": {
+    "name": "Tamil",
+    "url": "https://www.cmcvellore.edu.in/wp-content/uploads/sites/14/2023/11/other-resources-Tamil-Teaching-Adis-Book-9.4.07pdf.pdf#page=157"
+  },
+  "am": {
+    "name": "Nahuatl dictionary",
+    "url": "https://nahuatl.wired-humanities.org/content/tiuh"
+  },
+  "di": {
+    "name": "Luanyjang Dinka",
+    "url": "https://www.cambridge.org/core/journals/journal-of-the-international-phonetic-association/article/luanyjang-dinka/43BA17C35A43CC9B011D0F75F2C0B132"
+  },
+  "ba": {
+    "name": "Basque auxiliaries",
+    "url": "https://www.smg.surrey.ac.uk/deponency/Examples/Basque.htm"
+  },
+  "ge": {
+    "name": "Georgian perfect",
+    "url": "https://proclac.cnrs.fr/wp-content/uploads/2006/10/HewittST122006.pdf#page=1"
+  },
+  "ma1": {
+    "name": "Amele chains",
+    "url": "https://www.ritamanzini.it/wp-content/uploads/2025/07/Micro-and-macro-variation.pdf#page=6"
+  },
+  "zz": {
+    "name": "Zulu verb",
+    "url": "https://pubs.cs.uct.ac.za/id/eprint/1237/1/Grammar_rules_for_the_isiZulu_complex_verb.pdf#page=9"
+  },
+  "te": {
+    "name": "Dravidian address",
+    "url": "https://www.academia.edu/35178763/Addressee_markers_on_verbs_a_form_of_agreement"
+  },
+  "sh": {
+    "name": "Telugu person shift",
+    "url": "https://sites.rutgers.edu/troy-messick/wp-content/uploads/sites/515/2022/09/three_quaters_MA_9-22.pdf#page=1"
+  },
+  "kn": {
+    "name": "Dravidian quotatives",
+    "url": "https://www.languageinindia.com/aug2019/profrajendrandravidianlanguagesgrammaticalizationverbs1.pdf#page=52"
+  },
+  "ml": {
+    "name": "Dravidian morphology",
+    "url": "https://www.researchgate.net/profile/Raghavachari-Amritavalli/publication/334696246_MR_Amritavalli_Morphology_in_Dravidian_Languages_revision1/links/5d3a8f23a6fdcc370a605d08/MR-Amritavalli-Morphology-in-Dravidian-Languages-revision1.pdf#page=5"
+  },
+  "si": {
+    "name": "Sumerian prefixes",
+    "url": "https://eac.incl.pl/Smith6.pdf#page=73"
+  },
+  "cl": {
+    "name": "WALS classifiers",
+    "url": "https://wals.info/chapter/55"
+  },
+  "pos": {
+    "name": "Lewo field data",
+    "url": "https://nominal-categorisation.surrey.ac.uk/projects/optimal-categorisation/talks/observing-the-birth-of-gender-systems-in-an-unlikely-place-possessive-classifiers-2/"
+  },
+  "dr": {
+    "name": "Dravidian overview",
+    "url": "https://ignca.gov.in/Asi_data/1961.pdf#page=120"
+  },
+  "law": {
+    "name": "Sanskrit guide",
+    "url": "https://learnsanskrit.org/static/pdf/guide.pdf#page=66"
+  },
+  "bi": {
+    "name": "Niphal",
+    "url": "https://uhg.readthedocs.io/en/latest/stem_niphal.html"
+  },
+  "co": {
+    "name": "Sanskrit nominals",
+    "url": "https://learnsanskrit.org/guide/nominals/a-stems/"
+  },
+  "rel": {
+    "name": "Zulu objects",
+    "url": "https://researchspace.ukzn.ac.za/server/api/core/bitstreams/a6c6fb7a-7ab4-4e96-805e-815328e8b1b6/content#page=3"
+  },
+  "eg": {
+    "name": "Tibetan varieties",
+    "url": "https://societaslinguistica.eu/sle2024/wp-content/uploads/sites/6/2024/08/Book-of-abstracts_SLE_2024_part4-1.pdf#page=144"
+  },
+  "dis": {
+    "name": "Buell on Zulu",
+    "url": "https://zaspil.leibniz-zas.de/article/download/283/283/552#page=2"
+  },
+  "hh": {
+    "name": "Basic Hindi",
+    "url": "https://openbooks.lib.msu.edu/basichindi/open/download?type=pdf#page=198"
+  }
+}

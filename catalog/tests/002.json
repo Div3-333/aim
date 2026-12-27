@@ -1,0 +1,17 @@
+{
+  "s": "D",
+  "n": "Chain separate suffixes",
+  "l": [
+    "Tamil",
+    "Kannada",
+    "Telugu",
+    "Malayalam"
+  ],
+  "b": "Tamil maram → maraṅkaḷ → maraṅkaḷil. Add number before location, with a stem change at the boundary.",
+  "r": [
+    "ml"
+  ],
+  "t": "",
+  "a": "Word structure",
+  "i": 2
+}

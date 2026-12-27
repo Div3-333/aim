@@ -1,0 +1,14 @@
+{
+  "s": "D",
+  "n": "Incorporate a noun stem",
+  "l": [
+    "Nahuatl"
+  ],
+  "b": "Test whether a noun stem joins the verbal base without its free nominal ending. A separate object pronoun inside the verb alone does not qualify.",
+  "r": [
+    "na3"
+  ],
+  "t": "",
+  "a": "Valency and the verb",
+  "i": 42
+}

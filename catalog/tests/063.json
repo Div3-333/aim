@@ -1,0 +1,15 @@
+{
+  "i": 63,
+  "n": "Classify a participant inside the verb",
+  "t": "Aikanã",
+  "s": "U",
+  "a": "Classification",
+  "b": "Keep the action and number constant. Substitute an object of a different shape, size or consistency.",
+  "m": "participant properties → verbal classifier",
+  "z": "Test whether a fixed noun class alone predicts the verb. Compare the same object in two configurations.",
+  "l": [],
+  "r": [],
+  "features": [
+    "GB116"
+  ]
+}

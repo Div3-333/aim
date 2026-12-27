@@ -1,0 +1,20 @@
+{
+  "s": "G",
+  "n": "Change the possessive classifier with intended use",
+  "l": [
+    "Zulu",
+    "Hebrew",
+    "Nahuatl"
+  ],
+  "b": "Lewo m̃a-u mrawa ‘my coconut to drink’ versus ka-u mrawa ‘my coconut to eat’. Hold owner and noun fixed. Intended use selects the possessive construction.",
+  "r": [
+    "pos"
+  ],
+  "t": "Lewo",
+  "a": "Possession and case",
+  "i": 25,
+  "features": [
+    "GB058",
+    "59A"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "i": 64,
+  "n": "Select a posture verb for an inanimate figure",
+  "t": "Abui",
+  "s": "U",
+  "a": "Location",
+  "b": "Locate an object on a table. Change the configuration while keeping the location fixed. Can a neutral location verb still be used?",
+  "m": "physical configuration → obligatory predicate choice",
+  "z": "Separate a conventional preference from a grammatical restriction. Check negative clauses too.",
+  "l": [],
+  "r": [],
+  "features": [
+    "GB127"
+  ]
+}

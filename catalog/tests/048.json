@@ -1,0 +1,21 @@
+{
+  "s": "D",
+  "n": "Use a noun-modifying participle",
+  "l": [
+    "Tamil",
+    "Kannada",
+    "Telugu",
+    "Malayalam"
+  ],
+  "b": "Tamil nāṉ paṭitta puttakam ‘the book I read’. The missing participant is understood from the head noun.",
+  "r": [
+    "ta",
+    "ml"
+  ],
+  "t": "",
+  "a": "Clause structure",
+  "i": 48,
+  "features": [
+    "90A"
+  ]
+}

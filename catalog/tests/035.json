@@ -1,0 +1,17 @@
+{
+  "s": "P",
+  "n": "Remap case and cross-reference by verb series",
+  "l": [
+    "Hindi",
+    "Cree",
+    "Tamil"
+  ],
+  "b": "Georgian transitive perfects can assign dative to the agent and invert verbal indexing. Hindi covers aspect-sensitive case. Cree direction marking has a different trigger.",
+  "r": [
+    "ge",
+    "hi1"
+  ],
+  "t": "Georgian",
+  "a": "Agreement and alignment",
+  "i": 35
+}

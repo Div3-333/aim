@@ -1,0 +1,19 @@
+{
+  "s": "P",
+  "n": "Bundle tone, length and phonation",
+  "l": [
+    "Hebrew",
+    "Zulu",
+    "Sanskrit"
+  ],
+  "b": "Hebrew gives internal alternation and Zulu supplies tone. In Luanyjang Dinka one noun can contrast singular and plural through length, tone and voice quality together. Test breathiness separately.",
+  "r": [
+    "di"
+  ],
+  "t": "Dinka",
+  "a": "Word structure",
+  "i": 9,
+  "features": [
+    "13A"
+  ]
+}

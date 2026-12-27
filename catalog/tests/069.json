@@ -1,0 +1,15 @@
+{
+  "i": 69,
+  "n": "Mark a signed question with a particle",
+  "t": "American Sign Language",
+  "s": "U",
+  "a": "Signed grammar",
+  "b": "Compare an assertion and a polar question. Separate a discrete particle from movements of the face or head.",
+  "m": "clause type → optional or obligatory particle",
+  "z": "Compare an existing question particle. A different medium does not itself imply a new operation.",
+  "l": [],
+  "r": [],
+  "features": [
+    "140A"
+  ]
+}

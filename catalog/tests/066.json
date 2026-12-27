@@ -1,0 +1,15 @@
+{
+  "i": 66,
+  "n": "Turn a statement into a question through tone",
+  "t": "Aleut",
+  "s": "U",
+  "a": "Questions",
+  "b": "Keep the words fixed. Compare the melody of a statement with a yes or no question. Control for question particles.",
+  "m": "clause type → pitch pattern",
+  "z": "Determine whether a particle is also required. This coding alone does not make tone sufficient.",
+  "l": [],
+  "r": [],
+  "features": [
+    "GB291"
+  ]
+}

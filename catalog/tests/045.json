@@ -1,0 +1,16 @@
+{
+  "s": "P",
+  "n": "Track motion of a participant other than the actor",
+  "l": [
+    "Nahuatl",
+    "Hindi",
+    "Tamil"
+  ],
+  "b": "Ask whether the grammar can mark ‘act on it while it moves away’ with the object as mover. A subject going to act covers only one part of the comparison.",
+  "r": [
+    "am"
+  ],
+  "t": "Associated motion",
+  "a": "Valency and the verb",
+  "i": 45
+}

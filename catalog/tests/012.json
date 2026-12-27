@@ -1,0 +1,17 @@
+{
+  "s": "D",
+  "n": "Choose a noun class that controls other words",
+  "l": [
+    "Zulu"
+  ],
+  "b": "isikole → izikole changes subject si → zi. Change the subject while leaving the action fixed.",
+  "r": [
+    "zu"
+  ],
+  "t": "",
+  "a": "Number and classification",
+  "i": 12,
+  "features": [
+    "30A"
+  ]
+}

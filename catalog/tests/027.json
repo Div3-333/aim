@@ -1,0 +1,16 @@
+{
+  "s": "U",
+  "n": "Stack case from more than one syntactic level",
+  "l": [
+    "Tamil",
+    "Hindi",
+    "Malayalam"
+  ],
+  "b": "Look for an owner retaining its own case and receiving the larger phrase’s case too. Two adjacent suffixes alone do not establish this. Separate nominalisation from case copying.",
+  "r": [
+    "y"
+  ],
+  "t": "Kayardild",
+  "a": "Possession and case",
+  "i": 27
+}

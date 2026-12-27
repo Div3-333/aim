@@ -1,0 +1,16 @@
+{
+  "s": "D",
+  "n": "Turn a speech verb into a clause linker",
+  "l": [
+    "Kannada",
+    "Tamil",
+    "Telugu"
+  ],
+  "b": "Kannada endu and Tamil eṉṟu can close reported material before a higher predicate. Check the boundary of the reported clause.",
+  "r": [
+    "kn"
+  ],
+  "t": "",
+  "a": "Clause structure",
+  "i": 51
+}

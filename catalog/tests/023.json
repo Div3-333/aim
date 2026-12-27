@@ -1,0 +1,16 @@
+{
+  "s": "D",
+  "n": "Mark a spatial relation on a noun",
+  "l": [
+    "Tamil",
+    "Cree"
+  ],
+  "b": "Tamil -il or Cree -ihk can place a referent in a location. Check whether other noun endings survive.",
+  "r": [
+    "cr",
+    "ml"
+  ],
+  "t": "",
+  "a": "Possession and case",
+  "i": 23
+}

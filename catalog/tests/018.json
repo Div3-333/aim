@@ -1,0 +1,20 @@
+{
+  "s": "U",
+  "n": "Require a classifier when counting ordinary objects",
+  "l": [
+    "Kannada",
+    "Telugu",
+    "Javanese"
+  ],
+  "b": "Test whether ‘three books’ requires a counting word even outside a measure phrase. Check optionality and human-only forms in each period before adding a language.",
+  "r": [
+    "cl"
+  ],
+  "t": "Numeral classifiers",
+  "a": "Number and classification",
+  "i": 18,
+  "features": [
+    "GB057",
+    "55A"
+  ]
+}

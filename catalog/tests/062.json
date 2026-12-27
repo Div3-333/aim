@@ -1,0 +1,15 @@
+{
+  "i": 62,
+  "n": "Select a verb root by participant number",
+  "t": "Hokkaido Ainu",
+  "s": "U",
+  "a": "Number",
+  "b": "Keep the action constant. Change one participant to several, then change the number of events alone.",
+  "m": "participant number → root choice",
+  "z": "Ordinary agreement or a repeated action could mimic the contrast. Require different lexical roots.",
+  "l": [],
+  "r": [],
+  "features": [
+    "GB109"
+  ]
+}

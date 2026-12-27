@@ -1,0 +1,15 @@
+{
+  "s": "R",
+  "n": "Put a relation in a prefix instead of a suffix",
+  "l": [
+    "Zulu",
+    "Tamil"
+  ],
+  "b": "If the only change is left versus right attachment, reuse affixation and specify the side. Agreement or special ordering can add independent rules.",
+  "r": [
+    "zu"
+  ],
+  "t": "",
+  "a": "Word structure",
+  "i": 10
+}
