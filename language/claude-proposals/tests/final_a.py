@@ -1,32 +1,33 @@
-"""The half-beat a after every word that ends in a consonant (28 December 2026), in the worst case: heard as a full a.
-Run: python3 language/claude-proposals/tests/final_a.py KIND PART...
-KIND: add = only words that still end in a consonant get it, after the old rule for a half-beat u;
-      only = it also takes the place of that half-beat u at the end of a word (heavy endings, and the grades ar, al);
-      double = as only, and the last consonant of a heavy ending is doubled (the rule since 28 December 2026).
-PART: slots, vowelsuffix, nasals, describers, lastvowel (verb.py); verbs, nouns, plain (stacks_nouns.py); pitch (extra_slots.py);
-ends = roots with every kind of last consonant, bare, with infixes and with the suffix -a, with the half-beat a heard as itself and as a full a."""
-import re,sys
-import verb,stacks_nouns,extra_slots
-old=verb.end;V=verb.VOW
-def new(w):
-    if KIND=='double' and old(w)!=w:w+=w[-1]
-    if KIND!='add':w=re.sub('([rl])Y$',r'\1',w)
-    else:w=old(w)
-    return w+'a' if w[-1] not in V else w
-def ends():
-    for sound in 'Xa':
-        W={};bad={}
-        for c in 'kKgG9cCjJ5tTdDnpPbBmsSzZhlrvwy':
-            for r in ('gu'+c,'ka'+c,'guta'+c,'tisa'+c):
-                L=[(r,(r,))]+[(verb.put(r[:n],x,r[n:]),(r,n,x)) for n in range(1,len(r)) for x in ('tap','ata','pit','nan')]
-                for w,t in L:
-                    b=new(w);b=b[:-1]+sound if w[-1] not in V else b
-                    for f,k in ((b,'bare'),(verb.suf(w)+'a','suffix')):
-                        if W.setdefault(f,(k,t))!=(k,t):bad[f]=(W[f],(k,t))
-        print('ends, half-beat a heard as',{'X':'itself','a':'a full a'}[sound],f'| words {len(W):,} | two readings {len(bad)}',list(bad.items())[:2],'last consonants',sorted({k[-2] for k in bad}))
-if __name__=='__main__':
-    KIND=sys.argv[1]
-    for m in (verb,stacks_nouns,extra_slots):m.end=new
-    for p in sys.argv[2:]:
-        print(KIND,end=' ')
-        ends() if p=='ends' else extra_slots.run(p,'nasal') if p=='pitch' else stacks_nouns.run(p) if p in('verbs','nouns','plain') else verb.run(p)
+"""The half-beat a (28 December 2026): it closes a word and joins two roots, and a consonant beside it is doubled.
+Every root of a small alphabet: bare, reduplicated, with suffixes, prefixes and infixes, and in compounds.
+Run: python3 language/claude-proposals/tests/final_a.py      (HEARD=a in front: the half-beat a is heard as a full a). Letters as in verb.py."""
+import collections as C,itertools as T
+from verb import HEARD,comp,end,pre,put,suf
+CON,V='kgtnr9','ai'
+R=[a+v+b for a,v,b in T.product(CON,V,CON)];L=[a+v+b+w+c for a,v,b,w,c in T.product('ktn','ai','tnr','ai','ktn')]
+W={};bad={}
+def add(w,*t):
+    w=end(w)
+    if W.setdefault(w,t)!=t:bad[w]=(W[w],t)
+SUF=('a','i','ati');PRE=('ka','ti','na','tapa','nana')
+def forms(r):
+    yield r,('bare',r)
+    for z in SUF:yield suf(r)+z,('suffix',r,z)
+for r in R+L:
+    for w,t in forms(r):
+        add(w,*t)
+        for p in PRE:add(pre(p,w),'prefix',p,*t)
+    if r[:2]!=r[2:4]:
+        for z in SUF[:2]:add(r[:2]+suf(r)+z,'no person',r,z)
+    for n in range(1,len(r)):
+        for x in ('tak','ata','nan'):
+            for w,t in forms(put(r[:n],x,r[n:])):add(w,'infix',n,x,*t)
+for r in R+L[::3]:
+    for q in R+L[::5]:
+        for w,t in forms(q):add(comp(r,w),'compound',r,*t)
+# kat reduplicated, and a root built as kakat, are the same word by rule, so they are not counted
+bad={w:k for w,k in bad.items() if not('no person' in (k[0][0],k[1][0]) and 'suffix' in (k[0][0],k[1][0]))}
+k=C.defaultdict(list)
+for w,(a,b) in bad.items():k[a[0]+' = '+b[0]].append((w,a,b))
+print('half-beat a heard as',HEARD,f'| words {len(W):,} | two readings {len(bad):,}')
+for n,l in k.items():print('   ',len(l),n,l[:2])

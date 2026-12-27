@@ -55,6 +55,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | the last consonant **becomes** the nasal: guk and gug both give guṅ- | the shift on the last consonant was lost before a suffix. The founder put the nasal in front of it instead | `63b1a81` |
 | a suffix may end in a consonant | *guṅkat* had two readings; the founder accepted that every suffix ends in a vowel | `bb160e9` |
 | a nasal may not stand alone in the middle of a root | the founder lifted the ban, after a test: a lone nasal no longer marks a suffix | `bb160e9` |
+| every root takes the nasal before a suffix, so kan gives *kanna* | the founder: not when the last consonant is a nasal. *kanna* was too close to a doubled *kannă* | `2b8b07f` |
 | **current:** guk gives guṅk-, gug gives guṅg- | | see [sutras.md](sutras.md) |
 
 ## Sounds and vowels
@@ -85,7 +86,8 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | a compound joins with o when two consonants are the same | ŭ was clearer in the test of form 5 | `e24475d` |
 | every compound joins with ŭ | not needed after form 7; then only beside a nasal | `a6281e6` |
 | ŭ only after a nasal (Claude) | the founder: always, on 28 December. One rule instead of a special case | `d97b7de` |
-| **current:** ŭ in every compound | | see [sutras.md](sutras.md) |
+| ŭ in every compound | the founder: ă, with the next consonant doubled, so that one rule covers joins and endings and ŭ is kept for grammar | `2b8b07f` |
+| **current:** ă in every compound | | see [sutras.md](sutras.md) |
 
 ## Verbs
 
@@ -107,6 +109,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | respect is one of the optional suffixes | the founder: pitch honours everyone, the plural honours the one talked about, and the suffix is kept for royal and divine favour | `1a9a2c0` |
 | a verb takes a subject and an object only, each a consonant and a vowel | the founder: extra persons and hollow roots are allowed, for poetry and emphasis | `1a9a2c0` |
 | 71 sounds, and a word may end in a bare consonant | the founder: that sounds abrupt. ă, an a of half a beat, is added, so 72 sounds | `6d911b5` |
+| ă doubles only a heavy ending: *gukă*, but *guytapĭkkă* | the founder: one rule for all. A closing ă doubles the consonant before it, a joining ă the one after it | `2b8b07f` |
 | ar, ār, al and āl take ŭ at the end of a word | ă does this now, and ŭ is kept for grammar | `cfeb0f2` |
 | **current** | | see [verbs.md](verbs.md) |
 

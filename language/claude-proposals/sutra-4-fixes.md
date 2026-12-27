@@ -3,7 +3,7 @@
 **Not accepted. These are Claude's ideas, kept here until the founder says yes.** The rule is in [sutras.md](../sutras.md). ĭ at the open end of a vowel-first infix was accepted on 27 December 2026 and is now part of it. So was the rule that ĭ never stands in a root.
 
 ## Settled: *tasnat*
-It could be the compound tas + nat, or tas with the suffix *-at*. Since 28 December 2026 every suffix ends in a vowel, so it can only be the compound. And since the same day every compound takes ŭ, so the compound is *tasŭnat* anyway.
+It could be the compound tas + nat, or tas with the suffix *-at*. Since 28 December 2026 every suffix ends in a vowel, so it can only be the compound. And since the same day every compound has a join, so the compound is *tasănnat* anyway.
 
 ## One thing to listen for
 A y after ai or i, before a consonant, is hard to hear. So in slots 2 and 4 these sound the same or nearly so:

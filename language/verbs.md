@@ -112,7 +112,7 @@ The same vowel twice means the plain tense. With no object, ʔ still carries the
 | **l̥** | l̥ | l̥̄ | al | āl, lā | ālā |
 
 - a, ĕ and ŏ would lose themselves beside the a, so ʔ holds them apart. r̥ and l̥ become plain r and l beside a. Their second *adhika* turns the letters round, **rā, lā**, and their *ati* is long on both sides, **ārā, ālā** (28 December 2026).
-- **ar, ār, al, āl take ŭ after them** before ṁ and before a root: *kârŭṅguk*. At the end of a word they take ă: *kakantară*. The r and l then never crash into the next consonant.
+- **ar, ār, al, āl take ŭ after them** before ṁ and before a root: *kârŭṅguk*. At the end of a word they take ă, as every consonant does: *kakantarră*. The r and l then never crash into the next consonant.
 - **(reading)** The founder's *e and *o are taken as ĕ and ŏ, and his iA as aī, to match his aU.
 - These names are Aim's own. Sanskrit *guna* turns i into e; here it makes i long.
 

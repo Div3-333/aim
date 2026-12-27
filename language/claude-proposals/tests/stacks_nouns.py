@@ -3,7 +3,7 @@ Run: python3 language/claude-proposals/tests/stacks_nouns.py PART   (PART: verbs
 Stack: the same vowel in two different grades, joined by its own glide: y for a, i, short e; v for u, short o; r and l for the vowels r and l.
 Noun: root with its nasal + half-beat u + person (consonant, vowel, pitch). The vowels r and l also get an ati here: a'ra', a'la'."""
 import collections as C,sys
-from verb import G,pre,put,suf,end,pitch
+from verb import G,pre,put,suf,end,pitch,comp
 GL=dict(zip('aiuEORL','yyvyvrl'));F=dict(G);F['R','ati'],F['L','ati']="a'ra'","a'la'"
 ONE={(v,g):s for (v,g),s in F.items()}
 TWO={(v,g,h):s+GL[v]+t for (v,g),s in F.items() for (w,h),t in F.items() if v==w and g!=h and 'shunya' not in (g,h)}
@@ -32,8 +32,8 @@ def run(part):
             for o,ko in (Q if part=='plaindescribers' else P[::9]):
                 for z in ('a','i','u'):add(Y(o)+suf(r)+z,'describer',ko,r,z)
             for q in R:
-                add(r+'Y'+q,'compound',r,q)
-                for c in 'ktd':add(r+'Y'+suf(q)+'Y'+c+'Y','compound noun without case',r,q,c)
+                add(comp(r,q),'compound',r,q)
+                for c in 'ktd':add(comp(r,suf(q))+'Y'+c+'Y','compound noun without case',r,q,c)
     if part=='verbs':
         for r in ('guk','ratis'):
             for o,ko in P[::11]+N:
@@ -49,7 +49,7 @@ def run(part):
                 for k,z in ALL.items():add(x(suf(r)+Y(z)),'suffix',f,r,k);add(x(r[:2]+suf(r)+Y(z)),'no person',f,r,k)
                 for i in (1,2):add(x(put(r[:i],'pit',r[i:])),'infix',f,r,i)
         for r in R:
-            for q in R:add(r+'Y'+q,'compound',r,q)
+            for q in R:add(comp(r,q),'compound',r,q)
             for o,ko in P[::97]:
                 for s,ks in P[5::89]:add(pre(s,pre(o,r)),'verb',ks,ko,r)
     if part=='describers':
@@ -66,8 +66,8 @@ def run(part):
                     for f in ('','pa','ka'):w=suf(r)+'Y'+c+Y(z);add(pre(f,w) if f else w,'noun, no pitch',f,r,c,k)
             for q in R[:4]:
                 for c in 'kKgcCjtTd':
-                    for k,z in ALL.items():add(r+'Y'+suf(q)+'Y'+c+Y(z),'compound noun, no pitch',r,q,c,k)
-                for o,ko in P[::7]:add(r+'Y'+suf(q)+'Y'+Y(o),'compound noun',r,q,ko)
+                    for k,z in ALL.items():add(comp(r,suf(q))+'Y'+c+Y(z),'compound noun, no pitch',r,q,c,k)
+                for o,ko in P[::7]:add(comp(r,suf(q))+'Y'+Y(o),'compound noun',r,q,ko)
             for o,ko in P[::7]:
                 for z in ('a','i'):add(Y(o)+suf(r)+z,'describer',ko,r,z)
     k=C.defaultdict(list)

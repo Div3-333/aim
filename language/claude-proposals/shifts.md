@@ -54,6 +54,8 @@ The columns follow from them:
 
 Taking a move away undoes it: devoicing turns doing back into a state, and losing the breath removes the other person.
 
+**Hardening cannot be heard at the end of a word any more (28 December 2026).** ă doubles the last consonant of every word that ends in one ([sutras.md](../sutras.md)). It can still be heard before a suffix: *guṅkka* against *guṅka*. Either it is dropped as a shift, or it is used only there.
+
 **Hardening** (doubling the last consonant): done **fully**, to the end. The sound is held, then released.
 
 ## Vowel shifts: three vowels and length

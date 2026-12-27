@@ -6,7 +6,8 @@ Letters: K C T = kh ch th; 9 5 n m M = the nasal before the k, c, t, p row and b
 q = glottal stop; A = ayin; I Y = half-beat i and u; 1 2 3 = long fall, fall and low pitch (masculine, feminine, neuter), written after the first vowel;
 every other vowel is raised and not marked. The part describers = participles against every other kind of word; describers-flat = the same with the pitches taken away;
 lastvowel = describers with all 40 vowel forms at the end."""
-import collections as C,re,sys
+import collections as C,os,re,sys
+HEARD=os.environ.get('HEARD','X')   # X = the half-beat a, heard as itself; HEARD=a tests the worst case, where it is heard as a full a
 def grades():
     G={}
     for v,(s,l) in {'a':("a","a'"),'i':("i","i'"),'u':("u","u'"),'E':('E','e'),'O':('O','o'),'R':('R',"R'"),'L':('L',"L'")}.items():
@@ -14,15 +15,19 @@ def grades():
         if v in 'RL':G[v,'vriddhi'],G[v,'adhika']='a'+v.lower(),"a'"+v.lower();G[v,'adhika, turned']=v.lower()+"a'";continue
         G[v,'vriddhi'],G[v,'adhika'],G[v,'adhika, turned'],G[v,'ati']='a'+j+s,"a'"+j+s,'a'+j+l,"a'"+j+l
     return G
-G=grades();VOW="aiuRLEOeoIY'123";isv=lambda c:c in VOW
+G=grades();VOW="aiuRLEOeoIYX'123";isv=lambda c:c in VOW
 ROW={**dict.fromkeys('kKg9','9'),**dict.fromkeys('cCj5','5'),**dict.fromkeys('tTdn','n'),**dict.fromkeys('pbm','m')}
 nas=lambda c:ROW.get(c,'M')
 pre=lambda p,w:p+('Y' if p[-1] in 'rl' else '')+nas(w[0])+w
 pitch=lambda s,g:re.sub(r"([aiuRLEOeo]'?)",lambda m:m[1]+g,s,count=1)
 PEOPLE=[c+pitch(s,g) for c in 'kKgcCjtTd' for s in G.values() for g in '123'];NOBODY=['q'+s for s in G.values()]
-suf=lambda w:w+'n' if w[-1] in 'srlv' else w[:-1]+nas(w[-1])+w[-1]             # guk, gu9k-; tis, tisn-
+suf=lambda w:w+'n' if w[-1] in 'srlv' else w if w[-1] in '95nmM' else w[:-1]+nas(w[-1])+w[-1]             # guk, gu9k-; tis, tisn-
 def put(a,x,b):return a+('y' if isv(a[-1]) else 'I')+x+('y' if isv(b[0]) else 'I')+b if not isv(x[0]) else a+('q' if isv(a[-1]) else 'y')+x+('q' if isv(b[0]) else 'y')+b
-end=lambda w:w+('Y' if re.search(f'I[^{VOW}]$|[^{VOW}]{{2}}$',w) else '')
+dbl=lambda c:c.lower()+c                                                          # K = kh doubles as kkh
+comp=lambda r,q:r+HEARD+dbl(q[0])+q[1:]                                            # tap + guk = tapXgguk
+def end(w):                                                                       # guk = gukkX, guytapIk = guytapIkkX
+    w=re.sub('([rl])Y$',r'\1',w)
+    return w if isv(w[-1]) else w[:-1]+dbl(w[-1])+HEARD
 def run(part):
     W={};bad={}
     def add(w,*t):
@@ -79,7 +84,7 @@ def run(part):
             for v in ['']+[g+('Y' if g[-1] in 'rl' else '') for g in G.values()]:
                 for x,f in front(r[:2]+(suf(r)+v if v else r)):add(x,'no person',v,f,r);add('Aa'+x,'not','no person',v,f,r)
         for a in roots:
-            for b in roots:add(a+'Y'+b,'compound',a,b)
+            for b in roots:add(comp(a,b),'compound',a,b)
         for c in 'gkt':
             for v in 'aiu':
                 for v2 in 'aiu':

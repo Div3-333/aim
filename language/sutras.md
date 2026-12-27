@@ -13,34 +13,36 @@ So wherever one is heard, it is grammar and not part of the idea. Four of them h
 | ĭ, or the y it becomes | the edge of an infix (sutra 4); at the end of a noun, a call ([nouns.md](nouns.md)) |
 | ʔ | the edge of an infix, where two vowels would meet (sutra 4); in a verb, "no object", and the a of a grade held apart ([verbs.md](verbs.md)) |
 | ʕ | not, at the front of a verb ([verbs.md](verbs.md)) |
-| ŭ | the join in every compound, and the vowel of a noun without case ([nouns.md](nouns.md)) |
+| ŭ | the join before the person of a noun, and the vowel of a noun without case ([nouns.md](nouns.md)) |
 
 **Free for new jobs:** ḥ, q, γ and ġ. (ḥ marked infixes in earlier forms of sutra 4.)
 
-## The end of a word (decided 28 December 2026)
-*Every word that ends in a consonant is said with ă, an a of half a beat.*
+## The half-beat ă (decided 28 December 2026)
+*ă closes every word that ends in a consonant, and joins two whole roots.*
+*Wherever ă is added, the consonant after it is doubled. If ă ends the word, the consonant before it is doubled.*
 
-| Written | Said |
-|---|---|
-| guk | **gukă** |
-| kûntu̱ṅguk | **kûntu̱ṅgukă** |
-| guṅka | guṅka: it already ends in a vowel |
+| Where | Pieces | Said |
+|---|---|---|
+| **end of a word** | guk | **gukkă** |
+| | kûntu̱ṅguk | **kûntu̱ṅgukkă** |
+| | guytapĭk (sutra 4) | **guytapĭkkă** |
+| | kakantar | **kakantarră** |
+| **between two roots** | tap + guk | **tapăgguk**, at the end of a word **tapăggukkă** |
+| **already ends in a vowel** | guṅka | guṅka, nothing is added |
 
-- **Why:** a bare consonant at the end sounds abrupt.
-- **ă has no meaning.** It always comes, so it tells the listener nothing new. These pages leave it out in writing for the same reason **(reading)**.
-- **It is not the suffix *-a*.** A suffix also puts a nasal in the root: *guk* with *-a* is *guṅka*, and never *guka*. So even if ă is heard as a full a, the words stay apart.
+- **Why:** a bare consonant at the end sounds abrupt, and a doubled one is easier to say beside so short a vowel.
+- **ă has no meaning.** It always comes, so it tells the listener nothing new. Most tables on these pages leave out the closing ă and its doubling for the same reason **(reading)**: *guk* is written, *gukkă* is said.
+- **A sound with breath doubles as in Sanskrit:** kh becomes kkh **(reading)**.
+- **It is not the suffix *-a*.** *guk* with *-a* is *guṅka*; *kan* with *-a* is *kana*, but alone it is *kannă*.
 - ṁ and ḥ are not counted as consonants here **(reading)**. In Sanskrit they belong to the vowel before them, so *aiṁ* stays *aiṁ*.
-- **A heavy ending also doubles its consonant** (sutra 4, step 4): *guytapĭk* becomes **guytapĭkkă**. Here both are written, because the doubling changes the word.
-- **ar, ār, al and āl take ă at the end of a word too:** *kakantară*. They are not doubled **(reading)**. Before ṁ they keep ŭ: *kârŭṅguk*.
-- **ŭ is no longer used just to close a word.** It is kept for grammar: at the end of a word it always means a noun without case.
-- Inside a compound nothing changes: ŭ is the join there.
+- **ŭ stays where grammar is joined on:** before the person of a noun (*guṅkŭta*), after a hollow root (*gâṅkŭ-*), and after ar and al before ṁ (*kârŭṅguk*) **(reading)**. At the end of a word it means a noun without case.
 - ă is forbidden in a root, like the nine sounds above.
 
 ## Sutra 1. The first words
 See [README.md](README.md): a + i + ṁ, all at once, is **aiṁ**; a + u + ṁ is **auṁ**.
 
 ## Sutra 2. The suffix (the founder's second form, 28 December 2026)
-*Before a suffix, a nasal goes in just in front of the root's last consonant. The consonant itself stays as it is. Every suffix ends in a vowel.*
+*Before a suffix, a nasal goes in just in front of the root's last consonant, unless that consonant is itself a nasal. The consonant itself stays as it is. Every suffix ends in a vowel.*
 
 | Root | With the nasal | With a suffix, here -a |
 |---|---|---|
@@ -48,8 +50,10 @@ See [README.md](README.md): a + i + ṁ, all at once, is **aiṁ**; a + u + ṁ 
 | gug | gu**ṅ**g | guṅg-a |
 | gut | gu**n**t | gunt-a |
 | gup | gu**m**p | gump-a |
+| kan | kan, no second nasal | kan-a |
 
 - **The nasal takes the row of the consonant after it,** as ṁ does everywhere.
+- **A root that ends in a nasal takes no second one** (28 December 2026): *kana*, not *kanna*. The vowel at the end still shows the suffix, and *kana* stays apart from *kannă*, the bare root.
 - **Why it changed:** in the first form the last consonant *became* the nasal, so *guk* and *gug* both gave *guṅ-*. Now the shift is kept.
 - Sanskrit does the same inside some roots: *yuj*, join, gives *yuñj-*. Indo-European has this nasal infix too (general knowledge; still needs a cited source).
 - **Why a suffix ends in a vowel** (decided 28 December 2026): a nasal and a consonant are also the sign of a prefix (sutra 3). *guṅkat* could be guk with *-at*, or *gu-* on the root kat. *guṅkati* can only be guk with *-ati*, because every root ends in a consonant and *kati* does not.
@@ -80,16 +84,16 @@ Both at once: *sa + guk + a* = **saṅguṅka**.
 The end of the word tells them apart: a root ends in a consonant, a suffix in a vowel.
 
 ## Compounds (decided 28 December 2026)
-*Two whole roots side by side are always joined with ŭ.*
+*Two whole roots side by side are always joined with ă, and the consonant after it is doubled.*
 
 | Roots | Compound |
 |---|---|
-| tap + guk | **tapŭguk** |
-| kan + tak | **kanŭtak** |
-| tas + nat | **tasŭnat** |
+| tap + guk | **tapăgguk** |
+| kan + tak | **kanăttak** |
+| tas + nat | **tasănnat** |
 
-- **Why:** without it, *kantak* could be kan + tak, or the prefix *ka-* on the root tak. ŭ is forbidden in a root, so between two roots it can only be a join.
-- One rule for every compound, and no two consonants ever crash together.
+- **Why:** without a join, *kantak* could be kan + tak, or the prefix *ka-* on the root tak. ă is forbidden in a root, so between two roots it can only be a join.
+- One rule for every compound, and no two different consonants ever crash together.
 
 ## Roots that end in a holder or a hiss (decided 27 December 2026)
 *They keep their sound and add n after it, before a suffix. The n follows Sanskrit sandhi, such as RUKI.*
@@ -126,7 +130,7 @@ The end of the word tells them apart: a root ends in a consonant, a suffix in a 
 | 1 | **Mark both ends of the infix with ĭ.** Where its own vowel would meet a vowel of the root, use ʔ instead | ĭtapĭ | ĭataʔ, ʔataĭ |
 | 2 | **Put it in its slot** | g + ĭtapĭ + uk, gu + ĭtapĭ + k | g + ĭataʔ + uk, gu + ʔataĭ + k |
 | 3 | **Where ĭ meets a vowel,** it lengthens to i and then glides to y: ĭ + V = yV, V + ĭ = Vy | gĭtapyuk, guytapĭk | gyataʔuk, guʔatayk |
-| 4 | **If the word ends in ĭ (or its y) and a consonant,** that syllable is heavy, so double the consonant and add ă | guytapĭkkă | guʔataykkă |
+| 4 | **If the word ends in ĭ (or its y) and a consonant,** that syllable is heavy, so it closes with ă and a doubled consonant, as every word does | guytapĭkkă | guʔataykkă |
 
 **The shapes for all four slots.** Slots 3 and 4 work like 1 and 2:
 

@@ -18,7 +18,7 @@ gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be:
 | the same, with all 40 vowel forms at the end | 446,352 | **0** |
 | an earlier, smaller run with the pitches taken away | 186,100 | 6,240: pitch is doing the work |
 | `middle_nasal.py`: every small root, no verb slots, compounds without ŭ | 386,946 | 5,562, such as *kantak* |
-| the same, with ŭ in every compound (now the rule) | 394,452 | **0** |
+| the same, with ŭ in every compound (the rule before ă) | 394,452 | **0** |
 
 - **Two grades at once, and nouns:** `python3 language/claude-proposals/tests/stacks_nouns.py`. 182 vowel forms (42 single, 140 double) give 4,914 different persons.
 
@@ -37,6 +37,18 @@ gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be:
 | **kept** | **nasal + ŭ** (the rule) | 1,572,528 | **0** |
 | kept | ŭ alone | 1,556,976 | 15,552, such as *gârŭ-* |
 | left out | nasal + ŭ | 1,380,720 | 19,008, all an extra person against a prefix |
+
+- **The half-beat ă:** `python3 language/claude-proposals/tests/final_a.py`, with every root of a small alphabet. `verb.py`, `stacks_nouns.py` and `extra_slots.py` now use the rule too. With `HEARD=a` in front they test the worst case, where ă is heard as a full a.
+
+| Part | Words | ă heard as itself | ă heard as a |
+|---|---|---|---|
+| every small root, with compounds | 52,152 | **0** | 124 of 52,028: a prefix like *nana-* against the root nan |
+| verbs, all slots | 454,541 | **0** | **0** |
+| nasals in the middle | 779,101 | **0** | **0** |
+| describers, all vowel forms at the end | 446,352 | **0** | **0** |
+| nouns | 309,474 | **0** | **0** |
+| verbs and nouns without pitch | 592,794 | **0** | **0** |
+| extra persons and hollow roots | 1,572,528 | not run | **0** |
 
 - **40 vowel forms x 27 people = 1,080 different subjects.** r̥ and l̥ have five forms each, the other vowels six.
 - **Included:** not, auxiliary, prefix, suffix, infixes in slots 1 and 2, forms without a person, and bare words with one prefix.

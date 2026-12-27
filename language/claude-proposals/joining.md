@@ -17,7 +17,7 @@ The founder chose Sanskrit sandhi here. Two limits are suggested:
 
 | Way | Shape | What tells you | Flavour (proposed) |
 |---|---|---|---|
-| **compound** | tap + guk = tapŭguk | ŭ between two roots (decided: [sutras.md](../sutras.md)) | two ideas side by side |
+| **compound** | tap + guk = tapăgguk | ă between two roots, and a doubled consonant (decided: [sutras.md](../sutras.md)) | two ideas side by side |
 | **prefix** | tap + a + ṁ + guk = tapaṅguk | a nasal, then a consonant | the first sets the scene for the second |
 | **suffix** | guk + a + tap + a = guṅkatapa | a nasal before the last consonant, and a vowel at the end | the second says what the first is for |
 | **infix** | g(tap)uk = gĭtapyuk | ĭ and y at its ends | the inner root changes one layer of the outer one |
