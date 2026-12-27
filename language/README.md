@@ -4,6 +4,8 @@ Status: first notes, 27 December 2026. The pages here hold what the founder has 
 
 **Goal.** A language for people, built from the ground up. A learner should be able to work out a new word from its parts and never have to learn word lists by heart. Machines are not the target.
 
+**Who it is for (27 December 2026).** People trained in languages. They can tell close sounds apart, so a fine difference such as *ay* and *ai + y* is allowed. Two words with the very same sounds and different meanings are still not.
+
 **Rule for every table.** If a form can be worked out, it is not listed. If a "rule" only hides a list, it is not a rule.
 
 ## Decided

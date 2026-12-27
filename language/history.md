@@ -63,6 +63,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | y allowed as C2 of CVCVC | the founder: not there, as y marks the edge of an infix | `953563f` |
 | h means being, presence; ħ has no meaning | the founder: h is release, ħ is constriction | `953563f` |
 | Claude's idea to ban long and joined vowels, and shifted last consonants, in roots | the founder: not needed, as a shifted form means the same however it is made | never on a page |
+| Gemini's idea: ʔ in place of y after a front vowel | the founder: not now, as trained speakers can hear the difference | in [gemini-proposals](gemini-proposals/sutra-4-ear.md) |
 | ʔ may start a root | the founder: ʔ, ṁ and ḥ are forbidden in a root | this page only |
 
 ## Grammar and joining (all Claude's proposals)
