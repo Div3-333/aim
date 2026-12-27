@@ -5,6 +5,22 @@
 For the shape of a root, see [roots.md](roots.md).
 Examples from other languages are general knowledge and still need a cited source.
 
+## The idea
+Pick one basic consonant from a row and alternate its columns for real grammatical meaning, as PIE ablaut does with vowels and Dravidian does with hardening inside the word. **Each of these is a grammatical operation of its own:**
+
+| Operation | What changes | Example | Worked out below? |
+|---|---|---|---|
+| vowel ablaut | the vowel's grade or length | i, e, ai | as length, and as e and o |
+| vowel shift (Semitic) | which vowel it is | a, i, u | as time |
+| hardening (Dravidian) | the consonant doubles | g to gg | as "done fully" |
+| voicing | the voice comes on | k to g | as "does it" |
+| devoicing | the voice goes off | g to k | as undoing voicing |
+| aspirating | breath is added | k to kh | as "another is involved" |
+| deaspirating | breath is taken away | kh to k | as undoing breath |
+| nasalising | it moves to the nose | k to ṅ | as "becomes a thing" |
+
+**Still open:** the proposal below treats ablaut and the Semitic shift as one system, and devoicing and deaspirating only as undoing. Each could instead have a meaning of its own.
+
 ## Why only the last consonant shifts
 In the grid, a column already changes the *word*: k is solid, g is heat. If g were also "the active form of k" in the same place, no one could tell which was meant.
 
