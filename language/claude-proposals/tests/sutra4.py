@@ -1,13 +1,14 @@
-"""The founder's sutra 4, trace form (27 December 2026): every infix is made vowel-edged with the half-beat i.
+"""The founder's sutra 4, trace form with the glottal stop (27 December 2026).
 Counts words with two readings, and words that are hard to say. Run: python3 language/claude-proposals/tests/sutra4.py
 Letters: A U long; e o joined; E = ai; I = the half-beat i; Y = the half-beat u; M = anusvara before s and y; d = a shifted t.
-Modes: written = a vowel-first infix meets the root by Sanskrit sandhi; one = y only where it meets the root's vowel; both = it wears the half-beat i at both ends too.
+Modes: stop = as written, a glottal stop (q) where a vowel-first infix meets the root's vowel; stopy = and the half-beat i, as y, at its other end;
+written = by Sanskrit sandhi instead; one = y only where vowels meet; both = the half-beat i at both ends.
 A half-beat i never stands in a root. A root or an infix may start with n or y; no lone nasal stands inside one (sutra 2)."""
 import itertools as T,collections as C,re,sys
 K1='tsyn';K='tsy';F='tdsy';V='aiu';RV='aiuAoE';VOW='aiuAUoeEOIY'
 J=lambda *s:[''.join(x) for x in T.product(*s)]
 R3=J(K1,RV,F);R5=J(K1,RV,K,V,F);X3=J(K1,V,K)+J(V,K,V);ALL=X3+J(K1,V,K,V,K)+J(V,K,V,K,V)
-END={'t':'n','s':'sn','y':'yn'};NAS=lambda c:'n' if c in 'tn' else 'M'
+END={'t':'n','s':'sn','y':'yn'};NAS=lambda c:'n' if c in 'tnq' else 'M'
 S={'aa':'A','ai':'e','au':'o','aA':'A','ao':'O','aE':'E','ii':'I2','uu':'U'}
 def meet(a,b):                                                                         # default Sanskrit sandhi of two full vowels
     if a+b in S:return S[a+b].replace('I2','ii')
@@ -19,6 +20,8 @@ def put(a,x,b,mode):
     """The infix x between a and b. The half-beat i becomes y beside a vowel."""
     cons=x[0] not in VOW;va,vb=a[-1] in VOW,b[0] in VOW
     if cons:return a+('y' if va else 'I')+x+('y' if vb else 'I')+b
+    if mode=='stop':return a+('q' if va else '')+x+('q' if vb else '')+b
+    if mode=='stopy':return a+('q' if va else 'y')+x+('q' if vb else 'y')+b
     if mode=='both':return a+'y'+x+'y'+b
     if mode=='one':return a+('y' if va else '')+x+('y' if vb else '')+b
     return a[:-1]+meet(a[-1],x[0])+x[1:]+b if va else a+x[:-1]+meet(x[-1],b[0])+b[1:]
@@ -54,6 +57,8 @@ def run(mode,link=False,rest=False):
     H=C.defaultdict(set)
     for w in W:H[ear(w)].add(w)
     print(f'{mode}{" + link" if link else ""}{" + no inner y" if rest else ""} | words {len(W):,} | two readings {len(bad):,} | hard to say {len(hard):,} | sound alike {sum(len(v) for v in H.values() if len(v)>1):,}')
+    vf=lambda y:any(isinstance(z,str) and len(z)>2 and z[0] in VOW for z in y[1:])
+    print('     clashes with no vowel-first infix:',sum(not any(vf(y) for y in x) for x in bad.values()),'| only short infixes in short roots:',sum(all(y[0] in('compound','suffix','root','prefix') or len(y[1])==3 and all(len(z)==3 for z in y[3:] if isinstance(z,str)) for y in x) for x in bad.values()))
     lab=lambda y:y[0]+(str(y[2])+('V' if y[3][0] in VOW else 'C')+str(len(y[3])) if y[0]=='infix' else '')
     k=C.defaultdict(list)
     for w,x in bad.items():k[' = '.join(sorted({lab(y) for y in x})[:3])].append((w,sorted(x,key=str)[:2]))
@@ -61,4 +66,4 @@ def run(mode,link=False,rest=False):
     print('     hard',C.Counter(re.sub(f'[{VOW}]','a',h)[:9] for h in hard).most_common(4),hard[:3])
     print('     alike',[sorted(v) for v in H.values() if len(v)>1][:3])
 if __name__=='__main__':
-    for a in sys.argv[1:] or ('written','one','both','both+link+rest'):run(a.split('+')[0],'+link' in a,'+rest' in a)
+    for a in sys.argv[1:] or ('stop','stopy+link','written','both+link+rest'):run(a.split('+')[0],'+link' in a,'+rest' in a)

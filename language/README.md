@@ -47,7 +47,7 @@ Before another vowel, a long vowel joins as in Sanskrit (ā + i = e, ā + u = o)
 
 **Roots (27 December 2026).** CVC, up to CVCVC. Each place is a layer of being, from body to bliss. See [roots.md](roots.md).
 
-**Sutras 2 and 3 (27 December 2026).** A lone nasal in the middle marks a suffix; a nasal before a consonant marks a prefix. **Sutra 4:** an infix goes in after the layer it changes, and a half-beat ĭ at each end shows where it begins and stops. See [sutras.md](sutras.md).
+**Sutras 2 and 3 (27 December 2026).** A lone nasal in the middle marks a suffix; a nasal before a consonant marks a prefix. **Sutra 4:** an infix goes in after the layer it changes, and ĭ or ʔ at its edges shows where it is. See [sutras.md](sutras.md).
 
 ## The name
 

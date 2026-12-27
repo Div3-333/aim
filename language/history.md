@@ -17,7 +17,8 @@ Shown with *tap* and *ata* in the root *guk*. "Clashes" are test words with two 
 | 7 | founder | guḥtappuk, gutapuḥk | gataʔuk, guʔatak | 37,179 of 1,985,721 | replaced by the founder's nasal form, which had fewer clashes on the same test (30,534 against 38,148) | `8393ac3` |
 | 8 | founder | guntappuk, gutapuḥk | gataʔuk, gunnatak | 30,534 of 1,822,458 | a nasal before a consonant already marks a prefix (sutra 3), so it had two jobs | `7e69f78` |
 | 9 | founder | guttappuk, gutapuḥk | gataʔuk, gunnatak | 30,534 of 1,822,458 | the founder: "getting too complicated". Each case had its own mark, and long roots and infixes needed more fixes | `1f964e6` |
-| **10** | **founder** | **gĭtapyuk, guytapĭkŭ** | gatok, gvatak, by sandhi (open) | 131,088 of 2,712,768, all with a vowel-first infix | **current** | see [sutras.md](sutras.md) |
+| 10 | founder | gĭtapyuk, guytapĭkŭ | gatok, gvatak, by sandhi (not spelled out) | 131,088 of 2,712,768 | the founder added ʔ for infixes that start with a vowel, so that vowels no longer melt together | `6991926` |
+| **11** | **founder** | **gĭtapyuk, guytapĭkŭ** | **gataʔuk, guʔatak** | 47,136 of 2,849,784 | **current** | see [sutras.md](sutras.md) |
 
 **The shapes, as the founder wrote them** (h is visarga, ? the glottal stop, n a nasal)
 
@@ -30,6 +31,7 @@ Shown with *tap* and *ata* in the root *guk*. "Clashes" are test words with two 
 | 8 | C(VnCVC)VC, CV(CVCVh)C | C(VCV?)VC, CV(nnVCV)C |
 | 9 | C(VC[harden]CVC)VC, CV(CVCVh)C | C(VCV?)VC, CV(nnVCV)C |
 | 10 | C(iCVCi)VC, CV(iCVCi)C, where i is the half-beat ĭ | already VCV; not spelled out |
+| 11 | the same | C(VCV)?VC, CV(?VCV)C |
 
 What never changed: the four slots, the layer each one changes, and that bliss is closed to infixes.
 

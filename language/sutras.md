@@ -10,9 +10,10 @@ So wherever one is heard, something has been joined:
 | Heard | It marks |
 |---|---|
 | ṁ, in the shape of the next sound | a prefix (sutra 3) |
-| ĭ, or the y it becomes | the edge of an infix (sutra 4) |
+| ĭ, or the y it becomes | the edge of an infix that starts with a consonant (sutra 4) |
+| ʔ | the edge of an infix that starts with a vowel (sutra 4) |
 
-ḥ and ʔ marked infixes in earlier forms of sutra 4. In the current form they have no work there.
+ḥ marked infixes in earlier forms of sutra 4. In the current form it has no work there.
 
 ## Sutra 1. The first words
 See [README.md](README.md): a + i + ṁ, all at once, is **aiṁ**; a + u + ṁ is **auṁ**.
@@ -60,7 +61,7 @@ Both at once: *sa + guk + at* = **saṅguṅat**.
 | r | rṇ | karṇ-a |
 | ṣ | ṣṇ | kaṣṇ-a |
 
-## Sutra 4. The infix (the founder's trace form, 27 December 2026)
+## Sutra 4. The infix (the founder's trace form with ʔ, 27 December 2026)
 *First give the infix a vowel at each end. Then put it in right after the layer it changes.*
 
 ### Where it goes
@@ -78,7 +79,9 @@ Both at once: *sa + guk + at* = **saṅguṅat**.
 - It may itself be a root. Roots can be joined by compounding, prefixing, suffixing and infixing, and each way adds its own flavour.
 
 ### How it is built
-**ĭ** is the kutriyalikaram, an i of half a beat. **ŭ** is the kutriyalugaram, a u of half a beat.
+**ĭ** is the kutriyalikaram, an i of half a beat. **ŭ** is the kutriyalugaram, a u of half a beat. **ʔ** is the glottal stop.
+
+**An infix that starts with a consonant**
 
 | Step | Do this | *tap* |
 |---|---|---|
@@ -86,6 +89,13 @@ Both at once: *sa + guk + at* = **saṅguṅat**.
 | 2 | **Put it in its slot:** C(ĭCVCĭ)VC or CV(ĭCVCĭ)C | g + ĭtapĭ + uk, gu + ĭtapĭ + k |
 | 3 | **Where ĭ meets a vowel,** it lengthens to i and then glides to y: ĭ + V = yV, V + ĭ = Vy | gĭtapyuk, guytapĭk |
 | 4 | **If the word ends in ĭ and a consonant,** that syllable is heavy, so add ŭ | guytapĭkŭ |
+
+**An infix that starts with a vowel** already has a vowel at each end. Put it in with ʔ on the side where it meets the root's vowel:
+
+| Slot | Shape | *ata* |
+|---|---|---|
+| 1 | C(VCVʔ)VC | g + ata**ʔ** + uk = **gataʔuk** |
+| 2 | CV(ʔVCV)C | gu + **ʔ**ata + k = **guʔatak** |
 
 **In a long root** the same steps hold for slots 3 and 4.
 
@@ -99,20 +109,26 @@ Both at once: *sa + guk + at* = **saṅguṅat**.
 | gutak | 4, wisdom | kap | guta + ĭkapĭ + k | **gutaykapĭkŭ** |
 | guk | 1, body | tapal | g + ĭtapalĭ + uk | **gĭtapalyuk** |
 | guk | 2, breath | tapal | gu + ĭtapalĭ + k | **guytapalĭkŭ** |
+| guk | 1, body | ata | g + ataʔ + uk | **gataʔuk** |
+| guk | 2, breath | ata | gu + ʔata + k | **guʔatak** |
+| gutak | 3, mind | ata | gut + ataʔ + ak | **gutataʔak** |
+| gutak | 4, wisdom | ata | guta + ʔata + k | **gutaʔatak** |
+| guk | 1 and 2 | tap, ata | g + ĭtapĭ + u + ʔata + k | **gĭtapyuʔatak** |
 
-**What the listener hears:** ĭ and y stand at the two ends of the infix like a pair of brackets.
+**What the listener hears:** around a consonant-first infix, ĭ and y stand at the two ends like a pair of brackets.
 
 | First | Last | It changed |
 |---|---|---|
 | ĭ | y | the **consonant** before it (slot 1 or 3) |
 | y | ĭ | the **vowel** before it (slot 2 or 4) |
 
-### Infixes that start with a vowel
-The founder's steps do not say what happens where *ata* meets the vowel of the root. Read with default Sanskrit sandhi, *ata* in guk gives *gatok* (slot 1) and *gvatak* (slot 2). This is the one open point: *gatok* could be a root. A proposal is in [claude-proposals/sutra-4-fixes.md](claude-proposals/sutra-4-fixes.md).
+Around a vowel-first infix there is one mark: ʔ **after** it means the consonant changed, ʔ **before** it means the vowel changed.
 
 ### Does it work?
-**Yes for infixes that start with a consonant, short or long, in short and long roots.** Nothing has to be doubled, and no nasal, ḥ or ʔ is needed.
-With *ata* read by sandhi, 131,088 of 2,712,768 test words had two readings, because sandhi melts the vowels together. With the proposal, none did.
+- **Consonant-first infixes: yes,** short or long, in short and long roots.
+- **Vowel-first infixes: yes for a short one in a short root,** also when the word holds two infixes. With a long infix or a long root the unmarked end cannot be found: *gataʔatak* could be *ata* in slot 1 of gatak, or *ata* in slot 4 of gatak.
+
+In the test, 47,136 of 2,849,784 words had two readings. All but 480 have a vowel-first infix with a long infix or a long root. The 480 have no infix: *tasnat* could be the compound tas + nat, or tas with the suffix *-at*. One small change brings the infixes to zero: see [claude-proposals/sutra-4-fixes.md](claude-proposals/sutra-4-fixes.md).
 
 **Every earlier form,** with the reason it was replaced, is in [history.md](history.md).
 
