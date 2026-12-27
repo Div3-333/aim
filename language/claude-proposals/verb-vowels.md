@@ -27,7 +27,7 @@ gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be:
 | verbs | 372,812 | **0** |
 | describers | 345,276 | **0** |
 | nouns with a person as their suffix, with and without pitch | 309,474 | **0** |
-| verbs and nouns all without pitch, nouns with ŭ, describers with pitch | 592,146 | **0** |
+| verbs and nouns all without pitch, nouns with ŭ and ĭ, describers with pitch | 592,794 | **0** |
 | the same, with describers without pitch too | 611,781 | 21, all describers, such as *takanta* |
 
 - **40 vowel forms x 27 people = 1,080 different subjects.** r̥ and l̥ have five forms each, the other vowels six.

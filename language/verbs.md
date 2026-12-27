@@ -187,6 +187,8 @@ Not, auxiliary, prefix and suffix still work.
 **A root built as *kakat* is the same word** as *kat* reduplicated, with the same meaning, just as *gug* is *guk* voiced. So it needs no ban, but it never gets a meaning of its own. *kukat* is a different root, because its two vowels differ.
 
 ### Describers: adjectives and participles
+**These belong to the higher register.** Everyday speech uses a noun with an adjective or adverb suffix instead, which is still to be decided ([nouns.md](nouns.md)).
+
 **Drop the subject. Keep the object, in place of the copied syllable.** The rest is the same: the nasal, and a vowel at the end.
 
 **person + root with its nasal + vowel**
@@ -208,7 +210,7 @@ Not, auxiliary, prefix and suffix still work.
 
 - The consonant agrees with the noun in person and number, and the pitch in gender.
 - The person is joined **without ṁ,** because it stands where the copied syllable stood.
-- **A describer needs its pitch (Claude's finding, for the founder to confirm).** Without it, *kakanta* is both "having done" and a describer for me, and *takanta* is both a describer and the root takat with *-a*.
+- **A describer always keeps its pitch** (28 December 2026). It is the one place where gender must be said. Without it, *kakanta* is both "having done" and a describer for me, and *takanta* is both a describer and the root takat with *-a*.
 - *kakanta* and *kâkanta* differ only in pitch. So do *takanta*, the root takat with the suffix *-a*, and *tâkanta*, a describer.
 - **The vowel at the end shows tense and grade, always.** Its grade is the same as the person's: passive with passive, plain with plain. One rule for every form, with or without a person.
 

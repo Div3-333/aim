@@ -8,6 +8,7 @@
 | [added-sounds.md](added-sounds.md) | meanings for the added sounds (ĭ has none yet) |
 | [shifts.md](shifts.md) | what each shift means, and 100 forms from eight things |
 | [roots.md](roots.md) | reading the five places, the order of the old sets, how many roots, two examples |
+| [everyday-describers.md](everyday-describers.md) | adjectives and adverbs for everyday speech, from two case vowels |
 | [verb-coverage.md](verb-coverage.md) | what the verb covers from the seven families, and what has no place yet |
 | [verb-vowels.md](verb-vowels.md) | proposals for what is still open in the verb, with a test of the whole verb |
 | [sutra-4-fixes.md](sutra-4-fixes.md) | notes on how sutra 4 was tested and how it sounds |

@@ -10,7 +10,7 @@ So wherever one is heard, it is grammar and not part of the idea. Four of them h
 | Heard | It marks |
 |---|---|
 | ṁ, in the shape of the next sound | a prefix (sutra 3) |
-| ĭ, or the y it becomes | the edge of an infix (sutra 4) |
+| ĭ, or the y it becomes | the edge of an infix (sutra 4); at the end of a noun, a call ([nouns.md](nouns.md)) |
 | ʔ | the edge of an infix, where two vowels would meet (sutra 4); in a verb, "no object", and the a of a grade held apart ([verbs.md](verbs.md)) |
 | ʕ | not, at the front of a verb ([verbs.md](verbs.md)) |
 | ŭ | the end of a heavy last syllable (sutra 4), the join in every compound, and the vowel of a noun without case ([nouns.md](nouns.md)) |

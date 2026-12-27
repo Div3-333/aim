@@ -48,8 +48,12 @@ In a verb the person's vowel is the tense. A noun has no tense, so there it is t
 
 - **One suffix does it all:** the consonant is the number, the pitch is the gender, the vowel is the case.
 - **A noun with no case takes ŭ** in the place of the vowel (28 December 2026): *guṅkŭtŭ*, one heat, no case. This is for words that never change (indeclinables). The number, and the gender if wanted, can still be said.
-- **Calling someone** is the bare root **(reading)**.
+- **Calling someone (the vocative) takes ĭ** (28 December 2026): *guṅkŭtĭ*, "O heat!" No other word in Aim ends in ĭ.
+- So ŭ and ĭ, the two half-beats kept for grammar, stand beside the seven cases: ŭ for no case, ĭ for a call.
 - In a verb, *ati* on the object says the action reaches someone else. The noun for that person stands in the case of i.
 - The grades of this vowel are free. They could split a case more finely: *in, into, out of, through*.
+
+## Adjectives and adverbs in everyday speech
+**The founder's plan (28 December 2026):** the higher register uses describers ([verbs.md](verbs.md), section 10). Everyday speech uses a noun with an adjective suffix or an adverb suffix. Which suffixes is not decided. A proposal is in [claude-proposals/everyday-describers.md](claude-proposals/everyday-describers.md).
 
 **Still open:** what the shifts of the last consonant do in a noun.

@@ -24,7 +24,7 @@ def run(part):
                 for k,z in ONE.items():add(x(suf(r)+Y(z)),'suffix',f,r,k);add(x(r[:2]+suf(r)+Y(z)),'no person',f,r,k)
                 for o,ko in Q:add(x(suf(r)+'Y'+Y(o)),'noun',f,r,ko)
                 for c in 'kKgcCjtTd':
-                    for g in ('','1','2','3'):add(x(suf(r)+'Y'+c+'Y'+g),'noun without case',f,r,c,g)
+                    for g in ('','1','2','3'):add(x(suf(r)+'Y'+c+'Y'+g),'noun without case',f,r,c,g);add(x(suf(r)+'Y'+c+'I'+g),'calling',f,r,c,g)
                 for i in (1,2):
                     for y in ('pit','ata'):add(x(put(r[:i],y,r[i:])),'infix',f,r,i,y);add(x(suf(put(r[:i],y,r[i:]))+'YtY'),'noun without case',f,r,i,y)
             for o,ko in Q[::3]+N:
