@@ -10,19 +10,20 @@ Status: first notes, 27 December 2026. Everything here is a proposal until it is
 
 **Joining (27 December 2026).** Vowels join as in Sanskrit: a + i = e, a + u = o.
 
-**Sutra 1 (27 December 2026).** *In a one-syllable word closed by ṁ, a joined vowel takes its fullest form (vriddhi).*
+**Sutra 1 (27 December 2026).** *In a one-syllable word that begins with a joined vowel and is closed by ṁ, that vowel takes its fullest form (vriddhi).*
 
 | Parts | Joined | Sutra 1 | Word |
 |---|---|---|---|
 | a + i + ṁ | e | ai | **aiṁ** |
 | a + u + ṁ | o | au | **auṁ** |
-| k + a + i + ṁ | ke | kai | kaiṁ (shape only, no meaning yet) |
-| i + ṁ | not joined | does not act | iṁ |
+| k + a + i + ṁ | ke | does not act: starts with a consonant | keṁ (shape only, no meaning yet) |
+| i + ṁ | not joined | does not act: a single vowel | iṁ |
 | a + i, in a longer word | e | does not act | stays e |
 
 - **Why only joined vowels:** the full form of a plain i is also ai, so i + ṁ would sound the same as aiṁ.
 - **What it means:** the source, a, added once more. Tantraloka 3.94 to 96 makes ai the same way.
-- **What the listener gains:** a full ai or au closed by ṁ marks a seed word.
+- **Why not after a consonant:** the full form is kept for words made of vowels alone, before any consonant enters.
+- **What the listener gains:** a full ai or au closed by ṁ marks one of these first words. With a, i and u there are two: aiṁ and auṁ.
 - Panini's grammar opens with vriddhi too (1.1.1).
 
 ## The name
