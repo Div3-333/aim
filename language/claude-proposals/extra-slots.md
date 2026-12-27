@@ -31,13 +31,8 @@ a and u are not used here, because they are the doer and the one it is done to. 
 - Only CVC roots for now. In CVCVC there are two vowels, and it is not clear which one should carry the tense.
 - A hollow root is a third person. It does not show its number; a noun beside the verb can.
 
-## 3. What a hollow root means
-**This needs care.** Without its vowel, a root loses what made it different: *guk*, *gik*, *gāk* and all the rest become the same g-k. There are 16 vowels, so up to 16 roots share one hollow root.
-
-**Proposal: a hollow root means what the whole family shares.** g-k is the idea made by g and k together. The vowel in a full root then makes that idea exact. This follows from Aim's own aim, that single sounds carry meaning, and it is how Semitic roots work\*: k-t-b is writing, and the vowels make a book or a writer.
-
-- If the exact root matters, say it as a noun beside the verb.
-- The cost: roots that share their consonants must share an idea. That is a promise to keep when roots are given meanings.
+## 3. When roots are given meanings
+The founder decided that a hollow root means what its family shares. There are 16 vowels, so up to 16 roots share one hollow root. **Proposal:** when roots are given meanings, keep those with the same consonants close in idea, or the hollow root has nothing to mean. Semitic roots work this way\*: k-t-b is writing, and the vowels make a book or a writer.
 
 ## How it was tested
 `python3 language/claude-proposals/tests/extra_slots.py PART JOIN`. A sample of persons, 14 hollow roots, up to two extra persons, with prefixes, an auxiliary, a suffix and an infix. The prefixes include *ti-* and *ka-*, which look like persons.
@@ -49,6 +44,6 @@ a and u are not used here, because they are the doer and the one it is done to. 
 | left out | nasal + ŭ | 1,380,720 | 19,008, all an extra person against a prefix |
 | left out, and no prefix begins like a person | nasal + ŭ | 1,399,728 | **0** |
 
-The test counts forms, not meanings: it does not see the problem in part 3.
+The test counts forms, not meanings: it cannot see whether a family shares an idea.
 
 \* General knowledge; still needs a cited source.

@@ -271,10 +271,13 @@ The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix
 - **A hollow root in a person's place always has a pitch** (28 December 2026). This keeps it apart from a prefix, which is raised. Extra persons follow the same rule **(reading)**: without pitch, *ti* could be "for him" or a prefix.
 - This does not break the rule that a root's vowels are never touched. That rule is about the root the verb is built on. A hollow root has no vowel of its own.
 
-How the extra persons show their role, how a hollow root joins, and what it means without its vowel are proposals: [claude-proposals/extra-slots.md](claude-proposals/extra-slots.md).
+- **A hollow root means the idea that its whole family shares** (28 December 2026). *guk*, *gik* and *gāk* all become g-k, so g-k is what they have in common. If the exact root matters, say it as a noun beside the verb.
+- **This is for poetry, metre and literature only.** That is why a wider meaning is no problem: everyday speech uses the full noun, which is exact.
+
+How the extra persons show their role, and how a hollow root joins, are proposals: [claude-proposals/extra-slots.md](claude-proposals/extra-slots.md).
 
 ## 13. Still open
-How extra persons and hollow roots work in detail (section 12).
+How extra persons show their role, and how hollow roots join (section 12).
 
 The sounds of the auxiliary roots, the command prefix and the six kinds of suffix.
 
