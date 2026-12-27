@@ -60,12 +60,12 @@ Each set runs from the heaviest to the finest, as the places do.
 So bliss and turiya are not the same thing there. In the table of states turiya sits at V2 and "beyond the fourth" at C3. The layers are a different set and keep bliss at C3.
 
 ## How many roots
-Any of the 51 consonants can come first. 22 can come last: six rows of stops, eight holders and eight hisses. Time and grammar are not counted, as they are forms of one root.
+Any of 50 consonants can come first: all but ʔ, which is forbidden in a root. 22 can come last: six rows of stops, eight holders and eight hisses. Time and grammar are not counted, as they are forms of one root.
 
 | Shape | Roots |
 |---|---|
-| CVC | 51 x 22 = **1,122** |
-| CVCVC | 51 x 45 x 3 x 22 = **151,470** (sutra 2 keeps the six nasals out of C2) |
+| CVC | 50 x 22 = **1,100** |
+| CVCVC | 50 x 44 x 3 x 22 = **145,200** (sutra 2 keeps the six nasals out of C2) |
 
 Nobody learns these. They learn the sounds and the five places.
 

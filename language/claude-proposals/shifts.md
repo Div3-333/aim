@@ -98,6 +98,6 @@ For illustration only; no root is decided. Take **g** (heat) with a last consona
 ## Problems to test
 1. **The end of a word hides these sounds.** Sanskrit itself drops voice and breath there. So a root that ends in a stop needs a vowel after it. Proposal: ŭ, as Tamil does with its kutriyalugaram. There it carries no meaning of its own.
 2. **Breath is hard to hear** for many people, so passive and causative carry the most risk.
-3. **The deep row** (ʔ q γ ġ ʕ) is not made by voice, breath and nose. Proposal: it can start a root but not end one.
+3. **The deep row** (ʔ q γ ġ ʕ) is not made by voice, breath and nose. Proposal: it can start a root (all but ʔ, which is forbidden in roots) but not end one.
 4. **r̥ and l̥** have no time yet. A thought: suddenly, and always.
 5. **Roots that end in y r l v or a hiss** need their own rule. Added holders and voiced hisses could be their shifted forms.

@@ -43,7 +43,7 @@ The p row is a ladder and does not follow the elements.
 **Decided for now:** x and f are not letters of their own. They are heard only before k kh and p ph, and always mean release.
 
 **The added rows**
-- **ʔ** counts only inside a word. It is the catch in *uh-oh*.
+- **ʔ** counts only inside a word, and is forbidden in a root. It is the catch in *uh-oh*. In sutra 4 it marks an infix that starts with a vowel.
 - **γ** is Modern Greek gamma, made where k is made. **ġ** is Arabic ghayn, made further back, close to a French r*. In PHOIBLE, 36 of 3,020 sound lists have both ɣ and ʁ.
 - **ṯ** is the old Malayalam t, the sound of doubled ṟ in Tamil. **ḏ** is the sound in ku**nd**ram (குன்றம்).
 - **ẓ** is ž with the tongue curled, as ṣ is to ś.

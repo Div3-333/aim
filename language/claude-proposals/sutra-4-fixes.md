@@ -1,68 +1,73 @@
-# Sutra 4: five small fixes
+# Sutra 4: two small fixes, and one for the voice
 
-**Not accepted. These are Claude's ideas, kept here until the founder says yes.** The rule they fix is in [sutras.md](../sutras.md).
+**Not accepted. These are Claude's ideas, kept here until the founder says yes.** The rule they fix is in [sutras.md](../sutras.md). The five fixes for the older sandhi form are in the git history as `a6281e6`; most are no longer needed.
 
 ## What clashes as written
 
-| Cause | Example | It could be |
+| Word | Could be | Or |
 |---|---|---|
-| a long infix | gatapattak | *tapat* in gak, slot 1, or *pat* in gatak, slot 3 |
-| vowel first, slot 2 | getak | *ita* in gak, or simply the root *getak*, if a root may have e |
-| vowel first, slots 1 and 4 | gatātak | *ata* in gatak, slot 1, or *ata* in gatak, slot 4 |
-| a compound | gatvak | *atu* in gak, slot 1, or gat + vak |
+| gaʔatapak | *atapa* in gak, slot 2 | *ata* in gapak, slot 2 |
+| gatapaʔak | *atapa* in gak, slot 1 | *apa* in gatak, slot 3 |
+| gatapataḥk | *tapat* in gak, slot 2 | *pat* in gatak, slot 4 |
+| gataʔatak | *ata* in gatak, slot 1 | *ata* in gatak, slot 4 |
+
+In each case one edge of the infix has no mark.
 
 ## The fixes
 
 | | Fix | Before | After |
 |---|---|---|---|
-| 1 | **A long infix doubles its first inner consonant too** | gutapalluk | gu**tapp**alluk |
-| | | gatapok | g**att**apok |
-| 2 | **Slot 2 and slot 4 always close with ḥ**, also when the infix starts with a vowel | gvatak | gvata**ḥ**k |
-| 3 | **A compound is always joined by ŭ** | tapguk | tap**ŭ**guk |
-| 4 | **Two combinations are not allowed.** An infix that starts with a vowel does not go into slot 2 after e, o, ai or au; and v or y made by sandhi may not follow another v or y | go + ata + k = gavataḥk, which is also *vat* in gak | use an infix that starts with a consonant |
-| 5 | **For the voice only:** a word that would end in ḥ and a consonant takes ŭ | gutapuḥk | gutapuḥk**ŭ** |
+| 1 | **Slots 2 and 4 always end in ḥ**, also when the infix starts with a vowel: CV(ʔVCVḥ)C | guʔatak | guʔata**ḥ**k |
+| 2 | **A long infix doubles its first inner consonant** | gatapaʔuk | ga**tt**apaʔuk |
+| 3 | **For the voice only:** a word that would end in two consonants takes ŭ | gutapuḥk | gutapuḥk**ŭ** |
 
-With fix 2 the rule becomes simple to hear:
+With fix 1 there is one thing to listen for: **if the infix ends in ḥ, it changed the vowel. If not, it changed the consonant.**
 
-| Heard | It means |
-|---|---|
-| the infix ends in **ḥ** | it changes the **vowel** before it |
-| the infix ends in a **doubled** consonant, or runs into the root's vowel | it changes the **consonant** before it |
+## What is no longer needed
+- **A linking vowel in compounds.** *gutap + puk* = gutappuk no longer looks like an infix, because slot 1 now starts with ḥ.
+- **The two banned combinations.** Sandhi no longer makes a false v or y.
+- **A plain second vowel in roots.** That was needed only because *gatok* looked like a root.
 
-Fix 3 replaces the linking o suggested in [joining.md](joining.md).
+## The clashes above, fixed
+
+| Infix | Root and slot | Word |
+|---|---|---|
+| atapa | gak, 2 | gaʔattapaḥkŭ |
+| ata | gapak, 2 | gaʔataḥpak |
+| atapa | gak, 1 | gattapaʔak |
+| apa | gatak, 3 | gatapaʔak |
+| tapat | gak, 2 | gatappataḥkŭ |
+| pat | gatak, 4 | gatapataḥkŭ |
+| ata | gatak, 1 | gataʔatak |
+| ata | gatak, 4 | gataʔataḥkŭ |
 
 ## All forms with the fixes
 
 | Root | Infix | Slot 1 | Slot 2 |
 |---|---|---|---|
-| guk | tap | gutappuk | gutapuḥkŭ |
-| guk | ata | gatok | gvataḥkŭ |
-| guk | tapal | gutappalluk | gutappaluḥkŭ |
-| guk | atapa | gattapok | gvattapaḥkŭ |
+| guk | tap | guḥtappuk | gutapuḥkŭ |
+| guk | ata | gataʔuk | guʔataḥkŭ |
+| guk | tapal | guḥtappalluk | gutappaluḥkŭ |
+| guk | atapa | gattapaʔuk | guʔattapaḥkŭ |
 
 | Root | Infix | Slot 3 | Slot 4 |
 |---|---|---|---|
-| gutak | sir | gutasirrak | gutasiraḥkŭ |
-| gutak | ata | gutatāk | gutātaḥkŭ |
+| gutak | sir | gutaḥsirrak | gutasiraḥkŭ |
+| gutak | ata | gutataʔak | gutaʔataḥkŭ |
 
 ## How it was tested
 `python3 language/claude-proposals/tests/sutra4.py`
 
-| Version | Words | With two readings | Hard to say |
-|---|---|---|---|
-| as written | 1,833,009 | 53,109 | 244,053 |
-| with the five fixes | 1,689,180 | **0** | 1,026 |
+| Sounds | Version | Words | With two readings | Hard to say |
+|---|---|---|---|---|
+| all vowels | as written | 1,985,721 | 37,179 | 244,053 |
+| all vowels | with the fixes | 2,022,900 | **0** | 1,620 |
+| with r | as written | 1,564,320 | 24,576 | 249,344 |
+| with r | with the fixes | 1,588,896 | **0** | 2,304 |
 
-- **Sounds used:** t, s, v inside words; t, d, s at the end; the vowels a, i, u, with ā, ī, ū, e, o, ai and au for the root's first vowel.
-- **Words built:** roots, all four slots, all four infix shapes, prefixes, suffixes, compounds, and short infixes that also carry a prefix or a suffix.
-- **Hard to say** means two consonants at the start or end, or three in a row. A y or v after another consonant is allowed, as in *tvam* and *tattva*.
-- **The last 1,026** all have ḥ before a root that ends in s and carries a suffix, such as *tatataḥsna*.
-- **y was not tested** separately. It should behave as v does.
-- **Not tested:** two infixes in one word, r̥ and l̥, all 70 sounds, and people's ears.
-
-## Two things sandhi hides
-1. **Length and grade.** g + ata + uk and g + ata + ūk both give *gatok*. When the infix starts with a vowel, a listener cannot always tell u from ū. Consonant-first infixes keep it.
-2. **V2 has to stay simple.** *gatok* is clear only because no root has o as its second vowel. If roots may have e, o, ai, au or a long vowel there, vowel-first infixes in slot 1 will sound like roots.
-
-## RUKI
-In *gutapuḥ + t*, full Sanskrit sandhi can turn the s from ḥ into ṣ after u. The test keeps it as s, so that t does not turn into ṭ.
+- **Sounds used:** t, s, v (and r in the second set) inside words, and shifted endings. The first set has ten vowels for the root's first vowel, the second has six.
+- **Words built:** roots, all four slots, all four infix shapes, prefixes, suffixes, compounds of two roots, and short infixes that also carry a prefix or a suffix.
+- **Two readings** here also counts a lost vowel length.
+- **Hard to say** means two consonants at the start or end, or three in a row. A y or v after another consonant is allowed.
+- **What is still hard to say:** ḥ before a root that ends in s and carries a suffix, such as *tatataḥsna*.
+- **Not tested:** two infixes in one word, an infix inside a compound, all 70 sounds, and people's ears.
