@@ -1,18 +1,19 @@
 # Shifts: grammar by moving across the grid
 
 **Decided (27 December 2026), the idea:** take one basic consonant from a row and move it across the columns for real grammatical meaning. Vowels shift too. Each move is one grammatical operation.
-**Proposed:** everything below, which says which move means what.
+**Proposed:** what each move means.
+For the shape of a root, see [roots.md](roots.md).
 Examples from other languages are general knowledge and still need a cited source.
 
-## The one problem to solve first
-In the grid, a column already changes the *word*: k is solid, g is heat. If g were also "the active form of k", no one could tell which was meant.
+## Why only the last consonant shifts
+In the grid, a column already changes the *word*: k is solid, g is heat. If g were also "the active form of k" in the same place, no one could tell which was meant.
 
-**Proposal: place decides.**
+**Decided (27 December 2026): place decides.** Only the last consonant shifts.
 
 | Place in the root | What it carries |
 |---|---|
 | **first consonant** | the idea. All 70 sounds count, as in the grid. It never shifts |
-| **vowel** | the time |
+| **first vowel** | the time |
 | **last consonant** | its **row** says what the idea is about; its **column** is grammar |
 
 So the dictionary lists the last consonant only in its plain form, and every other form is worked out. Tamil also makes such changes at the end of the root: *tiruntu*, become correct; *tiruttu*, correct something.

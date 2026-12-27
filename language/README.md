@@ -47,6 +47,8 @@ Before another vowel, a long vowel joins as in Sanskrit (ā + i = e, ā + u = o)
 
 **Grammar by shifting (27 December 2026).** Moving a consonant across its row, or changing a vowel, is a grammatical operation. See [shifts.md](shifts.md).
 
+**Roots (27 December 2026).** CVC, up to CVCVC. Each place is a layer of being, from body to bliss. See [roots.md](roots.md).
+
 ## The name
 
 | Part | Meaning | Status |
@@ -68,7 +70,9 @@ Read in Sanskrit Wikisource copies. Translations are ours.
 | a and i | Tantraloka 3.190 to 191 | a and ā are the enjoyer, the god; iccha and the rest are the enjoyed, and so are his Shakti | yes: the masculine and feminine pair |
 | u | the usual name in this school is *unmesha*, opening out | expansion | yes, now that expansion is u's |
 | u | Ekakshara Kosha, 2 | u is Shankara (Shiva) | yes: Shiva is the one who dissolves |
-| u and m | the well known reading of a-u-m (not checked here yet) | dissolution is usually given to **m**, not u | **differs:** in Aim, ṁ joins |
+| a | Mandukya 9 | *adimattva*, being the beginning | yes |
+| u | Mandukya 10 | *utkarsha*, rising, drawing up | close to expansion |
+| m | Mandukya 11 | *apiti*, merging in | close to joining. Merging in is also how the text speaks of dissolution, which Aim gives to u |
 | aṁ | Ekakshara Kosha, 5 | aṁ is the highest Brahman | yes |
 | aiṁ | Woodroffe, Hymns to the Goddess (note) | the *vagbhava*, the seed of speech, of Sarasvati | yes: a fitting name for a language |
 
