@@ -74,6 +74,8 @@ For illustration only. No root is decided.
 
 **CVC: g + k.** Heat (C1), taken as a thing (C2). With u for now: *gukŭ*, it is hot.
 
+*(h has been kept out of roots since 28 December 2026, so this example is no longer a possible root. It stays to show how five places are read.)*
+
 **CVCVC: h u ṣ a m**
 
 | h | u | ṣ | a | m |

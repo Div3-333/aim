@@ -3,7 +3,7 @@ Run: python3 language/claude-proposals/tests/verb.py PART   (PART: people = ever
 anysuffix, vowelsuffix = slots again, with suffixes of any shape, or only ones that end in a vowel;
 nasals = vowelsuffix with roots and infixes that have a nasal alone in the middle)
 Letters: K C T = kh ch th; 9 5 n m M = the nasal before the k, c, t, p row and before the rest; ' = long; R L = the vowels r and l; E O = short e and o, e o = one beat;
-q = glottal stop; A = ayin; I Y = half-beat i and u; 1 2 3 = long fall, fall and low pitch (masculine, feminine, neuter), written after the first vowel;
+q = plain h, an empty place (it was the glottal stop until 28 December 2026); A = ayin; I Y = half-beat i and u; 1 2 3 = long fall, fall and low pitch (masculine, feminine, neuter), written after the first vowel;
 every other vowel is raised and not marked. The part describers = participles against every other kind of word; describers-flat = the same with the pitches taken away;
 lastvowel = describers with all 40 vowel forms at the end."""
 import collections as C,os,re,sys

@@ -10,20 +10,21 @@ A language for people, built from the ground up, in which new words can be worke
 ### 1. The root
 - **CVC**, up to CVCVC. On its own it is a **noun**: *guk*, heat.
 - In a verb the root **never changes**. All the grammar stands around it.
+- **Never in a root,** so that they always mean grammar: ṁ ḥ ĭ ŭ ă, h ħ, and the deep row ʔ q γ ġ ʕ.
 
 ### 2. The seven vowels
-| | Means | In a verb: **time** | On a noun: **case** | After h: **willing** |
+| | Means | In a verb: **time** | On a noun: **case** | After ħ: **willing** |
 |---|---|---|---|---|
-| **a** | source | past | the doer | *ha*, shall |
-| **i** | will | future | for, to | *hi*, do! let |
-| **u** | unfolding | present | what it is done to | *hu*, may |
-| **r̥** | a flash | once, at a stroke | with, by | *hr̥*, now! |
-| **l̥** | stillness | has done | in, on, at | *hl̥*, should |
-| **ĕ** | a + i | would | from | *hĕ*, if only |
-| **ŏ** | a + u | has been doing | of | *hŏ*, may you prosper |
+| **a** | source | past | the doer | *ħa*, shall |
+| **i** | will | future | for, to | *ħi*, do! let |
+| **u** | unfolding | present | what it is done to | *ħu*, may |
+| **r̥** | a flash | once, at a stroke | with, by | *ħr̥*, now! |
+| **l̥** | stillness | has done | in, on, at | *ħl̥*, should |
+| **ĕ** | a + i | would | from | *ħĕ*, if only |
+| **ŏ** | a + u | has been doing | of | *ħŏ*, may you prosper |
 
 ### 3. The five grades: the same vowel, made stronger
-| Grade | From i | Subject | Object | After h | Adjective |
+| Grade | From i | Subject | Object | After ħ | Adjective |
 |---|---|---|---|---|---|
 | **shunya** | i | plain | plain | plain | (case only) |
 | **guna** | ī | **wants to** | **can** | please | hot |
@@ -47,10 +48,10 @@ Two grades at once: join them with a glide, *kū̂vāu-*, I want to be ...
 | To say | Build | Example |
 |---|---|---|
 | **a verb** | subject + object + root | **kûntu̱ṅguk**, I (m.) heat her |
-| nothing it is done to | ʔ as the object | **kûṁʔuṅguk**, I heat |
+| nothing it is done to | h as the object | **kûṁhuṅguk**, I heat |
 | **can** | *guna* on the object | **kûntū̱ṅguk**, I can heat her |
 | **not** | ʕa- in front | **ʕakûntu̱ṅguk**, I do not heat her |
-| **let, may, should** | h + who should act + root | **hintûṅguk**, let him heat |
+| **let, may, should** | ħ + who should act + root | **ħintûṅguk**, let him heat |
 | **a noun** | root + ŭ + person | **guṅkŭtâ**, one heat (m.), the doer |
 | no case; calling | end in ŭ; in ĭ | **guṅkŭtŭ**; **guṅkŭtĭ**, O heat! |
 | **an adjective; an adverb** | *guna* of ŏ; of r̥ | **guṅkŭto**, hot; **guṅkŭtr̥̄**, hotly |
@@ -68,7 +69,8 @@ For poetry: extra persons after the object (*-tî-*, for him), and hollow roots 
 | **ĭ** (or y) | an infix is **inside** the root: *guytapĭkkă* |
 | **ŭ** | a person is joined on behind |
 | **ă** | nothing: it helps the voice, at the end of a word and between two roots |
-| **ʔ** | an empty place, or two vowels kept apart |
+| **h** | an empty place, or two vowels kept apart |
+| **ħ** | willing: let, may, should |
 | **ʕ** | not |
 
 ### 7. One verb, taken apart
@@ -77,7 +79,6 @@ For poetry: extra persons after the object (*-tî-*, for him), and hollow roots 
 ### 8. Still open
 - The sounds of the auxiliaries (oneself, each other, motion), of the suffixes (question, maybe, how I know, because, if, royal and divine favour) and of *luṭ*, the far future.
 - What moving a root's last consonant means (voice, breath, nose, hardening).
-- Whether h takes over from ʔ.
 - The meanings of the added sounds, and then the roots themselves.
 
 More: [sounds](language/alphabet.md) · [roots](language/roots.md) · [joints](language/sutras.md) · [verbs](language/verbs.md) · [nouns](language/nouns.md) · [every change and why](language/history.md) · [ideas not accepted yet](language/claude-proposals/README.md)

@@ -3,19 +3,20 @@
 Places in a root are named **C1 V1 C2 V2 C3**.
 
 ## The sounds kept for grammar (decided 27 December 2026)
-*These nine sounds are forbidden in a root: ṁ, ḥ, ĭ, ŭ, and the deep row ʔ q γ ġ ʕ.*
+*These eleven sounds are forbidden in a root: ṁ, ḥ, ĭ, ŭ, h, ħ, and the deep row ʔ q γ ġ ʕ.*
 
-So wherever one is heard, it is grammar and not part of the idea. Four of them have a job so far, and ŭ helps the voice:
+So wherever one is heard, it is grammar and not part of the idea. These have a job so far:
 
 | Heard | It marks |
 |---|---|
 | ṁ, in the shape of the next sound | a prefix (sutra 3) |
 | ĭ, or the y it becomes | the edge of an infix (sutra 4); at the end of a noun, a call ([nouns.md](nouns.md)) |
-| ʔ | the edge of an infix, where two vowels would meet (sutra 4); in a verb, "no object", and the a of a grade held apart ([verbs.md](verbs.md)) |
+| h | the edge of an infix, where two vowels would meet (sutra 4); in a verb, "no object", and the a of a grade held apart ([verbs.md](verbs.md)) |
+| ħ | willing: let, may, should ([verbs.md](verbs.md), section 8) |
 | ʕ | not, at the front of a verb ([verbs.md](verbs.md)) |
 | ŭ | the join before the person of a noun, and the vowel of a noun without case ([nouns.md](nouns.md)) |
 
-**Free for new jobs:** ḥ, q, γ and ġ. (ḥ marked infixes in earlier forms of sutra 4.)
+**Free for new jobs:** ḥ, ʔ, q, γ and ġ. (h took over from ʔ on 28 December 2026, because ʔ sounded choppy.) (ḥ marked infixes in earlier forms of sutra 4.)
 
 ## The half-beat ă (decided 28 December 2026)
 *ă closes every word that ends in a consonant, and joins two whole roots.*
@@ -27,7 +28,7 @@ So wherever one is heard, it is grammar and not part of the idea. Four of them h
 |---|---|---|
 | **long or joined:** ā ī ū r̥̄ l̥̄ ai au | gūk | **gūkkă** |
 | **half a beat** (ĭ ĕ ŏ), so that two consonants nearly touch | guytapĭk, gĕk | **guytapĭkkă**, **gĕkkă** |
-| **followed by a glide** (reading) | guʔatayk | **guʔataykkă** |
+| **followed by a glide** (reading) | guhatayk | **guhataykkă** |
 
 Every other syllable is light, and its consonant stays single:
 
@@ -47,7 +48,7 @@ Every other syllable is light, and its consonant stays single:
 - **It is not the suffix *-a*.** *guk* with *-a* is *guṅka*. *kan* with *-a* is *kanna*, and alone it is *kană*.
 - ṁ and ḥ are not counted as consonants here **(reading)**. In Sanskrit they belong to the vowel before them, so *aiṁ* stays *aiṁ*.
 - **ŭ stays where grammar is joined on:** before the person of a noun (*guṅkŭta*), after a hollow root (*gâṅkŭ-*), and after ar and al before ṁ (*kârŭṅguk*) **(reading)**. At the end of a word it means a noun without case.
-- ă is forbidden in a root, like the nine sounds above.
+- ă is forbidden in a root, like the eleven sounds above.
 
 ## Sutra 1. The first words
 See [README.md](README.md): a + i + ṁ, all at once, is **aiṁ**; a + u + ṁ is **auṁ**.
@@ -116,8 +117,8 @@ The end of the word tells them apart: a root ends in a consonant, a suffix in a 
 | r | rṇ | karṇ-a |
 | ṣ | ṣṇ | kaṣṇ-a |
 
-## Sutra 4. The infix (the founder's trace form with ʔ, 27 December 2026)
-*An infix goes in right after the layer it changes. It has ĭ at each end, but ʔ where two vowels would meet.*
+## Sutra 4. The infix (the founder's trace form, 27 December 2026; h in place of ʔ, 28 December 2026)
+*An infix goes in right after the layer it changes. It has ĭ at each end, but h where two vowels would meet.*
 
 ### Where it goes
 
@@ -134,19 +135,19 @@ The end of the word tells them apart: a root ends in a consonant, a suffix in a 
 - It may itself be a root. Roots can be joined by compounding, prefixing, suffixing and infixing, and each way adds its own flavour.
 
 ### How it is built
-**ĭ** is the kutriyalikaram, an i of half a beat. **ŭ** is the kutriyalugaram, a u of half a beat. **ʔ** is the glottal stop.
+**ĭ** is the kutriyalikaram, an i of half a beat. **ŭ** is the kutriyalugaram, a u of half a beat. **h** is the plain breath.
 
 | Step | Do this | *tap* | *ata* |
 |---|---|---|---|
-| 1 | **Mark both ends of the infix with ĭ.** Where its own vowel would meet a vowel of the root, use ʔ instead | ĭtapĭ | ĭataʔ, ʔataĭ |
-| 2 | **Put it in its slot** | g + ĭtapĭ + uk, gu + ĭtapĭ + k | g + ĭataʔ + uk, gu + ʔataĭ + k |
-| 3 | **Where ĭ meets a vowel,** it lengthens to i and then glides to y: ĭ + V = yV, V + ĭ = Vy | gĭtapyuk, guytapĭk | gyataʔuk, guʔatayk |
-| 4 | **If the word ends in ĭ (or its y) and a consonant,** that syllable is heavy, so it closes with ă and a doubled consonant | guytapĭkkă | guʔataykkă |
+| 1 | **Mark both ends of the infix with ĭ.** Where its own vowel would meet a vowel of the root, use h instead | ĭtapĭ | ĭatah, hataĭ |
+| 2 | **Put it in its slot** | g + ĭtapĭ + uk, gu + ĭtapĭ + k | g + ĭatah + uk, gu + hataĭ + k |
+| 3 | **Where ĭ meets a vowel,** it lengthens to i and then glides to y: ĭ + V = yV, V + ĭ = Vy | gĭtapyuk, guytapĭk | gyatahuk, guhatayk |
+| 4 | **If the word ends in ĭ (or its y) and a consonant,** that syllable is heavy, so it closes with ă and a doubled consonant | guytapĭkkă | guhataykkă |
 
 **The shapes for all four slots.** Slots 3 and 4 work like 1 and 2:
 
 - consonant first: C(ĭCVCĭ)V(ĭCVCĭ)C(ĭCVCĭ)V(ĭCVCĭ)C
-- vowel first: C(ĭVCVʔ)V(ʔVCVĭ)C(ĭVCVʔ)V(ʔVCVĭ)C
+- vowel first: C(ĭVCVh)V(hVCVĭ)C(ĭVCVh)V(hVCVĭ)C
 
 ### Step by step
 
@@ -158,11 +159,11 @@ The end of the word tells them apart: a root ends in a consonant, a suffix in a 
 | gutak | 4, wisdom | kap | guta + ĭkapĭ + k | **gutaykapĭkkă** |
 | guk | 1, body | tapal | g + ĭtapalĭ + uk | **gĭtapalyuk** |
 | guk | 2, breath | tapal | gu + ĭtapalĭ + k | **guytapalĭkkă** |
-| guk | 1, body | ata | g + ĭataʔ + uk | **gyataʔuk** |
-| guk | 2, breath | ata | gu + ʔataĭ + k | **guʔataykkă** |
-| gutak | 3, mind | ata | gut + ĭataʔ + ak | **gutyataʔak** |
-| gutak | 4, wisdom | ata | guta + ʔataĭ + k | **gutaʔataykkă** |
-| guk | 1 and 2 | tap, ata | g + ĭtapĭ + u + ʔataĭ + k | **gĭtapyuʔataykkă** |
+| guk | 1, body | ata | g + ĭatah + uk | **gyatahuk** |
+| guk | 2, breath | ata | gu + hataĭ + k | **guhataykkă** |
+| gutak | 3, mind | ata | gut + ĭatah + ak | **gutyatahak** |
+| gutak | 4, wisdom | ata | guta + hataĭ + k | **gutahataykkă** |
+| guk | 1 and 2 | tap, ata | g + ĭtapĭ + u + hataĭ + k | **gĭtapyuhataykkă** |
 
 **What the listener hears:** a mark at each end, like a pair of brackets.
 
@@ -170,8 +171,8 @@ The end of the word tells them apart: a root ends in a consonant, a suffix in a 
 |---|---|---|---|
 | consonant first | ĭ | y | the **consonant** before it (slot 1 or 3) |
 | | y | ĭ | the **vowel** before it (slot 2 or 4) |
-| vowel first | y | ʔ | the **consonant** before it (slot 1 or 3) |
-| | ʔ | y | the **vowel** before it (slot 2 or 4) |
+| vowel first | y | h | the **consonant** before it (slot 1 or 3) |
+| | h | y | the **vowel** before it (slot 2 or 4) |
 
 ### Does it work?
 **Yes.** In the tests no word with an infix had two readings: short and long infixes, short and long roots, and up to all four slots filled at once.

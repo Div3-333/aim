@@ -70,10 +70,10 @@ The higher grades of the same vowel show how much. Each grade keeps the meaning 
 | Grade | Meaning of the name | Adjective (ŏ) | | Adverb (r̥) | |
 |---|---|---|---|---|---|
 | *guna* | quality | **guṅkŭto** | hot | **guṅkŭtr̥̄** | hotly |
-| *vriddhi* | growth | **guṅkŭtaʔŏ** | very hot | **guṅkŭtară** | very hotly |
-| *adhika*, long a | surplus | **guṅkŭtāʔŏ** | hotter | **guṅkŭtārră** | more hotly |
-| *adhika*, long vowel | its mirror | **guṅkŭtaʔo** | less hot | **guṅkŭtrā** | less hotly |
-| *ati* | beyond | **guṅkŭtāʔo** | hottest | **guṅkŭtārā** | most hotly |
+| *vriddhi* | growth | **guṅkŭtahŏ** | very hot | **guṅkŭtară** | very hotly |
+| *adhika*, long a | surplus | **guṅkŭtāhŏ** | hotter | **guṅkŭtārră** | more hotly |
+| *adhika*, long vowel | its mirror | **guṅkŭtaho** | less hot | **guṅkŭtrā** | less hotly |
+| *ati* | beyond | **guṅkŭtāho** | hottest | **guṅkŭtārā** | most hotly |
 
 - **It matches the verb,** where *vriddhi* on the subject already means "does it strongly".
 - ***Adhika* has two mirrored forms.** In the verb they are passive and causative; here they are more and less.

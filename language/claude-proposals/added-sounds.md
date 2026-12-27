@@ -16,7 +16,7 @@ Items marked * are general knowledge and still need a cited source.
 - **The gum row** holds the five limits on a person, in the order Abhinavagupta lists them in his *Ishvara Pratyabhijna Vimarshini*: *kala, vidya, kala (time), raga, niyati*, which are limited doing, knowing, time, wanting and place. He sums them up as "now, knowing this little, doing this, attached to this, just here: that is me" (our translation). They double as question words: how much, how, when, why, where.
 - *Sefer Yetzirah* (chapters 3 and 5) was read as a check: alef is the balance between two, q is sleep, ayin is laughter.
 
-**ʔ no longer needs a meaning of its own in roots:** the founder has kept it out of them (27 December 2026). It marks a join.
+**ʔ no longer needs a meaning of its own in roots:** the founder has kept it out of them (27 December 2026). It marked a join until h took that over (28 December 2026). It is free now.
 
 ## ḥ and ṁ before the new rows
 Sanskrit has no such rows, so these follow the same place in the mouth: before the deep row, ḥ is ħ and ṁ is a deep n (ɴ); before the gum row, ḥ is s made at the gum.

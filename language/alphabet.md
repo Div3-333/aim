@@ -48,8 +48,8 @@ The p row is a ladder and does not follow the elements.
 **Decided for now:** x and f are not letters of their own. They are heard only before k kh and p ph, and always mean release.
 
 **The added rows**
-- **The whole deep row is kept for grammar,** with ṁ and ḥ, and is forbidden in a root (27 December 2026). ʔ and ʕ have jobs so far.
-- **ʔ** counts only inside a word. It is the catch in *uh-oh*. In sutra 4 it stands where an infix and a root would bring two vowels together.
+- **The whole deep row is kept for grammar,** with ṁ and ḥ, and is forbidden in a root (27 December 2026). Only ʕ has a job so far.
+- **ʔ** is the catch in *uh-oh*. It used to mark an empty place in grammar. The founder found it choppy, and gave that work to h (28 December 2026).
 - **γ** is Modern Greek gamma, made where k is made. **ġ** is Arabic ghayn, made further back, close to a French r*. In PHOIBLE, 36 of 3,020 sound lists have both ɣ and ʁ.
 - **ṯ** is the old Malayalam t, the sound of doubled ṟ in Tamil. **ḏ** is the sound in ku**nd**ram (குன்றம்).
 - **ẓ** is ž with the tongue curled, as ṣ is to ś.
@@ -81,6 +81,8 @@ Each holder has one partner.
 | h ह **release** | **ħ constriction** |
 
 ḥ, the visarga, is also release: it is the h that closes a syllable.
+
+**Both are kept for grammar, and are forbidden in a root (28 December 2026).** Their meanings fit their work: h, release, is an open place with nothing in it. ħ, constriction, presses a will on someone ([verbs.md](verbs.md), section 8).
 
 **kṣ क्ष, power,** is a joined pair (k + ṣ) and is not counted as a letter.
 
