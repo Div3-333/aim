@@ -1,6 +1,6 @@
 """Sutra 4: build infixed, prefixed, suffixed and compound words from a small sound set. Count the words that have two readings,
 and the words that are hard to say (two consonants at the start or end, or three in a row).
-   python3 language/tests/infixes.py            both versions: the older clusters, and the sutra as it stands"""
+   python3 language/claude-proposals/tests/infixes.py            both versions: the older clusters, and the sutra as it stands"""
 import itertools as I,collections as C,re,sys
 K='ktrs';V='au';RV='auAo';F='kgtrs'             # inner consonants, vowels, root vowels (A long, o joined), last consonants (g = a shifted k)
 J=lambda *s:[''.join(x) for x in I.product(*s)]
