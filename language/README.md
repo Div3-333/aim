@@ -1,6 +1,6 @@
 # Aim: the language
 
-Status: first notes, 27 December 2026. The pages here hold what the founder has **decided**. Ideas from Claude that are not accepted yet are in [claude-proposals](claude-proposals/README.md).
+Status: first notes, 27 December 2026. The pages here hold what the founder has **decided**. Ideas that are not accepted yet are kept apart: [claude-proposals](claude-proposals/README.md) and [chatgpt-proposals](chatgpt-proposals/README.md).
 
 **Goal.** A language for people, built from the ground up. A learner should be able to work out a new word from its parts and never have to learn word lists by heart. Machines are not the target.
 
@@ -80,4 +80,4 @@ Read in Sanskrit Wikisource copies. Translations are ours.
 The word is right: *homorganic* means made in the same place as its neighbour. ṁ becomes ṅ before k, ñ before c, n before t and m before p. At the end of a word there is no neighbour, so it rests as m. It is written **ṁ** so that it is never confused with the plain sound m, which will have its own meaning.
 
 ## Working together
-One question at a time, on its own branch. The founder decides, and only decisions go on these pages. Claude's open ideas go in [claude-proposals](claude-proposals/README.md). Older versions of every page are in the git history. The Grammar Atlas in the rest of this repository is the evidence: what real languages do.
+One question at a time, on its own branch. The founder decides, and only decisions go on these pages. Open ideas go in the folder of whoever made them. Older versions of every page are in the git history. The Grammar Atlas in the rest of this repository is the evidence: what real languages do.

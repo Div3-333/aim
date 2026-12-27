@@ -63,7 +63,7 @@ Both at once: *sa + guk + at* = **saṅguṅat**.
 - An infix may itself be a root. Roots can be joined by compounding, prefixing, suffixing and infixing, and each way adds its own flavour.
 
 **The founder's first form** (27 December 2026): with a consonant, CC(VCh)V[remove]C; with a vowel, C(VCV)[sandhi]VC. Under test it gave words with two readings. The final form is open.
-Claude's two later versions are in [claude-proposals/sutra-4.md](claude-proposals/sutra-4.md).
+Proposals: two versions from Claude, in [claude-proposals/sutra-4.md](claude-proposals/sutra-4.md), and the echo from ChatGPT, in [chatgpt-proposals/sutra-4.md](chatgpt-proposals/sutra-4.md).
 
 ## How sutras 2 and 3 were tested
 `python3 language/tests/word_edges.py` builds every root, prefixed word and suffixed word from a small set of sounds, and counts the words with two readings.
