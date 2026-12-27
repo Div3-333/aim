@@ -1,7 +1,7 @@
 # History: every version, and why it changed
 
 Nothing is thrown away. The code beside each version is a commit that holds it. To see it in full, open `https://github.com/Div3-333/aim/commit/` followed by the code.
-All of this happened on 27 December 2026.
+All of this happened on 27 December 2026, unless a row says otherwise.
 
 ## Sutra 4, the infix
 Shown with *tap* and *ata* in the root *guk*. "Clashes" are test words with two readings. The tests grew stricter over time, so compare counts only inside one row.
@@ -73,3 +73,10 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | a, i and u swap to show past, future and present | the founder prefers ablaut here; to be rebuilt | `d3aab20` |
 | a compound joins with o when two consonants are the same | ŭ was clearer in the test of form 5 | `e24475d` |
 | every compound joins with ŭ | not needed after form 7; now only before a root that starts with a nasal | `a6281e6` |
+
+## Verbs
+
+| Version | Why it changed | Commit |
+|---|---|---|
+| the root's first vowel shows tense, and its grade shows aspect; seven vowels, four grades (the founder) | five pairs of forms fell together, and the root's vowel lost its own meaning. On 28 December the founder moved the vowels to the subject and object, and added *adhika* | `a62d213` |
+| **current:** the vowels of the subject and object, five grades | | see [verbs.md](verbs.md) |

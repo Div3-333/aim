@@ -6,27 +6,40 @@
 
 **Why:** a suffix turns the last consonant into a nasal (sutra 2). *guk*, *gug* and *gukh* would all become *guṅ-*, and the shift on the last consonant would be lost. A prefix leaves it whole: *saṅguk*, *saṅgug*, *saṅgukh*. (*sa-* only stands in for a person here. No person prefix is decided.)
 
-## Tense and aspect: the founder's idea (27 December 2026, not settled)
-**Which vowel** stands in the root shows the tense. This is the Semitic shift. **The grade** of that vowel shows the aspect. This is ablaut.
+## The vowels of the subject and object (decided 28 December 2026)
+- **The root's vowels are never touched.** Tense, mood and aspect go in the vowels of the subject and the object.
+- **The subject is CV and the object is CV.** The consonant says who. The vowel carries the grammar.
+- **The two vowels need not agree.** So one word can mix two of these, such as a tense and a mood.
+- **Which vowel** it is (the Semitic shift) is one choice. **Its grade** (ablaut) is another.
 
-Seven vowels, four grades, as the founder gave them:
+### The five grades
 
-| Vowel | Plain | *Aim-guna* | *Aim-vriddhi* | *Aim-ati* |
-|---|---|---|---|---|
-| a | a | ā | ā? | ā3 |
-| i | i | ī | ai | aī |
-| u | u | ū | au | aū |
-| r̥ | r̥ | r̥̄ | ar | ār |
-| l̥ | l̥ | l̥̄ | al | āl |
-| *e | ĕ | e | ai | aī |
-| *o | ŏ | o | au | aū |
+| | *Shunya* | *Guna* | *Vriddhi* | *Adhika*, two forms | *Ati* |
+|---|---|---|---|---|---|
+| **a** | a | ā | aʔa | āʔa, aʔā | āʔā |
+| **i** | i | ī | ai | āi, aī | āī |
+| **u** | u | ū | au | āu, aū | āū |
+| **ĕ** | ĕ | e | aʔĕ | āʔĕ, aʔe | āʔe |
+| **ŏ** | ŏ | o | aʔŏ | āʔŏ, aʔo | āʔo |
+| **r̥** | r̥ | r̥̄ | ar | ār | none |
+| **l̥** | l̥ | l̥̄ | al | āl | none |
 
-- *e and *o are read here as ĕ and ŏ, half a beat, so that their *guna* is the e and o of the grid. That reading is Claude's.
-- ā3 is three beats, the *pluta* of Sanskrit. aī and aū are a with a long ī or ū after it.
-- *Aim-guna* is not Sanskrit guna, where i becomes e. In Aim it lengthens the vowel.
+That makes 38 forms, and all are different. They need not be learned, because one line builds them: **the vowel, short or long; then the same with a in front, short or long.**
 
-**What is open:** five pairs of forms fall together: a in *guna* and *vriddhi*; i and *e, and u and *o, in both *vriddhi* and *ati*. A proposal is in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
+| Grade | a in front | The vowel |
+|---|---|---|
+| *shunya* | none | short |
+| *guna* | none | long |
+| *vriddhi* | short | short |
+| *adhika* | **long** | short |
+| *adhika*, turned round | short | **long** |
+| *ati* | long | long |
 
-**What follows from it:** if the first vowel carries tense, it is not part of the root's idea. A root is then its consonants, as in Semitic: *gak, gik* and *guk* are one root in three tenses.
+- a, ĕ and ŏ would lose themselves beside the a, so ʔ holds them apart.
+- r̥ and l̥ become plain r and l after a. A plain r cannot be long, so they have one *adhika* and no *ati*.
+- These names are Aim's own. Sanskrit *guna* turns i into e; here it makes i long.
+- **Two readings by Claude, to be checked with the founder:** his *e and *o are taken as ĕ and ŏ, and his iA, the turned *adhika* of i, is written aī, to match his aU for u.
+
+**Not decided:** what each vowel and each grade means, and which of subject and object carries tense and which mood. *Adhika* should get a meaning that can be turned round, such as valency, transitivity or causing, since it has two mirrored forms (the founder's idea). Proposals: [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
 
 How other languages build a verb: [verb-templates.md](verb-templates.md).
