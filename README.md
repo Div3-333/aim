@@ -273,20 +273,29 @@ A whole root can do any of these four jobs. "What it adds" is about whole roots.
 
 The fifth is for deep compression: a whole teaching in a few words.
 
-**The same places can hold other sets,** from the heaviest to the finest. Sets of three go on CVC, sets of five on CVCVC.
+**The first consonant says what the places are made of.** Its row in the grid chooses the set. The length chooses three or five. Members run from the heaviest to the finest.
 
-| Set | C1 | V1 | C2 | V2 | C3 |
-|---|---|---|---|---|---|
-| **doshas** | *kapha* | *vata* | *pitta* | | |
-| **gunas** | *tamas*, mass | *rajas*, movement | *sattva*, clarity | | |
-| **essences** | *ojas* | *prana* | *tejas* | | |
-| **elements** | earth | water | fire | air | space |
-| **senses** | smell | taste | sight | touch | hearing |
+| C1 is in | CVCVC: a set of five | C1 | V1 | C2 | V2 | C3 |
+|---|---|---|---|---|---|---|
+| **k** things | **elements** | earth | water | fire | air | space |
+| **c** qualities | **subtle qualities** | smell | taste | form | texture | sound |
+| **ṭ** doing | **powers of action** | bring forth | let out | go | grasp | speak |
+| **t** sensing | **senses** | smelling | tasting | seeing | feeling | hearing |
+| **p** the inner person | **inner organ** | *order still open* | | | | |
 
-Other traditional sets of five can be used too.
+The first four are the columns of the grid, so there is nothing new to learn. The inner organ is *manas* (mind), *ahamkara* ("I"), *buddhi* (understanding), *citta* (memory) and *antahkarana* (the whole).
 
-- **An infix changes the member in its slot,** just as it changes a layer: in a root read by doshas, slot 2 changes *vata*; in one read by elements, slot 3 changes fire.
-- **The last member is closed to infixes:** the third in a set of three, because a CVC root has slots 1 and 2 only, and the fifth in a set of five.
+| CVC: a set of three | C1 | V1 | C2 |
+|---|---|---|---|
+| **doshas** | *kapha* | *vata* | *pitta* |
+| **gunas** | *tamas*, mass | *rajas*, movement | *sattva*, clarity |
+| **essences** | *ojas* | *prana* | *tejas* |
+
+**Also in:** the acts, at both lengths (creation, sustaining, dissolution; then veiling, unveiling), the five breaths and the five channels (*nadi*).
+
+- **Example:** *takat* starts in the t row and is long, so it is read by the senses. An infix in slot 3, **takĭkapyat**, changes seeing.
+- **An infix changes the member in its slot,** just as it changes a layer. **The last member is closed.**
+- **Still open:** which rows choose the sets of three and the added sets. [A full table is proposed](language/claude-proposals/sets.md). Sources are in [sets](language/sets.md).
 
 **Sutra 4. An infix goes in right after the layer it changes.** It has ĭ at each end, and h where two vowels would meet.
 
@@ -444,12 +453,12 @@ Everything the machine can say, under the name a grammar book would use.
 - **Sounds to choose:** the auxiliaries (motion and others), and the suffixes (question, maybe, how I know, because, if, royal and divine favour).
 - **Meanings to choose:** what shifting a root's last consonant does, the added sounds, and then the roots themselves.
 - **No place yet:** two "he"s kept apart (nearer and further, as in Cree); someone, something.
-- **Which set is meant:** how a listener knows that a root is read by doshas or elements and not by the five layers.
+- **Which rows choose** the doshas, gunas, essences, acts, breaths and channels, and the order inside the inner organ, the breaths and the channels.
 - **Small points:** the *a* that lets a whole root stand as a prefix, suffix or auxiliary; ḥ and ṁ before the deep row, and ḥ before the gum row.
 - **Free for new work:** ḥ ʔ q γ ġ, copying a syllable, the grades of five case vowels, and gh jh dh ṅ ñ n in a person's place.
 - **Not tested yet:** people's ears. The word tests are by computer, with small sets of sounds.
 
-More: [sounds](language/alphabet.md) · [roots](language/roots.md) · [joints](language/sutras.md) · [verbs](language/verbs.md) · [vowel pairs](language/vowel-pairs.md) · [nouns](language/nouns.md) · [every change and why](language/history.md) · [ideas not accepted yet](language/claude-proposals/README.md)
+More: [sounds](language/alphabet.md) · [roots](language/roots.md) · [sets](language/sets.md) · [joints](language/sutras.md) · [verbs](language/verbs.md) · [vowel pairs](language/vowel-pairs.md) · [nouns](language/nouns.md) · [every change and why](language/history.md) · [ideas not accepted yet](language/claude-proposals/README.md)
 
 ## The evidence base
 The rest of this repository is the research behind Aim.

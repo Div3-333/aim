@@ -51,6 +51,8 @@ This is the point of the system: a form has one meaning, however the speaker got
 | **C3** | 5, optional | *anandamaya*, turiya: extremely abstract ideas, the essence of ancient literature, for deep compression |
 
 ## The same places can hold other sets
+**The first consonant says which set** (the founder, 28 December 2026): its row chooses the set, and the length of the root chooses three or five. See [sets.md](sets.md).
+
 - **Sets of three, on CVC:** the three doshas, the three gunas, or ojas, prana and tejas.
 - **Sets of five, on CVCVC:** the five senses, the five elements and other traditional sets of five.
 
