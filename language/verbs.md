@@ -374,6 +374,8 @@ a and u are not used, because the doer and the one it is done to have their own 
 ## 13. Still open
 The sounds of the auxiliary roots, of the six kinds of suffix, and of the *luṭ* suffix.
 
+**The founder's next step (28 December 2026):** *luṭ* as a pair of vowels, middle and reflexive as grades, custom tenses, and participles for every stem and tense. Worked out in [claude-proposals/vowel-pairs.md](claude-proposals/vowel-pairs.md), waiting for the founder's yes.
+
 Proposals for these, and problems found in testing, are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
 
 How other languages build a verb: [verb-templates.md](verb-templates.md).

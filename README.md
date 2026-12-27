@@ -334,6 +334,7 @@ Everything the machine can say, under the name a grammar book would use.
 ### 11. Still open
 - **Sounds to choose:** the auxiliaries (middle, oneself, each other, motion), the suffixes (question, maybe, how I know, because, if, royal and divine favour) and *luṭ*.
 - **Meanings to choose:** what shifting a root's last consonant does, the added sounds, and then the roots themselves.
+- **Being decided:** *luṭ*, middle and reflexive inside the vowels, custom tenses, and [participles for all of them](language/claude-proposals/vowel-pairs.md).
 - **No place yet:** two "he"s kept apart (nearer and further, as in Cree); someone, something.
 - **Small points:** the *a* that lets a whole root stand as a prefix, suffix or auxiliary; ḥ and ṁ before the deep row, and ḥ before the gum row.
 - **Free for new work:** ḥ ʔ q γ ġ, and gh jh dh ṅ ñ n in a person's place.
