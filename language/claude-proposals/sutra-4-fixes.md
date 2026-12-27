@@ -1,28 +1,6 @@
 # Sutra 4: what is left to settle
 
-**Not accepted. These are Claude's ideas, kept here until the founder says yes.** The rule is in [sutras.md](../sutras.md).
-
-## The one change: a vowel-first infix also gets ĭ, at its open end
-A consonant-first infix has a mark at both ends. A vowel-first one has ʔ at one end and nothing at the other. Put ĭ there too. Beside a vowel it glides to y, by the founder's own step 3.
-
-| Root | Slot | As written | With ĭ at the open end |
-|---|---|---|---|
-| guk | 1 | gataʔuk | **gyataʔuk** |
-| guk | 2 | guʔatak | **guʔataykŭ** |
-| gutak | 3 | gutataʔak | **gutyataʔak** |
-| gutak | 4 | gutaʔatak | **gutaʔataykŭ** |
-
-The last ŭ is the founder's step 4, used for *ayk* as well as *ĭk*.
-
-**What it settles**
-
-| Word as written | Could be | Or |
-|---|---|---|
-| gataʔatak | *ata* in gatak, slot 1: gyataʔatak | *ata* in gatak, slot 4: gataʔataykŭ |
-| gatapaʔak | *atapa* in gak, slot 1: gyatapaʔak | *apa* in gatak, slot 3: gatyapaʔak |
-| guʔatapak | *atapa* in guk, slot 2: guʔatapaykŭ | *ata* in gupak, slot 2: guʔataypak |
-
-**The whole rule is then one line:** *an infix has ĭ at each end, but ʔ where two vowels would meet.*
+**Not accepted. These are Claude's ideas, kept here until the founder says yes.** The rule is in [sutras.md](../sutras.md). ĭ at the open end of a vowel-first infix was accepted on 27 December 2026 and is now part of it.
 
 ## Two small limits
 
@@ -48,8 +26,9 @@ In writing they are always different. In speech, roots that differ only by a and
 
 | Vowel-first infixes | Words | With two readings | Hard to say |
 |---|---|---|---|
-| **as written, with ʔ** | 2,849,784 | 47,136 | 0 |
-| **with ĭ at the open end, and the two limits** | 2,896,920 | **0** | 1,296 |
+| with ʔ only (form 11) | 2,849,784 | 47,136 | 0 |
+| with ĭ at the open end (now the rule) | 2,896,440 | 480, none with an infix | 1,296 |
+| **and with the two limits** | 2,896,920 | **0** | 1,296 |
 | for comparison: by Sanskrit sandhi (form 10) | 2,712,768 | 131,088 | 0 |
 
 - **Sounds used:** t, s, y, and n at the start of roots and infixes; t, d, s, y at the end; a, i, u, ā, ai and o for the root's first vowel, and a, i, u for the others.
@@ -58,7 +37,7 @@ In writing they are always different. In speech, roots that differ only by a and
 
 **Several slots filled at once,** up to all four in a long root: `sutra4_slots.py` in the same folder, with a smaller set of sounds.
 
-| Infixes | As written | With ĭ at the open end |
+| Infixes | With ʔ only (form 11) | With ĭ at the open end (now the rule) |
 |---|---|---|
 | all start with a consonant | 0 of 198,056 | 0 of 198,056 |
 | all start with a vowel | 8,768 of 254,440 | **0** of 265,256 |

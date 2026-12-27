@@ -10,8 +10,8 @@ So wherever one is heard, something has been joined:
 | Heard | It marks |
 |---|---|
 | ṁ, in the shape of the next sound | a prefix (sutra 3) |
-| ĭ, or the y it becomes | the edge of an infix that starts with a consonant (sutra 4) |
-| ʔ | the edge of an infix that starts with a vowel (sutra 4) |
+| ĭ, or the y it becomes | the edge of an infix (sutra 4) |
+| ʔ | the edge of an infix, where two vowels would meet (sutra 4) |
 
 ḥ marked infixes in earlier forms of sutra 4. In the current form it has no work there.
 
@@ -62,7 +62,7 @@ Both at once: *sa + guk + at* = **saṅguṅat**.
 | ṣ | ṣṇ | kaṣṇ-a |
 
 ## Sutra 4. The infix (the founder's trace form with ʔ, 27 December 2026)
-*First give the infix a vowel at each end. Then put it in right after the layer it changes.*
+*An infix goes in right after the layer it changes. It has ĭ at each end, but ʔ where two vowels would meet.*
 
 ### Where it goes
 
@@ -81,26 +81,17 @@ Both at once: *sa + guk + at* = **saṅguṅat**.
 ### How it is built
 **ĭ** is the kutriyalikaram, an i of half a beat. **ŭ** is the kutriyalugaram, a u of half a beat. **ʔ** is the glottal stop.
 
-**An infix that starts with a consonant**
+| Step | Do this | *tap* | *ata* |
+|---|---|---|---|
+| 1 | **Mark both ends of the infix with ĭ.** Where its own vowel would meet a vowel of the root, use ʔ instead | ĭtapĭ | ĭataʔ, ʔataĭ |
+| 2 | **Put it in its slot** | g + ĭtapĭ + uk, gu + ĭtapĭ + k | g + ĭataʔ + uk, gu + ʔataĭ + k |
+| 3 | **Where ĭ meets a vowel,** it lengthens to i and then glides to y: ĭ + V = yV, V + ĭ = Vy | gĭtapyuk, guytapĭk | gyataʔuk, guʔatayk |
+| 4 | **If the word ends in ĭ (or its y) and a consonant,** that syllable is heavy, so add ŭ | guytapĭkŭ | guʔataykŭ |
 
-| Step | Do this | *tap* |
-|---|---|---|
-| 1 | **Give the infix a vowel at each end.** CVC becomes ĭCVCĭ. VCV already has them | ĭtapĭ |
-| 2 | **Put it in its slot:** C(ĭCVCĭ)VC or CV(ĭCVCĭ)C | g + ĭtapĭ + uk, gu + ĭtapĭ + k |
-| 3 | **Where ĭ meets a vowel,** it lengthens to i and then glides to y: ĭ + V = yV, V + ĭ = Vy | gĭtapyuk, guytapĭk |
-| 4 | **If the word ends in ĭ and a consonant,** that syllable is heavy, so add ŭ | guytapĭkŭ |
-
-**An infix that starts with a vowel** already has a vowel at each end. Put it in with ʔ on the side where it meets the root's vowel:
-
-| Slot | Shape | *ata* |
-|---|---|---|
-| 1 | C(VCVʔ)VC | g + ata**ʔ** + uk = **gataʔuk** |
-| 2 | CV(ʔVCV)C | gu + **ʔ**ata + k = **guʔatak** |
-
-**In a long root** the same steps hold for slots 3 and 4. The founder's shapes for all four slots:
+**The shapes for all four slots.** Slots 3 and 4 work like 1 and 2:
 
 - consonant first: C(ĭCVCĭ)V(ĭCVCĭ)C(ĭCVCĭ)V(ĭCVCĭ)C
-- vowel first: C(VCVʔ)V(ʔVCV)C(VCVʔ)V(ʔVCV)C
+- vowel first: C(ĭVCVʔ)V(ʔVCVĭ)C(ĭVCVʔ)V(ʔVCVĭ)C
 
 ### Step by step
 
@@ -112,26 +103,30 @@ Both at once: *sa + guk + at* = **saṅguṅat**.
 | gutak | 4, wisdom | kap | guta + ĭkapĭ + k | **gutaykapĭkŭ** |
 | guk | 1, body | tapal | g + ĭtapalĭ + uk | **gĭtapalyuk** |
 | guk | 2, breath | tapal | gu + ĭtapalĭ + k | **guytapalĭkŭ** |
-| guk | 1, body | ata | g + ataʔ + uk | **gataʔuk** |
-| guk | 2, breath | ata | gu + ʔata + k | **guʔatak** |
-| gutak | 3, mind | ata | gut + ataʔ + ak | **gutataʔak** |
-| gutak | 4, wisdom | ata | guta + ʔata + k | **gutaʔatak** |
-| guk | 1 and 2 | tap, ata | g + ĭtapĭ + u + ʔata + k | **gĭtapyuʔatak** |
+| guk | 1, body | ata | g + ĭataʔ + uk | **gyataʔuk** |
+| guk | 2, breath | ata | gu + ʔataĭ + k | **guʔataykŭ** |
+| gutak | 3, mind | ata | gut + ĭataʔ + ak | **gutyataʔak** |
+| gutak | 4, wisdom | ata | guta + ʔataĭ + k | **gutaʔataykŭ** |
+| guk | 1 and 2 | tap, ata | g + ĭtapĭ + u + ʔataĭ + k | **gĭtapyuʔataykŭ** |
 
-**What the listener hears:** around a consonant-first infix, ĭ and y stand at the two ends like a pair of brackets.
+**What the listener hears:** a mark at each end, like a pair of brackets.
 
-| First | Last | It changed |
-|---|---|---|
-| ĭ | y | the **consonant** before it (slot 1 or 3) |
-| y | ĭ | the **vowel** before it (slot 2 or 4) |
-
-Around a vowel-first infix there is one mark: ʔ **after** it means the consonant changed, ʔ **before** it means the vowel changed.
+| | First | Last | It changed |
+|---|---|---|---|
+| consonant first | ĭ | y | the **consonant** before it (slot 1 or 3) |
+| | y | ĭ | the **vowel** before it (slot 2 or 4) |
+| vowel first | y | ʔ | the **consonant** before it (slot 1 or 3) |
+| | ʔ | y | the **vowel** before it (slot 2 or 4) |
 
 ### Does it work?
-- **Consonant-first infixes: yes,** short or long, in short and long roots.
-- **Vowel-first infixes: yes for a short one in a short root,** also when the word holds two infixes. With a long infix or a long root the unmarked end cannot be found: *gataʔatak* could be *ata* in slot 1 of gatak, or *ata* in slot 4 of gatak.
+**Yes.** In the tests no word with an infix had two readings: short and long infixes, short and long roots, and up to all four slots filled at once.
 
-In the test, 47,136 of 2,849,784 words had two readings. All but 480 have a vowel-first infix with a long infix or a long root. The 480 have no infix: *tasnat* could be the compound tas + nat, or tas with the suffix *-at*. One small change brings the infixes to zero: see [claude-proposals/sutra-4-fixes.md](claude-proposals/sutra-4-fixes.md).
+| Test | Words | Infix words with two readings |
+|---|---|---|
+| one infix, two in a short root, prefixes, suffixes and compounds | 2,896,440 | 0 |
+| up to four infixes in one root, a smaller set of sounds | 1,269,608 | 0 |
+
+The first test did find 480 clashes that have nothing to do with infixes: *tasnat* could be the compound tas + nat, or tas with the suffix *-at*. That, and whether ĭ may stand in a root (the tests assume not), are still open: see [claude-proposals/sutra-4-fixes.md](claude-proposals/sutra-4-fixes.md). How it was tested is there too.
 
 **Every earlier form,** with the reason it was replaced, is in [history.md](history.md).
 
