@@ -2,18 +2,19 @@
 
 Places in a root are named **C1 V1 C2 V2 C3**.
 
-## The four marks (decided 27 December 2026)
-*The glottal stop ʔ, anusvara ṁ, visarga ḥ and the half-beat ĭ are forbidden in a root.*
+## The sounds kept for grammar (decided 27 December 2026)
+*These nine sounds are forbidden in a root: ṁ, ḥ, ĭ, ŭ, and the deep row ʔ q γ ġ ʕ.*
 
-So wherever one is heard, something has been joined:
+So wherever one is heard, it is grammar and not part of the idea. Three of them have a job so far, and ŭ helps the voice:
 
 | Heard | It marks |
 |---|---|
 | ṁ, in the shape of the next sound | a prefix (sutra 3) |
 | ĭ, or the y it becomes | the edge of an infix (sutra 4) |
 | ʔ | the edge of an infix, where two vowels would meet (sutra 4) |
+| ŭ | the end of a heavy last syllable (sutra 4) |
 
-ḥ marked infixes in earlier forms of sutra 4. In the current form it has no work there.
+**Free for new jobs:** ḥ, q, γ, ġ and ʕ. (ḥ marked infixes in earlier forms of sutra 4.)
 
 ## Sutra 1. The first words
 See [README.md](README.md): a + i + ṁ, all at once, is **aiṁ**; a + u + ṁ is **auṁ**.

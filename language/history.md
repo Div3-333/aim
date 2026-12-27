@@ -59,6 +59,10 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | kṣ counted as a letter | the founder: it is a joined pair | `f4ffb5c` |
 | 70 sounds | the founder added ĭ, so that infixes can be joined | `1f964e6` |
 | ĭ allowed in a root | the founder forbade it, so that ĭ always means an infix | `944b707` |
+| q, γ, ġ, ʕ and ŭ allowed in a root | the founder keeps them for grammar, with ʔ, ṁ, ḥ and ĭ | `953563f` |
+| y allowed as C2 of CVCVC | the founder: not there, as y marks the edge of an infix | `953563f` |
+| h means being, presence; ħ has no meaning | the founder: h is release, ħ is constriction | `953563f` |
+| Claude's idea to ban long and joined vowels, and shifted last consonants, in roots | the founder: not needed, as a shifted form means the same however it is made | never on a page |
 | ʔ may start a root | the founder: ʔ, ṁ and ḥ are forbidden in a root | this page only |
 
 ## Grammar and joining (all Claude's proposals)

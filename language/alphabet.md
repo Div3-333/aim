@@ -3,7 +3,7 @@
 71 sounds: the whole Sanskrit alphabet, and 22 added to it. **Added sounds are in bold.**
 
 **Decided:** the sounds, their places in the grid, the lengths, and the use of sandhi for ḥ and ṁ (27 December 2026).
-**Meanings:** those of the Sanskrit sounds come from the mantra books; the short English words are Claude's glosses. The added sounds have no accepted meaning yet. Ideas for them are in [claude-proposals/added-sounds.md](claude-proposals/added-sounds.md).
+**Meanings:** those of the Sanskrit sounds come from the mantra books; the short English words are Claude's glosses. Of the added sounds only ħ has an accepted meaning, constriction. Ideas for them are in [claude-proposals/added-sounds.md](claude-proposals/added-sounds.md).
 Items marked * are general knowledge and still need a cited source.
 
 ## Vowels
@@ -23,7 +23,7 @@ A long vowel is the same meaning, sustained.
 - In aiṁ and auṁ, sutra 1 goes straight to the sustained form.
 - This differs from Sanskrit, where e and o take two beats.
 - ŭ is the Tamil kutriyalugaram, and ĭ is its partner, the kutriyalikaram: a u and an i of half a beat.*
-- ĭ is used to join infixes (sutra 4), and is forbidden in a root.
+- ĭ and ŭ are kept for joining, and are forbidden in a root. ĕ and ŏ are allowed, as Dravidian roots have them.
 
 ## Stops, with ḥ and ṁ worked out for each row
 ḥ (*visarga*) is release. ṁ (*anusvara*) is joining. Each takes the shape of the row that follows it, as in Sanskrit sandhi, so these are not extra letters.
@@ -44,7 +44,8 @@ The p row is a ladder and does not follow the elements.
 **Decided for now:** x and f are not letters of their own. They are heard only before k kh and p ph, and always mean release.
 
 **The added rows**
-- **ʔ** counts only inside a word, and is forbidden in a root. It is the catch in *uh-oh*. In sutra 4 it marks an infix that starts with a vowel.
+- **The whole deep row is kept for grammar,** with ṁ and ḥ, and is forbidden in a root (27 December 2026). Only ʔ has a job so far.
+- **ʔ** counts only inside a word. It is the catch in *uh-oh*. In sutra 4 it stands where an infix and a root would bring two vowels together.
 - **γ** is Modern Greek gamma, made where k is made. **ġ** is Arabic ghayn, made further back, close to a French r*. In PHOIBLE, 36 of 3,020 sound lists have both ɣ and ʁ.
 - **ṯ** is the old Malayalam t, the sound of doubled ṟ in Tamil. **ḏ** is the sound in ku**nd**ram (குன்றம்).
 - **ẓ** is ž with the tongue curled, as ṣ is to ś.
@@ -68,8 +69,14 @@ Each holder has one partner.
 | veil | ś श what hides, a boundary | **ž** |
 | knowledge | ṣ ष knowing | **ẓ** |
 | order | s स ruling | **z ज़** |
-| presence | h ह being | |
-| | **ħ** | |
+
+**The breath in the throat.** h and ħ are a pair:
+
+| Open | Tight |
+|---|---|
+| h ह **release** | **ħ constriction** |
+
+ḥ, the visarga, is also release: it is the h that closes a syllable.
 
 **kṣ क्ष, power,** is a joined pair (k + ṣ) and is not counted as a letter.
 
@@ -79,5 +86,5 @@ Each holder has one partner.
 - **Rows from vowels:** Tantraloka 3.149 to 152.
 - **Columns:** verse 6 says the principles from earth up to the person stand, in order, in the rows from k to m. The passages read so far do not spell out each letter, so the usual order of these principles was used.
 - **l is earth and v is water:** decided. The verse implies the reverse; the Shiva Svarodaya (209 to 212) gives l to earth and v to water.
-- **ś ṣ s h kṣ:** *mahamaya*, *vidya*, *ishvara*, *sadashiva*, *shakti*, in the commentary on verse 7.
+- **ś ṣ s h kṣ:** *mahamaya*, *vidya*, *ishvara*, *sadashiva*, *shakti*, in the commentary on verse 7. h was first glossed as being or presence, from *sadashiva*. The founder set it to release, with ħ as its opposite (27 December 2026).
 - **Not used:** the Ekakshara Kosha gives each letter several unconnected meanings, so it would have to be memorised.

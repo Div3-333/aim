@@ -4,6 +4,8 @@
 
 Items marked * are general knowledge and still need a cited source.
 
+**Overtaken (27 December 2026):** the deep row is kept for grammar, so its meanings below are not for roots. They may still help when each sound gets a job. ħ now means constriction, and h release; that is decided and has left this page.
+
 ## The two new rows
 
 | Row | 1 earth | 2 water | 3 fire | 4 air | 5 space |
@@ -30,7 +32,6 @@ Sanskrit has no such rows, so these follow the same place in the mouth: before t
 | ž | ś, the veil, at work | disguise, illusion |
 | ẓ | ṣ, knowing, at work | working out, discerning |
 | z | s, order, at work | commanding |
-| ħ | h, presence, made further in | soul, life within |
 
 The voiced column is fire, so voicing a hiss puts the same thing to work.
 

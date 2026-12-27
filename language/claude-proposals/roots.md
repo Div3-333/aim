@@ -60,12 +60,12 @@ Each set runs from the heaviest to the finest, as the places do.
 So bliss and turiya are not the same thing there. In the table of states turiya sits at V2 and "beyond the fourth" at C3. The layers are a different set and keep bliss at C3.
 
 ## How many roots
-Any of 50 consonants can come first: all but ʔ, which is forbidden in a root. 22 can come last: six rows of stops, eight holders and eight hisses. Time and grammar are not counted, as they are forms of one root.
+Any of 46 consonants can come first: all but the deep row, which is kept for grammar. 22 can come last: six rows of stops, eight holders and eight hisses. Time and grammar are not counted, as they are forms of one root.
 
 | Shape | Roots |
 |---|---|
-| CVC | 50 x 22 = **1,100** |
-| CVCVC | 50 x 44 x 3 x 22 = **145,200** (sutra 2 keeps the six nasals out of C2) |
+| CVC | 46 x 22 = **1,012** |
+| CVCVC | 46 x 39 x 3 x 22 = **118,404** (the six nasals and y cannot be C2) |
 
 Nobody learns these. They learn the sounds and the five places.
 
@@ -78,15 +78,15 @@ For illustration only. No root is decided.
 
 | h | u | ṣ | a | m |
 |---|---|---|---|---|
-| presence | unfolding now | as knowing | known directly | the person |
+| release | unfolding now | as knowing | known directly | the person |
 
-Read together: *presence, here and now, is knowing; known directly, it is the person*. That is close to "this self is Brahman" (Mandukya 2).
+Read together: *release, unfolding now, is knowing; known directly, it is the person*. That is close to the old idea of liberation through knowledge (*moksha*, *jnana*)*. An earlier reading used h as presence.
 
 ## Deep compression: what it can and cannot do
 Five sounds can **point to** a teaching, as *huṣam* does. They cannot **hold** its details. A sutra works the same way: short enough to carry, and opened by someone who knows the subject.
 
 ## To settle
 1. **Can people guess it?** *Heat, as a thing* could be a fire, the sun or a fever. A root built on the spot narrows the meaning down and does not fix it. Test: one person builds a root, another says what it means.
-2. **Prefixes, suffixes and infixes** are in [sutras.md](../sutras.md). The exact form of sutra 4 still needs a yes.
+2. **Prefixes, suffixes and infixes** are in [sutras.md](../sutras.md). Sutra 4 was settled on 27 December 2026.
 3. **Roots ending in a holder or a hiss** still need their own shifts.
 4. **How far the long root shifts.** Proposal: V1 carries time and C3 carries grammar, so that both stay in the same kind of place at any length.

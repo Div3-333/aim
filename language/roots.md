@@ -7,9 +7,34 @@
 - Each place in the root is a layer of being, from the body to bliss.
 - CVC roots can take prefixes, infixes and suffixes (see [sutras.md](sutras.md)).
 - Only the last consonant shifts for grammar (see [shifts.md](shifts.md)).
-- ʔ, ṁ, ḥ and ĭ are forbidden in a root. They mark where something is joined (see [sutras.md](sutras.md)).
+- Nine sounds are forbidden in a root, because they are kept for grammar. See "What a root may hold" below.
 
 Ideas for how to read the places are in [claude-proposals/roots.md](claude-proposals/roots.md).
+
+## What a root may hold
+
+| | Rule | Why |
+|---|---|---|
+| **Never** | ṁ, ḥ, ĭ, ŭ | they join things |
+| **Never** | the deep row: ʔ q γ ġ ʕ | kept for grammar |
+| **Not as C2 of CVCVC** | y | y is what ĭ becomes at the edge of an infix |
+| **Not as C2 of CVCVC** | a nasal: ṅ ñ ṇ ṉ n m | sutra 2: a lone nasal in the middle marks a suffix |
+| **Allowed** | ĕ and ŏ | Dravidian roots have short e and o |
+| **Allowed** | every other vowel, long or joined, and every other consonant | see "Shifted sounds" |
+
+| Place | Sounds allowed |
+|---|---|
+| C1, and the last consonant | 46 |
+| C2 of CVCVC | 39 |
+| V1, V2 | 16 |
+
+## Shifted sounds in a root
+A root may be built with a sound that is also a shifted form. It needs no ban, because **the meaning comes out the same either way:**
+
+- *gug* built from scratch, and *guk* with its last consonant voiced, are the same word with the same meaning.
+- The same goes for the grades and lengths of a vowel.
+
+This is the point of the system: a form has one meaning, however the speaker got there. It follows that **a shifted form never gets a meaning of its own.** *gug* may not be given an idea that is not "*guk*, voiced".
 
 ## The five places
 
