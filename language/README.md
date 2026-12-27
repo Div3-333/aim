@@ -41,6 +41,8 @@ Status: first notes, 27 December 2026. Everything here is a proposal until it is
 
 Before another vowel, a long vowel joins as in Sanskrit (ā + i = e, ā + u = o). No glide is added. Known cost: e can come from a or ā with i or ī, and o from a or ā with u or ū, so the length is not heard after joining. Sutra 1 names short a, so ā + i + ṁ gives eṁ.
 
+**The alphabet (27 December 2026).** The whole Sanskrit alphabet, with meanings from the mantra books: [alphabet.md](alphabet.md).
+
 ## The name
 
 | Part | Meaning | Status |
@@ -68,8 +70,6 @@ Read in Sanskrit Wikisource copies. Translations are ours.
 
 ### Still to settle
 1. **How the energies work.** Proposal: masculine, feminine and dissolution are energies in the meaning of roots, not genders every noun must carry. Sanskrit fits (deva, devī), but in Latin, Greek and Hebrew -a is often the feminine ending.
-
-2. **The consonants.** Abhinavagupta's commentary on the Paratrimshika calls each row of consonants the *thickening* (ghanata) of a vowel made in the same place: a gives the k row, i the c row, u the p row, ṛ the ṭ row and ḷ the t row. Proposal: each row inherits its vowel's meaning, so five rows are learned from five vowels and not as 25 separate sounds.
 
 ### The nasal
 The word is right: *homorganic* means made in the same place as its neighbour. ṁ becomes ṅ before k, ñ before c, n before t and m before p. At the end of a word there is no neighbour, so it rests as m. It is written **ṁ** so that it is never confused with the plain sound m, which will have its own meaning.
