@@ -23,7 +23,8 @@ The places are decided. What each consonant, vowel and grade **means** is not.
 | how many: one, two, many | the column of the person consonant |
 | gender: three | pitch |
 | passive, causative | *adhika* |
-| middle, oneself, motion (towards here, away) | an auxiliary root |
+| middle, oneself, each other | *adhika* on the object |
+| motion (towards here, away) | an auxiliary root |
 | wanting to, strongly, modals, switch reference | the other grades |
 | "having done", "while doing" | no subject or object, reduplication, and a vowel for the tense |
 | adjectives and participles | the object, the root with its nasal, and a vowel |
@@ -38,7 +39,6 @@ The places are decided. What each consonant, vowel and grade **means** is not.
 
 | What | Seen in | Room |
 |---|---|---|
-| **each other** | Nahuatl, Zulu | an auxiliary root |
 | **someone, something** | Nahuatl *tē-, tla-* | the free sounds of the person rows |
 | **nearer and further person** | Cree | the free sounds of the person rows |
 | **noun classes beyond three genders** | Zulu | not needed if three genders are enough |

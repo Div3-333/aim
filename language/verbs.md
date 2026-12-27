@@ -80,7 +80,7 @@ The seven vowels a, i, u, r̥, l̥, ĕ, ŏ (the Semitic shift) are the seven ten
 | **ĕ** | a with i: the future (i) seen from the past (a) | **conditional**: would (28 December 2026) | *lṛṅ* |
 | **ŏ** | a with u: from the past (a) into the present (u) | **continuing**: has been doing, keeps doing (28 December 2026) | none |
 
-Nothing here has to be learned by heart: each tense is what its vowel already means. Six of Panini's ten *lakaras* are in this table. The command (*loṭ*) is *ħi-*, the wish and duty (*liṅ*) *ħĕ-* and *ħl̥-*, and the Vedic *leṭ* *ħa-* (section 8). *Luṭ*, the far future, is a suffix on a noun ([nouns.md](nouns.md)).
+Nothing here has to be learned by heart: each tense is what its vowel already means. Six of Panini's ten *lakaras* are in this table. The command (*loṭ*) is *ħi-*, the wish and duty (*liṅ*) *ħĕ-* and *ħl̥-*, and the Vedic *leṭ* *ħa-* (section 8). *Luṭ*, the future on a set day, is the pair i, r̥ (below).
 
 So five tenses are single vowels, and two are made from them: ĕ (a with i) and ŏ (a with u).
 
@@ -95,6 +95,9 @@ The vowels of the subject and object **need not agree.** The subject's vowel say
 | a, past | i, future | was going to do |
 | ĕ, conditional | ĕ, conditional | would do |
 | ĕ, conditional | l̥, perfect | would have done |
+| i, future | r̥, once | **shall do, on the day set** (*luṭ*, 28 December 2026) |
+
+**This is the default set. Any other pair may be used too** (28 December 2026), and it means what its two halves say: r̥, u is "begins to do". A pair may be given a name, but never a meaning that its halves do not have. More in [vowel-pairs.md](vowel-pairs.md).
 
 The same vowel twice means the plain tense. With no object, h still carries the vowel.
 
@@ -130,7 +133,7 @@ The same vowel twice means the plain tense. With no object, h still carries the 
 - These names are Aim's own. Sanskrit *guna* turns i into e; here it makes i long.
 
 **What they mean**
-- ***Adhika* is passive and causative** (28 December 2026):
+- ***Adhika* on the subject is passive and causative** (28 December 2026):
 
 | | Long part | a | i | u | ĕ | ŏ | r̥ | l̥ |
 |---|---|---|---|---|---|---|---|---|
@@ -146,6 +149,8 @@ The founder gave the passive, *tāu-*. The causative is then the other form.
 | *shunya* | plain | plain |
 | *guna*, held longer | **wants to** | **can**: ability only. "Must" is *ħai-* (section 8) |
 | *vriddhi*, "growth" | **does it strongly**, again and again | it is affected **wholly**: eat *up*, burn *down* |
+| *adhika*, long a | **passive** | **middle**: back to the doer's own good (28 December 2026) |
+| *adhika*, long vowel | **causative** | **reflexive**: on the doer. With a real person as the object: **each other** |
 | *ati*, "beyond" | **the next verb has a new subject** | the action goes on **to someone else**: for him, to her |
 
 ### Two grades at once
@@ -175,7 +180,12 @@ One vowel holds one grade. To say two things, such as "wants to" and passive, **
 |---|---|
 | **passive** (*karmani*) | *adhika* with the long a. The object moves up to the subject's place, and h fills the object's place |
 | **causative** | *adhika* with the long vowel |
-| **middle, reflexive, motion and others** | one auxiliary root in the auxiliary slot |
+| **middle** | *adhika* with the long a, on the object: **kûṁhāuṅguk**, I heat for my own good |
+| **reflexive** | *adhika* with the long vowel, on the object: **kûṁhaūṅguk**, I heat myself |
+| **each other** | the reflexive, with a real person as the object: **kûnta̱ūṅguk**, she and I heat each other |
+| **motion and others** | one auxiliary root in the auxiliary slot |
+
+The subject's grade says who drives the action, and the object's grade says where it lands. The two mix freely: 6 x 6 = 36 stems ([vowel-pairs.md](vowel-pairs.md)).
 
 ## 7. Not
 **ʕ at the very front,** like the Sanskrit augment *a-*: ʕa + the whole verb. ʕ does this and nothing else, so no ṁ is needed after it.
@@ -273,6 +283,7 @@ For "having done", "while doing" and the like:
 | kakant**ahā** | a, causative | having made someone do |
 | kakant**āu** | u, passive | while being done |
 
+- **Both vowels of a verb can stand here, joined by a glide** (28 December 2026): the subject's, then the object's. *kakantayāha*, having done it for one's own good ([vowel-pairs.md](vowel-pairs.md), section 5).
 - The rule is the founder's. The English meanings are Claude's glosses of it.
 
 Not, auxiliary, prefix and suffix still work.
@@ -299,13 +310,13 @@ Not, auxiliary, prefix and suffix still work.
 | Word | Pieces | Meaning, if *guk* is "to heat" |
 |---|---|---|
 | **tâguṅka** | tâ + guk + a | he who **heated** |
-| **tā̂uguṅkāha** | t + āu with the long fall + guk + āha | he who **was heated** |
+| **tā̂haguṅka** | t + āha with the long fall + guk + a | he who **was heated** |
 
 - The consonant agrees with the noun in person and number, and the pitch in gender.
 - The person is joined **without ṁ,** because it stands where the copied syllable stood.
 - **A describer always keeps its pitch** (28 December 2026). So do hollow roots and extra persons (section 12). Without it, *kakanta* is both "having done" and a describer for me, and *takanta* is both a describer and the root takat with *-a*.
 - *kakanta* and *kâkanta* differ only in pitch. So do *takanta*, the root takat with the suffix *-a*, and *tâkanta*, a describer.
-- **The vowel at the end shows tense and grade, always.** Its grade is the same as the person's: passive with passive, plain with plain. One rule for every form, with or without a person.
+- **The person's vowel is the subject's vowel, and the last vowel is the object's** (28 December 2026). So a describer has every tense and stem that a verb has: *tâguṅkl̥*, he who had heated; *tâguṅkahā*, he who heated himself ([vowel-pairs.md](vowel-pairs.md), section 4).
 
 ## 11. Built step by step
 The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix *pa-*.
@@ -372,9 +383,7 @@ a and u are not used, because the doer and the one it is done to have their own 
 - A root that ends in a nasal, a holder or a hiss cannot show number this way. A noun beside the verb can.
 
 ## 13. Still open
-The sounds of the auxiliary roots, of the six kinds of suffix, and of the *luṭ* suffix.
-
-**The founder's next step (28 December 2026):** *luṭ* as a pair of vowels, middle and reflexive as grades, custom tenses, and participles for every stem and tense. Worked out in [claude-proposals/vowel-pairs.md](claude-proposals/vowel-pairs.md), waiting for the founder's yes.
+The sounds of the auxiliary roots, and of the six kinds of suffix.
 
 Proposals for these, and problems found in testing, are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
 

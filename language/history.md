@@ -120,6 +120,9 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | ĕ on a person has no use | the founder: it is the conditional, "would" | `a5611ce` |
 | the grades of h show only force: *hi*, *hī*, *hai* | the founder added respect: *hāi*, *haī*, *hāī* | `ccc6769` |
 | ŏ is read as *luṭ*, a second future (Claude's guess) | the founder: ŏ is "has been doing", and *luṭ* is a suffix on a noun | `66eebc3` |
+| *luṭ* is a suffix on a noun; middle and reflexive are auxiliaries; only the default tenses are used | the founder: put them in the empty places of the vowels, and let any pair be used. *luṭ* is i, r̥; middle and reflexive are *adhika* on the object | `9a4b2ad` |
+| the last vowel of a describer repeats the person's grade (*tā̂uguṅkāha*) | it is the object's vowel now, so that every stem and tense has a participle (*tā̂haguṅka*) | `9a4b2ad` |
+| a form without a person has one vowel | the founder: both, joined by a glide (*kakantayāha*) | `9a4b2ad` |
 | **current** | | see [verbs.md](verbs.md) |
 
 ## Settled on 28 December 2026, after a full reread

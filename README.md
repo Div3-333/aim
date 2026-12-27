@@ -77,9 +77,11 @@ On a noun, **ŭ** means no case, and **ĭ** is a call.
 | **shunya** | i | plain | plain | plain | (case only) |
 | **guna** | ī | **wants to** | **can** | please | hot, hotly |
 | **vriddhi** | ai | strongly | wholly | must | very hot |
-| **adhika**, long a | āi | **passive** | | to someone above | hotter |
-| **adhika**, long vowel | aī | **causative** | | to someone close | less hot |
+| **adhika**, long a | āi | **passive** | **middle**, for oneself | to someone above | hotter |
+| **adhika**, long vowel | aī | **causative** | **reflexive**, oneself | to someone close | less hot |
 | **ati** | āī | next verb has a new subject | for someone else | a prayer | hottest |
+
+**The subject's grade says who drives the action. The object's says where it lands.** Mix them freely: 6 x 6 = 36 stems.
 
 <details>
 <summary><b>Every vowel in every grade</b></summary>
@@ -132,6 +134,7 @@ The subject and object are always there (ħ- can take the subject's place). What
 | nothing it is done to | h as the object | **kûṁhuṅguk**, I heat |
 | **is heated** | long a on the subject, h as the object | **tā̱uṁhuṅguk**, she is heated |
 | **can** | *guna* on the object | **kûntū̱ṅguk**, I can heat her |
+| **oneself; each other** | *adhika*, long vowel, on the object: h; a real person | **kûṁhaūṅguk**, I heat myself; **kûnta̱ūṅguk**, she and I heat each other |
 | **not** | ʕa- in front | **ʕakûntu̱ṅguk**, I do not heat her |
 | **let, may, should** | ħ + who should act + root | **ħintûṅguk**, let him heat |
 | **he who did** | person + root + vowel | **tâguṅka**, he who heated |
@@ -156,6 +159,9 @@ The subject's vowel is time seen from now. The object's vowel is time seen from 
 | a, i | was going to do | |
 | ĕ, ĕ | would do | **tĕ̂ṁhĕṅguk**, he would heat |
 | ĕ, l̥ | would have done | **tĕ̂ṁhl̥ṅguk**, he would have heated |
+| i, r̥ | shall do, on the day set (*luṭ*) | **kîntr̥̱ṅguk**, I shall heat her |
+
+**Build your own.** 7 x 7 = 49 pairs, and any of them may be used. It means what its halves say, never anything else: r̥, u, a flash and then unfolding, is "begins to". See [vowel pairs](language/vowel-pairs.md).
 
 For an "if" that is not real, both verbs take ĕ.
 
@@ -175,7 +181,8 @@ For an "if" that is not real, both verbs take ĕ.
 <summary><b>Describers, and forms without a person</b></summary>
 
 - The last vowel shows the time: *kakanta*, having done; *kakantu*, while doing; *kakanti*, about to do.
-- It shows the grade too, matching the person: *tā̂uguṅkāha*, he who was heated; *kakantāha*, having been done.
+- **With no person, both vowels of a verb can stand at the end,** joined by a glide: *kakantayāha*, having done it for one's own good. One vowel alone is the subject's: *kakantāha*, having been done.
+- **With a person,** the person carries the subject's vowel and the last vowel is the object's: *tā̂haguṅka*, he who was heated; *tâguṅkahā*, he who heated himself; *tâguṅkl̥*, he who had heated. So every stem and every tense has a participle.
 - A describer goes with the doer unless it is passive. It belongs to the higher register; everyday speech uses the adjectives and adverbs above.
 
 </details>
@@ -186,7 +193,6 @@ For an "if" that is not real, both verbs take ĕ.
 - One ending says number (consonant), gender (pitch) and case (vowel).
 - "I" and "you" work too: *guṅkŭkâ*, I, the heat.
 - An adjective can agree in number: *guṅkŭdo*, hot, of many.
-- The far future (*luṭ*) is a suffix on a noun. Its sound is still open.
 
 </details>
 
@@ -260,7 +266,13 @@ Everything the machine can say, under the name a grammar book would use.
 | **future perfect** | i, l̥ | **kîntl̥̱ṅguk**, I will have heated her |
 | **future in the past** | a, i | **kânti̱ṅguk**, I was going to heat her |
 | **conditional perfect** | ĕ, l̥ | **tĕ̂ṁhl̥ṅguk**, he would have heated |
-| **far future** (*luṭ*) | a suffix on a noun | sound still open |
+| **future on a set day** (*luṭ*) | i, r̥ | **kîntr̥̱ṅguk**, I shall heat her |
+| **past continuous** | a, u | **kântu̱ṅguk**, I was heating her |
+| **future continuous** | i, u | **kîntu̱ṅguk**, I will be heating her |
+| **about to** (prospective) | u, i | **kûnti̱ṅguk**, I am about to heat her |
+| **begins to** (inceptive) | r̥, u | **kr̥̂ntu̱ṅguk**, I begin to heat her |
+| **habitual** | ŏ, r̥ | **kŏ̂ntr̥̱ṅguk**, I heat her again and again |
+| **always true** (gnomic) | l̥, u | **kl̥̂ntu̱ṅguk**, I always heat her |
 
 **What happens to the action**
 
@@ -275,7 +287,11 @@ Everything the machine can say, under the name a grammar book would use.
 | **applicative**, for someone | *ati* on the object | **kûntā̱ūṅguk**, I heat it for her |
 | **negative** | ʕa- in front | **ʕakûntu̱ṅguk**, I do not heat her |
 | **no object** (intransitive) | h as the object | **kûṁhuṅguk**, I heat |
-| **middle, reflexive, each other, motion** | an auxiliary | sounds still open |
+| **middle**, for one's own good | *adhika*, long a, on the object | **kûṁhāuṅguk**, I heat for my own good |
+| **reflexive**, oneself | *adhika*, long vowel, on the object | **kûṁhaūṅguk**, I heat myself |
+| **reciprocal**, each other | the same, with a real person as the object | **kûnta̱ūṅguk**, she and I heat each other |
+| **mixed stems** | one grade on each | **kâūṁhaūṅguk**, I have myself heated |
+| **motion** | an auxiliary | sounds still open |
 
 **Willing**
 
@@ -308,7 +324,10 @@ Everything the machine can say, under the name a grammar book would use.
 | **if** (it may happen), **because** | a suffix | sounds still open |
 | **question, maybe, how I know** (evidential) | a suffix | sounds still open |
 | **active participle** | person + root + vowel | **tâguṅka**, he who heated |
-| **passive participle** | the same, passive on both | **tā̂uguṅkāha**, he who was heated |
+| **passive participle** | passive on the person | **tā̂haguṅka**, he who was heated |
+| **middle; reflexive participle** | *adhika* on the last vowel | **tâguṅkāha**, he who heated for his own good; **tâguṅkahā**, he who heated himself |
+| **perfect participle** | l̥ as the last vowel | **tâguṅkl̥**, he who had heated |
+| **having done it for oneself** | both vowels at the end, with a glide | **guguṅkayāha** |
 
 **Nouns and describers**
 
@@ -332,15 +351,14 @@ Everything the machine can say, under the name a grammar book would use.
 | its number: one, two, many | breath or voice on its last consonant | **gâṅkŭ-, gâṅkhŭ-, gâṅgŭ-** |
 
 ### 11. Still open
-- **Sounds to choose:** the auxiliaries (middle, oneself, each other, motion), the suffixes (question, maybe, how I know, because, if, royal and divine favour) and *luṭ*.
+- **Sounds to choose:** the auxiliaries (motion and others), and the suffixes (question, maybe, how I know, because, if, royal and divine favour).
 - **Meanings to choose:** what shifting a root's last consonant does, the added sounds, and then the roots themselves.
-- **Being decided:** *luṭ*, middle and reflexive inside the vowels, custom tenses, and [participles for all of them](language/claude-proposals/vowel-pairs.md).
 - **No place yet:** two "he"s kept apart (nearer and further, as in Cree); someone, something.
 - **Small points:** the *a* that lets a whole root stand as a prefix, suffix or auxiliary; ḥ and ṁ before the deep row, and ḥ before the gum row.
 - **Free for new work:** ḥ ʔ q γ ġ, and gh jh dh ṅ ñ n in a person's place.
 - **Not tested yet:** people's ears. The word tests are by computer, with small sets of sounds.
 
-More: [sounds](language/alphabet.md) · [roots](language/roots.md) · [joints](language/sutras.md) · [verbs](language/verbs.md) · [nouns](language/nouns.md) · [every change and why](language/history.md) · [ideas not accepted yet](language/claude-proposals/README.md)
+More: [sounds](language/alphabet.md) · [roots](language/roots.md) · [joints](language/sutras.md) · [verbs](language/verbs.md) · [vowel pairs](language/vowel-pairs.md) · [nouns](language/nouns.md) · [every change and why](language/history.md) · [ideas not accepted yet](language/claude-proposals/README.md)
 
 ## The evidence base
 The rest of this repository is the research behind Aim.

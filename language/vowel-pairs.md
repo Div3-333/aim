@@ -1,7 +1,6 @@
 # Vowel pairs: custom tenses, stems and participles
 
-**The idea is the founder's (28 December 2026).** Use the empty places: *luṭ* as one pair of vowels; a grade each for middle and reflexive; the current tenses as the default, with room for anyone to build more, as the Semitic *binyanim* do; and participles for every stem in every tense.
-**Not accepted yet: which pair and which grade.** Those are Claude's proposals, kept here until the founder says yes. Today's rules are in [verbs.md](../verbs.md).
+**Decided (28 December 2026).** The idea is the founder's: use the empty places in the vowels, keep the current tenses as the default, and let anyone build more, as the Semitic *binyanim* do. The founder accepted which pair and which grade does what. The basic rules are in [verbs.md](verbs.md).
 
 *guk* stands in for "heat". Items marked * are general knowledge and still need a cited source.
 
@@ -18,7 +17,7 @@ A verb already has two vowels, and each one has a **quality** (a i u r̥ l̥ ĕ 
 ## 1. *Luṭ* is i + r̥
 i is the future, and r̥ is once, at a stroke: **it will happen, at its set moment.** In Sanskrit *luṭ* is the future that is not today, often with a day named\*.
 
-**kîntr̥̱ṅguk**, I shall heat her (on the day set). It would no longer need a suffix on a noun.
+**kîntr̥̱ṅguk**, I shall heat her (on the day set). It needs no suffix.
 
 ## 2. Middle and reflexive fill the object's empty *adhika*
 
@@ -75,9 +74,27 @@ The default set stays as it is. Any other pair is free to use, and says what its
 | passive, past perfect | āha, l̥ | tā̂haguṅkl̥ | had been heated |
 | active, *luṭ* | i, r̥ | tîguṅkr̥ | shall heat, on the day set |
 
-**What this changes.** Today the last vowel repeats the person's grade (passive with passive). It would carry the object's grade instead. The passive participle gets shorter: the founder's first form, *tā̂uguṅka*, would be right again.
+**What this changed.** Before, the last vowel repeated the person's grade (passive with passive). Now each vowel does its own work, as in a verb. The founder's first passive form, *tā̂uguṅka*, is right again: u with the passive, then a.
 
-**With no person** there is one vowel only, and it does the subject's work, as now: *kakantāha*, having been done.
+## 5. With no person: both vowels at the end
+There is no person to carry the subject's vowel. **So both vowels stand at the end, joined by a glide** (the founder, 28 December 2026):
+
+**copied syllable + root with its nasal + subject's vowel + glide + object's vowel**
+
+| Vowels | Word | Meaning |
+|---|---|---|
+| a | kakanta | having done |
+| āha | kakantāha | having been done |
+| a, āha | **kakantayāha** | having done it for one's own good |
+| a, ahā | **kakantayahā** | having done it to oneself |
+| u, āu | **kakantuvāu** | while doing it for one's own good |
+| a, l̥ | **kakantayl̥** | having already done it by then |
+| r̥, u | **kakantr̥ru** | on beginning to do it |
+
+- **The glide comes from the first vowel,** as everywhere: y after a i ĕ, v after u ŏ, r after r̥, l after l̥.
+- **One vowel alone is the subject's.** It is enough when the object's vowel would add nothing.
+- **After a glide, the last vowel is always the object's.** Two grades of the subject therefore need a third vowel after them: *kakantūvāuvu*, while wanting to be done to (ū wants, āu passive, u the object's plain vowel). Without this rule 700 test forms had two readings.
+- **With a person** nothing is added: the person carries the subject's vowel already.
 
 ## Beside the binyanim\*
 
@@ -88,16 +105,13 @@ The default set stays as it is. Any other pair is free to use, and says what its
 | *hi-*, causative | the subject's grade |
 | a doubled middle consonant | hardening, still without a meaning |
 
-## Limits
-- "Having done it for oneself" has no form without a person yet, because there is one vowel and the middle needs two.
-- To put two grades in one place, use the glide ([verbs.md](../verbs.md), section 5).
-
 ## How it was tested
-`python3 language/claude-proposals/tests/pairs.py describers` and `verbs`. All 42 vowel forms (7 vowels, 6 grades).
+`python3 language/claude-proposals/tests/pairs.py describers`, `verbs` or `noperson`. All 42 vowel forms (7 vowels, 6 grades).
 
 | Part | Words | With two readings |
 |---|---|---|
 | participles: every person form with every last vowel, 7 roots, against nouns, verbs, suffixes and forms without a person | 412,489 | **0** |
 | verbs: every subject form with every object vowel, one root, a quarter of the object persons | 369,684 | **0** |
+| no person: one, two or three vowels at the end, 5 roots, against suffixes and participles | 186,760 | **0** |
 
-Both are also 0 when ă is heard as a full a. The test checks that words differ. It cannot check that the meanings feel right.
+The first two are also 0 when ă is heard as a full a. The third then has 50, all from r̥ and l̥ with a long a, such as *guguṅkārră* and *guguṅkārra*. The test checks that words differ. It cannot check that the meanings feel right.

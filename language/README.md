@@ -51,6 +51,8 @@ Before another vowel, a long vowel joins as in Sanskrit (ā + i = e, ā + u = o)
 
 **Verbs (28 December 2026).** Subject and object stand in front of the root. Their consonant shows person and number, their vowel tense and mood, and their pitch gender. See [verbs.md](verbs.md).
 
+**Vowel pairs (28 December 2026).** Any two vowels and any two grades may be combined: 49 tenses and 36 stems, in verbs and in participles. See [vowel-pairs.md](vowel-pairs.md).
+
 **Roots (27 December 2026).** CVC, up to CVCVC. Each place is a layer of being, from body to bliss. See [roots.md](roots.md).
 
 **Sutras 2 and 3 (27 December 2026).** A nasal before the root marks a prefix; a nasal in front of its last consonant marks a suffix. **Sutra 4:** an infix goes in after the layer it changes, and ĭ or h at its edges shows where it is. See [sutras.md](sutras.md).
