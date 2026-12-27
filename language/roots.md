@@ -34,7 +34,7 @@ A root may be built with a sound that is also a shifted form. It needs no ban, b
 
 - *gug* built from scratch, and *guk* with its last consonant voiced, are the same word with the same meaning.
 - **Reduplication works the same way** (28 December 2026): *kakat* built from scratch is *kat* reduplicated ([verbs.md](verbs.md)), and never a root with another meaning.
-- Shifting is only about the last consonant. A root's vowels never shift (28 December 2026), so *gik* and *gīk* are two different roots.
+- Shifting is only about the last consonant. A root's vowels never shift (28 December 2026), so *gik* and *gīk* are two different roots. Only a hollow root, in a person's place in a verb, takes other vowels ([verbs.md](verbs.md), section 12).
 
 This is the point of the system: a form has one meaning, however the speaker got there. It follows that **a shifted form never gets a meaning of its own.** *gug* may not be given an idea that is not "*guk*, voiced".
 

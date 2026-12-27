@@ -102,6 +102,8 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | r̥ and l̥ have no *ati* | the founder accepted ārā and ālā | `496b181` |
 | gender must be said | the founder: optional, but much preferred, and a sign of respect | `5a837bb` |
 | the founder's question: gender in the consonant and number in the pitch, so that nouns need no pitch | not needed: a noun can leave its pitch out as things are | written up in `5a837bb` |
+| respect is one of the optional suffixes | the founder: pitch honours everyone, the plural honours the one talked about, and the suffix is kept for royal and divine favour | `1a9a2c0` |
+| a verb takes a subject and an object only, each a consonant and a vowel | the founder: extra persons and hollow roots are allowed, for poetry and emphasis | `1a9a2c0` |
 | **current** | | see [verbs.md](verbs.md) |
 
 ## Nouns

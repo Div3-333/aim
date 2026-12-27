@@ -4,16 +4,17 @@
 
 ## 1. The shape
 
-**(not) - subject - object - (auxiliary) - (prefix) - ro(infix)ot - (suffix)**
+**(not) - subject - object - (extra persons) - (auxiliary) - (prefix) - ro(infix)ot - (suffix)**
 
 | Slot | Shape | Must it be filled? |
 |---|---|---|
 | **not** | ʕa **(reading)** | only to say no |
 | **subject** | consonant + vowel | **always**. An empty subject is not allowed |
 | **object** | consonant + vowel | **always**. With no object, its consonant is ʔ |
+| **extra persons** | as the subject and object | optional, for poetry or emphasis (section 12) |
 | **auxiliary** | a root | optional, one at a time |
 | **prefix** | as in sutra 3 | optional |
-| **root** | CVC or CVCVC, with infixes (sutra 4) | always. **Its vowels are never touched** |
+| **root** | CVC or CVCVC, with infixes (sutra 4) | always. **Its vowels are never touched** here. A root in a person's place is different (section 12) |
 | **suffix** | as in sutra 2; it ends in a vowel | optional |
 
 - Each piece in front of the root is joined with ṁ (sutra 3), which takes the shape of the sound after it.
@@ -30,6 +31,24 @@
 | **3rd**, he, she, it, they: the t row | **t** | **th** | **d** |
 | **no object** | **ʔ** | | |
 
+### Respect: the plural for one person (28 December 2026)
+**Use the "many" consonant for one person to honour the one you are talking about.** It works in the subject and in the object.
+
+| | Plain | With respect |
+|---|---|---|
+| I (m.) heat him | kûntûṅguk | **kûndûṅguk** |
+| you (f., one) heat it | cu̱ntùṅguk | **ju̱ntùṅguk** |
+
+There are three ways to show respect, and each one has its own job:
+
+| | Whom it honours |
+|---|---|
+| **pitch** (section 3) | those in the sentence, and the listener too |
+| **the plural for one** | directly, the one talked about |
+| **a suffix** (section 9) | a king or a god, and the favour they grant |
+
+*kûndûṅguk* can also mean "I heat them". The noun or the situation tells which.
+
 ## 3. Gender: the pitch of the vowel
 Aim has grammatical tone, with the pitches of the Veda. **A person's vowel falls or is low. Every other vowel is raised.**
 
@@ -41,7 +60,7 @@ Aim has grammatical tone, with the pitches of the Veda. **A person's vowel falls
 | **everything without gender** | *udatta* | raised | not marked | roots, prefixes, auxiliaries, suffixes, ʔ of "no object" |
 
 - All three persons and all three numbers take gender, so "I" can be masculine, feminine or neuter.
-- **Gender may be left out** (28 December 2026), in verbs and in nouns. The vowel is then raised, like everything without gender: *kuntuṅguk*, I heat him, her or it.
+- **Gender may be left out** (28 December 2026), in verbs and in nouns, but not in describers (section 10), hollow roots or extra persons (section 12). The vowel is then raised, like everything without gender: *kuntuṅguk*, I heat him, her or it.
 - **But saying it is much preferred.** It is the mark of respectful and literary speech. **It shows respect to the listener too,** even when the listener has no part in the sentence.
 - **Why masculine is not *udatta*:** then *kakanta* could be a form without a person, or a describer with "me" (section 10). Now a listener who hears a fall or a low pitch knows it is a person.
 - *Dirgha svarita* is a kind of fall here, not extra length. A short vowel stays short, so *shunya* and *guna* stay apart **(reading)**.
@@ -152,7 +171,9 @@ One vowel holds one grade. To say two things, such as "wants to" and passive, **
 A **prefix** marks a command. Which one is not settled yet.
 
 ## 9. Optional suffixes
-Uncertainty, questions, respect, how the speaker knows (evidentiality), because (causal) and if (conditional).
+Uncertainty, questions, **royal and divine favour**, how the speaker knows (evidentiality), because (causal) and if (conditional).
+
+The suffix for royal and divine favour (28 December 2026) is for what a king or a god grants **(reading)**. Everyday respect does not need a suffix: pitch and the plural do it (section 2).
 
 ## 10. Forms without a person
 For "having done", "while doing" and the like:
@@ -232,7 +253,29 @@ The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix
 
 *gama* is *gam* with a linking a, so that ṁ has a vowel to stand on. The linking a is [Claude's proposal](claude-proposals/joining.md).
 
-## 12. Still open
+## 12. Extra persons, and roots as persons (28 December 2026)
+**For poetry and emphasis.** Plain speech keeps to a subject and an object, and puts the rest in nouns.
+
+### Extra persons
+**A verb may take more persons after the object, where it makes sense:** the one it is done for, or the thing it is done with.
+
+### Roots as persons
+**A hollow root may stand in a person's place.** Take the two consonants of a root, such as g-k, and leave the middle open. **The vowel that a person would have goes in the middle,** with the full power of both shifts:
+
+| | Person, t | Hollow root, g-k |
+|---|---|---|
+| Semitic shift: past, present, future | ta, tu, ti | g**a**k, g**u**k, g**i**k |
+| ablaut: plain, wants to, passive | ta, tā, tāʔa | g**a**k, g**ā**k, g**āʔa**k |
+
+- So the thing itself becomes the subject or the object, with its own tense, grade and pitch.
+- **A hollow root in a person's place always has a pitch** (28 December 2026). This keeps it apart from a prefix, which is raised. Extra persons follow the same rule **(reading)**: without pitch, *ti* could be "for him" or a prefix.
+- This does not break the rule that a root's vowels are never touched. That rule is about the root the verb is built on. A hollow root has no vowel of its own.
+
+How the extra persons show their role, how a hollow root joins, and what it means without its vowel are proposals: [claude-proposals/extra-slots.md](claude-proposals/extra-slots.md).
+
+## 13. Still open
+How extra persons and hollow roots work in detail (section 12).
+
 The sounds of the auxiliary roots, the command prefix and the six kinds of suffix.
 
 Proposals for these, and problems found in testing, are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).

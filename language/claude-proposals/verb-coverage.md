@@ -28,9 +28,11 @@ The places are decided. What each consonant, vowel and grade **means** is not.
 | "having done", "while doing" | no subject or object, reduplication, and a vowel for the tense |
 | adjectives and participles | the object, the root with its nasal, and a vowel |
 | "had done", "will have done" | two vowels that need not agree |
-| asking, how one knows, respect, because, if | suffixes |
+| asking, how one knows, royal and divine favour, because, if | suffixes |
+| respect | pitch, and the plural for one person |
 | commands | a prefix |
-| for or to someone | *ati* on the object |
+| for or to someone | *ati* on the object, or an extra person |
+| a thing inside the verb (noun incorporation, as in Nahuatl) | a hollow root in a person's place |
 
 ## It has no place yet
 

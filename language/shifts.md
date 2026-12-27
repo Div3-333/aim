@@ -3,7 +3,7 @@
 **Decided (27 December 2026), the idea:** take one basic consonant from a row and move it across the columns for real grammatical meaning. Vowels shift too. Each move is one grammatical operation. **Only the last consonant of a root shifts.**
 What each operation means is not decided. Ideas are in [claude-proposals/shifts.md](claude-proposals/shifts.md).
 **Ablaut is preferred to the Semitic shift (27 December 2026).** The founder finds it more elegant here. Read as: the vowel keeps its quality and changes its grade (i, e, ai), instead of being swapped for another vowel (a, i, u).
-**Vowel shifts never touch the root (28 December 2026).** In a verb, the Semitic shift and ablaut both work on the vowels of the subject and object. See [verbs.md](verbs.md).
+**Vowel shifts never touch the root (28 December 2026).** In a verb, the Semitic shift and ablaut both work on the vowels of the subject and object. A hollow root in a person's place takes them too, because it has no vowel of its own. See [verbs.md](verbs.md).
 For the shape of a root, see [roots.md](roots.md).
 Examples from other languages are general knowledge and still need a cited source.
 
