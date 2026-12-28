@@ -52,8 +52,4 @@ Since the person stands in the middle ([verbs.md](../verbs.md), section 12), two
 
 - **For dropping the nasal:** it tells the listener that something comes after the root, and here nothing does. **For keeping it:** a hollow root then joins just as a noun does.
 
-## *ʕa-* before a noun or a pronoun (not accepted)
-*qa-* already stands before both (*qaṅguṅkŭṭâ, qantl̥̀ṭ*). If *ʕa-* may too, then "no one", "nothing" and "nowhere" are words of their own, with nothing new: *ʕa-* over the p row, not any.
-- It cannot clash: ʕ stands nowhere but in a front prefix, so taking it off leaves a noun or a pronoun that is already known to have one reading.
-
 \* General knowledge; still needs a cited source.

@@ -607,7 +607,7 @@ The grade works as everywhere, here with *qa-*, is it so?
 - **ʕaṁγuntûntu̱ṅguk**, I am not told that he heats her
 - Before a feeling, ṁ is m: **qamastûntu̱ṅguk**, is it that "how he heats her!"?
 
-**They stand before nouns and leaning forms too:** **qaṅguṅkŭṭâ**, which heat? **ʔaṁhaguṅka**, because of having heated.
+**They stand before nouns and leaning forms too:** **qaṅguṅkŭṭâ**, which heat? **ʔaṁhaguṅka**, because of having heated. *ʕa-* there denies only that word, and its row and column say what is denied: **ʕampâp** no one, **ʕampàp** nothing (p, any); **ʕantât** not one of them (t); **ʕandhât** not all of them (dh). On a noun: **ʕaṅguṅkŭpâ** no heat, **ʕaṅguṅkŭtâ** not one heat.
 
 **Gods and kings:** *ħāhī-* is what you ask of them. *ʔāhā-* is what they give: **ʔāhāntûntu̱ṅguk**, because, by their grace, he heats her.
 
@@ -744,7 +744,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **middle** | *adhika*, long a, on the object | 8 |
 | **mirative, sudden discovery** | γr̥- | 9 |
 | **negative: not, not yet, never, no longer** | ʕa-; ʕu-; ʕl̥-; ʕŏ- | 9 |
-| **no one, nothing; not all** | ʕa- over the p row; ʕa- over the fourth column | 6 |
+| **no one, nothing; not one; not all** | ʕa- over p; over t; over the fourth column. On the verb, or on a noun or pronoun | 6, 9 |
 | **nominative** | the case of a | 7 |
 | **obligation, should** | ħl̥- | 9 |
 | **obviative, the other one** | the gum row, ṯ; further ones by the last consonant of a pronoun | 6, 7 |

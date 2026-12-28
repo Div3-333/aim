@@ -59,7 +59,7 @@ A verb has its person in front. A noun has the same person behind.
 |---|---|
 | **guṅkŭkâ** | I, the heat. The c row gives "you, the heat". Nahuatl does this: *nitlācatl*, I am a person\* |
 | **guṅkŭṭâ** | which heat; with *qa-* in front, *qaṅguṅkŭṭâ*, which heat? |
-| **guṅkŭpâ** | some heat, any heat |
+| **guṅkŭpâ** | some heat, any heat; with *ʕa-* in front, *ʕaṅguṅkŭpâ*, no heat |
 | **guṅkŭdhâ** | all the heats meant |
 | **guṅkŭbhâ** | every heat, whichever |
 | **guṅkŭṯâ** | the other heat ([verbs.md](verbs.md), section 2) |

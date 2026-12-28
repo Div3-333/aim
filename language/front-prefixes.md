@@ -180,5 +180,26 @@ This is the rule that two grades on one vowel already follow.
 
 So no fixed order has to be remembered.
 
+## *Not* in front of a noun or a pronoun: no one, and not one
+**ʕa- denies what its person says, and nothing more. The row says who, and the column says how many** (the founder, 28 December 2026).
+
+| ʕa- + | One | Two | Many | All |
+|---|---|---|---|---|
+| **p,** any | not any one: **no one** | not any two | not any number of them | not everyone |
+| **t,** the ones meant | **not one** of them; not him | not two of them | not many of them | not all of them |
+| **ṯ,** the other | not the other one | not the other two | not many others | not all the others |
+
+The k, c and ṭ rows work as t does: not I, not you, not which. So "no one" and "not one" are told apart by the row alone.
+
+| | Alone | On a noun |
+|---|---|---|
+| **p, one** | **ʕampâp** no one, **ʕampàp** nothing | **ʕaṅguṅkŭpâ** no heat |
+| **t, one** | **ʕantât** not he, not one of them | **ʕaṅguṅkŭtâ** not one heat |
+| **t, all** | **ʕandhât** not all of them | **ʕaṅguṅkŭdhâ** not all the heats |
+
+- **The case and the side work as always:** **ʕantl̥̀p,** not at any place, is "nowhere".
+- **In a verb, deny the verb.** ʕa- there denies the whole sentence: **ʕampûntu̱ṅguk,** no one heats her. The separate word is for where no verb says it: an answer, or a case the verb does not hold. So one denial is said once (Claude's reading).
+- **Tested** ([not_words.py](claude-proposals/tests/not_words.py)): nouns, pronouns, describers, verbs and roots, each bare, with *not* and with *asks*: 696,981 words, none with two readings.
+
 ## Royal and divine favour
 It was to have a suffix of its own. *Ati* is already "beyond, a god or a king", so *ʔāhā-*, "because of what is beyond", says it, and no suffix is needed. ***ħāhī-* is what you ask of a god; *ʔāhā-* is what they give.**

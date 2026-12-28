@@ -80,6 +80,7 @@ Slots 1 and 3 use the same six rows. Languages point by person too: Japanese *ko
 - **Beside a noun** it has the same person, case and pitch as the noun: **tâk guṅkŭtâ**, this heat.
 - **Beside a verb** it only points or stresses. The verb already holds its persons.
 - **It asks with *qa-*:** **qantl̥̀ṭ**, where?
+- **It denies with *ʕa-*:** **ʕampâp**, no one; **ʕantât**, not one of them ([front-prefixes.md](front-prefixes.md)).
 
 ### The other one, at many distances
 **In a verb, every other one is ṯ. A pronoun beside it says which, by its side** (the founder, 28 December 2026):
