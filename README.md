@@ -311,6 +311,22 @@ For an "if" that is not real, both verbs take ĕ.
 
 A whole root can do any of these four jobs. "What it adds" is about whole roots. A prefix here stands next to the root and changes the idea. A **front prefix** (section 5) stands before the whole verb and says how the speaker stands.
 
+**Every affix so far.** The grammar is settled. The affixes that make new words are not chosen yet.
+
+| Where | Piece | Settled so far |
+|---|---|---|
+| **in front** of the verb | front prefixes | all 294: ħ q γ ġ ʔ ʕ ḥ, with seven vowels and six grades (section 5) |
+| | persons, as subject, object or extra person | 15 consonants in five rows, and h for no one, with vowel, grade and pitch (section 4) |
+| | auxiliaries | none yet |
+| **in front** of the root | prefixes that make new words | none yet: *sa-* and *pa-* are stand-ins |
+| **behind** the root | noun ending: ŭ + person + case vowel | seven cases, no case (ŭ), a call (ĭ) (section 6) |
+| | adjective; adverb: ŭ + person + ŏ; r̥, from *guna* up | five degrees each (section 3) |
+| | last vowel of a describer, or of a form without a person | seven vowels, six grades (section 6) |
+| | suffixes that make new words | none yet: *-a* and *-ati* in the table above and the rules below are stand-ins |
+| **inside** the root | infixes | none yet: *tap*, *kap*, *tapal* and *ata* are stand-ins. ĭ, y and h only mark their edges |
+
+Once the roots are chosen, any of them can be a prefix, suffix or infix, so these need no separate list to learn.
+
 <details>
 <summary><b>Finer rules for joining</b></summary>
 
@@ -581,7 +597,7 @@ Every line is built by section 5, so none has to be learned. Willing (ħ) has it
 
 ### 12. Still open
 - **Sounds to choose:** the auxiliaries (motion and others).
-- **Meanings to choose:** what shifting a root's last consonant does, the added sounds, and then the roots themselves.
+- **Meanings to choose:** what shifting a root's last consonant does, the added sounds, and then the roots themselves. With the roots come the prefixes, suffixes and infixes that make new words.
 - **Small points:** the *a* that lets a whole root stand as a prefix, suffix or auxiliary; ḥ before the gum row.
 - **Free for new work:** copying a syllable, the grades of five case vowels, and the nasals in a person's place.
 - **Not tested yet:** people's ears. The word tests are by computer, with small sets of sounds.
