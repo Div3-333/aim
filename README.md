@@ -765,6 +765,7 @@ So **câch** you, honoured; **tâth** he, honoured; **bhâb** everyone, you too.
 - **Who lives here, there:** **tl̥̄̀k, tl̥̄̀t**. **Like me:** **kôk**. **Mine:** **kŏ̂k**. **I myself:** **kâhak**, by my own full power. **Above, below that:** **tā̀lŭt, tlā̀t**.
 - **One** is **aṁ**. **Each, one by one,** is **amaṁ**: *amaṁ guṅkŭtâ*, each heat.
 - **Pairs:** the first ends in ṭ and the second in t: **tr̥̄̀ṭ ... tr̥̄̀t** as ... so, **tl̥̀ṭ ... tl̥̀t** when ... then, **tàiṭ ... tàit** as much ... that much, **tàhāṭ ... tàhāt** although ... even so. *If ... then* is **ġa-** ... **tl̥̀t**.
+- **The more ... the more:** the pair *as ... so*, each said twice: **tr̥̄̀ṭ tr̥̄̀ṭ ... tr̥̄̀t tr̥̄̀t**.
 - **Not only ... also** is **tā̀ut ... tr̥̀t**. **Also** alone is **tr̥̀t**, with what was said. **But** is **tàhāt**.
 
 ### Clauses
@@ -806,8 +807,11 @@ For example **tĕ̀ṭ tûntu̱ṅguk, kûntùṅkat**: because he heats her, I 
 | **even** | **tàut** | all the way to that | after the word |
 | **not even** | **ʕantàut** | not all the way to that | after the word |
 | **only** | **ʕantā̀ut** | no further than that | after the word |
+| **just, the very same** (*eva*, *hī*) | **tàrŭt** | exactly in that manner | after the word |
+| **yes** | **auṁ** | sutra 1, the syllable of assent | alone |
+| **no** | **ʕaṁ** | *not*, alone | alone |
 
-*guṅkŭtâ phŏ̀ṭ kantŭtâ*, the heat or the deed; *guṅkŭtâ tàut*, even the heat.
+*guṅkŭtâ phŏ̀ṭ kantŭtâ*, the heat or the deed; *guṅkŭtâ tàut*, even the heat; *tl̥̀k tàrŭt*, right here.
 
 More: [the pronoun machine](language/pronouns.md).
 
@@ -1118,6 +1122,9 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **experiencer; not meant to** | the person in i; in ĕ | 11 |
 | **ideophone, sound-picture** | a root joined to itself with ă | 9 |
 | **and so on; associative plural** | a compound that ends in *yus* | 9 |
+| **correlative comparative, the more ... the more** | *as ... so*, each twice | 10 |
+| **identity, emphasis: just, the very same** | **tàrŭt** | 10 |
+| **yes; no** | **auṁ; ʕaṁ** | 10 |
 | **comparative; superlative** | *adhika*, long a; *ati*, on ŏ or r̥ | 8 |
 | **comparing actions**: more, less than he does | *adhika* of ĕ | 8 |
 | **completive, wholly** | *vriddhi* on the object | 11 |
@@ -1199,7 +1206,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **what if** (supposing) | qĕ- | 12 |
 
 ## 15. Settled and open
-**The grammar is settled, but for a few small words. The roots are not chosen yet.**
+**The grammar is settled. The roots are not chosen yet.**
 
 | Piece | Settled | Open |
 |---|---|---|
@@ -1215,7 +1222,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 - **Free for new work:** copying a syllable, doubling a root's last consonant, and the nasals in a person's place.
 - **Numbers count in tens** (decided). The number words wait for roots.
 - **A script:** perhaps an extended Devanagari, later.
-- **Small words that Sanskrit and Hindi have and Aim does not yet:** yes and no, *the very same*, *again*, *the more ... the more*: [the check](language/claude-proposals/word-sets.md). Against the Grammar Atlas only exact numbers are left: [the list](language/claude-proposals/catalogue-gaps.md).
+- **Small words against Sanskrit and Hindi:** only *again* is missing, and it needs a root: [the check](language/claude-proposals/word-sets.md). Against the Grammar Atlas only exact numbers are left: [the list](language/claude-proposals/catalogue-gaps.md).
 - **Waiting for roots:** number words, and so compounds such as *three-footed*.
 - **Tested by computer,** with small sets of sounds: words built by these rules do not have two readings. **Not tested yet:** an infix inside one root of a compound, and people's ears.
 

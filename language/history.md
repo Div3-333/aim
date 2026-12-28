@@ -94,6 +94,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | pitch is gender only, also on a thing | the founder: on a thing masculine is big, feminine small, neuter not said ([verbs.md](verbs.md)) | `4b45d1d` |
 | *when?* is two words, *qantl̥̀ṭ yurṇŭtl̥̀* | the founder: the root for time with the usual *qa-*, one word, *qaṁyurṇŭṭl̥̀* | `4b45d1d` |
 | nine small gaps against the Grammar Atlas | the founder answered all nine; most were covered already ([the list](claude-proposals/catalogue-gaps.md)) | `4b45d1d` |
+| no word for *just, the very same*, *yes*, *no*, *the more ... the more* | the founder accepted *tàrŭt*, *auṁ*, *ʕaṁ*, and the pair said twice ([pronouns.md](pronouns.md)) | `4687c01` |
 | ʔ may start a root | the founder: ʔ, ṁ and ḥ are forbidden in a root | this page only |
 
 ## Grammar and joining (all Claude's proposals)

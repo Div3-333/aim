@@ -2,7 +2,7 @@
 
 **A check by Claude, 28 December 2026.** Sanskrit builds these sets with endings on a few pronouns, and Panini lists the endings (*Ashtadhyayi* 5.2 to 5.4). So his list was used as the checklist, together with the 330 commonest small words of the Digital Corpus of Sanskrit. The Hindi words are from general knowledge\*, but for the pairs that tie two clauses ([University of Minnesota](https://open.lib.umn.edu/hindiurdu/chapter/grammar-notes-9-2-relative-correlative-construction/)).
 
-**Result: Aim's machine already makes nearly all of them. Four small words are missing, and three groups wait for roots.**
+**Result: Aim's machine already makes nearly all of them. Four small words were missing. The founder accepted a form for three the same day, and *again* waits for a root, with three groups more.**
 
 ## What the machine makes
 
@@ -28,10 +28,10 @@
 
 The forms and how each is read: [pronouns.md](../pronouns.md), section 8.
 
-## Missing: four small words
-**All proposals.** Among the small words of the corpus only *ca* and *iti* are commoner than *eva* (66,776 times), so the first one matters most.
+## The four small words
+**The first three are accepted** (the founder, 28 December 2026) and are now in [pronouns.md](../pronouns.md), section 8. Among the small words of the corpus only *ca* and *iti* are commoner than *eva* (66,776 times), so the first one mattered most.
 
-| Missing | Sanskrit, Hindi | A way |
+| Word | Sanskrit, Hindi | In Aim |
 |---|---|---|
 | **1. just, the very same** | *eva*; Hindi *hī*, and the set *abhī, yahī̃, vahī̃, tabhī* | a particle after the word: **tàrŭt**, *exactly in that manner*. **tl̥̀k tàrŭt**, right here, *yahī̃* |
 | **2. yes, no** | *om, ām; na*; Hindi *hā̃, nahī̃* | **auṁ** for yes: the Chandogya Upanishad (1.1.8) calls *om* the syllable of assent ([translation](https://www.wisdomlib.org/hinduism/book/chandogya-upanishad-english/d/doc238717.html)). **ʕaṁ** for no: the prefix *not*, alone |

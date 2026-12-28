@@ -198,6 +198,7 @@ The k, c and ṭ rows work as t does: not I, not you, not which. So "no one" and
 | **t, all** | **ʕandhât** not all of them | **ʕaṅguṅkŭdhâ** not all the heats |
 
 - **No one and not just anyone** (accepted 28 December 2026): p says that there is someone, so *ʕa-* over p is "there is no one". b says that anyone will do, so *ʕa-* over b is "not just anyone will do": **ʕambûntu̱ṅguk,** not just anyone heats her.
+- **Alone it is the answer *no*:** **ʕaṁ**. *Yes* is **auṁ** ([pronouns.md](pronouns.md), section 8).
 - **The case and the last consonant work as always:** **ʕantl̥̀p,** not at any place, is "nowhere".
 - **Tested** ([not_words.py](claude-proposals/tests/not_words.py)): nouns, pronouns, describers, verbs and roots, each bare, with *not* and with *asks*: 696,981 words, none with two readings.
 

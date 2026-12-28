@@ -290,6 +290,21 @@ The program gives the literal meaning. Which English word is nearest is a matter
 | **some ..., others ...** | **bâp ... ḏâp** | |
 | **unless** | **ġaṁʕa-** | if not |
 
-**What Sanskrit and Hindi have and Aim does not yet:** [the full check](claude-proposals/word-sets.md).
+### Just this, yes and no, the more ... the more
+Accepted by the founder, 28 December 2026.
+
+| | Aim | How it is built |
+|---|---|---|
+| **just, the very same** (*eva*, Hindi *hī*) | **tàrŭt,** after the word | r̥, fully, with t: exactly in that manner |
+| **right here** (*yahī̃*) | **tl̥̀k tàrŭt** | here + just |
+| **right now** (*abhī*) | **tl̥̀k yurṇŭtl̥̀ tàrŭt** | now + just |
+| **this very one** (*yahī*) | **tâk tàrŭt** | this + just |
+| **yes** | **auṁ** | sutra 1. The Chandogya Upanishad (1.1.8) calls *om* the syllable of assent ([translation](https://www.wisdomlib.org/hinduism/book/chandogya-upanishad-english/d/doc238717.html)) |
+| **no** | **ʕaṁ** | the prefix *not*, alone |
+| **the more ..., the more ...** (*yathā yathā ... tathā tathā*) | **tr̥̄̀ṭ tr̥̄̀ṭ ... tr̥̄̀t tr̥̄̀t** | as ... so, each said twice |
+
+- ***Just*, *even* and *only* do not overlap:** *tàrŭt* is this one and the same, *tàut* reaches as far as this, *ʕantā̀ut* goes no further.
+
+**Again** (*punar*, Hindi *phir*) needs a root. The rest that waits for roots: [the full check](claude-proposals/word-sets.md).
 
 \* General knowledge; still needs a cited source.

@@ -136,7 +136,7 @@ def parse(w,state='front'):
 def reads(w):
     w=N(w)
     if w in (N('aiṁ'),N('auṁ'),N('eṁ'),N('oṁ')):return ('sutra 1',)
-    if w in (N('aṁ'),N('amaṁ')):return ('one, each',)
+    if w in (N('aṁ'),N('amaṁ'),N('ʕaṁ')):return ('one, each, no',)
     x=parse(w)
     if x:return x
     if w.endswith('ă'):
