@@ -107,6 +107,8 @@ The x shape is *jihvamuliya* and the f shape is *upadhmaniya*.
 Claude worked the meanings out from these rules, and the founder accepted them (28 December 2026).
 
 ### The partners: the shadow
+**In a root a partner is made, not chosen:** it is the plain sound with voice ([roots.md](roots.md)).
+
 **The shadow is what the first sound leaves out.** One rule for all six:
 
 | Sound | Its pair says | Its shadow says | Dravidian words that agree* |

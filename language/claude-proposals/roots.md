@@ -5,28 +5,7 @@
 The shape of a root and its five layers are accepted: see [roots.md](../roots.md).
 Items marked * are general knowledge and still need a cited source.
 
-**Overtaken in part (28 December 2026):** a root's vowels do not show time any more; the subject and object do ([verbs.md](../verbs.md)). So V1 below is replaced by the next section, if it is accepted.
-
-## What a vowel does inside a root
-**For the founder to decide (28 December 2026).** Vowels are now an operation on a pure root ([roots.md](../roots.md)), so each needs one meaning there. **Nothing new is needed:** the 16 vowels a root may hold are already in the table of colour and flavour.
-
-| Colour, what it always says | Short: plain | Long: by nature | Fully |
-|---|---|---|---|
-| **a** source | **a** where the idea comes from | **ā** | |
-| **i** will | **i** where it is heading | **ī** | **ai** |
-| **u** unfolding | **u** the idea happening | **ū** | **au** |
-| **r̥** a flash | **r̥** all at once | **r̥̄** | |
-| **l̥** stillness | **l̥** at rest, held | **l̥̄** | |
-| **ĕ** the will at its source | **ĕ** only the thought of it | **e** | |
-| **ŏ** growth | **ŏ** building up | **o** | |
-
-7 colours in 2 grades are 14, and *ai* and *au* are the third grade of i and u. That is all 16.
-
-**On g-k, heat:** *gak* the source of heat, *gik* heat being aimed at, *guk* heat going on, *gr̥k* a flash of heat, *gl̥k* heat that is held, *gĕk* the thought of heat, *gŏk* heat building up. These English words are only glosses.
-
-- **In a long root** the first vowel says how the body passes to the mind, and the second how the mind passes to bliss.
-- **It is not time and not case.** Those have the same colours, in other places. A root's own vowel stands between its own consonants, so the two never meet.
-- **The sets keep working.** The gap is still *vata*, or whichever member the set has there. The vowel says how that member moves.
+**Overtaken in part (28 December 2026):** a root's vowels do not show time any more; the subject and object do ([verbs.md](../verbs.md)). V1 and V2 below are replaced by "The vowel: how" in [roots.md](../roots.md).
 
 ## The five places
 
@@ -90,6 +69,6 @@ Five sounds can **point to** a teaching, as *huṣam* does. They cannot **hold**
 ## To settle
 1. **Can people guess it?** *Heat, as a thing* could be a fire, the sun or a fever. A root built on the spot narrows the meaning down and does not fix it. Test: one person builds a root, another says what it means.
 2. **Prefixes, suffixes and infixes** are in [sutras.md](../sutras.md). Sutra 4 was settled on 27 December 2026.
-3. **Holders and hisses** have no columns, so they do not shift. The four plain holders do carry elements (l earth, w water, r fire, y air). They could be read as a row of their own. Not proposed to the founder yet.
+3. **Holders and hisses** have no columns. Voice gives them their partner ([roots.md](../roots.md)). The four plain holders do carry elements (l earth, w water, r fire, y air). They could be read as a row of their own. Not proposed to the founder yet.
 4. **How far the long root shifts:** settled. All three consonants shift. Vowels are an operation of their own.
 5. **Roots with the same consonants:** settled by the pure root. They are one root.

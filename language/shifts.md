@@ -61,5 +61,5 @@ This is the grid of [alphabet.md](alphabet.md), read downwards. The p row is a l
 
 ## Still open
 - **The gum row** shifts as the others do, inside sensing within: ṯ to remember, ṯh to crave, ḏ to imagine, ḏh to be moved, ṉ to intuit.
-- **Holders and hisses** have no columns, so they do not shift.
+- **Holders and hisses** have no columns. Voice gives y r l and ś ṣ s their partner, the shadow ([roots.md](roots.md)). Breath and nose do not work on them.
 - **Hardening** (doubling the last consonant) has no job now. It is free.

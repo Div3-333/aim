@@ -4,7 +4,9 @@
 **Decided by the founder, 28 December 2026.**
 - **A pure root is C-C or C-C-C:** consonants only.
 - **A consonant from the grid must be the unvoiced stop of column 1:** k, c, ṭ, t, p, ṯ.
-- **Vowels, voicing and breath are separate operations.** They are not part of the root.
+- **A holder or hiss must be the plain one:** y r l w, ś ṣ s. Its partner comes from an operation.
+- **Vowels, voicing, breath and nose are separate operations.** They are not part of the root.
+- **The consonants are strictly the *what*. The vowels are the *how*:** *prana*, *swara*, *uyir*, life, energy.
 
 | Operation | On | What it does | Accepted meaning |
 |---|---|---|---|
@@ -12,16 +14,46 @@
 | **voice** | a stop | k to g | earth becomes fire |
 | **voice and breath** | a stop | k to gh | earth becomes air |
 | **nose** | a stop | k to ṅ | earth becomes space |
-| **a vowel** | each gap | k-k to kuk | fills the layer there. What each vowel does is a proposal: [claude-proposals/roots.md](claude-proposals/roots.md) |
+| **voice** | y r l, ś ṣ s | y to ḻ, s to z | the sound becomes its partner, its shadow |
+| **a vowel** | each gap | k-k to kuk | how the idea is there |
 
-- **The meanings of the first four** are the columns of the grid, as they were for a shift ([shifts.md](shifts.md)).
-- **The nose is Claude's reading.** The founder named voicing and breath. The nasals ṅ ñ ṇ n m ṉ are in the grid and are not column 1 stops, so they too must come from an operation.
-- **Holders and hisses are off the grid,** so the rule leaves all 13 as they are, and these operations do not work on them.
-- **To build:** pure root, then voice, breath or nose on any stop, then the vowels. k-k, voice on the first: g-k. Then u: **guk**.
-- **To take apart:** take out the vowels, then move each stop back to column 1. guk, g-k, k-k. There is only ever one answer.
+- **The meanings of the first four,** on a stop, are the columns of the grid, as they were for a shift ([shifts.md](shifts.md)).
+- **The nose** is an operation too, as a nasal is not a column 1 stop (accepted by the founder, 28 December 2026).
+- **The partners** ([alphabet.md](alphabet.md)): the founder said that the operation switches a holder or hiss to its partner, where it has one. **That this operation is voice is Claude's reading:** ž ẓ z are ś ṣ s with voice, and with one operation there is one way to each form. Breath and nose do nothing there. w has no partner.
+- **Voice has one job on the grid and one off it:** fire for a stop, the shadow for a holder or hiss. Which it is can always be seen from the consonant.
+- **To build:** pure root, then voice, breath or nose on any stop, then the vowels. k-k, voice on the first: g-k. Then u: **guk**. s-k, voice on the first: z-k. Then u: **zuk**.
+- **To take apart:** take out the vowels, then move each stop back to column 1, and each partner back to its plain sound. guk, g-k, k-k. There is only ever one answer.
 - **No word changed its form.** Only what counts as the root did: *guk* and *kik* were two roots, and are now two forms of k-k.
 
 **Two words for two things.** The **pure root** is k-k. A **root** on the other pages is the form with its operations done, CVC or CVCVC, which the grammar builds on.
+
+## The vowel: how
+**The established meanings are used again** (the founder, 28 December 2026). A vowel in a root has the same colour and grade as everywhere in Aim. The words in the second column are Claude's glosses.
+
+| Colour | How the idea is there | On g-k, heat |
+|---|---|---|
+| **a** source | arising, from its source | **gak**, heat arising |
+| **i** will | reaching for something | **gik**, heat reaching out |
+| **u** unfolding | going on | **guk**, heat going on |
+| **r̥** a flash | all at once | **gr̥k**, heat in a flash |
+| **l̥** stillness | at rest, held | **gl̥k**, heat held still |
+| **ĕ** the will at its source | only in the mind | **gĕk**, heat in the mind |
+| **ŏ** growth | building up | **gŏk**, heat building up |
+
+| Grade | Vowels | It says |
+|---|---|---|
+| **short** | a i u r̥ l̥ ĕ ŏ | plainly |
+| **long** | ā ī ū r̥̄ l̥̄ e o | by nature |
+| **the third grade** | ai, au | fully; only i and u have it in a root |
+
+7 + 7 + 2 = the 16 vowels a root may hold.
+
+- **The idea stays the same.** *gak, gik* and *guk* are all heat. Only its life differs.
+- **In a long root** the first vowel says how the first idea passes to the second, and the second vowel how that passes to the third.
+- **It is not time and not case.** Those are the same colours in other places. A root's own vowels stand between its own consonants, so they never meet.
+- **The sets keep working** ([sets.md](sets.md)). The gap is still *vata*, or whichever member the set has there, and the vowel says how that member moves. In the doshas, gunas and essences that member is *vata*, *rajas* and *prana*: movement and life.
+
+**The same split runs through the grammar.** In a person the consonant is who and how many, and the vowel is how they take part. In a front prefix the consonant is what the speaker does, and the vowel is which way and with what force. Tamil has the same picture in its own names: a vowel is *uyir*, life, and a consonant is *mey*, body*. (* General knowledge, no source checked.)
 
 ## Decided about the form (27 December 2026)
 - It has the shape **CVC**, and can grow to **CVCVC** at most.
@@ -55,14 +87,14 @@ Ideas for how to read the places are in [claude-proposals/roots.md](claude-propo
 | C2 of CVCVC | 42 (all but y) |
 | V1, V2 | 16 |
 
-**How many that is.** A pure root has 19 consonants to choose from: six stops, seven holders and six hisses. Without y there are 18.
+**How many that is.** A pure root has 13 consonants to choose from: six stops, four holders and three hisses. A y in the middle always takes voice and is said ḻ, as a bare y is not allowed there: *kaḻak* is k-y-k.
 
 | Pure root | How many | Forms in all |
 |---|---|---|
-| C-C | 19 x 19 = **361** | 43 x 16 x 43 = **29,584** |
-| C-C-C | 19 x 18 x 19 = **6,498** | 43 x 16 x 42 x 16 x 43 = **19,880,448** |
+| C-C | 13 x 13 = **169** | 43 x 16 x 43 = **29,584** |
+| C-C-C | 13 x 13 x 13 = **2,197** | 43 x 16 x 42 x 16 x 43 = **19,880,448** |
 
-Together **6,859**. Of two stops, one pure root has 5 x 16 x 5 = 400 forms, and of three, 32,000. [pure_roots.py](claude-proposals/tests/pure_roots.py) builds every short form from its pure root: all 29,584 are made, none in two ways.
+Together **2,366**. Of two stops, one pure root has 5 x 16 x 5 = 400 forms, and of three, 32,000. [pure_roots.py](claude-proposals/tests/pure_roots.py) builds every short form from its pure root: all 29,584 are made, none in two ways.
 
 Nobody learns these. They are built when needed.
 

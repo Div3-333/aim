@@ -91,6 +91,14 @@ The meanings of the Sanskrit sounds come from the Paratrimshika and the Tantralo
 ## 2. Values
 **Each choice has one value. It never changes, wherever it stands.**
 
+**Consonants are the *what*. Vowels are the *how*.** The consonants are the body of a word. The vowels are its *prana*, *swara*, *uyir*: the life and energy that move it. *Uyir*, life, is also the Tamil name for a vowel.
+
+| In | The consonant says what | The vowel says how |
+|---|---|---|
+| **a root** | the idea, and its element | how that idea is there: arising, reaching, going on |
+| **a person** | who, and how many | how they take part: when, in what case, how willingly |
+| **a front prefix** | what the speaker does | how: which way, and with what force |
+
 ### 2.1 The row and column of a consonant
 
 | The consonant is in | The row says | The column says |
@@ -249,7 +257,7 @@ The meanings of the Sanskrit sounds come from the Paratrimshika and the Tantralo
 
 | Slot | Options |
 |---|---|
-| **root** | pure consonants: 19, and 18 in the middle, not y. With voice, breath and nose: 43 and 42. Vowels: 16 |
+| **root** | pure consonants: 13. With voice, breath and nose: 43, and 42 in the middle, not y. Vowels: 16 |
 | **the root slot** of F4 to F15 | a root, or a compound, with any infixes. A compound counts as one root: what goes behind stands on its last root, and what goes in front stands before the whole |
 | **person** | 24 consonants (section 2.2) x 42 vowel forms x 4 pitches. An empty place has h |
 | **subject and object** | never missing. With nothing that it is done to, the object is h |
@@ -369,19 +377,39 @@ The meanings of the Sanskrit sounds come from the Paratrimshika and the Tantralo
 **Nothing here is to be learned.** Each table is section 3 multiplied out, in the nearest English.
 
 ## 7. Roots
-**A pure root is consonants only: C-C, or C-C-C.** It is the bare idea, and the one entry a dictionary needs. A consonant from the grid is always the plain stop of its row, in the earth column: k c ṭ t p ṯ. Holders and hisses stand as they are.
+**A pure root is consonants only: C-C, or C-C-C.** It is the bare idea, and the one entry a dictionary needs. A consonant from the grid is always the plain stop of its row, in the earth column: k c ṭ t p ṯ. A holder or hiss is always the plain one: y r l w, ś ṣ s.
 
 **Everything else is an operation on it.** Each is done on its own, and each has one meaning:
 
-| Operation | On | What it does | On k-k |
+| Operation | On | What it does | Example |
 |---|---|---|---|
-| **breath** | a stop | earth becomes water | kh-k |
+| **breath** | a stop | earth becomes water | k-k gives kh-k |
 | **voice** | a stop | earth becomes fire | g-k |
 | **voice and breath** | a stop | earth becomes air | gh-k |
 | **nose** | a stop | earth becomes space | ṅ-k |
-| **a vowel** | each gap between two consonants | fills the layer between them, so that the root can be said | kuk |
+| **voice** | y r l, ś ṣ s | the sound becomes its partner, its shadow: ḻ ṟ ḷ, ž ẓ z | s-k gives z-k |
+| **a vowel** | each gap between two consonants | gives the idea life: *how* it is there | kuk |
+
+w has no partner, so nothing works on it.
 
 So **guk** is the pure root k-k, with voice on the first consonant and u in the gap. A root with its vowels in is a noun. It is what the formulas call a root: CVC from C-C, and CVCVC from C-C-C. Most are short, and the long ones are for special purposes.
+
+### The vowel in a root: how the idea is there
+**The consonants say what, and the vowel says how.** It is the same colour and grade as everywhere (sections 2.4 and 2.5).
+
+| Colour | How the idea is there | On g-k, heat |
+|---|---|---|
+| **a** source | arising, from its source | **gak**, heat arising |
+| **i** will | reaching for something | **gik**, heat reaching out |
+| **u** unfolding | going on | **guk**, heat going on |
+| **r̥** a flash | all at once | **gr̥k**, heat in a flash |
+| **l̥** stillness | at rest, held | **gl̥k**, heat held still |
+| **ĕ** the will at its source | only in the mind | **gĕk**, heat in the mind |
+| **ŏ** growth | building up | **gŏk**, heat building up |
+
+- **Short is plain, long is by nature:** *gīk*, *gūk*. **ai** and **au** are i and u **fully**. That is all 16.
+- **In a long root** the first vowel says how the first idea passes to the second, and the second vowel how that passes to the third.
+- **It is not time or case.** Those are the same colours in other places, and a root's own vowels stand between its own consonants.
 
 ### The places are layers of being
 A root is read from the body inwards.
@@ -438,15 +466,15 @@ The fifth is for deep compression: a whole teaching in a few words.
 
 - **5 x 5 = 25 forms** for each vowel, and a form never gets a meaning that its operations do not give.
 - **The vowel is an operation too.** *gik* and *guk* are one pure root, g being k with voice. There are 16 vowels to choose from.
-- **Holders and hisses have no columns,** so voice, breath and nose do not work on them.
+- **Holders and hisses have no columns.** Voice gives y r l and ś ṣ s their partner. Breath and nose do not work on them.
 - **None of this is grammar.** Case, time and the rest come from the pieces around the root.
 
 | Pure root | How many | Forms of k-k, or k-k-k | Forms in all |
 |---|---|---|---|
-| **C-C** | 19 x 19 = **361** | 5 x 16 x 5 = 400 | 29,584 |
-| **C-C-C** | 19 x 18 x 19 = **6,498** | 5 x 16 x 5 x 16 x 5 = 32,000 | 19,880,448 |
+| **C-C** | 13 x 13 = **169** | 5 x 16 x 5 = 400 | 29,584 |
+| **C-C-C** | 13 x 13 x 13 = **2,197** | 5 x 16 x 5 x 16 x 5 = 32,000 | 19,880,448 |
 
-The 19 are six stops, seven holders and six hisses. y is never in the middle, as it marks the edge of an infix. **6,859 ideas make every root there is.**
+The 13 are six stops, four holders and three hisses: **k c ṭ t p ṯ, y r l w, ś ṣ s**. A y in the middle always takes voice, and is said ḻ, as a bare y there marks the edge of an infix. **2,366 ideas make every root there is.**
 
 ### Adding to a root
 
@@ -1088,7 +1116,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 
 | Piece | Settled | Open |
 |---|---|---|
-| **roots** | pure roots and their operations, layers, sets | the meaning of each pure root, and what each vowel does inside one |
+| **roots** | pure roots and their operations, layers, sets | the meaning of each pure root |
 | **sounds** | all 72, what they mean, and how they meet | none |
 | **persons, nouns, tenses, voices** | all | none |
 | **pronouns, particles, clauses** | all | none |
