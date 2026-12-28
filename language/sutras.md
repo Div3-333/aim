@@ -9,15 +9,14 @@ So wherever one is heard, it is grammar and not part of the idea. These have a j
 
 | Heard | It marks |
 |---|---|
-| ṁ, in the shape of the next sound | a piece in front of the root: a prefix (sutra 3), or a subject, object or auxiliary ([verbs.md](verbs.md)) |
+| ṁ, in the shape of the next sound | a piece in front of the root: a prefix (sutra 3), or a front prefix, subject, object or auxiliary ([verbs.md](verbs.md)) |
 | ĭ, or the y it becomes | the edge of an infix (sutra 4); at the end of a noun, a call ([nouns.md](nouns.md)) |
 | h | an empty place: "no object" in a verb, "no person" in a participle; also the edge of an infix where two vowels would meet (sutra 4), and the a of a grade held apart ([verbs.md](verbs.md)) |
-| ħ | willing: let, may, should ([verbs.md](verbs.md), section 8) |
-| ʕ | not, at the front of a verb ([verbs.md](verbs.md)) |
+| ħ | willing: let, may, should ([verbs.md](verbs.md), section 8). It is one of the front prefixes too |
+| q γ ġ ʔ ʕ ḥ | at the front, how the speaker stands: asks, knows, doubts, gives a reason, says no, feels ([front-prefixes.md](front-prefixes.md)) |
 | ŭ | the join before the person of a noun, and the vowel of a noun without case ([nouns.md](nouns.md)) |
-| q γ ġ ʔ | how the speaker stands: asks, knows, is unsure, gives a reason ([verbs.md](verbs.md), section 9) |
 
-**Free for a new job:** ḥ. (h took over from ʔ on 28 December 2026, because ʔ sounded choppy.) (ḥ marked infixes in earlier forms of sutra 4.)
+**Every one of them now has a job** (28 December 2026). h took over from ʔ as the empty place, because ʔ sounded choppy. ḥ marked infixes in earlier forms of sutra 4.
 
 ## The half-beat ă (decided 28 December 2026)
 *ă closes every word that ends in a consonant, and joins two whole roots.*

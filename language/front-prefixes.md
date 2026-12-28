@@ -1,0 +1,110 @@
+# The front prefixes as one machine
+
+**The founder's system, accepted 28 December 2026.** A front prefix is built, not looked up: consonant x vowel x grade, each with one fixed flavour, "such that every operation gives a regular meaning". The flavours were proposed by Claude and accepted. Giving the deep sounds one family of work began with Gemini ([discourse-row.md](gemini-proposals/discourse-row.md)).
+
+## Three choices build every prefix
+
+**consonant + vowel in a grade + ṁ**
+
+### 1. The consonant: what the speaker does
+| | Sound | Job |
+|---|---|---|
+| **ħ** | constriction | presses a **will** |
+| **q** | deep, unvoiced stop | **asks** |
+| **γ** | deep, voiced | says how it is **known** |
+| **ġ** | deeper still | **doubts** |
+| **ʔ** | a closed throat | gives a **reason** |
+| **ʕ** | deep, held | says **no** |
+| **ḥ** | release | lets a **feeling** out |
+
+- **ʕ is a full member.** "Not" is no longer a special piece.
+- **ḥ is the seventh** (the founder, 28 December 2026). It is the visarga, "release", so it lets out what the speaker feels. It says that there is feeling, and which way it points, but not whether it is glad or sad: the root and the voice tell that.
+- ħ stands in the subject's place, and who should act comes after it ([verbs.md](verbs.md), section 8). The other six stand before the whole verb.
+
+### 2. The vowel: from where, or which way
+Each keeps the meaning it has everywhere in Aim.
+
+| | Meaning | Flavour in front |
+|---|---|---|
+| **a** | source | **from what is there** |
+| **i** | will | **towards what is ahead** |
+| **u** | unfolding | **open**, still spreading |
+| **r̥** | a flash | **all at once** |
+| **l̥** | stillness | **settled**, it stands |
+| **ĕ** | a with i | **only in the mind** |
+| **ŏ** | a with u | **going on and on** |
+
+### 3. The grade: how much, and to whom
+These are the grades of ħ, said once for all seven. They also match the adjectives: very, more, less, most.
+
+| Grade | Flavour | With *qa*, is it so? |
+|---|---|---|
+| *shunya* | plain | **qa** |
+| *guna* | softly | **qā**, might I ask if it is so |
+| *vriddhi* | with force | **qaha**, is it really so? |
+| *adhika*, long a | upwards, to someone honoured | **qāha**, is it so, sir? |
+| *adhika*, long vowel | close, to a friend or a child | **qahā**, is it so, dear? |
+| *ati* | beyond, to or from a god or a king | **qāhā**, asked of a god |
+
+## What comes out
+**This grid is not to be learned.** Every cell is the row's job with the column's flavour. The words in it are only the nearest English.
+
+| | a, from what is there | i, ahead | u, open | r̥, at once | l̥, settled | ĕ, in the mind | ŏ, going on |
+|---|---|---|---|---|---|---|---|
+| **ħ** wills | I intend | do! | may | now! | should | if only | may it grow |
+| **q** asks | is it so? | will you? | I wonder | what, really? | isn't it? | what if? | is it still so? |
+| **γ** knows | I saw it | I expect | I am told | I just realised | it is well known | I picture it | I have long known |
+| **ġ** doubts | if | in case | maybe | if ever | no one can say | as if | as long as |
+| **ʔ** reasons | because | so that | and so | as soon as | by the rule that | supposedly because | all along because |
+| **ʕ** denies | not | will not | not yet | not once | never | only seemingly not | no longer |
+| **ḥ** feels | how ...! | I look to it with feeling | it moves me more and more | oh! | I am at peace with it | ah, to think of it | it moves me still |
+
+The cells of ħ, and the a, i and u of q, γ, ġ and ʔ, were accepted before the machine. None of them had to change: the flavours reproduce them. The row of ḥ is Claude's reading of the founder's yes.
+
+**The weakest cells,** where the flavour gives a meaning but English has no close word: *ġr̥, ʔr̥, ʕĕ*, and most of ḥ. "No longer" for *ʕŏ* is "the not goes on".
+
+| Word | Built from | Meaning |
+|---|---|---|
+| **ql̥ntûntu̱ṅguk** | asks + settled | he heats her, doesn't he? |
+| **ʕl̥ntûntu̱ṅguk** | denies + settled | he never heats her |
+| **ʕuntûntu̱ṅguk** | denies + open | he does not heat her yet |
+| **ʕahantûntu̱ṅguk** | denies + from what is there + with force | he does **not** heat her |
+| **ġĕntûntu̱ṅguk** | doubts + in the mind | as if he heats her |
+| **ḥantûntu̱ṅguk** | feels + from what is there | how he heats her! |
+| **ḥr̥ntûntu̱ṅguk** | feels + at once | oh, he heats her! |
+| **ʔāhāntûntu̱ṅguk** | reason + from what is there + beyond | because, by a god's or a king's grace, he heats her |
+
+Seven consonants x seven vowels x six grade forms = **294 prefixes from 20 things**, and 13 of those (the vowels and the grades) are already known from the verb.
+
+## ṁ after every prefix
+At first *ʕa, q, γ, ġ* and *ʔ* stood straight before the word, and only *ħ* took ṁ. With all the grades in use that broke:
+
+| Written | Could be |
+|---|---|
+| *ʔahaguṅka* | **ʔa** + haguṅka, because of having heated |
+| *ʔahaguṅka* | **ʔaha** + guṅka, because (with force) of guṅka |
+
+With ṁ they part: **ʔaṁhaguṅka** and **ʔahaṅguṅka**. It is also simpler: every piece in front of the root is joined in the same way, with no exception. Before h and the deep sounds, ṁ stays ṁ. Prefixes that end in r or l take ŭ first, as persons do: *qarŭṅkûntu̱ṅguk*.
+
+| Before | Now |
+|---|---|
+| ʕakûntu̱ṅguk | **ʕaṅkûntu̱ṅguk** |
+| qakûntu̱ṅguk | **qaṅkûntu̱ṅguk** |
+| γuʕatûntu̱ṅguk | **γuṁʕantûntu̱ṅguk** |
+| ʕaħiñcu̱ṅguk | **ʕaṁħiñcu̱ṅguk** |
+
+**Test** ([front_machine.py](claude-proposals/tests/front_machine.py)): all 294 prefixes, alone before every kind of word and in every pair, about 2 million words. Without ṁ: 2,646 words with two readings. With ṁ: **none**, also with ă heard as a full a. The computer checks the words, not people's ears.
+
+## More than one prefix: the first takes in the rest
+This is the rule that two grades on one vowel already follow.
+
+| Word | Order | Meaning |
+|---|---|---|
+| **qaṁγuntûntu̱ṅguk** | asks (told (he heats her)) | are you told that he heats her? |
+| **γuṁʕantûntu̱ṅguk** | told (not (he heats her)) | I am told that he does not heat her |
+| **ʕaṁγuntûntu̱ṅguk** | not (told (he heats her)) | I am not told that he heats her |
+
+So no fixed order has to be remembered.
+
+## Royal and divine favour
+It was to have a suffix of its own. *Ati* is already "beyond, a god or a king", so *ʔāhā-*, "because of what is beyond", says it, and no suffix is needed. ***ħāhī-* is what you ask of a god; *ʔāhā-* is what they give.**

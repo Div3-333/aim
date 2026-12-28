@@ -29,8 +29,8 @@ The places are decided. What each consonant, vowel and grade **means** is not.
 | "having done", "while doing" | h in the person's place, and a vowel on each side of the root |
 | adjectives and participles | the object, the root with its nasal, and a vowel |
 | "had done", "will have done" | two vowels that need not agree |
-| asking, how one knows, maybe, because, if | q, γ, ġ, ʔ in front of the verb |
-| royal and divine favour | a suffix |
+| asking, how one knows, maybe, because, if, feeling | a front prefix ([front-prefixes.md](../front-prefixes.md)) |
+| royal and divine favour | *ʔāhā-* in front |
 | someone, something | the p row |
 | who, which | the ṭ row |
 | nearer and further person | the fourth column: gh, jh, dh |
@@ -48,6 +48,6 @@ The places are decided. What each consonant, vowel and grade **means** is not.
 
 ## Tools that are still free
 - the shifts of the last consonant: voice, breath, nose, hardening
-- ḥ, and copying a syllable
+- copying a syllable
 - the nasals ṅ ñ n ṇ m in the subject and object
 - the infix

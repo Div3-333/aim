@@ -35,8 +35,8 @@ A verb has its person in front. **A noun has the same person behind:** the same 
 
 | Word | Meaning |
 |---|---|
-| **guṅkŭdhâ** | the other heat |
-| **guṅkŭṭâ** | which heat; with *qa-* in front, *qaguṅkŭṭâ*, which heat? |
+| **guṅkŭdhâ** | the other heat (*guṅkŭdha̱*, the other two; *guṅkŭdhà*, the others: the pitch is the number here) |
+| **guṅkŭṭâ** | which heat; with *qa-* in front, *qaṅguṅkŭṭâ*, which heat? |
 | **guṅkŭpâ** | some heat, any heat |
 | **guṅkŭbhâ** | some other heat |
 

@@ -127,6 +127,10 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | *ati* of i and u is *āī, āū* | the founder: put h inside it (*āhī, āhū*), so every *ati* sounds alike and stands clear of *adhika* | `f568ce8` |
 | question, maybe, how I know, because and if are suffixes, with no sounds yet | the founder left the four free deep sounds to Claude. They stand in front, beside ʕ and ħ, each with a vowel | `f568ce8` |
 | three person rows and three columns | the founder: voice with breath is "the other one", the ṭ row is who (relative, or question with *qa-*), the p row is someone or any. ChatGPT had proposed the ṭ row for "the other" and p for someone; Gemini had proposed q or ḥ in front | `f568ce8` |
+| the front prefixes are a list: *ʕa-*, and q γ ġ ʔ with a, i, u | the founder: every consonant takes all seven vowels and every grade, each with one fixed flavour, so a prefix is built and not looked up. ḥ joins as the seventh | `4714391` |
+| *ʕa-, q, γ, ġ, ʔ* stand straight before the word (*ʕakûntu̱ṅguk*) | with all the grades in use, *ʔahaguṅka* had two readings. Now every one takes ṁ (*ʕaṅkûntu̱ṅguk*) | `4714391` |
+| "the other one" does not show number; its pitch is gender | the founder: its pitch is number, because its consonant cannot say it | `4714391` |
+| royal and divine favour has a suffix | *ati* on *ʔa-* already says it | `4714391` |
 | **current** | | see [verbs.md](verbs.md) |
 
 ## Settled on 28 December 2026, after a full reread

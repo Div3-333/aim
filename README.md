@@ -134,9 +134,9 @@ One line builds them all: the vowel, short or long; then the same with a in fron
 | **someone, any** | p | ph | b | **bh**, someone else |
 | **no one** | h | | | |
 
-**The other one** is the second of two people in the story: *tûndhûṅguk*, he heats the other one. It does not show number. **Who** links two sentences, and asks with *qa-* in front. **Any** is "someone" after not, if or a question.
+**The other one** is the second of two people in the story: *tûndhûṅguk*, he heats the other one. **Its pitch is its number,** as its consonant cannot say it: *dhû* one, *dhu̱* two, *dhù* many. **Who** links two sentences, and asks with *qa-* in front. **Any** is "someone" after not, if or a question.
 
-**Pitch is gender:** â masculine (long fall), a̱ feminine (low), à neuter (fall). Everything without gender is raised, and not marked.
+**Pitch is gender,** except for "the other": â masculine (long fall), a̱ feminine (low), à neuter (fall). Everything without gender is raised, and not marked.
 
 <details>
 <summary><b>When pitch is needed, and respect</b></summary>
@@ -144,29 +144,42 @@ One line builds them all: the vowel, short or long; then the same with a in fron
 - The pitches are the Veda's: *dirgha svarita* â, *anudatta* a̱, *svarita* à, and *udatta*, raised and unmarked. The long fall is a kind of fall. It does not make the vowel longer.
 - Pitch may be left out in ordinary verbs and nouns: *kuntuṅguk*, I heat him, her or it. Using it is much preferred.
 - **It is required** on describers, extra persons and hollow roots.
-- **Respect has three signs.** Pitch honours everyone, the listener too. "Many" for one person honours the one talked about: *kûndûṅguk*, I heat him (honoured). A suffix is kept for the favour of a king or a god.
+- **Respect has three signs.** Pitch honours everyone, the listener too. "Many" for one person honours the one talked about: *kûndûṅguk*, I heat him (honoured). The favour of a king or a god is *ʔāhā-* in front.
 
 </details>
 
 ### 5. The order of a verb
-**(how the speaker stands) - (not) - subject - object - (extra persons) - (auxiliary) - (prefix) - root, with any infix - (suffix)**
+**(front prefixes) - subject - object - (extra persons) - (auxiliary) - (prefix) - root, with any infix - (suffix)**
 
 The subject and object are always there (ħ- can take the subject's place). What is in brackets is optional.
 
-**How the speaker stands:** one deep sound and a vowel, at the very front.
+**The front prefixes say how the speaker stands.** Three choices build every one: **consonant + vowel in a grade + ṁ.** The consonant is the job, and the vowel is the way it points. No one has to learn this grid: each cell is its row's job with its column's flavour.
 
-| | The speaker | **a** | **i** | **u** |
-|---|---|---|---|---|
-| **q** | asks | **qa**, is it so? | **qi**, will you, please? | **qu**, I wonder |
-| **γ** | says how it is known | **γa**, I saw it | **γi**, I expect so | **γu**, I am told |
-| **ġ** | is not sure | **ġa**, if | **ġi**, in case | **ġu**, maybe |
-| **ʔ** | gives the reason | **ʔa**, because | **ʔi**, so that | **ʔu**, and so |
+| | a, from what is there | i, ahead | u, open | r̥, at once | l̥, settled | ĕ, in the mind | ŏ, going on |
+|---|---|---|---|---|---|---|---|
+| **ħ** wills | I intend | do! | may | now! | should | if only | may it grow |
+| **q** asks | is it so? | will you? | I wonder | what, really? | isn't it? | what if? | is it still so? |
+| **γ** knows | I saw it | I expect | I am told | I just realised | it is well known | I picture it | I have long known |
+| **ġ** doubts | if | in case | maybe | if ever | no one can say | as if | as long as |
+| **ʔ** reasons | because | so that | and so | as soon as | by the rule that | supposedly because | all along because |
+| **ʕ** denies | not | will not | not yet | not once | never | only seemingly not | no longer |
+| **ḥ** feels | how ...! | I look to it with feeling | it moves me more and more | oh! | I am at peace with it | ah, to think of it | it moves me still |
+
+| Grade | Flavour | With *qa*, is it so? |
+|---|---|---|
+| *shunya* | plain | **qa** |
+| *guna* | softly | **qā**, might I ask if it is so |
+| *vriddhi* | with force | **qaha**, is it really so? |
+| *adhika*, long a | to someone honoured | **qāha**, is it so, sir? |
+| *adhika*, long vowel | to someone close | **qahā**, is it so, dear? |
+| *ati* | to or from a god or a king | **qāhā**, asked of a god |
+
+7 x 7 x 6 = 294 prefixes from 20 things. They may be stacked, and **the first takes in the rest:** *γuṁʕantûntu̱ṅguk*, I am told that he does not heat her. More in [front prefixes](language/front-prefixes.md).
 
 <details>
 <summary><b>Finer rules for the verb</b></summary>
 
-- **Every piece in front of the root is joined with ṁ,** except the deep sounds: ʕa- (not), q, γ, ġ and ʔ.
-- **q γ ġ ʔ take the other vowels and the grades too,** with the meanings they have after ħ: *γr̥*, I have just realised; *qāi*, asked with respect. They stand before *not*: *γuʕatûntu̱ṅguk*, he does not heat her, I am told.
+- **Every piece in front of the root is joined with ṁ,** with no exceptions.
 - **Name each person once** before using the fourth column: t on the first noun, dh on the other. A third needs a noun.
 - **A passive moves the object up** into the subject's place, and h fills the place it left.
 - **One auxiliary at a time.** It is a root.
@@ -183,11 +196,11 @@ The subject and object are always there (ħ- can take the subject's place). What
 | **is heated** | long a on the subject, h as the object | **tā̱uṁhuṅguk**, she is heated |
 | **can** | *guna* on the object | **kûntū̱ṅguk**, I can heat her |
 | **oneself; each other** | *adhika*, long vowel, on the object: h; a real person | **kûṁhaūṅguk**, I heat myself; **kûnta̱ūṅguk**, she and I heat each other |
-| **not** | ʕa- in front | **ʕakûntu̱ṅguk**, I do not heat her |
+| **not; not yet; never** | ʕa-; ʕu-; ʕl̥- in front | **ʕaṅkûntu̱ṅguk**, I do not heat her; **ʕuṅkûntu̱ṅguk**; **ʕl̥ṅkûntu̱ṅguk** |
 | **who; whom** | the ṭ row | **ṭûntu̱ṅguk**, who heats her; **kûṇṭûṅguk**, whom I heat |
 | **someone, something** | the p row | **pûntu̱ṅguk**, someone heats her; **tûmpùṅguk**, he heats something |
-| **a question** | qa- in front | **qakûntu̱ṅguk**, do I heat her? **qaṭûntu̱ṅguk**, who heats her? |
-| **if; maybe; because** | ġa-; ġu-; ʔa- in front | **ġatûntu̱ṅguk**, if he heats her |
+| **a question** | qa- in front | **qaṅkûntu̱ṅguk**, do I heat her? **qaṇṭûntu̱ṅguk**, who heats her? |
+| **if; maybe; because** | ġa-; ġu-; ʔa- in front | **ġantûntu̱ṅguk**, if he heats her |
 | **let, may, should** | ħ + who should act + root | **ħintûṅguk**, let him heat |
 | **he who did** | person + root + vowel | **tâguṅka**, he who heated |
 | **having done** | the same, with h for "no person" | **haguṅka**, having heated |
@@ -363,7 +376,7 @@ The fifth is for deep compression: a whole teaching in a few words.
 | **h** | no one here: no object, or no person; also two vowels kept apart |
 | **ħ** | willing: let, may, should |
 | **ʕ** | not |
-| **q γ ġ ʔ** | the speaker asks, knows, is unsure, gives a reason |
+| **q γ ġ ʔ ḥ** | the speaker asks, knows, doubts, gives a reason, feels |
 
 ### 10. One verb, taken apart
 **kûntu̱ṅguk** = **k** I, one · **u** now · **^** masculine · *n* joint · **t** third person, one · **u** at that time · **low** feminine · *ṅ* joint · **guk** heat
@@ -405,7 +418,8 @@ Everything the machine can say, under the name a grammar book would use.
 | **completive**, wholly | *vriddhi* on the object | **kûnta̱uṅguk**, I heat her right through |
 | **ability**, can | *guna* on the object | **kûntū̱ṅguk**, I can heat her |
 | **applicative**, for someone | *ati* on the object | **kûntā̱hūṅguk**, I heat it for her |
-| **negative** | ʕa- in front | **ʕakûntu̱ṅguk**, I do not heat her |
+| **negative**: not, not yet, never | ʕa-; ʕu-; ʕl̥- | **ʕaṅkûntu̱ṅguk**, I do not heat her; **ʕuṅkûntu̱ṅguk**; **ʕl̥ṅkûntu̱ṅguk** |
+| **exclamative**: how ...!, oh! | ḥa-; ḥr̥- | **ḥantûntu̱ṅguk**, how he heats her!; **ḥr̥ntûntu̱ṅguk** |
 | **no object** (intransitive) | h as the object | **kûṁhuṅguk**, I heat |
 | **middle**, for one's own good | *adhika*, long a, on the object | **kûṁhāuṅguk**, I heat for my own good |
 | **reflexive**, oneself | *adhika*, long vowel, on the object | **kûṁhaūṅguk**, I heat myself |
@@ -441,13 +455,13 @@ Everything the machine can say, under the name a grammar book would use.
 | having been done; while being done | passive on the h | **hāhaguṅka**; **hāuguṅku** |
 | **switch reference**: the next verb has a new subject | *ati* on the subject | **tā̂hūṁhuṅguk** ..., he heats, and then someone else ... |
 | **an "if" that is not real** | ĕ in both verbs | *if he would come, I would see him* |
-| **if**; **in case**; **maybe** | ġa-; ġi-; ġu- | **ġatûntu̱ṅguk**; **ġitûntu̱ṅguk**; **ġutûntu̱ṅguk** |
-| **because**; **so that**; **and so** | ʔa-; ʔi-; ʔu- | **ʔatûntu̱ṅguk**; **ʔitûntu̱ṅguk**; **ʔutûntu̱ṅguk** |
-| **question**, yes or no; who, whom | qa-; with the ṭ row | **qakûntu̱ṅguk**, do I heat her? **qaṭûntu̱ṅguk**, who heats her? |
-| **how I know** (evidential): saw, expect, am told | γa-; γi-; γu- | **γatûntu̱ṅguk**; **γitûntu̱ṅguk**; **γutûntu̱ṅguk** |
+| **if**; **in case**; **maybe** | ġa-; ġi-; ġu- | **ġantûntu̱ṅguk**; **ġintûntu̱ṅguk**; **ġuntûntu̱ṅguk** |
+| **because**; **so that**; **and so** | ʔa-; ʔi-; ʔu- | **ʔantûntu̱ṅguk**; **ʔintûntu̱ṅguk**; **ʔuntûntu̱ṅguk** |
+| **question**, yes or no; who, whom | qa-; with the ṭ row | **qaṅkûntu̱ṅguk**, do I heat her? **qaṇṭûntu̱ṅguk**, who heats her? |
+| **how I know** (evidential): saw, expect, am told | γa-; γi-; γu- | **γantûntu̱ṅguk**; **γintûntu̱ṅguk**; **γuntûntu̱ṅguk** |
 | **relative**: who, whom | the ṭ row | **ṭûntu̱ṅguk**, who heats her; **kûṇṭûṅguk**, whom I heat |
 | **further person** (obviative) | gh, jh, dh | **tûndhûṅguk**, he heats the other one |
-| **indefinite**: some, any; no one | the p row; with ʕa- | **pûntu̱ṅguk**; **ʕapûntu̱ṅguk** |
+| **indefinite**: some, any; no one | the p row; with ʕa- | **pûntu̱ṅguk**; **ʕampûntu̱ṅguk** |
 | **active participle** | person + root + vowel | **tâguṅka**, he who heated |
 | **passive participle** | passive on the person | **tā̂haguṅka**, he who was heated |
 | **middle; reflexive participle** | *adhika* on the last vowel | **tâguṅkāha**, he who heated for his own good; **tâguṅkahā**, he who heated himself |
@@ -485,13 +499,13 @@ Everything the machine can say, under the name a grammar book would use.
 | u, u | a, a | i, i | r̥, r̥ | l̥, l̥ | ĕ, ĕ | i, r̥ | ħi | ħl̥, ħĕ; blessing ħŏ | ħa |
 
 ### 12. Still open
-- **Sounds to choose:** the auxiliaries (motion and others), and the suffix for royal and divine favour.
+- **Sounds to choose:** the auxiliaries (motion and others).
 - **Meanings to choose:** what shifting a root's last consonant does, the added sounds, and then the roots themselves.
-- **Small points:** the *a* that lets a whole root stand as a prefix, suffix or auxiliary; ḥ and ṁ before the deep row, and ḥ before the gum row.
-- **Free for new work:** ḥ, copying a syllable, the grades of five case vowels, and the nasals in a person's place.
+- **Small points:** the *a* that lets a whole root stand as a prefix, suffix or auxiliary; ḥ before the deep row and the gum row.
+- **Free for new work:** copying a syllable, the grades of five case vowels, and the nasals in a person's place.
 - **Not tested yet:** people's ears. The word tests are by computer, with small sets of sounds.
 
-More: [sounds](language/alphabet.md) · [roots](language/roots.md) · [sets](language/sets.md) · [joints](language/sutras.md) · [verbs](language/verbs.md) · [vowel pairs](language/vowel-pairs.md) · [nouns](language/nouns.md) · [every change and why](language/history.md) · [ideas not accepted yet](language/claude-proposals/README.md)
+More: [sounds](language/alphabet.md) · [roots](language/roots.md) · [sets](language/sets.md) · [joints](language/sutras.md) · [verbs](language/verbs.md) · [front prefixes](language/front-prefixes.md) · [vowel pairs](language/vowel-pairs.md) · [nouns](language/nouns.md) · [every change and why](language/history.md) · [ideas not accepted yet](language/claude-proposals/README.md)
 
 ## The evidence base
 The rest of this repository is the research behind Aim.

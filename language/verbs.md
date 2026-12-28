@@ -4,12 +4,11 @@
 
 ## 1. The shape
 
-**(how the speaker stands) - (not) - subject - object - (extra persons) - (auxiliary) - (prefix) - ro(infix)ot - (suffix)**
+**(front prefixes) - subject - object - (extra persons) - (auxiliary) - (prefix) - ro(infix)ot - (suffix)**
 
 | Slot | Shape | Must it be filled? |
 |---|---|---|
-| **how the speaker stands** | q, γ, ġ or ʔ + vowel | optional: asks, knows, is unsure, gives a reason (section 9) |
-| **not** | ʕa | only to say no |
+| **front prefixes** | ħ, q, γ, ġ, ʔ, ʕ or ḥ + vowel | optional: how the speaker stands to what is said, "not" included (sections 7 to 9) |
 | **subject** | consonant + vowel | **always**. An empty subject is not allowed. For let, may and should it is *ħi-* (section 8) |
 | **object** | consonant + vowel | **always**. With no object, its consonant is h |
 | **extra persons** | as the subject and object | optional, for poetry or emphasis (section 12) |
@@ -18,7 +17,7 @@
 | **root** | CVC or CVCVC, with infixes (sutra 4) | always. **Its vowels are never touched** here. A root in a person's place is different (section 12) |
 | **suffix** | as in sutra 2; it ends in a vowel | optional |
 
-- Each piece in front of the root is joined with ṁ (sutra 3), which takes the shape of the sound after it. The deep sounds (ʕ, q, γ, ġ, ʔ) join without it.
+- Each piece in front of the root is joined with ṁ (sutra 3), which takes the shape of the sound after it. There are no exceptions.
 - **The person stands in front of the root** (27 December 2026). A prefix leaves the root whole.
 - A suffix keeps the last consonant too, since the second form of sutra 2: *guk* + *-a* = *guṅka*, *gug* + *-a* = *guṅga*.
 
@@ -46,7 +45,16 @@ The first three columns are unvoiced, breathed and voiced. The fourth is voiced 
 | **kûndhûṅguk** | kû + ṁ + dhû + ṁ + guk | I heat the other one |
 
 - **Name each one once,** with the same consonants on the nouns: the first with t, the other with dh (*guṅkŭtâ, guṅkŭdhû*). After that the verb alone is enough. A third person needs a noun.
-- **It does not show number.** "The other" may be one, two or many. A noun can say how many. Plains Cree is the same: its further person does not show number\*.
+- **Its pitch is its number** (the founder, 28 December 2026). **The pitch says what the consonant has not said:** in the first three columns the consonant has said the number, so the pitch is the gender. In the fourth it has not, so the pitch is the number.
+
+| Pitch | First three columns | The other one |
+|---|---|---|
+| long fall, â | masculine | **one**: tûndhûṅguk, he heats the other one |
+| low, a̱ | feminine | **two**: tûndhu̱ṅguk, he heats the other two |
+| fall, à | neuter | **many**: tûndhùṅguk, he heats the others |
+| raised, unmarked | gender not said | number not said: tûndhuṅguk |
+
+- **So "the other" shows no gender in the verb.** Its noun, named earlier, does. *Someone else* and *something else* are one form.
 - **gh and jh** are the other of us, and the other of you (Claude's reading): *cûñjhûṅguk*, you heat the other one of you.
 - **It works with *ati*.** *Ati* on the subject warns that the next verb has a new subject, and the fourth column says who that is.
 - The founder chose a column. ChatGPT had proposed a row ([person-rows.md](chatgpt-proposals/person-rows.md)).
@@ -56,8 +64,8 @@ The first three columns are unvoiced, breathed and voiced. The fourth is voiced 
 
 | | Links (relative) | Asks |
 |---|---|---|
-| as the subject | **ṭûntu̱ṅguk**, who heats her | **qaṭûntu̱ṅguk**, who heats her? |
-| as the object | **kûṇṭûṅguk**, whom I heat | **qakûṇṭûṅguk**, whom do I heat? |
+| as the subject | **ṭûntu̱ṅguk**, who heats her | **qaṇṭûntu̱ṅguk**, who heats her? |
+| as the object | **kûṇṭûṅguk**, whom I heat | **qaṅkûṇṭûṅguk**, whom do I heat? |
 
 - The founder left the choice between question and relative to Claude, and accepted this answer (28 December 2026). One row does both, as *who* does in English and *quis, qui* nearly do in Latin\*.
 - "He who heated" can still be a describer: *tâguṅka* (section 10). The ṭ row is needed when the one described is not the doer.
@@ -69,10 +77,10 @@ The first three columns are unvoiced, breathed and voiced. The fourth is voiced 
 | **pûntu̱ṅguk** | someone heats her |
 | **tûmpùṅguk** | he heats something |
 | **bhûntu̱ṅguk** | someone else heats her |
-| **ʕapûntu̱ṅguk** | no one heats her (not + anyone) |
+| **ʕampûntu̱ṅguk** | no one heats her (not + anyone) |
 
 - **"Some" and "any" are one form.** After *not*, *if* or a question it is "any", as nothing definite is meant.
-- Neuter pitch is "something", the other two are "someone".
+- Neuter pitch is "something", the other two are "someone". (*bh*, someone or something else, shows number instead.)
 - p is a person of unknown name. h is no one at all.
 
 ### Respect: the plural for one person (28 December 2026)
@@ -89,12 +97,12 @@ There are three ways to show respect, and each one has its own job:
 |---|---|
 | **pitch** (section 3) | those in the sentence, and the listener too |
 | **the plural for one** | directly, the one talked about |
-| **a suffix** (section 9) | a king or a god, and the favour they grant |
+| **a front prefix in *ati*** (section 9) | a king or a god, and the favour they grant |
 
 *kûndûṅguk* can also mean "I heat them". The noun or the situation tells which.
 
 ## 3. Gender: the pitch of the vowel
-Aim has grammatical tone, with the pitches of the Veda. **A person's vowel falls or is low. Every other vowel is raised.**
+Aim has grammatical tone, with the pitches of the Veda. **A person's vowel falls or is low. Every other vowel is raised.** (In the fourth column the pitch is the number instead: section 2.)
 
 | | Pitch | Sound | Written | 3rd person, one, with u |
 |---|---|---|---|---|
@@ -233,7 +241,7 @@ One vowel holds one grade. To say two things, such as "wants to" and passive, **
 The subject's grade says who drives the action, and the object's grade says where it lands. The two mix freely: 6 x 6 = 36 stems ([vowel-pairs.md](vowel-pairs.md)).
 
 ## 7. Not
-**ʕ at the very front,** like the Sanskrit augment *a-*: ʕa + the whole verb. ʕ does this and nothing else, so no ṁ is needed after it.
+**ʕ at the very front,** like the Sanskrit augment *a-*: ʕa + ṁ + the whole verb, *ʕaṅkûntu̱ṅguk*, I do not heat her. It takes all seven vowels and every grade, as the other front prefixes do (section 9): *ʕu-*, not yet; *ʕl̥-*, never.
 
 ## 8. Willing: let, may, should
 **ħi- stands in the subject's place and does the willing. Whoever should act stands right after it, in the object's place** (28 December 2026). English does the same: in "let *him* go", *him* is the object of "let".
@@ -247,7 +255,7 @@ The subject's grade says who drives the action, and the object's grade says wher
 | we (m., many) | ħi + ṁ + gû + ṁ + guk | **ħiṅgûṅguk**, let us heat |
 | he | ħi + ṁ + tû + ṁ + guk | **ħintûṅguk**, let him heat |
 | you (f., one), it | ħi + ṁ + cu̱ + ṁ + tù + ṁ + guk | **ħiñcu̱ntùṅguk**, heat it! |
-| not | ʕa + ħi + ṁ + cu̱ + ṁ + tù + ṁ + guk | **ʕaħiñcu̱ntùṅguk**, do not heat it! |
+| not | ʕa + ṁ + ħi + ṁ + cu̱ + ṁ + tù + ṁ + guk | **ʕaṁħiñcu̱ntùṅguk**, do not heat it! |
 
 - **All three persons, numbers and genders** can stand there, so one form does the work of let, may and should.
 - **Why ħi-:** ħ is constriction and i is will: the will is pressed on someone, and binds them. (It was *hi-* first; h now marks an empty place.) Sanskrit has the close sound *-hi* for commands, as in *śṛṇuhi*, hear!\*
@@ -280,7 +288,7 @@ Each kind follows from what the vowel already means.
 | *ati* | respect: beyond | **ħāhī** | to a king or a god: a prayer |
 
 - Every vowel of ħ has these forms: *ħŏ*, may you prosper; *ħāho*, the same as a prayer.
-- ***ħāhī* is what you ask of a god. The suffix for royal and divine favour (section 9) is what they give.**
+- ***ħāhī* is what you ask of a god. *ʔāhā-* (section 9) is what they give.**
 
 ### The person after it keeps its own tense and voice
 
@@ -297,38 +305,32 @@ Each kind follows from what the vowel already means.
 | **if only** (wish) | the speaker | ħĕ | ħĕntûṅguk, if only he would heat |
 | **let him** (command) | the speaker, and expects it to happen | ħi | ħintûṅguk, let him heat |
 
-## 9. How the speaker stands: q, γ, ġ, ʔ (28 December 2026)
-Four deep sounds stand at the very front, each with a vowel, **as ħ does for willing.** The founder left their use to Claude, and accepted this set (28 December 2026). Giving the four one family of work is Gemini's idea ([discourse-row.md](gemini-proposals/discourse-row.md)).
+## 9. The front prefixes: one machine (28 December 2026)
+**consonant + vowel in a grade + ṁ.** Three choices build every front prefix, and each choice has one fixed flavour. The full page is [front-prefixes.md](front-prefixes.md).
 
-| | The speaker | **a**, source | **i**, will | **u**, unfolding |
-|---|---|---|---|---|
-| **q** | asks | **qa**, is it so? | **qi**, will you, please? | **qu**, I wonder |
-| **γ** | says how it is known | **γa**, I saw it | **γi**, I expect so | **γu**, I am told |
-| **ġ** | is not sure | **ġa**, if | **ġi**, in case | **ġu**, maybe |
-| **ʔ** | gives the reason | **ʔa**, because | **ʔi**, so that | **ʔu**, and so |
-
-- **The vowel keeps its meaning.** a is the source: what I saw myself, the cause, the condition the rest hangs on. i looks ahead. u opens out: hearsay spreads, a result follows.
-- **The other four vowels may be used too,** and mean what they always mean: *γr̥*, I have just realised; *γl̥*, it is well known.
-- **The grades are those of ħ** (section 8): *qī*, asked gently; *qāi*, asked with respect.
+| Choice | What it says |
+|---|---|
+| **consonant** | what the speaker does: ħ wills, q asks, γ knows, ġ doubts, ʔ gives a reason, ʕ says no, ḥ lets a feeling out |
+| **vowel** | which way: a from what is there, i ahead, u open, r̥ all at once, l̥ settled, ĕ only in the mind, ŏ going on |
+| **grade** | how much, and to whom: plain, softly, with force, to someone honoured, to someone close, to or from a god or king |
 
 | Word | Meaning |
 |---|---|
-| **qakûntu̱ṅguk** | do I heat her? |
-| **γutûntu̱ṅguk** | he heats her, I am told |
-| **ġatûntu̱ṅguk** | if he heats her |
-| **ġutûntu̱ṅguk** | maybe he heats her |
-| **ʔatûntu̱ṅguk** | because he heats her |
-| **ʔitûntu̱ṅguk** | so that he heats her |
-| **γuʕatûntu̱ṅguk** | he does not heat her, I am told |
-| **ʔahaguṅka** | because of having heated |
+| **qaṅkûntu̱ṅguk** | do I heat her? |
+| **qahaṅkûntu̱ṅguk** | do I *really* heat her? |
+| **γuntûntu̱ṅguk** | he heats her, I am told |
+| **ġantûntu̱ṅguk** | if he heats her |
+| **ġuntûntu̱ṅguk** | maybe he heats her |
+| **ʔantûntu̱ṅguk** | because he heats her |
+| **ʔintûntu̱ṅguk** | so that he heats her |
+| **ʕl̥ntûntu̱ṅguk** | he never heats her |
+| **ḥantûntu̱ṅguk** | how he heats her! |
+| **ʔaṁhaguṅka** | because of having heated |
 
-- **Order:** how the speaker stands, then not, then ħ or the subject.
-- **No ṁ after them,** as with ʕa-. No root holds a deep sound, so a listener always knows them.
-- **Why in front:** these were going to be suffixes. In front they stand beside ʕ and ħ, so everything the speaker adds is in one place, and the listener knows from the first sound that a question is coming.
+- **They may be stacked. The first takes in the rest:** *γuṁʕantûntu̱ṅguk*, I am told that he does not heat her; *ʕaṁγuntûntu̱ṅguk*, I am not told that he heats her.
+- **Why in front:** everything the speaker adds is in one place, and the listener knows from the first sound that a question is coming.
+- **Royal and divine favour** needs no suffix of its own: it is *ʔāhā-*, "because of what is beyond".
 - For an "if" that is not real, both verbs take ĕ (section 4).
-
-### Royal and divine favour
-What a king or a god grants still has a suffix of its own, and its sound is open. Everyday respect does not need one: pitch and the plural do it (section 2).
 
 ## 10. Forms without a person
 For "having done", "while doing" and the like. **They are participles with h in the person's place** (28 December 2026): h is "no one here", as it is for an empty object.
@@ -393,7 +395,7 @@ The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix
 |---|---|---|
 | I (m.), her, present | kû + ṁ + tu̱ + ṁ + guk | **kûntu̱ṅguk** |
 | I (m.), her, had done | kâ + ṁ + tl̥̱ + ṁ + guk | **kântl̥̱ṅguk** |
-| the same, not | ʕa + kû + ṁ + tu̱ + ṁ + guk | **ʕakûntu̱ṅguk** |
+| the same, not | ʕa + ṁ + kû + ṁ + tu̱ + ṁ + guk | **ʕaṅkûntu̱ṅguk** |
 | I (m.), no object | kû + ṁ + hu + ṁ + guk | **kûṁhuṅguk** |
 | you two (f.), them (n.) | chu̱ + ṁ + dù + ṁ + guk | **chu̱ndùṅguk** |
 | the same, with an auxiliary and a prefix | chu̱ + ṁ + dù + ṁ + gama + ṁ + pa + ṁ + guk | **chu̱ndùṅgamampaṅguk** |
@@ -450,7 +452,7 @@ a and u are not used, because the doer and the one it is done to have their own 
 - A root that ends in a nasal, a holder or a hiss cannot show number this way. A noun beside the verb can.
 
 ## 13. Still open
-The sounds of the auxiliary roots, and of the suffix for royal and divine favour.
+The sounds of the auxiliary roots.
 
 Proposals for these, and problems found in testing, are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
 
