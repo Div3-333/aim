@@ -422,6 +422,7 @@ Beside a verb, ĕ is about the doer. For another part, say its case first and ad
 
 - **A thing:** the side is a place. **tàk** this, **tàc** that by you, **tàt** that, **tàṭ** which, **tàp** any one; with l̥, **tl̥̀k** here, **tl̥̀ṭ** where.
 - **A clause:** X is always t, one, neuter, and the side is its place in the talk. k: I am about to say it. c: you said it. t: it was said. ṭ: the next clause names it. p: whatever it may be. ṯ: another said it. **tĕ̀t**, from what was said, therefore; **tĕ̀ṭ**, from what comes next, because.
+- **Quoting:** a clause on the other one's side is what another said. So a pronoun in ṯ after the words closes a quotation: *...* **tùṯ**, "...", they say. In c it quotes you: **tùc**. **tùṭ** may open it. Its case is what the quoted words do in the sentence.
 - **A thing has a place, an event has a time.** So with a clause l̥ is time: *under* is before, bare is at, *fully* is all through, *over* is after, *beyond* is long after.
 - **The other one, near and far:** with ṯ first, the side tells several others apart. **ṯâk** the other one by me, **ṯâc** by you, **ṯât** over there, **ṯâṯ** further still, **ṯâṭ** which other one, **ṯâp** any other.
 - **A plain pronoun is at its own side,** so its consonant comes twice: **kâk** I, **câc** you, **tât** he, **ṭâṭ** who, **pâp** someone.
@@ -508,7 +509,7 @@ For an "if" that is not real, both verbs take ĕ: *if he would come, I would see
 ### For poetry
 - **Extra persons** follow the object, and their vowel is a case: **kûntu̱ntîṅguk**, I heat her for him. They use i r̥ l̥ ĕ ŏ, as a and u belong to the subject and object. Their flavour works as on a noun.
 - **A hollow root** is a root without its vowel, such as g-k. It can stand as a person. It takes the person's vowel and pitch, then its nasal and ŭ: **gâṅkŭnta̱ṅkat**, the heat did her. It takes the colour and flavour of its place: **gā̂ṅkŭnta̱ṅkat**, the heat wanted to do her; as an extra person, **kûntu̱ṅgr̥̄̂ṅkŭṅkat**, I do her hotly. It means the idea shared by every root with those consonants. Only CVC roots do this.
-- **Its number is on its last consonant:** *gâṅkŭ-* one, *gâṅkhŭ-* two, *gâṅgŭ-* many. A root that ends in a nasal, a holder or a hiss needs a noun beside the verb for this.
+- **Its number is on its last consonant:** *gâṅkŭ-* one, *gâṅkhŭ-* two, *gâṅgŭ-* many, *gâṅghŭ-* all. A root that ends in a nasal, a holder or a hiss needs a noun beside the verb for this.
 
 More: [verbs](language/verbs.md), [vowel pairs](language/vowel-pairs.md), [colour and flavour](language/colour-and-flavour.md).
 
@@ -742,6 +743,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **potential, can** | *guna* on the object | 8 |
 | **present** | u, u | 8 |
 | **pronoun: I, you, he** | the person's consonant twice, with a case vowel between | 7 |
+| **quotation** (Sanskrit *iti*) | a pronoun in ṯ after the words; one in ṭ may open them | 7 |
 | **question: yes or no; who; which, where** | qa-; qa- with the ṭ row; qa- with a pronoun that ends in ṭ | 9, 6, 7 |
 | **reciprocal, each other** | the reflexive with a real person | 8 |
 | **reflexive** | *adhika*, long vowel, on the object | 8 |

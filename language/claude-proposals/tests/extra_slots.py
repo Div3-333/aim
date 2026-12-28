@@ -4,7 +4,8 @@ PART: pitch = persons keep their pitch; flat = every pitch taken away; flatfree 
 JOIN: plain = hollow root + half-beat u (gakY); nasal = its form before a suffix + half-beat u (ga9kY). Letters as in verb.py.
 Hollow root: the first and last consonant of a CVC root, with any of the 40 vowel forms between them. Extra person: consonant + case vowel (not a or u)."""
 import collections as C,re,sys
-from verb import G,pre,put,suf,end,pitch
+from verb import G,ROW,pre,put,suf,end,pitch
+ROW.update({'G':'9','J':'5','D':'n',**dict.fromkeys('wWzZ7','7'),**dict.fromkeys('PB','m'),**dict.fromkeys('0468&','&')})  # the 24 persons, as in gum_row.py
 def run(part,how):
     flat=(lambda w:re.sub('[123]','',w)) if part!='pitch' else (lambda w:w)
     W={};bad={}
@@ -13,15 +14,15 @@ def run(part,how):
         if part!='pitch':t=re.sub("'(1|2|3)'","'-'",repr(t))
         if W.setdefault(w,t)!=t:bad[w]=(W[w],t)
     g3=lambda n:'123'[n%3]
-    P=[(c+pitch(s,g3(i+j)),('person',c,k,g3(i+j))) for i,c in enumerate('kKgcCjtTd') for j,(k,s) in enumerate(G.items())]
-    SK=['gk','kt','gr','tr','kl','jl','nr','mt','pr','ks','tk','gy','tv','dn','gK','gg','kT','kd']  # last consonant: gK two, gg many of g-k
+    P=[(c+pitch(s,g3(i+j)),('person',c,k,g3(i+j))) for i,c in enumerate('kKgGcCjJtTdDwWzZpPbB0468') for j,(k,s) in enumerate(G.items())]
+    SK=['gk','kt','gr','tr','kl','jl','nr','mt','pr','ks','tk','gy','tv','dn','gK','gg','gG','kT','kd','kD']  # last consonant: gK two, gg many, gG all of g-k
     def hollow(a,s,b):
         w=a+s+b
         return (suf(w) if how=='nasal' else w)+'Y'
     H=[(hollow(k[0],pitch(s,g3(j)),k[1]),('hollow',k,v,g3(j))) for k in SK for j,(v,s) in enumerate(G.items())]
     N=[('q'+s,('none',k)) for k,s in G.items()]
-    EDGE=[(c+pitch('ar',g),('person',c,('R','vriddhi'),g)) for c in 'gt' for g in '123']+[(hollow(k[0],pitch('a',g),k[1]),('hollow',k,('a','shunya'),g)) for k in ('gr','tr') for g in '123']
-    TI=[(c+pitch(v,g),('person',c,(v,'shunya'),g)) for c in 'tk' for v in ('i','R') for g in '123']
+    EDGE=[(c+pitch('ar',g),('person',c,('R','vriddhi'),g)) for c in 'gtG0' for g in '123']+[(hollow(k[0],pitch('a',g),k[1]),('hollow',k,('a','shunya'),g)) for k in ('gr','tr') for g in '123']
+    TI=[(c+pitch(v,g),('person',c,(v,'shunya'),g)) for c in 'tkD0' for v in ('i','R') for g in '123']
     case=lambda L:[x for x in L if x[1][2][0] in 'iRLEO']
     S=list(dict(P[::11]+H[::9]+EDGE).items());O=list(dict(P[::23]+H[::19]+N[::9]+EDGE[::4]).items())
     X=TI+case(P)[::29]+case(H)[::31]

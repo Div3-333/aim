@@ -103,6 +103,22 @@ Three steps, always the same:
 2. **It is a clause when no noun or person fits it:** with ṭ, a clause follows; with t, a clause came before.
 3. **A thing has a place, and an event has a time.** So l̥, position, is place for a thing and time for a clause: at it, all through it, under it (not reached yet, before), over it (already passed, after), beyond it (long after).
 
+### Quoting
+**A clause on the other one's side is what another said. So ṯ marks a quotation** (the founder, 28 December 2026). No new piece is needed:
+
+| | Which side | Its work |
+|---|---|---|
+| **ṭ**, before the words | the next clause names it | may open the quotation |
+| **ṯ**, after the words | another's | closes it: another said this |
+| **c**, after the words | yours | closes it: you said this |
+| **t**, after the words | neither: already said | looks back, and quotes no one |
+
+- **Tie:** the vowel says what the quoted words do in the sentence, as with any clause. **tùṯ**, it reaches the words: they are what is said, heard or thought. **tĕ̀ṯ**, it starts from them: going by what was said. **tr̥̄̀ṯ**, in their manner: in those words.
+- **The close is always said.** The opening is only needed when the start is not clear. A quotation in a quotation closes from the inside out.
+- **The words inside are untouched.** They keep the persons, times and front prefixes of the one who said them.
+- **Beside *γu-*, I am told:** *γu-* says how sure the speaker is, in the speaker's own words. ṯ gives the words themselves.
+- Sanskrit closes a quotation with *iti*, thus, in the same place\*.
+
 **A person inside a clause is not this machine.** That is the ṭ row in the verb ([verbs.md](verbs.md), section 2). ṭ **in the verb** is a thing or person in the clause. ṭ **at the end of a pronoun outside it** is the whole clause.
 
 **Front prefixes** say how the speaker stands to one verb. A pronoun says how two clauses are tied. "If", "maybe" and "not" are no tie, so they stay prefixes.

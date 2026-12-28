@@ -473,9 +473,9 @@ a and u are not used, because the doer and the one it is done to have their own 
 - Why the nasal: with ŭ alone, *gârŭ-* has two readings, the hollow root g-r with a, or "we" (g) with *vriddhi* of r̥. With it, g-r is **gârnŭ-**.
 - Only CVC roots for now. CVCVC has two vowels, and it is not clear which would carry the tense.
 - A hollow root is a third person.
-- **Number is on the last consonant: breath for two, voice for many** (28 December 2026), as in the persons. g-k is **gâṅkŭ-** for one, **gâṅkhŭ-** for two, **gâṅgŭ-** for many.
+- **Number is on the last consonant: breath for two, voice for many, both for all** (28 December 2026), as in the persons. g-k is **gâṅkŭ-** for one, **gâṅkhŭ-** for two, **gâṅgŭ-** for many, **gâṅghŭ-** for all.
 - Why the last one: only the last consonant shifts for grammar, and a shifted one never has a meaning of its own. On the first consonant *g-k* would be one g-k, or many k-k.
-- **"All" on a hollow root** would be the fourth column, *gâṅghŭ-*. It is not decided.
+- **Tested** with all 24 persons and all four numbers ([extra_slots.py](claude-proposals/tests/extra_slots.py)): 13,224,912 words, none with two readings, also with ă heard as a full a.
 - A root that ends in a nasal, a holder or a hiss cannot show number this way. A noun beside the verb can.
 
 ## 13. Still open

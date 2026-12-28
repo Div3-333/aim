@@ -143,6 +143,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | "flavour" is used for the vowel and for the grade | the founder: **colour** is the vowel, **flavour** is the grade | `f664d3a` |
 | in a passive, h always fills the object's place | the founder: h when no doer is named, or a normal person, who is then the doer (*tā̱untûṅguk*, she is heated by him) | `707eb04` |
 | the other one is the fourth column; its pitch is number, and a nasal in front is not living | the founder: the fourth column (depressed consonants) is **all**, and the other one is a row of its own, at the gum. The columns are now one, two, many, all, and pitch is only gender. Neuter is the thing, so the five nasal consonants and the living rule are gone. A pronoun's last consonant tells several others apart. (Claude had offered the gum row for "every one"; ChatGPT had once offered a row for the other one.) | `cb02129` |
+| a hollow root shows one, two or many | the founder: all too, as in every other form (*gâṅghŭ-*) | `653e85b` |
 | **current** | | see [verbs.md](verbs.md) |
 
 ## Settled on 28 December 2026, after a full reread
@@ -167,4 +168,5 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | no pronouns or pointing words | the founder: person consonant + case vowel with the gender pitch + a last consonant, as a word of its own. For the last consonant Claude compared the five persons (whose side it is on), the holders (l near to y far, but no "which" or "any") and the deep row (what is known, not how far). The founder chose the persons | `b9e69f4` |
 | particles from pronouns, as two lists of English words, each with a grade found for it (Claude) | the founder: give the machine, not examples. Read strictly, some words did not follow: "when" as *guna* of l̥ (that makes a noun), "although" as i, under (it ran backwards; it is a, under), "after" as l̥, beyond (it is *over*, the mirror of before), "only", "even", "but" and "or" | `4aaaec0` |
 | the grades on a pronoun work as on a noun, where a u i stay nouns | the founder accepted that they measure the tie, as a pronoun has no root. *Guna* makes a new word on all seven | `cb02129` |
+| no quotation mark | the founder: a clause that ends in ṯ, what another said, can be a quotation particle. Claude added that ṭ may open it, as ṭ already means "the next clause names it" | `653e85b` |
 | **current** | | see [nouns.md](nouns.md) and [pronouns.md](pronouns.md) |
