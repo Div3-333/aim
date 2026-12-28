@@ -255,6 +255,7 @@ More: [roots](language/roots.md), [shifts](language/shifts.md), [sets](language/
 | **infix** (sutra 4) | inside, with **ĭ** at each end | tap in guk = **gĭtapyuk** | one layer is changed from inside |
 
 - **A suffix always ends in a vowel, and a root in a consonant.** That tells the two nasals apart: *guṅkat* is *gu-* + kat, and *guṅkati* is guk + *-ati*. Both at once: *saṅguṅkati*.
+- **A whole root as the piece** ends in a consonant, so it is linked with the half-beat ă, as in a compound. In front: tap + ă + ṁ + guk = **tapăṅguk**. Behind: guṅk + ă + tap = **guṅkăttap**, where ă doubles the next consonant as always. The nasal tells it from the compound *gukăttap*.
 - **A root that ends in a nasal** takes one too: kan + a = *kanna*. Alone it is said *kană*.
 - **A root that ends in a holder or a hiss** takes n after it: *kalna, kasna, karṇa, kaṣṇa*. s stays s.
 
@@ -437,6 +438,7 @@ Beside a verb, ĕ is about the doer. For another part, say its case first and ad
 - **A thing:** the side is a place. **tàk** this, **tàc** that by you, **tàt** that, **tàṭ** which, **tàp** any one; with l̥, **tl̥̀k** here, **tl̥̀ṭ** where.
 - **A clause:** X is always t, one, neuter, and the side is its place in the talk. k: I am about to say it. c: you said it. t: it was said. ṭ: the next clause names it. p: whatever it may be. ṯ: another said it. **tĕ̀t**, from what was said, therefore; **tĕ̀ṭ**, from what comes next, because.
 - **Quoting:** **tùṯ** after the words closes a quotation: another said this. **tùc**: you said this. Nothing opens it.
+- **Joining words:** **phŏ̀ṭ** or (one of any two, the other still to be named), **bŏ̀ṭ** or, among more; **tr̥̀ṭ** and (with what is named next). After a word: **tàut** even (all the way to that), **ʕantàut** not even, **ʕantā̀ut** only (no further than that). *guṅkŭtâ phŏ̀ṭ kantŭtâ*, the heat or the deed; *guṅkŭtâ tàut*, even the heat.
 - **A thing has a place, an event has a time.** So with a clause l̥ is time: *under* is before, bare is at, *fully* is all through, *over* is after, *beyond* is long after.
 - **The other one, near and far:** with ṯ first, the side tells several others apart. **ṯâk** the other one by me, **ṯâc** by you, **ṯât** over there, **ṯâṯ** further still, **ṯâṭ** which other one, **ṯâp** any other.
 - **A plain pronoun is at its own side,** so its consonant comes twice: **kâk** I, **câc** you, **tât** he, **ṭâṭ** who, **pâp** someone.
@@ -707,6 +709,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **adjective; adverb** | ŏ; r̥ on a noun, from *guna* up | 7 |
 | **agent noun**, a heater | *guna* of a on a noun | 7 |
 | **all, everyone** | the fourth column: gh jh dh ḍh bh ḏh | 6 |
+| **and; or; even; only** | **tr̥̀ṭ**; **phŏ̀ṭ**, **bŏ̀ṭ**; **tàut**; **ʕantā̀ut** | 7 |
 | **aorist** | r̥, r̥ | 8 |
 | **applicative, for someone** | *ati* on the object | 8 |
 | **because; so that; and so** | ʔa-; ʔi-; ʔu-; between two clauses, a pronoun in ĕ or i | 9, 7 |
@@ -783,11 +786,11 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **roots** | shape, layers, sets, families | every real root |
 | **sounds** | all 72, and how they meet | the meaning in a root of the gum row, the partners, ĕ and ŏ |
 | **persons, nouns, tenses, voices** | all | none |
-| **pronouns, particles, clauses** | all three slots | the forms of "or" and "even", which are particles |
+| **pronouns, particles, clauses** | all | none |
 | **front prefixes** | all 294 | none |
 | **auxiliaries** | their place | which roots |
 | **prefixes, suffixes and infixes that make words** | how they join | which ones: they come with the roots |
-| **whole roots as prefix, suffix or auxiliary** | that they can | the linking *a* that would give them their vowel |
+| **whole roots as prefix, suffix or auxiliary** | that they can, linked with ă | one case: in front of a root that begins with a nasal, it sounds like a compound |
 
 - **Free for new work:** copying a syllable, doubling a root's last consonant, and the nasals in a person's place.
 - **Tested by computer,** with small sets of sounds: words built by these rules do not have two readings. **Not tested yet:** people's ears.

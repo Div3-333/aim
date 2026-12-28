@@ -6,7 +6,6 @@ Sutras 2 and 3 are accepted: see [sutras.md](../sutras.md).
 
 ## Suffixes and the shifts
 - Since the second form of sutra 2 (28 December 2026) a suffix keeps the last consonant and its shift, so a word can show both.
-- A whole root used as a suffix needs a vowel after it (guṅkatap**a**), or it looks like *gu-* on the root *katap*.
 
 ## The n after a holder or a hiss
 The founder chose Sanskrit sandhi here. One limit is suggested:
@@ -18,14 +17,12 @@ The founder chose Sanskrit sandhi here. One limit is suggested:
 | Way | Shape | What tells you | Flavour (accepted 28 December 2026) |
 |---|---|---|---|
 | **compound** | tap + guk = tapăgguk | ă between two roots, and a doubled consonant (decided: [sutras.md](../sutras.md)) | two ideas side by side |
-| **prefix** | tap + a + ṁ + guk = tapaṅguk | a nasal, then a consonant | the first sets the scene for the second |
-| **suffix** | guk + a + tap + a = guṅkatapa | a nasal before the last consonant, and a vowel at the end | the second says what the first is for |
+| **prefix** | tap + ă + ṁ + guk = tapăṅguk | ă, a nasal, then a consonant | the first sets the scene for the second |
+| **suffix** | guk + ă + tap = guṅkăttap | a nasal before the last consonant, then ă and a doubled consonant | the second says what the first is for |
 | **infix** | g(tap)uk = gĭtapyuk | ĭ and y at its ends | the inner root changes one layer of the outer one |
 
-- **The linking a** (proposed): a prefix must end in a vowel to carry ṁ, and a suffix must start with one. When a whole root is used, a (source) fills the place.
-  - **Why it is needed:** *tap* ends in a consonant, and *tapṁguk* cannot be said, as ṁ needs a vowel in front of it. With a it can: tap + **a** + ṁ + guk = **tapaṅguk**. An auxiliary is the same: gam + **a** + ṁ = *gamaṁ-*. Behind a root it parts two consonants: guṅk + **a** + tap = *guṅkatap-*.
-  - **It means nothing by itself,** as the joining o in *speed-o-meter*.
-  - **Tested** ([linking_a.py](tests/linking_a.py)): 357,189 words, none with two readings. A root in front may be a prefix or an auxiliary. The two look the same, so the test counts them as one.
+- **The link** is settled: it is the half-beat ă ([sutras.md](../sutras.md)).
+- **One case is still open** (not accepted). In front of a root that begins with a nasal, ă + ṁ + n sounds like a compound: *kakănnak*. **Proposal: there, and only there, ă is said as a full a:** **kakannak** is kak in front of nak, and **kakănnak** is the compound. `linking_a.py full`: 428,739 words, none with two readings. If ă is heard as a full a, the 1,125 remain.
 - How each kind of compound is read is still to be worked out.
 
 ## Does the joining nasal have a case of its own? (decided 28 December 2026: way 1)

@@ -21,7 +21,7 @@ So wherever one is heard, it is grammar and not part of the idea. These have a j
 **Every one of them now has a job** (28 December 2026). h took over from ʔ as the empty place, because ʔ sounded choppy. ḥ marked infixes in earlier forms of sutra 4.
 
 ## The half-beat ă (decided 28 December 2026)
-*ă closes every word that ends in a consonant, and joins two whole roots.*
+*ă closes every word that ends in a consonant, and links a whole root to whatever follows it.*
 *A joining ă doubles the consonant after it. A closing ă doubles the consonant before it, but only if the last syllable is heavy.*
 
 **A last syllable is heavy if its vowel is**
@@ -123,6 +123,19 @@ The end of the word tells them apart: a root ends in a consonant, a suffix in a 
 
 - **Why:** without a join, *kantak* could be kan + tak, or the prefix *ka-* on the root tak. ă is forbidden in a root, so between two roots it can only be a join.
 - One rule for every compound, and no two different consonants ever crash together.
+
+## Whole roots as a prefix, auxiliary or suffix (28 December 2026)
+*A whole root is linked with ă, in front and behind.* The founder: the same half beat as in a compound, as it is only there so that the word can be said.
+
+| Place | Pieces | Word | What tells you |
+|---|---|---|---|
+| **compound** | tap + ă + guk | **tapăgguk** | ă, and a doubled consonant |
+| **in front**, prefix or auxiliary | tap + ă + ṁ + guk | **tapăṅguk** | ă, then ṁ |
+| **behind**, suffix | guṅk + ă + tap | **guṅkăttap** | a nasal in the first root, then ă and a doubled consonant |
+
+- **Why it is needed:** ṁ needs a vowel in front of it, and *tapṁguk* cannot be said.
+- **A whole root behind ends in a consonant,** where a short suffix ends in a vowel. Nothing is lost: ă shows that a root ended before it, so *guṅkăttap* cannot be *gu-* on another root.
+- **Tested** ([linking_a.py](claude-proposals/tests/linking_a.py)): 427,614 words. The only double readings are 1,125 in one case: **a root in front of a root that begins with a nasal.** ṁ + n is *nn*, and so is a doubled n: *kakănnak* is both kak in front of nak and the compound. A cure is proposed in [joining.md](claude-proposals/joining.md).
 
 ## Roots that end in a holder or a hiss (decided 27 December 2026)
 *They keep their sound and add n after it, before a suffix. The n becomes ṇ after r and ṣ, as in Sanskrit. s stays s.*

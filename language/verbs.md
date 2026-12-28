@@ -426,12 +426,12 @@ The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix
 | the same, not | ʕa + ṁ + kû + ṁ + tu̱ + ṁ + guk | **ʕaṅkûntu̱ṅguk** |
 | I (m.), no object | kû + ṁ + hu + ṁ + guk | **kûṁhuṅguk** |
 | you two (f.), them (n.) | chu̱ + ṁ + dù + ṁ + guk | **chu̱ndùṅguk** |
-| the same, with an auxiliary and a prefix | chu̱ + ṁ + dù + ṁ + gama + ṁ + pa + ṁ + guk | **chu̱ndùṅgamampaṅguk** |
+| the same, with an auxiliary and a prefix | chu̱ + ṁ + dù + ṁ + gamă + ṁ + pa + ṁ + guk | **chu̱ndùṅgamămpaṅguk** |
 | she, passive, no object | tā̱u + ṁ + hu + ṁ + guk | **tā̱uṁhuṅguk** |
 | no person | ha + guk + a | **haguṅka** |
 | a describer, for him | tâ + guk + a | **tâguṅka** |
 
-*gama* is *gam* with a linking a, so that ṁ has a vowel to stand on. The linking a is [Claude's proposal](claude-proposals/joining.md).
+*gamă* is *gam* with the half-beat ă, so that ṁ has a vowel to stand on ([sutras.md](sutras.md)).
 
 ## 12. Extra persons, and roots as persons (28 December 2026)
 **For poetry and emphasis.** Plain speech keeps to a subject and an object, and puts the rest in nouns.

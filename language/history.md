@@ -152,6 +152,8 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | a hollow root always keeps its pitch | the founder: optional but preferred, as on verbs and nouns. 7,339,040 words with no pitch at all, none with two readings | `838f9be` |
 | if the verb holds the person, *ʕa-* goes only on the verb (Claude's rule, to avoid two ways to say one thing) | the founder: it may stand on the verb or on the pronoun, as its place is the stress, so the two are not the same. On both it is positive, for wordplay in poetry | `5e389c5` |
 | how "I" and "you" can leave their gender unsaid is open; "or" and "even" need another machine | the founder: the two keep their gender, and "or" and "even" are particles | `cda80ed` |
+| a whole root is linked with a full a: *tapaṅguk, guṅkatapa* (Claude's proposal) | the founder: the half-beat ă, as in compounds and wherever a word only needs help to be said: *tapăṅguk, guṅkăttap* | `1dc504b` |
+| forms for *or, even, and, only* were a proposal | accepted by the founder, built by the pronoun machine | `1dc504b` |
 | a hollow root shows one, two or many | the founder: all too, as in every other form (*gâṅghŭ-*) | `653e85b` |
 | a hollow root shows number on its own last consonant: *gâṅkŭ-, gâṅkhŭ-, gâṅgŭ-, gâṅghŭ-* | any consonant of a root can now shift, so 135 of 225 forms had two readings. The founder put the person in the middle, with the vowel on both sides: *gâtaṅkŭ-*. It now shows any person, and works for every CVC root. CVCVC roots are never hollow | `253f331` |
 | **current** | | see [verbs.md](verbs.md) |

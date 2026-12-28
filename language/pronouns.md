@@ -120,6 +120,21 @@ Three steps, always the same:
 - Nothing opens a quotation.
 - Sanskrit closes a quotation with *iti*, thus, in the same place\*.
 
+### Or, even, and, only
+**Particles, each read from its three slots** (accepted 28 December 2026). Nothing new is added to the machine:
+
+| | Form | Slots | Literally | Where it stands |
+|---|---|---|---|---|
+| **or,** of two | **phŏ̀ṭ** | ph (any two) + ŏ (belongs to) + ṭ (still to be named) | one of any two, the other still to be named | between the two |
+| **or,** of more | **bŏ̀ṭ** | b (any number) + ŏ + ṭ | one of any number, the rest still to be named | between them |
+| **and** | **tr̥̀ṭ** | t + r̥ (goes with) + ṭ | with what is named next | between the two |
+| **even** | **tàut** | t (that) + u, *fully* + t (already said) | all the way to that | after the word |
+| **not even** | **ʕantàut** | not + *even* | not all the way to that | after the word |
+| **only** | **ʕantā̀ut** | not + u, *over* | no further than that | after the word |
+
+- **guṅkŭtâ phŏ̀ṭ kantŭtâ,** the heat or the deed. **guṅkŭtâ tàut,** even the heat.
+- Hindi *tak*, up to, and French *jusqu'à*, as far as, say "even" in the same way\*.
+
 **A person inside a clause is not this machine.** That is the ṭ row in the verb ([verbs.md](verbs.md), section 2). ṭ **in the verb** is a thing or person in the clause. ṭ **at the end of a pronoun outside it** is the whole clause.
 
 **Front prefixes** say how the speaker stands to one verb. A pronoun says how two clauses are tied. "If", "maybe" and "not" are no tie, so they stay prefixes.
@@ -139,7 +154,6 @@ Three steps, always the same:
 The program gives the literal meaning. Which English word is nearest is a matter of translation, not of Aim.
 
 ## Still open
-- **"Or" and "even"** are particles (the founder, 28 December 2026). Their forms are proposed in [particles.md](claude-proposals/particles.md).
 - The last consonant could shift too, such as g for "at our side". It has no meaning yet.
 
 \* General knowledge; still needs a cited source.
