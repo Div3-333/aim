@@ -8,7 +8,7 @@
 3. **The places hold the members in order,** from the heaviest to the finest, or in the order they happen.
 4. **An infix changes the member in its slot** ([sutras.md](sutras.md), sutra 4). The last member is closed.
 
-**Why it always works:** every root has one C1, and every C1 is in one group: 30 stops and nasals in six rows, 7 holders and 6 hisses make the 43 sounds that can start a root. An infix goes in after C1 and only the last consonant shifts, so grammar never changes the set.
+**Why it always works:** every root has one C1, and every C1 is in one group: 30 stops and nasals in six rows, 7 holders and 6 hisses make the 43 sounds that can start a root. An infix goes in after C1, and a shift stays in its row, so neither changes the set.
 
 **The five layers stay underneath** (Claude's reading). The first place is always the body and the last the finest. The set says what those layers are made of.
 

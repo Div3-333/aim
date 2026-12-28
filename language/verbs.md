@@ -474,8 +474,8 @@ a and u are not used, because the doer and the one it is done to have their own 
 - Only CVC roots for now. CVCVC has two vowels, and it is not clear which would carry the tense.
 - A hollow root is a third person.
 - **Number is on the last consonant: breath for two, voice for many, both for all** (28 December 2026), as in the persons. g-k is **gâṅkŭ-** for one, **gâṅkhŭ-** for two, **gâṅgŭ-** for many, **gâṅghŭ-** for all.
-- Why the last one: only the last consonant shifts for grammar, and a shifted one never has a meaning of its own. On the first consonant *g-k* would be one g-k, or many k-k.
-- **Tested** with all 24 persons and all four numbers ([extra_slots.py](claude-proposals/tests/extra_slots.py)): 13,224,912 words, none with two readings, also with ă heard as a full a.
+- **Open again** (28 December 2026): any consonant of a root may now shift, and *gukh* is a member of the family of *guk* ([shifts.md](shifts.md)). So *gâṅkhŭ-* would be both "two of g-k" and "one of g-kh".
+- **Tested,** before that, with all 24 persons and all four numbers ([extra_slots.py](claude-proposals/tests/extra_slots.py)): 13,224,912 words, none with two readings, also with ă heard as a full a.
 - A root that ends in a nasal, a holder or a hiss cannot show number this way. A noun beside the verb can.
 
 ## 13. Still open

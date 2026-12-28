@@ -185,7 +185,20 @@ This is the heart of Aim. Whoever knows the seven vowels and the grades below kn
 
 - **The first and last consonant** can be any of 43 sounds. **The vowels** can be any of 16. **The middle consonant** of CVCVC can be any of 42: not y, which marks an infix.
 - **Root vowels never change.** *gik* and *gīk* are two roots.
-- **Only the last consonant shifts for grammar:** voice on or off, breath on or off, nose, hardening. What each shift means is still open. A shifted form never gets a meaning of its own: *gug* is always "*guk*, voiced".
+
+### Any consonant can shift
+**Move a consonant across its row: the idea stays, and the essence changes.** Every member of the family is the same root.
+
+| Each consonant's | Says | Changed by a shift |
+|---|---|---|
+| **place** | which layer | no |
+| **row** | the idea: things, qualities, doing, sensing, the inner person | no |
+| **column** | the essence: earth, water, fire, air, space | yes |
+
+- **From *kuk*:** the last consonant gives *kukh, kug, kugh, kuṅ*. The first gives *khuk, guk, ghuk, ṅuk*. Both together give the rest: 25 members for CVC, 125 for CVCVC.
+- **Every meaning is read from the grid in section 1,** so none is learned. A member never gets a meaning of its own.
+- **A shift is not grammar.** More exact meanings come from case, the grades and stacking.
+- Holders and hisses have no columns, so they do not shift.
 
 ### The places are layers of being
 A root is read from the body inwards.
@@ -229,7 +242,7 @@ The fifth is for deep compression: a whole teaching in a few words.
 - **Order:** from the heaviest to the finest. The powers and the acts follow each other in time.
 - **Example:** *guk* is short and starts in the k row, so g is *kapha*, u is *vata* and k is *pitta*. *takat* is long and starts in the t row, so it is read by the senses.
 
-More: [roots](language/roots.md), [sets](language/sets.md).
+More: [roots](language/roots.md), [shifts](language/shifts.md), [sets](language/sets.md).
 
 ## 5. New words from roots
 **There are four ways to add to a root. Any whole root can be the piece that is added.**
@@ -509,7 +522,7 @@ For an "if" that is not real, both verbs take ĕ: *if he would come, I would see
 ### For poetry
 - **Extra persons** follow the object, and their vowel is a case: **kûntu̱ntîṅguk**, I heat her for him. They use i r̥ l̥ ĕ ŏ, as a and u belong to the subject and object. Their flavour works as on a noun.
 - **A hollow root** is a root without its vowel, such as g-k. It can stand as a person. It takes the person's vowel and pitch, then its nasal and ŭ: **gâṅkŭnta̱ṅkat**, the heat did her. It takes the colour and flavour of its place: **gā̂ṅkŭnta̱ṅkat**, the heat wanted to do her; as an extra person, **kûntu̱ṅgr̥̄̂ṅkŭṅkat**, I do her hotly. It means the idea shared by every root with those consonants. Only CVC roots do this.
-- **Its number is on its last consonant:** *gâṅkŭ-* one, *gâṅkhŭ-* two, *gâṅgŭ-* many, *gâṅghŭ-* all. A root that ends in a nasal, a holder or a hiss needs a noun beside the verb for this.
+- **Its number is on its last consonant:** *gâṅkŭ-* one, *gâṅkhŭ-* two, *gâṅgŭ-* many, *gâṅghŭ-* all. **Open again:** this clashes with the root families of section 4, where *kh* is another member and not "two". A root that ends in a nasal, a holder or a hiss needs a noun beside the verb for this.
 
 More: [verbs](language/verbs.md), [vowel pairs](language/vowel-pairs.md), [colour and flavour](language/colour-and-flavour.md).
 
@@ -759,7 +772,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 
 | Piece | Settled | Open |
 |---|---|---|
-| **roots** | shape, layers, sets | every real root; what shifting the last consonant means |
+| **roots** | shape, layers, sets, families | every real root; number on a hollow root |
 | **sounds** | all 72, and how they meet | the meaning in a root of the gum row, the partners, ĕ and ŏ |
 | **persons, nouns, tenses, voices** | all | none |
 | **pronouns, particles, clauses** | all three slots | "or" and "even"; how "I" and "you" can leave their gender unsaid |
@@ -768,7 +781,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **prefixes, suffixes and infixes that make words** | how they join | which ones: they come with the roots |
 | **whole roots as prefix, suffix or auxiliary** | that they can | the linking *a* that would give them their vowel |
 
-- **Free for new work:** copying a syllable, and the nasals in a person's place.
+- **Free for new work:** copying a syllable, doubling a root's last consonant, and the nasals in a person's place.
 - **Tested by computer,** with small sets of sounds: words built by these rules do not have two readings. **Not tested yet:** people's ears.
 
 More: [all language pages](language/README.md) · [every change and why](language/history.md) · [ideas not accepted yet](language/claude-proposals/README.md)

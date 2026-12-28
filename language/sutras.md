@@ -44,7 +44,7 @@ Every other syllable is light, and its consonant stays single:
 | **already ends in a vowel** | guṅka | guṅka, nothing is added |
 
 - **Why:** a bare consonant at the end sounds abrupt, and after a heavy vowel a doubled one is easier to say.
-- **Hardening stays a possible shift,** because a light root can show it: *gukă* against *gukkă*. A heavy root cannot, because *gūkkă* is doubled anyway.
+- **Hardening** (doubling the last consonant) has no job now ([shifts.md](shifts.md)). Only a light root could show it: *gukă* against *gukkă*. A heavy one is doubled anyway, *gūkkă*.
 - **ă has no meaning.** It always comes, so it tells the listener nothing new. Most tables on these pages leave out the closing ă and its doubling for the same reason: *guk* is written, *gukă* is said.
 - **A sound with breath doubles as in Sanskrit:** kh becomes kkh.
 - **It is not the suffix *-a*.** *guk* with *-a* is *guṅka*. *kan* with *-a* is *kanna*, and alone it is *kană*.

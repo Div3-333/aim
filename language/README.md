@@ -45,7 +45,7 @@ Before another vowel, a long vowel joins as in Sanskrit (ā + i = e, ā + u = o)
 
 **The alphabet (27 December 2026).** 72 sounds in one grid: the whole Sanskrit alphabet and 23 more. One of them, ă, only helps the voice, at the end of a word and between two roots. See [alphabet.md](alphabet.md).
 
-**Grammar by shifting (27 December 2026).** Moving a consonant across its row, or changing a vowel, is a grammatical operation. See [shifts.md](shifts.md).
+**Shifts (28 December 2026).** Any consonant of a root may move across its row: the idea stays and the element changes. All the forms are one root. Grammar is done by the vowels of the pieces around it. See [shifts.md](shifts.md).
 
 **Nouns (28 December 2026).** The root on its own is the noun. One ending gives number, gender and case. Its vowel, made longer, gives new nouns, adjectives and adverbs, then power, extent, enough, place, likeness and degree. The whole machine: see [nouns.md](nouns.md).
 

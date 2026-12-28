@@ -47,7 +47,7 @@ The places are decided, and since 28 December 2026 so is what each consonant, vo
 | **putting the place or the thing first** | Old Javanese | the passive covers the thing; the place is open |
 
 ## Tools that are still free
-- the shifts of the last consonant: voice, breath, nose, hardening
+- hardening (the other shifts change the essence of a root, [shifts.md](../shifts.md))
 - copying a syllable
 - the nasals ṅ ñ n ṇ m alone in the subject and object
 - which roots serve as infixes

@@ -7,7 +7,7 @@
 - Each place in the root is a layer of being, from the body to bliss.
 - CVC roots can take prefixes, infixes and suffixes (see [sutras.md](sutras.md)).
 - **A root on its own is a noun** (28 December 2026). The pieces around it make it a verb (see [nouns.md](nouns.md)).
-- Only the last consonant shifts for grammar (see [shifts.md](shifts.md)).
+- **Any consonant may shift across its row** (28 December 2026). The idea stays and the element changes, so one root is a whole family (see [shifts.md](shifts.md)).
 - Twelve sounds, and ă, are forbidden in a root, because they are kept for grammar. See "What a root may hold" below.
 
 Ideas for how to read the places are in [claude-proposals/roots.md](claude-proposals/roots.md).
@@ -35,11 +35,11 @@ Ideas for how to read the places are in [claude-proposals/roots.md](claude-propo
 ## Shifted sounds in a root
 A root may be built with a sound that is also a shifted form. It needs no ban, because **the meaning comes out the same either way:**
 
-- *gug* built from scratch, and *guk* with its last consonant voiced, are the same word with the same meaning.
+- *gug* built from scratch, and *guk* with its last consonant moved to fire, are the same word with the same meaning.
 - *kakat* is an ordinary root. (It was *kat* reduplicated until later on 28 December 2026, when copying a syllable lost its job.)
-- Shifting is only about the last consonant. A root's vowels never shift (28 December 2026), so *gik* and *gīk* are two different roots. Only a hollow root, in a person's place in a verb, takes other vowels ([verbs.md](verbs.md), section 12).
+- Shifting is only about the consonants. A root's vowels never shift (28 December 2026), so *gik* and *gīk* are two different roots. Only a hollow root, in a person's place in a verb, takes other vowels ([verbs.md](verbs.md), section 12).
 
-This is the point of the system: a form has one meaning, however the speaker got there. It follows that **a shifted form never gets a meaning of its own.** *gug* may not be given an idea that is not "*guk*, voiced".
+This is the point of the system: a form has one meaning, however the speaker got there. It follows that **a shifted form never gets a meaning of its own.** *gug* may not be given an idea that its places, rows and columns do not give.
 
 ## The five places
 

@@ -76,6 +76,8 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | y allowed as C2 of CVCVC | the founder: not there, as y marks the edge of an infix | `953563f` |
 | h means being, presence; ħ has no meaning | the founder: h is release, ħ is constriction | `953563f` |
 | Claude's idea to ban long and joined vowels, and shifted last consonants, in roots | the founder: not needed, as a shifted form means the same however it is made | never on a page |
+| only a root's last consonant shifts, and a shift is a grammatical operation (meaning open) | the founder: any consonant of a root shifts. The row keeps its one idea, and the column changes the element. All members are one root. Exact meanings come from case, the grades and stacking | `4f55694` |
+| Claude's proposal for shifts: voice = does it, breath = another is involved, nose = a thing, hardening = fully | the same decision: the grid already gives each column its meaning, and the vowels of the persons already do voice and causative, so these would have been second meanings. The page is removed | `4f55694`, claude-proposals/shifts.md |
 | Gemini's idea: ʔ in place of y after a front vowel | the founder: not now, as trained speakers can hear the difference | in [gemini-proposals](gemini-proposals/sutra-4-ear.md) |
 | ʔ may start a root | the founder: ʔ, ṁ and ḥ are forbidden in a root | this page only |
 

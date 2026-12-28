@@ -246,5 +246,3 @@ A form that ends in r or l is said with ă, and the consonant doubles after a lo
 
 The second is also 0 with every pitch left out, and with ă heard as a full a. The computer checks that words differ. It cannot check that a meaning feels right.
 
-## Still open
-- What the shifts of the root's last consonant do in a noun ([shifts.md](shifts.md)).
