@@ -12,18 +12,20 @@ The founder chose Sanskrit sandhi here. One limit is suggested:
 - **Only when they touch.** In Sanskrit this ṇ can also reach across other sounds. In Aim it does not, or roots in t and roots in ṭ would fall together.
 - The other half of RUKI, s to ṣ, is settled: it is not used ([sutras.md](../sutras.md)).
 
-## Four ways to join two roots
+## Which root of a compound leads? (not accepted)
+**Settled:** two whole roots join in one way, ă and a doubled consonant, whichever comes first ([sutras.md](../sutras.md)). An infix is the only other way to put a root with a root.
 
-| Way | Shape | What tells you | Flavour (accepted 28 December 2026) |
-|---|---|---|---|
-| **compound** | tap + guk = tapăgguk | ă between two roots, and a doubled consonant (decided: [sutras.md](../sutras.md)) | two ideas side by side |
-| **prefix** | tap + ă + ṁ + guk = tapăṅguk | ă, a nasal, then a consonant | the first sets the scene for the second |
-| **suffix** | guk + ă + tap = guṅkăttap | a nasal before the last consonant, then ă and a doubled consonant | the second says what the first is for |
-| **infix** | g(tap)uk = gĭtapyuk | ĭ and y at its ends | the inner root changes one layer of the outer one |
+**Proposal: the last root leads, and the one before it says which kind.**
 
-- **The link** is settled: it is the half-beat ă ([sutras.md](../sutras.md)).
-- **One case is still open** (not accepted). In front of a root that begins with a nasal, ă + ṁ + n sounds like a compound: *kakănnak*. **Proposal: there, and only there, ă is said as a full a:** **kakannak** is kak in front of nak, and **kakănnak** is the compound. `linking_a.py full`: 428,739 words, none with two readings. If ă is heard as a full a, the 1,125 remain.
-- How each kind of compound is read is still to be worked out.
+| Compound | Reads as |
+|---|---|
+| **tapăgguk** | a *guk* of the *tap* kind |
+| **gukăttap** | a *tap* of the *guk* kind |
+
+- **Why the last:** the rest of the word already works so. A prefix sets the scene for what follows. A noun or verb ending also stands on the last root.
+- **English and Sanskrit do the same:** a *houseboat* is a boat, a *boathouse* is a house. In Sanskrit it is the *tatpurusha*\*.
+- **Three roots** need nothing more: each says which kind of the next.
+- **Two ideas side by side,** neither leading, are two words with *and*, **tr̥̀ṭ**.
 
 ## Does the joining nasal have a case of its own? (decided 28 December 2026: way 1)
 **The founder chose way 1.** The rule is now in [sutras.md](../sutras.md), sutra 3. The comparison stays here.

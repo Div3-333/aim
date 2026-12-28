@@ -56,7 +56,7 @@
 - **Willing:** `python3 language/claude-proposals/tests/moods.py`. All 40 vowel forms on ħ, every person after it, with and without a second person, and with prefixes that look like persons (*ti-*, *tu-*): 804,592 words, **0** with two readings, also when ă is heard as a full a.
 - **40 vowel forms x 27 people = 1,080 different subjects.** r̥ and l̥ have five forms each, the other vowels six.
 - **Included:** not, auxiliary, prefix, suffix, infixes in slots 1 and 2, forms without a person, and bare words with one prefix.
-- **Assumed:** an auxiliary is a whole root with a linking a (it is ă since later that day: `linking_a.py`), and a prefix is only CV. If a whole root is also used as a prefix, the two slots look the same.
+- **Assumed:** an auxiliary is a whole root with a linking a, and a prefix is only CV. Later that day the auxiliary left the verb: it is a form without a person, a word of its own.
 - **Not included:** words that are not verbs and have two prefixes. They could look like subject + object.
 - The earlier test of the vowels alone is `prefix_vowels.py`.
 

@@ -24,7 +24,7 @@ The places are decided, and since 28 December 2026 so is what each consonant, vo
 | gender: three | pitch |
 | passive, causative | *adhika* |
 | middle, oneself, each other | *adhika* on the object |
-| motion (towards here, away) | an auxiliary root |
+| motion (towards here, away) | a second verb without a person, in the same sentence |
 | wanting to, strongly, modals, switch reference | the other grades |
 | "having done", "while doing" | h in the person's place, and a vowel on each side of the root |
 | participles | the person, the root with its nasal, and a vowel |

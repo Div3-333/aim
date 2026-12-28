@@ -9,7 +9,7 @@ So wherever one is heard, it is grammar and not part of the idea. These have a j
 
 | Heard | It marks |
 |---|---|
-| ṁ, in the shape of the next sound | a piece in front of the root: a prefix (sutra 3), or a front prefix, subject, object or auxiliary ([verbs.md](verbs.md)) |
+| ṁ, in the shape of the next sound | a piece in front of the root: a prefix (sutra 3), or a front prefix, subject or object ([verbs.md](verbs.md)) |
 | ĭ, or the y it becomes | the edge of an infix (sutra 4); at the end of a noun, a call ([nouns.md](nouns.md)) |
 | h | an empty place: "no object" in a verb, "no person" in a participle; also the edge of an infix where two vowels would meet (sutra 4), and the a of a grade held apart ([verbs.md](verbs.md)) |
 | ħ | willing: let, may, should ([verbs.md](verbs.md), section 8). It is one of the front prefixes too |
@@ -21,7 +21,7 @@ So wherever one is heard, it is grammar and not part of the idea. These have a j
 **Every one of them now has a job** (28 December 2026). h took over from ʔ as the empty place, because ʔ sounded choppy. ḥ marked infixes in earlier forms of sutra 4.
 
 ## The half-beat ă (decided 28 December 2026)
-*ă closes every word that ends in a consonant, and links a whole root to whatever follows it.*
+*ă closes every word that ends in a consonant, and joins two whole roots.*
 *A joining ă doubles the consonant after it. A closing ă doubles the consonant before it, but only if the last syllable is heavy.*
 
 **A last syllable is heavy if its vowel is**
@@ -123,19 +123,8 @@ The end of the word tells them apart: a root ends in a consonant, a suffix in a 
 
 - **Why:** without a join, *kantak* could be kan + tak, or the prefix *ka-* on the root tak. ă is forbidden in a root, so between two roots it can only be a join.
 - One rule for every compound, and no two different consonants ever crash together.
-
-## Whole roots as a prefix, auxiliary or suffix (28 December 2026)
-*A whole root is linked with ă, in front and behind.* The founder: the same half beat as in a compound, as it is only there so that the word can be said.
-
-| Place | Pieces | Word | What tells you |
-|---|---|---|---|
-| **compound** | tap + ă + guk | **tapăgguk** | ă, and a doubled consonant |
-| **in front**, prefix or auxiliary | tap + ă + ṁ + guk | **tapăṅguk** | ă, then ṁ |
-| **behind**, suffix | guṅk + ă + tap | **guṅkăttap** | a nasal in the first root, then ă and a doubled consonant |
-
-- **Why it is needed:** ṁ needs a vowel in front of it, and *tapṁguk* cannot be said.
-- **A whole root behind ends in a consonant,** where a short suffix ends in a vowel. Nothing is lost: ă shows that a root ended before it, so *guṅkăttap* cannot be *gu-* on another root.
-- **Tested** ([linking_a.py](claude-proposals/tests/linking_a.py)): 427,614 words. The only double readings are 1,125 in one case: **a root in front of a root that begins with a nasal.** ṁ + n is *nn*, and so is a doubled n: *kakănnak* is both kak in front of nak and the compound. A cure is proposed in [joining.md](claude-proposals/joining.md).
+- **It is the only way to join two whole roots** (the founder, 28 December 2026). A root put in front of another, or behind it, is a compound: **tapăgguk** or **gukăttap**. Prefixes and suffixes are the short pieces that are not whole roots. An infix stays a thing of its own (sutra 4).
+- **Tested** ([compounds.py](claude-proposals/tests/compounds.py)): two and three roots, with prefixes, suffixes, nouns, describers, hollow roots and verbs: 2,132,837 words, none with two readings, also when ă is heard as a full a.
 
 ## Roots that end in a holder or a hiss (decided 27 December 2026)
 *They keep their sound and add n after it, before a suffix. The n becomes ṇ after r and ṣ, as in Sanskrit. s stays s.*
@@ -164,11 +153,11 @@ The end of the word tells them apart: a root ends in a consonant, a suffix in a 
 
 ### What it may be
 - It may start with a consonant or a vowel: CVC or VCV, up to CVCVC or VCVCV.
-- It may itself be a root. Roots can be joined by compounding, prefixing, suffixing and infixing, and each way adds its own flavour (accepted 28 December 2026):
+- It may itself be a root. A root can be put with a root by compounding or infixing. Prefixes and suffixes are short pieces. Each way adds its own flavour (accepted 28 December 2026):
 
 | Way | Flavour |
 |---|---|
-| compound | two ideas side by side |
+| compound | two whole ideas in one word |
 | prefix | the first sets the scene for the second |
 | suffix | the second says what the first is for |
 | infix | the inner root changes one layer of the outer one |

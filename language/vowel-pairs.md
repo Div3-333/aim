@@ -39,7 +39,7 @@ Middle ("for myself") then mirrors *ati* ("for someone else").
 | **reflexive** | kûṁhaūṅguk | I heat myself |
 | **each other** | kûnta̱ūṅguk | she and I heat each other: reflexive, with a real person as the object |
 
-**Each other** then needs no word of its own, and the auxiliary is left for motion and the like.
+**Each other** then needs no word of its own, and an auxiliary, a second verb without a person ([verbs.md](verbs.md), section 10), is left for motion and the like.
 
 **Stems mix:** kâūṁhaūṅguk, I have myself heated (causative + reflexive). kū̂ṁhaūṅguk, I want to heat myself (desiderative + reflexive).
 
@@ -109,6 +109,6 @@ So nothing is special about these forms: *tâkanta*, he who did; *hakanta*, havi
 |---|---|---|
 | participles: every person form with every last vowel, 7 roots, against nouns, verbs, suffixes and forms without a person | 412,489 | **0** |
 | verbs: every subject form with every object vowel, one root, a quarter of the object persons | 369,684 | **0** |
-| no person: h with every pair of vowels, 8 roots, also with a prefix or auxiliary, against everything else | 282,248 | **0** |
+| no person: h with every pair of vowels, 8 roots, also with a prefix, or an auxiliary inside the word as it was then, against everything else | 282,248 | **0** |
 
 All three are also 0 when ă is heard as a full a. The test checks that words differ. It cannot check that the meanings feel right.

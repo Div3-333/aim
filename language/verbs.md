@@ -4,7 +4,7 @@
 
 ## 1. The shape
 
-**(front prefixes) - subject - object - (extra persons) - (auxiliary) - (prefix) - ro(infix)ot - (suffix)**
+**(front prefixes) - subject - object - (extra persons) - (prefix) - ro(infix)ot - (suffix)**
 
 | Slot | Shape | Must it be filled? |
 |---|---|---|
@@ -12,12 +12,12 @@
 | **subject** | consonant + vowel | **always**. An empty subject is not allowed. For let, may and should it is *ħi-* (section 8) |
 | **object** | consonant + vowel | **always**. With no object, its consonant is h |
 | **extra persons** | as the subject and object | optional, for poetry or emphasis (section 12) |
-| **auxiliary** | a root | optional, one at a time |
 | **prefix** | as in sutra 3 | optional |
 | **root** | CVC or CVCVC, with infixes (sutra 4) | always. **Its vowels are never touched** here. A root in a person's place is different (section 12) |
 | **suffix** | as in sutra 2; it ends in a vowel | optional |
 
 - Each piece in front of the root is joined with ṁ (sutra 3), which takes the shape of the sound after it. Only the feeling prefix ends in ḥ and takes no ṁ (section 9).
+- **An auxiliary is not part of the verb.** It is a form without a person, a word of its own in the same sentence (section 10).
 - **The person stands in front of the root** (27 December 2026). A prefix leaves the root whole.
 - A suffix keeps the last consonant too, since the second form of sutra 2: *guk* + *-a* = *guṅka*, *gug* + *-a* = *guṅga*.
 
@@ -120,7 +120,7 @@ Aim has grammatical tone, with the pitches of the Veda. **A person's vowel falls
 | **masculine** | *dirgha svarita* | the long fall | â | **tû** |
 | **feminine** | *anudatta* | low | a̱ | **tu̱** |
 | **neuter** | *svarita* | the fall | à | **tù** |
-| **everything without gender** | *udatta* | raised | not marked | roots, prefixes, auxiliaries, suffixes, h of "no object" |
+| **everything without gender** | *udatta* | raised | not marked | roots, prefixes, suffixes, h of "no object" |
 
 - All six rows and all four columns take gender, so "I" can be masculine, feminine or neuter.
 - **Gender may be left out** (28 December 2026), in verbs and in nouns, and in hollow roots, but not in describers (section 10) or extra persons (section 12), nor in pronouns ([pronouns.md](pronouns.md)). The vowel is then raised, like everything without gender: *kuntuṅguk*, I heat him, her or it.
@@ -247,7 +247,7 @@ One vowel holds one grade. To say two things, such as "wants to" and passive, **
 | **middle** | *adhika* with the long a, on the object: **kûṁhāuṅguk**, I heat for my own good |
 | **reflexive** | *adhika* with the long vowel, on the object: **kûṁhaūṅguk**, I heat myself |
 | **each other** | the reflexive, with a real person as the object: **kûnta̱ūṅguk**, she and I heat each other |
-| **motion and others** | one auxiliary root in the auxiliary slot |
+| **motion and others** | a second verb without a person, beside this one (section 10) |
 
 **Who did it, in a passive** (28 December 2026). The place that the object left is free, so the doer can take it:
 
@@ -384,8 +384,20 @@ The two vowels show tense and stem as in any verb. The same vowel twice is the p
 - **No ṁ after h here.** With ṁ it would be the object of a whole verb.
 - **A whole verb still needs a subject.** h in the person's place makes a form without a person, never a sentence. **Such a form always leans on a whole verb in the same sentence** (the founder, 28 December 2026): *having heated it, he goes*.
 - The rule is the founder's. The English meanings are Claude's glosses of it.
-- Not, auxiliary, prefix and suffix still work.
+- Not, prefix and suffix still work.
 - **Copying a syllable has no job now.** It made these forms until this rule, and is free for something else. *kakat* is an ordinary root.
+
+### Auxiliaries: a second verb without a person
+**An auxiliary never joins the main verb. It is a form without a person, in the same sentence** (the founder, 28 December 2026). *gam* stands in for "go" and *guk* for "heat":
+
+| Sentence | Meaning |
+|---|---|
+| **hugammu kûntu̱ṅguk** | going, I (m.) heat her: I heat her on the way |
+| **hagamma kûntu̱ṅguk** | having gone, I heat her |
+| **higammi kûntu̱ṅguk** | about to go, or in order to go, I heat her |
+
+- **Nothing new is needed.** Its two vowels say when, and which voice and stem, as in the table above. The main verb holds the persons.
+- **Any root can be one,** so there is no list of auxiliaries to learn. More than one may stand in a sentence.
 
 ### Describers: adjectives and participles
 **These belong to the higher register.** Everyday speech uses a noun as an adjective or adverb instead ([nouns.md](nouns.md)).
@@ -417,7 +429,7 @@ The two vowels show tense and stem as in any verb. The same vowel twice is the p
 - **The person's vowel is the subject's vowel, and the last vowel is the object's** (28 December 2026). So a describer has every tense and stem that a verb has: *tâguṅkl̥*, he who had heated; *tâguṅkahā*, he who heated himself ([vowel-pairs.md](vowel-pairs.md), section 4).
 
 ## 11. Built step by step
-The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix *pa-*.
+The root *guk* is only a stand-in, and so is the prefix *pa-*.
 
 | Who and what | Pieces | Word |
 |---|---|---|
@@ -426,12 +438,10 @@ The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix
 | the same, not | ʕa + ṁ + kû + ṁ + tu̱ + ṁ + guk | **ʕaṅkûntu̱ṅguk** |
 | I (m.), no object | kû + ṁ + hu + ṁ + guk | **kûṁhuṅguk** |
 | you two (f.), them (n.) | chu̱ + ṁ + dù + ṁ + guk | **chu̱ndùṅguk** |
-| the same, with an auxiliary and a prefix | chu̱ + ṁ + dù + ṁ + gamă + ṁ + pa + ṁ + guk | **chu̱ndùṅgamămpaṅguk** |
+| the same, with a prefix | chu̱ + ṁ + dù + ṁ + pa + ṁ + guk | **chu̱ndùmpaṅguk** |
 | she, passive, no object | tā̱u + ṁ + hu + ṁ + guk | **tā̱uṁhuṅguk** |
 | no person | ha + guk + a | **haguṅka** |
 | a describer, for him | tâ + guk + a | **tâguṅka** |
-
-*gamă* is *gam* with the half-beat ă, so that ṁ has a vowel to stand on ([sutras.md](sutras.md)).
 
 ## 12. Extra persons, and roots as persons (28 December 2026)
 **For poetry and emphasis.** Plain speech keeps to a subject and an object, and puts the rest in nouns.
@@ -485,9 +495,7 @@ a and u are not used, because the doer and the one it is done to have their own 
 - **Tested** ([hollow_middle.py](claude-proposals/tests/hollow_middle.py)): 34 roots, 24 persons and 42 vowel forms give 34,272 hollow forms, all different. In 7,550,720 words, with long roots that look the same (*gatak, gutuk*), none has two readings. With every pitch left out, none of 7,339,040.
 
 ## 13. Still open
-- The sounds of the auxiliary roots.
-
-Proposals for these, and problems found in testing, are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
+Nothing in the verb itself. Problems found in testing are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
 
 How other languages build a verb: [verb-templates.md](verb-templates.md).
 

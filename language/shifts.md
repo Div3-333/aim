@@ -45,7 +45,7 @@ This is the grid of [alphabet.md](alphabet.md), read downwards. The p row is a l
 |---|---|
 | case, and new nouns, adjectives, adverbs | the noun's ending: colour and grade ([nouns.md](nouns.md)) |
 | time, voice, wanting, being able | the vowels of the subject and object ([verbs.md](verbs.md)) |
-| more ideas | stacking: prefix, suffix, infix, compound ([sutras.md](sutras.md)) |
+| more ideas | stacking: compound, prefix, suffix, infix ([sutras.md](sutras.md)) |
 
 **In a person the column counts:** one, two, many, all. Persons and roots stand in different places, so the two never meet. In a hollow root the person stands in the middle, and the root's own consonants stay free to shift ([verbs.md](verbs.md), section 12).
 

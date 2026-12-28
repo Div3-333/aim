@@ -245,17 +245,17 @@ The fifth is for deep compression: a whole teaching in a few words.
 More: [roots](language/roots.md), [shifts](language/shifts.md), [sets](language/sets.md).
 
 ## 5. New words from roots
-**There are four ways to add to a root. Any whole root can be the piece that is added.**
+**There are four ways to add to a root.** Two whole roots join in one way only, whichever stands first. Short pieces go in front or behind, and an infix goes inside.
 
 | | How it joins | Example | What it adds |
 |---|---|---|---|
-| **compound** | root + **ă** + root, and the next consonant doubles | tap + guk = **tapăgguk** | two ideas side by side |
-| **prefix** (sutra 3) | prefix + **ṁ** + root | sa + guk = **saṅguk** | the first sets the scene |
-| **suffix** (sutra 2) | **a nasal** before the root's last consonant, then the suffix | guk + ati = **guṅkati** | the second says what it is for |
+| **compound** | root + **ă** + root, and the next consonant doubles | tap + guk = **tapăgguk**; guk + tap = **gukăttap** | a second whole idea |
+| **prefix**, a short piece (sutra 3) | prefix + **ṁ** + root | sa + guk = **saṅguk** | the first sets the scene |
+| **suffix**, a short piece (sutra 2) | **a nasal** before the root's last consonant, then the suffix | guk + ati = **guṅkati** | the second says what it is for |
 | **infix** (sutra 4) | inside, with **ĭ** at each end | tap in guk = **gĭtapyuk** | one layer is changed from inside |
 
 - **A suffix always ends in a vowel, and a root in a consonant.** That tells the two nasals apart: *guṅkat* is *gu-* + kat, and *guṅkati* is guk + *-ati*. Both at once: *saṅguṅkati*.
-- **A whole root as the piece** ends in a consonant, so it is linked with the half-beat ă, as in a compound. In front: tap + ă + ṁ + guk = **tapăṅguk**. Behind: guṅk + ă + tap = **guṅkăttap**, where ă doubles the next consonant as always. The nasal tells it from the compound *gukăttap*.
+- **A whole root is never a prefix or a suffix.** Putting it in front or behind is compounding, and the order shows in the word: *tapăgguk* or *gukăttap*.
 - **A root that ends in a nasal** takes one too: kan + a = *kanna*. Alone it is said *kană*.
 - **A root that ends in a holder or a hiss** takes n after it: *kalna, kasna, karṇa, kaṣṇa*. s stays s.
 
@@ -452,7 +452,7 @@ More: [nouns](language/nouns.md), [the pronoun machine](language/pronouns.md), [
 ---
 
 ## 8. The verb
-**(front prefixes) - subject - object - (extra persons) - (auxiliary) - (prefix) - root, with any infix - (suffix)**
+**(front prefixes) - subject - object - (extra persons) - (prefix) - root, with any infix - (suffix)**
 
 **Only the subject, the object and the root must be there.** Every piece in front of the root is joined with ṁ, except a feeling, which has ḥ. The root itself never changes.
 
@@ -519,7 +519,7 @@ For an "if" that is not real, both verbs take ĕ: *if he would come, I would see
 | **Each happens at the time of its own colour** | **tā̂nti̱ṅguk**, he wanted to heat her, and it had not happened yet; **tā̂ntl̥̱ṅguk**, he wanted to have heated her |
 
 ### The optional pieces
-- **An auxiliary** is a root between the persons and the main root, one at a time. It is for motion and the like. None is chosen yet.
+- **An auxiliary is not a piece of the verb.** It is a second verb without a person (section 10), as a word of its own in the same sentence. If *gam* were "go": **hugammu kûntu̱ṅguk**, going, I heat her; **hagamma kûntu̱ṅguk**, having gone, I heat her. Any root can do it, so there is no list.
 - **A prefix, suffix or infix** (section 5) stays on the root.
 
 ### For poetry
@@ -674,14 +674,13 @@ A describer goes with the doer, unless it is passive. It belongs to the higher r
 | **ă** | nothing: it helps the voice |
 
 ### Every affix, by its place
-**The grammar pieces are all settled. The pieces that make new words are not chosen yet:** any root can be one, so they come with the roots.
+**The grammar pieces are all settled. The pieces that make new words are not chosen yet:** any root can be an infix, but prefixes and suffixes are short pieces of their own. They come with the roots.
 
 | Place | Affix | What there is | Section |
 |---|---|---|---|
 | **in front of everything** | front prefix | 7 consonants x 7 vowels x 6 grade forms = 294 | 9 |
 | **in front of the root** | subject and object | 24 person consonants, 6 rows x 4 columns, and h for lack of person; each with 7 vowels x 6 grade forms and a pitch | 6, 8 |
 | | extra persons, hollow roots | the same persons with a case vowel; any CVC root, with a person in place of its vowel | 8 |
-| | auxiliary | its place only: **none chosen** | 8 |
 | | prefix that makes a word | + ṁ: **none chosen** | 5 |
 | **inside the root** | infix | four slots, marked with ĭ, y or h: **none chosen** | 5 |
 | **behind the root** | noun ending | ŭ + person: 7 cases x 6 grade forms; ŭ for no case; ĭ for a call | 7 |
@@ -712,6 +711,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **and; or; even; only** | **tr̥̀ṭ**; **phŏ̀ṭ**, **bŏ̀ṭ**; **tàut**; **ʕantā̀ut** | 7 |
 | **aorist** | r̥, r̥ | 8 |
 | **applicative, for someone** | *ati* on the object | 8 |
+| **auxiliary verb** | a second verb without a person, beside the main one | 8, 10 |
 | **because; so that; and so** | ʔa-; ʔi-; ʔu-; between two clauses, a pronoun in ĕ or i | 9, 7 |
 | **benedictive, blessing** | ħŏ- | 9 |
 | **case on a case** | v + ŭ + person | 7 |
@@ -788,9 +788,9 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **persons, nouns, tenses, voices** | all | none |
 | **pronouns, particles, clauses** | all | none |
 | **front prefixes** | all 294 | none |
-| **auxiliaries** | their place | which roots |
+| **auxiliaries** | a verb without a person, in the same sentence; any root | none |
 | **prefixes, suffixes and infixes that make words** | how they join | which ones: they come with the roots |
-| **whole roots as prefix, suffix or auxiliary** | that they can, linked with ă | one case: in front of a root that begins with a nasal, it sounds like a compound |
+| **compounds** | one way to join any two roots, ă and a doubled consonant | which of the two roots leads the meaning |
 
 - **Free for new work:** copying a syllable, doubling a root's last consonant, and the nasals in a person's place.
 - **Tested by computer,** with small sets of sounds: words built by these rules do not have two readings. **Not tested yet:** people's ears.
