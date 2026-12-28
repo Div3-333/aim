@@ -149,7 +149,7 @@ A form that ends in r or l is said with ă, and the consonant doubles after a lo
 
 **The group stands in l̥** (the founder, 28 December 2026): the hottest one stands out *among* them.
 
-**Not decided yet:** how to say *as hot as*. The proposal is [similes.md](claude-proposals/similes.md).
+**Not decided yet:** how to say *as hot as*. The proposal is [noun-grades.md](claude-proposals/noun-grades.md).
 
 ## 7. Endings on endings: v
 **noun, adjective or adverb + v + ŭ + person**
@@ -204,5 +204,5 @@ A form that ends in r or l is said with ă, and the consonant doubles after a lo
 The second is also 0 with every pitch left out, and with ă heard as a full a. The computer checks that words differ. It cannot check that a meaning feels right.
 
 ## Still open
-- *As ... as* (section 6), and a better use for degree on the five noun vowels: the founder finds "more of a heater" of little use. One proposal answers both: [similes.md](claude-proposals/similes.md).
+- *As ... as* (section 6), and a better use for degree on the five noun vowels: the founder finds "more of a heater" of little use. One proposal answers both: [noun-grades.md](claude-proposals/noun-grades.md).
 - What the shifts of the root's last consonant do in a noun ([shifts.md](shifts.md)).
