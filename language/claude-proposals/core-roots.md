@@ -2,10 +2,12 @@
 
 **Decided by the founder, 28 December 2026:** the 13 x 13 = 169 short pure roots are the core lexis of Aim, and should cover **90% of literature**.
 
-**Everything below is Claude's proposal, not accepted yet:** the rule, the plain words, and the way of counting.
+**Accepted the same day: C1-C2 is a C1 of C2,** in CVC ([roots.md](../roots.md)).
+
+**Still Claude's proposal:** the plain words for each root, and the way of counting.
 
 ## One rule gives all 169
-**X-Y is an X of Y.** The first consonant says what it is. The second says what it is about. Nobody learns 169 meanings: whoever knows the 13 consonants can work out every one.
+**C1-C2 is a C1 of C2.** The first consonant says what it is. The second says what it is about. Nobody learns 169 meanings: whoever knows the 13 consonants can work out every one.
 
 | Consonant | First: it is | Second: it is about |
 |---|---|---|
@@ -311,6 +313,5 @@ So one root must do the work of about 15 to 50 words. A root of two stops has 40
 **What had no root:** numbers (3 words), *middle, near, right-hand* (3), kinds of animal such as wolf, boar and tortoise (3), dirt (2), the moon under two of its names (2), *allow, cough, of Sindhu*, and one word that Claude could not place.
 
 ## To settle
-1. **Is "X of Y" the rule?**
-2. **What counts as covered?** Proposed: one core root or two, with operations and grammar. Names are left out.
-3. **Hard shapes come back.** 46 of the 169 have a shape that was cut from the easy list: they end in y or w (26), or have r or l (4) or c ś ṣ s (16) at both ends. Voice softens some: *yay* becomes *yaḻ*.
+1. **What counts as covered?** Proposed: one core root or two, with operations and grammar. Names are left out.
+2. **Hard shapes come back.** 46 of the 169 have a shape that was cut from the easy list: they end in y or w (26), or have r or l (4) or c ś ṣ s (16) at both ends. Voice softens some: *yay* becomes *yaḻ*.

@@ -61,6 +61,7 @@
 **One rule for all seven vowels:** *guna* makes a new word, and every other grade measures the tie. On a noun, a u i stay nouns in the higher grades (a strong heater), because a noun has a root that can be done more or less strongly. A pronoun has none, so only its tie can be measured (accepted 28 December 2026).
 
 ## 4. Slot 3, the last consonant: whose side X is on
+**This is the demonstrative: how far, measured from people.** From near to far: k by me, c by you, t over there, ṯ further off.
 
 | Side | X is a thing: where it is | X is a clause: where it is in the talk |
 |---|---|---|
@@ -172,6 +173,6 @@ For example **tĕ̀ṭ tûntu̱ṅguk, kûntùṅkat**: because he heats her, I 
 The program gives the literal meaning. Which English word is nearest is a matter of translation, not of Aim.
 
 ## Still open
-- The last consonant could shift too, such as g for "at our side". It has no meaning yet.
+- **The column of the last consonant.** Its row is in use: it is the demonstrative, whose side X is on, and so how far. Only the plain column is used today. A proposal for the others is in [claude-proposals/general.md](claude-proposals/general.md).
 
 \* General knowledge; still needs a cited source.

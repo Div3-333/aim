@@ -394,6 +394,27 @@ w has no partner, so nothing works on it.
 
 So **guk** is the pure root k-k, with voice on the first consonant and u in the gap. A root with its vowels in is a noun. It is what the formulas call a root: CVC from C-C, and CVCVC from C-C-C. Most are short, and the long ones are for special purposes.
 
+### Reading a short root: C1 of C2
+**C1-C2 is a C1 of C2.** The first consonant says what it is, and the second what it is about:
+
+| Consonant | As C1: it is | As C2: of |
+|---|---|---|
+| **k** | a thing | matter |
+| **c** | a quality | quality |
+| **ṭ** | a doing | doing |
+| **t** | a sensing | sensing |
+| **p** | a mind | mind |
+| **ṯ** | a memory | memory |
+| **y** | a movement | moving |
+| **r** | a change | changing |
+| **l** | a hold | holding |
+| **w** | a flow | flowing |
+| **ś** | a veil | hiding |
+| **ṣ** | a knowing | knowing |
+| **s** | an order | order |
+
+So **k-y** is a thing of moving, an animal, and **y-k** is a movement of matter, walking. In a compound it is the other way round: there the last root leads.
+
 ### The vowel in a root: how the idea is there
 **The consonants say what, and the vowel says how.** It is the same colour and grade as everywhere (sections 2.4 and 2.5).
 
@@ -678,7 +699,7 @@ More: [compounds](language/compounds.md).
 | **grade** | *guna*: a new word. Higher: how much of the tie (3.2, 3.3) |
 | **last consonant** | whose side X is on |
 
-**The side**
+**The side: this, that, yonder.** The row of the last consonant points, from near to far: k, c, t, ṯ.
 
 | Last consonant | k | c | t | ṭ | p | ṯ |
 |---|---|---|---|---|---|---|
@@ -1118,7 +1139,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 
 | Piece | Settled | Open |
 |---|---|---|
-| **roots** | pure roots and their operations, layers, sets | the meaning of each pure root. For the 169 there is a [proposal](language/claude-proposals/core-roots.md) |
+| **roots** | pure roots and their operations, layers, sets | the nearest words for each of the 169: a [proposal](language/claude-proposals/core-roots.md) |
 | **sounds** | all 72, what they mean, and how they meet | none |
 | **persons, nouns, tenses, voices** | all | none |
 | **pronouns, particles, clauses** | all | none |
@@ -1127,7 +1148,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **prefixes, suffixes and infixes that make words** | how they join | which ones: they come with the roots |
 | **compounds** | one way to join any two roots; the last one leads; the vowel between says the tie | none |
 
-- **Free for new work:** copying a syllable, doubling a root's last consonant, the nasals in a person's place, and a shift of the last consonant of a pronoun.
+- **Free for new work:** copying a syllable, doubling a root's last consonant, the nasals in a person's place, and the **column** of a pronoun's last consonant. Its **row** is in use: it is the demonstrative, whose side X is on, and so how far (section 10).
 - **Waiting for roots:** number words, and so compounds such as *three-footed*.
 - **Tested by computer,** with small sets of sounds: words built by these rules do not have two readings. **Not tested yet:** an infix inside one root of a compound, and people's ears.
 

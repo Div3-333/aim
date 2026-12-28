@@ -25,7 +25,30 @@
 - **To take apart:** take out the vowels, then move each stop back to column 1, and each partner back to its plain sound. guk, g-k, k-k. There is only ever one answer.
 - **No word changed its form.** Only what counts as the root did: *guk* and *kik* were two roots, and are now two forms of k-k.
 
-**The core.** The 13 x 13 = **169 short pure roots are the core lexis of Aim** (the founder, 28 December 2026). The aim is that they cover 90% of literature. Meanings for them are a proposal: [claude-proposals/core-roots.md](claude-proposals/core-roots.md).
+**How a short root is read: C1-C2 is a C1 of C2** (accepted by the founder, 28 December 2026, for CVC). The first consonant says what it is, and the second what it is about.
+
+| Consonant | As C1: it is | As C2: of |
+|---|---|---|
+| **k** | a thing | matter |
+| **c** | a quality | quality |
+| **ṭ** | a doing | doing |
+| **t** | a sensing | sensing |
+| **p** | a mind | mind |
+| **ṯ** | a memory | memory |
+| **y** | a movement | moving |
+| **r** | a change | changing |
+| **l** | a hold | holding |
+| **w** | a flow | flowing |
+| **ś** | a veil | hiding |
+| **ṣ** | a knowing | knowing |
+| **s** | an order | order |
+
+- **k-y** is a thing of moving, an animal. **y-k** is a movement of matter, walking.
+- **It fits the layers:** C1 is the body, and C2 is how the mind takes it.
+- **In a compound it is the other way round:** there the last root leads. Inside a root C1 leads, as it also chooses the set.
+- **Long roots** are not decided yet.
+
+**The core.** The 13 x 13 = **169 short pure roots are the core lexis of Aim** (the founder, 28 December 2026). The aim is that they cover 90% of literature. The nearest words for each are a proposal: [claude-proposals/core-roots.md](claude-proposals/core-roots.md).
 
 **Two words for two things.** The **pure root** is k-k. A **root** on the other pages is the form with its operations done, CVC or CVCVC, which the grammar builds on.
 
