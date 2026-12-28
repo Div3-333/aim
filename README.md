@@ -107,12 +107,12 @@ These rules hold everywhere in the language, and most are Sanskrit's.
 | k kh g gh | ṅ | x, before k kh | ax, ix |
 | c ch j jh | ñ | ś, before c ch | aś, iś |
 | ṭ ṭh ḍ ḍh | ṇ | ṣ, before ṭ ṭh | aṣ, iṣ |
-| the gum row | ṉ | not settled | |
+| the gum row | ṉ | s, made at the gum | |
 | t th d dh | n | s, before t th | as, is |
 | p ph b bh | m | f, before p ph | af, if |
 | q ʔ ħ | ṁ | ħ | aħ, iħ |
-| a hiss: ś ṣ s | ṁ | not settled | |
-| any voiced sound, or h | its row, as above; ṁ before a holder, h, γ ġ ʕ | r, but short a + ḥ is **o** | o, ir |
+| a hiss: ś ṣ s | ṁ | the same hiss | |
+| any voiced sound, or h | its row, as above; ṁ before a holder, h, γ ġ ʕ | r; but aḥ is **o**, and āḥ loses ḥ (before h it is *ār*) | o, ir |
 | a vowel | m | | |
 
 *x* is the Semitic kh. *x* and *f* are shapes of ḥ, not letters.
@@ -291,6 +291,7 @@ More: [the sutras](language/sutras.md).
 | à, fall | neuter | many: **tûndhùṅguk**, he heats the others |
 | a, unmarked | not said | not said: **tûndhuṅguk** |
 
+- **The other has two genders of its own: living and not living.** Plain is living. A nasal in front is not living: *guṅkŭdhâ*, *guṅkŭndhâ*; **tûndhûṅguk**, he heats the other one; **tûnndhûṅguk**, he heats the other thing; **tûmmbhûṅguk**, he heats something else.
 - **The other** is the second of two in the story. Name each once, with t on the first noun and dh on the second (*guṅkŭtâ, guṅkŭdhû*). After that the verb is enough. A third needs a noun. *gh* is the other of us, and *jh* the other of you.
 - **Who** links two sentences: **ṭûntu̱ṅguk**, who heats her; **kûṇṭûṅguk**, whom I heat. With *qa-* in front it asks: **qaṇṭûntu̱ṅguk**, who heats her?
 - **Someone** is "any" after not, if or a question: **pûntu̱ṅguk**, someone heats her; **ʕampûntu̱ṅguk**, no one heats her. In neuter it is "something": **tûmpùṅguk**, he heats something.
@@ -319,7 +320,7 @@ One ending says it all: the consonant is the number, the pitch the gender, and t
 
 - **Number:** *guṅkŭta* one, *guṅkŭtha* two, *guṅkŭda* many.
 - **Every person works:** *guṅkŭkâ*, I, the heat; *guṅkŭṭâ*, which heat; *guṅkŭpâ*, some heat, any heat; *guṅkŭbhâ*, some other heat.
-- **The other:** *guṅkŭdhâ*, the other heat; *guṅkŭdha̱*, the other two; *guṅkŭdhà*, the others.
+- **The other:** *guṅkŭdhâ*, the other heat; *guṅkŭdha̱*, the other two; *guṅkŭdhà*, the others. Not living: *guṅkŭndhâ*.
 
 ### Adjectives and adverbs
 **An adjective is "of" in a higher grade. An adverb is "with" in a higher grade.** So *guṅkŭtŏ*, of heat, becomes *guṅkŭto*, hot.
@@ -458,7 +459,7 @@ The grade works as everywhere, here with *qa-*, is it so?
 | aḥ + gû | **ogûntu̱ṅguk**, how we heat her! |
 | r̥ḥ + tû | **r̥stûntu̱ṅguk**, oh, he heats her! |
 
-- **So a word that opens with a vowel is a feeling.** Only *aiṁ* and *auṁ* also begin so.
+- **So a word that opens with a vowel is a feeling.** Only *aiṁ* and *auṁ* also begin so. Two feelings open with r and l: *rāḥ-* and *lāḥ-*, r̥ and l̥ said to someone close.
 - It says that there is a feeling and which way it points, not whether it is glad or sad.
 - A feeling is said once in a word.
 
@@ -615,7 +616,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | Piece | Settled | Open |
 |---|---|---|
 | **roots** | shape, layers, sets | every real root; what shifting the last consonant means |
-| **sounds** | all 72, and how they meet | the meaning in a root of the gum row, the partners, ĕ and ŏ; ḥ before the gum row and before a hiss |
+| **sounds** | all 72, and how they meet | the meaning in a root of the gum row, the partners, ĕ and ŏ |
 | **persons, nouns, tenses, voices** | all | the grades of a, i, u, l̥ and ĕ as cases |
 | **front prefixes** | all 294 | none |
 | **auxiliaries** | their place | which roots |

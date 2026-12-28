@@ -54,7 +54,18 @@ The first three columns are unvoiced, breathed and voiced. The fourth is voiced 
 | fall, à | neuter | **many**: tûndhùṅguk, he heats the others |
 | raised, unmarked | gender not said | number not said: tûndhuṅguk |
 
-- **So "the other" shows no gender in the verb.** Its noun, named earlier, does. *Someone else* and *something else* are one form.
+- **Its gender is living or not living** (the founder, 28 December 2026). Masculine, feminine and neuter need the pitch, which is busy with number. So the other has two genders only: **plain is living (animate), and a nasal in front of the consonant is not living (inanimate).**
+
+| | Living | Not living |
+|---|---|---|
+| on a noun | guṅkŭdhâ | **guṅkŭndhâ** |
+| as the subject | dhûntûṅguk, the other one heats him | **ndhûntûṅguk**, the other thing heats him |
+| as the object | tûndhûṅguk, he heats the other one | **tûnndhûṅguk**, he heats the other thing |
+| in a describer | dhâguṅka, the other one, who heated | **ndhâguṅka**, the other thing, which heated |
+| someone, something else | tûmbhûṅguk | **tûmmbhûṅguk** |
+
+- **It works in all five rows:** ṅgh, ñjh, ndh, ṇḍh, mbh. As the object it follows ṁ, so the nasal is heard long: *ndh* living, *nndh* not living. Sinhala keeps a short and a long nasal before a stop apart in the same way\*.
+- **Tested:** 5.8 million verbs and 2.9 million nouns and describers, none with two readings, also with every pitch left out.
 - **gh and jh** are the other of us, and the other of you (Claude's reading): *cûñjhûṅguk*, you heat the other one of you.
 - **It works with *ati*.** *Ati* on the subject warns that the next verb has a new subject, and the fourth column says who that is.
 - The founder chose a column. ChatGPT had proposed a row ([person-rows.md](chatgpt-proposals/person-rows.md)).
@@ -80,7 +91,7 @@ The first three columns are unvoiced, breathed and voiced. The fourth is voiced 
 | **ʕampûntu̱ṅguk** | no one heats her (not + anyone) |
 
 - **"Some" and "any" are one form.** After *not*, *if* or a question it is "any", as nothing definite is meant.
-- Neuter pitch is "something", the other two are "someone". (*bh*, someone or something else, shows number instead.)
+- Neuter pitch is "something", the other two are "someone". (For someone else, *bh* is living and *mbh* is not.)
 - p is a person of unknown name. h is no one at all.
 
 ### Respect: the plural for one person (28 December 2026)

@@ -132,6 +132,8 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | "the other one" does not show number; its pitch is gender | the founder: its pitch is number, because its consonant cannot say it | `4714391` |
 | royal and divine favour has a suffix | *ati* on *ʔa-* already says it | `4714391` |
 | the feeling prefix is ḥ + vowel + ṁ (*ḥantûntu̱ṅguk*) | the founder: at the start of a word ḥ sounds like h. It is now vowel + ḥ, with no ṁ (*astûntu̱ṅguk*) | `324f270` |
+| āḥ before a voiced sound is ār (*ārgûntu̱ṅguk*); ḥ before a hiss and the gum row is open | the founder: the same visarga sandhi as Sanskrit. āḥ loses ḥ (*āgûntu̱ṅguk*), a hiss is the same hiss. Before h, r is kept, because losing it gave 298 test words two readings | `d3b4f84` |
+| "the other" shows number only, and its gender nowhere | the founder: it is living or not living. Plain is living, and a nasal before the consonant is not living (*guṅkŭdhâ*, *guṅkŭndhâ*) | `d3b4f84` |
 | **current** | | see [verbs.md](verbs.md) |
 
 ## Settled on 28 December 2026, after a full reread

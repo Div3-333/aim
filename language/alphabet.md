@@ -34,11 +34,11 @@ Aim has grammatical tone. The vowel of a person falls or is low: *dirgha svarita
 
 | Row | 1 earth | 2 water | 3 fire | 4 air | 5 space | ḥ before it | ṁ before it |
 |---|---|---|---|---|---|---|---|
-| **deep** | **ʔ** | **q क़** | **γ** | **ġ** | **ʕ** | ħ | not set |
+| **deep** | **ʔ** | **q क़** | **γ** | **ġ** | **ʕ** | ħ | ṁ |
 | k, from a: things | k क solid | kh ख liquid | g ग heat | gh घ wind | ṅ ङ space | **x**, Semitic kh | ṅ |
 | c, from i: qualities | c च a smell | ch छ a taste | j ज a form | jh झ a texture | ñ ञ a sound | ś | ñ |
 | ṭ, from r̥: doing | ṭ ट bring forth | ṭh ठ let out | ḍ ड go | ḍh ढ grasp | ṇ ण speak | ṣ | ṇ |
-| **gum** | **ṯ** | **ṯh** | **ḏ** | **ḏh** | **ṉ ऩ ன** | not set | ṉ |
+| **gum** | **ṯ** | **ṯh** | **ḏ** | **ḏh** | **ṉ ऩ ன** | s, made at the gum | ṉ |
 | t, from l̥: sensing | t त to smell | th थ to taste | d द to see | dh ध to feel | n न to hear | s | n |
 | p, from u: the inner person | p प mind | ph फ the sense of "I" | b ब understanding | bh भ nature | m म the person | **f** | m |
 
@@ -46,7 +46,17 @@ Aim has grammatical tone. The vowel of a person falls or is low: *dirgha svarita
 
 The p row is a ladder and does not follow the elements.
 
-**When ḥ takes these shapes:** only before the first two sounds of a row (k kh, c ch, ṭ ṭh, t th, p ph), and as ħ before q, ʔ and ħ. Before a voiced sound, Sanskrit turns ḥ into r, and aḥ into o. The x shape is *jihvamuliya* and the f shape is *upadhmaniya*.
+**When ḥ takes these shapes:** only before the first two sounds of a row (k kh, c ch, ṭ ṭh, t th, p ph), and as ħ before q, ʔ and ħ. The rest is Sanskrit's sandhi too (the founder, 28 December 2026):
+
+| ḥ stands before | Short a + ḥ | Long ā + ḥ | Any other vowel + ḥ |
+|---|---|---|---|
+| an unvoiced stop | the hiss of its row: *as* + t | the same: *ās* + t | the same: *is* + t |
+| a hiss, ś ṣ s | the same hiss: *as* + s | *ās* + s | *is* + s |
+| a voiced sound | **o** | **ā: ḥ is lost** | **ir** |
+| h | **o** | **ār**, the one exception | **ir** |
+
+**The exception:** Sanskrit loses ḥ after ā before h as well. In Aim that gave 298 test words two readings: *āhāguṅka* could be *āḥ* + *hāguṅka*, or *āhāḥ* + *guṅka*. With r there are none. The gum row has no Sanskrit model, so it follows the same principle, the hiss of its own place.
+ The x shape is *jihvamuliya* and the f shape is *upadhmaniya*.
 **Decided for now:** x and f are not letters of their own. They are heard only before k kh and p ph, and always mean release.
 
 **The added rows**

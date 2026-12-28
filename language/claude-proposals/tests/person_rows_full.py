@@ -7,7 +7,7 @@ import re,sys
 import verb as V
 from verb import end,pitch,pre,put,suf
 V.ROW.update({**dict.fromkeys('G','9'),**dict.fromkeys('J','5'),**dict.fromkeys('D','n'),**dict.fromkeys('wWzZ7','7'),**dict.fromkeys('PB','m')})
-PERSON='kKgGcCjJtTdDwWzZpPbB'
+PERSON=list('kKgGcCjJtTdDwWzZpPbB')+['9G','5J','nD','7Z','mB']                      # the last five: the other, inanimate (a nasal before gh jh dh and the rest)
 def run(part):
     F=dict(V.G);F['R','ati'],F['L','ati']="a'ra'","a'la'"
     if part!='nohati':F['i','ati'],F['u','ati']="a'qi'","a'qu'"

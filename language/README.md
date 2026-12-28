@@ -55,7 +55,7 @@ Before another vowel, a long vowel joins as in Sanskrit (ā + i = e, ā + u = o)
 
 **Roots (27 December 2026).** CVC, up to CVCVC. Each place is a layer of being, from body to bliss. See [roots.md](roots.md).
 
-**Persons (28 December 2026).** Five rows (I, you, he or she, who, someone) and four columns (one, two, many, the other one). For the other one, pitch is number. See [verbs.md](verbs.md), section 2.
+**Persons (28 December 2026).** Five rows (I, you, he or she, who, someone) and four columns (one, two, many, the other one). For the other one, pitch is number, and a nasal in front makes it not living. See [verbs.md](verbs.md), section 2.
 
 **Front prefixes (28 December 2026).** ħ q γ ġ ʔ ʕ ḥ, each with seven vowels and every grade, say how the speaker stands. See [front-prefixes.md](front-prefixes.md).
 

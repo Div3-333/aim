@@ -39,6 +39,7 @@ A verb has its person in front. **A noun has the same person behind:** the same 
 | **guṅkŭṭâ** | which heat; with *qa-* in front, *qaṅguṅkŭṭâ*, which heat? |
 | **guṅkŭpâ** | some heat, any heat |
 | **guṅkŭbhâ** | some other heat |
+| **guṅkŭndhâ** | the other heat, as a thing: a nasal before the last consonant is "not living" ([verbs.md](verbs.md), section 2) |
 
 - In front of a root a person makes a verb or a describer. Behind it, a noun.
 

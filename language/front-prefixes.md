@@ -54,14 +54,16 @@ These are the grades of ħ, said once for all seven. They also match the adjecti
 | k kh | ax | ix | **axkûntu̱ṅguk**, how I heat her! |
 | c ch | aś | iś | **aścu̱ntùṅguk**, how you heat it! |
 | ṭ ṭh | aṣ | iṣ | |
+| ś ṣ s | aś aṣ as | iś iṣ is | *assat*, from aḥ + a root *sat* |
 | t th | as | is | **astûntu̱ṅguk**, how he heats her! |
 | p ph | af | if | **afpûntu̱ṅguk**, how someone heats her! |
 | q ʔ ħ | aħ | iħ | |
 | a voiced sound, h too | **o** | **ir** | **ogûntu̱ṅguk**, how we heat her!; **irhaguṅka**, having heated, with feeling for what is ahead |
 
 - **A word that opens with a vowel is a feeling.** No other verb or noun of Aim begins with one. Only *aiṁ* and *auṁ* do.
-- Only a short a makes o, as in Sanskrit. A long one keeps r: *ārgûntu̱ṅguk*. The other vowels and grades take r too: *urgûntu̱ṅguk*.
-- **A feeling is said once in a word.** Twice, *āḥ* + *āḥ* before a voiced sound would sound like the *ati* of r̥, *ārār-*.
+- **Two of the 42 feelings do not open with a vowel:** *rāḥ-* and *lāḥ-*, r̥ and l̥ said to someone close. They have no ṁ after them, and the tests find no clash.
+- **Before a voiced sound the sandhi is Sanskrit's:** a short a makes o, *ogûntu̱ṅguk*. A long ā loses ḥ, *āgûntu̱ṅguk*, but keeps r before h, *ārhaguṅka* ([alphabet.md](alphabet.md)). Every other vowel takes r, *urgûntu̱ṅguk*.
+- **A feeling is said once in a word.** Twice, 20 test words have two readings: *āḥ* + *iḥ* before a voiced sound would sound like the one feeling *āiḥ*.
 - After another prefix, ṁ before the vowel is m: *qamastûntu̱ṅguk*, is it that "how he heats her!"?
 - Before q, ʔ and ħ the shape is ħ, the unvoiced sound of the deep row (proposed by Claude and accepted; the alphabet had left it open).
 
@@ -165,7 +167,7 @@ With ṁ they part: **ʔaṁhaguṅka** and **ʔahaṅguṅka**. It is also simp
 | γuʕatûntu̱ṅguk | **γuṁʕantûntu̱ṅguk** |
 | ʕaħiñcu̱ṅguk | **ʕaṁħiñcu̱ṅguk** |
 
-**Test** ([front_machine.py](claude-proposals/tests/front_machine.py)): all 294 prefixes, alone before every kind of word and in every pair, about 2 million words. Without ṁ: 2,646 words with two readings. With ṁ: **none**, also with ă heard as a full a. With ḥ after its vowel and all its shapes: 2.85 million words, **none**. The computer checks the words, not people's ears.
+**Test** ([front_machine.py](claude-proposals/tests/front_machine.py)): all 294 prefixes, alone before every kind of word and in every pair, about 2 million words. Without ṁ: 2,646 words with two readings. With ṁ: **none**, also with ă heard as a full a. With ḥ after its vowel and all its shapes: 3.43 million words, **none**. The computer checks the words, not people's ears.
 
 ## More than one prefix: the first takes in the rest
 This is the rule that two grades on one vowel already follow.
