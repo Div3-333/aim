@@ -197,10 +197,21 @@ The k, c and ṭ rows work as t does: not I, not you, not which. So "no one" and
 | **t, one** | **ʕantât** not he, not one of them | **ʕaṅguṅkŭtâ** not one heat |
 | **t, all** | **ʕandhât** not all of them | **ʕaṅguṅkŭdhâ** not all the heats |
 
-- **No one and not just anyone** (Claude's reading): p says that there is someone, so *ʕa-* over p is "there is no one". b says that anyone will do, so *ʕa-* over b is "not just anyone will do": **ʕambûntu̱ṅguk,** not just anyone heats her.
+- **No one and not just anyone** (accepted 28 December 2026): p says that there is someone, so *ʕa-* over p is "there is no one". b says that anyone will do, so *ʕa-* over b is "not just anyone will do": **ʕambûntu̱ṅguk,** not just anyone heats her.
 - **The case and the side work as always:** **ʕantl̥̀p,** not at any place, is "nowhere".
-- **In a verb, deny the verb.** ʕa- there denies the whole sentence: **ʕampûntu̱ṅguk,** no one heats her. The separate word is for where no verb says it: an answer, or a case the verb does not hold. So one denial is said once (Claude's reading).
 - **Tested** ([not_words.py](claude-proposals/tests/not_words.py)): nouns, pronouns, describers, verbs and roots, each bare, with *not* and with *asks*: 696,981 words, none with two readings.
+
+### On the verb, on the pronoun, or on both
+**ʕa- may stand on either one, and its place is the stress. On both, the two cancel** (the founder, 28 December 2026).
+
+| ʕa- on | No one | Not he | What it does |
+|---|---|---|---|
+| **the verb** | **ʕampûntu̱ṅguk**, no one heats her | **ʕantûntu̱ṅguk**, he does not heat her | plain: the whole sentence is denied |
+| **the pronoun** | **ʕampâp pûntu̱ṅguk**, *no one* heats her | **ʕantât tûntu̱ṅguk**, it is *not he* who heats her | the stress is on the person. For poetry and emphasis |
+| **both** | **ʕampâp ʕampûntu̱ṅguk**, someone *does* heat her | **ʕantât ʕantûntu̱ṅguk**, he *does* heat her | not + not = yes. Only for wordplay in poetry |
+
+- **The verb keeps its person** in all three, as its places are never empty. The pronoun beside it only stresses, as always ([pronouns.md](pronouns.md), section 5).
+- **Two denials never make a stronger no.** The first takes in the rest: not (not (someone heats her)).
 
 ## Royal and divine favour
 It was to have a suffix of its own. *Ati* is already "beyond, a god or a king", so *ʔāhā-*, "because of what is beyond", says it, and no suffix is needed. ***ħāhī-* is what you ask of a god; *ʔāhā-* is what they give.**

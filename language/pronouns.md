@@ -78,7 +78,7 @@ Slots 1 and 3 use the same six rows. Languages point by person too: Japanese *ko
 - **Two different consonants point:** **tâk**, he here, this one.
 - **Number shows on the first consonant.** The last stays plain.
 - **Beside a noun** it has the same person, case and pitch as the noun: **tâk guṅkŭtâ**, this heat.
-- **Beside a verb** it only points or stresses. The verb already holds its persons.
+- **Beside a verb** it only points or stresses. The verb already holds its persons. With *ʕa-* it stresses who is denied: **ʕantât tûntu̱ṅguk**, it is not he who heats her ([front-prefixes.md](front-prefixes.md)).
 - **It asks with *qa-*:** **qantl̥̀ṭ**, where?
 - **It denies with *ʕa-*:** **ʕampâp**, no one; **ʕantât**, not one of them ([front-prefixes.md](front-prefixes.md)).
 
