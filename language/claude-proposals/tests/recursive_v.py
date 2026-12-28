@@ -1,6 +1,6 @@
-"""Endings on endings (28 December 2026): v + a vowel in any grade, added to a word that already has an ending. v is never in a root.
+"""Endings on endings (28 December 2026): v + the half-beat u + a person with its vowel in any grade, added to a noun, adjective or adverb that already has an ending. v is never in a root, and never on a verb or a participle.
 Run: python3 language/claude-proposals/tests/recursive_v.py     (HEARD=a in front: the half-beat a is heard as a full a; FLAT=1: every pitch left out)
-Nouns, describers, forms without a person and suffixed roots, each with no, one or two further endings, against each other and against verbs, prefixes and infixes. Letters as in person_rows_full.py."""
+Nouns and suffixed roots with no, one or two further endings, against each other and against participles, forms without a person, verbs, prefixes and infixes. Letters as in person_rows_full.py."""
 import os,re
 import verb as V
 import person_rows_full as T
@@ -22,12 +22,13 @@ def run():
         add(r,'root',r);add(put(r[:2],'aZa',r[2:]),'infix',r)
         for s,ts in P[::31]:
             for o,to in P[::37]+N[::5]:add(pre(s,pre(o,r)),'verb',ts,to,r)
-    E=[(k,'v'+s) for k,s in F.items()]+[('no case','vY'),('call','vI')]
+    E=[(t,'vY'+s) for s,t in P[::11]]+[((c,x),'vY'+c+x) for c in 'tTd' for x in 'YI']
     for n,(w,t) in enumerate(base):
         add(w,*t)
+        if t[0]=='describer':continue
         for k,e in E:
             add(Y(w)+e,*t,k)
-            if n%9==0:
-                for k2,e2 in E:add(Y(Y(w)+e)+e2,*t,k,k2)
+            if n%40==0:
+                for k2,e2 in E[::3]:add(Y(Y(w)+e)+e2,*t,k,k2)
     print('half-beat a heard as',V.HEARD,'| pitch',not FLAT,f'| words {len(W):,} | two readings {len(bad):,}',list(bad.items())[:3])
 run()

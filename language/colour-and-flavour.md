@@ -97,68 +97,79 @@ This grid is not to be learned. Each cell is its row around its column, in the n
 - The flavour of a hollow root says nothing about the root it stands in front of. It belongs to its own place, by rule 1.
 
 ## 6. The flavour of a case vowel
-ŏ, "of heat", becomes *hot*, and r̥, "with heat", becomes *hotly*. The other five follow the same rule.
+***Guna* turns a case into a lasting quality: the one that stands in this relation to the root, by nature.** *Guna* means "quality" already. The higher grades say how much.
 
-**One rule for all seven: *guna* turns a case into a lasting quality: "the one that stands in this relation to heat, by nature".** *Guna* means "quality" already. The higher grades say how much, as they do now.
+**Five vowels make nouns, one makes adjectives, and one makes adverbs** (the founder, 28 December 2026):
 
-| Colour | The case | In *guna* | What it is | In English |
+| Vowel | The case | In *guna* | Word class | Meaning |
 |---|---|---|---|---|
-| **a** | the doer | **guṅkŭtā** | what heats, by nature | heating, a heater |
-| **u** | done to | **guṅkŭtū** | what heat acts on | heat-struck, heated |
-| **i** | for, to | **guṅkŭtī** | what is meant for heat | for heating, as fuel is |
-| **r̥** | with, by | **guṅkŭtr̥̄** | the manner | hotly |
-| **l̥** | in, on, at | **guṅkŭtl̥̄** | what is found in heat | of the hot place, as a desert animal is |
-| **ĕ** | from | **guṅkŭte** | what comes from heat | heat-born, as steam is |
-| **ŏ** | of | **guṅkŭto** | what has the nature of heat | hot |
+| **a** | the doer | **guṅkŭtā** | **noun** | what heats, a heater |
+| **u** | done to | **guṅkŭtū** | **noun** | what heat acts on, a heated thing |
+| **i** | for, to | **guṅkŭtī** | **noun** | what is meant for heat, such as fuel |
+| **l̥** | in, on, at | **guṅkŭtl̥̄** | **noun** | what lives in heat, such as a desert animal |
+| **ĕ** | from | **guṅkŭte** | **noun** | what comes from heat, such as steam |
+| **ŏ** | of | **guṅkŭto** | **adjective** | hot |
+| **r̥** | with, by | **guṅkŭtr̥̄** | **adverb** | hotly |
+
+**The five are full nouns.** Once *guṅkŭtā* is formed it is a new noun, a **secondary noun**, and no longer a form of *guk*. So it can take a person and a case of its own (section 7).
 
 **The degrees then come free,** the same five for every colour:
 
 | | quality | very | more | less | most |
 |---|---|---|---|---|---|
-| **a**, heating | guṅkŭtā | guṅkŭtaha | guṅkŭtāha | guṅkŭtahā | guṅkŭtāhā |
-| **u**, heat-struck | guṅkŭtū | guṅkŭtau | guṅkŭtāu | guṅkŭtaū | guṅkŭtāhū |
-| **i**, for heating | guṅkŭtī | guṅkŭtai | guṅkŭtāi | guṅkŭtaī | guṅkŭtāhī |
-| **l̥**, found in heat | guṅkŭtl̥̄ | guṅkŭtală | guṅkŭtāllă | guṅkŭtlā | guṅkŭtālā |
-| **ĕ**, heat-born | guṅkŭte | guṅkŭtahĕ | guṅkŭtāhĕ | guṅkŭtahe | guṅkŭtāhe |
+| **a**, a heater | guṅkŭtā | guṅkŭtaha | guṅkŭtāha | guṅkŭtahā | guṅkŭtāhā |
+| **u**, a heated thing | guṅkŭtū | guṅkŭtau | guṅkŭtāu | guṅkŭtaū | guṅkŭtāhū |
+| **i**, a thing for heating | guṅkŭtī | guṅkŭtai | guṅkŭtāi | guṅkŭtaī | guṅkŭtāhī |
+| **l̥**, what lives in heat | guṅkŭtl̥̄ | guṅkŭtală | guṅkŭtāllă | guṅkŭtlā | guṅkŭtālā |
+| **ĕ**, what comes from heat | guṅkŭte | guṅkŭtahĕ | guṅkŭtāhĕ | guṅkŭtahe | guṅkŭtāhe |
 
 **Why this one**
-- **It adds no rule.** It removes one: ŏ and r̥ were special cases before, and are now the general one.
+- **It adds no rule.** It removes one: ŏ and r̥ were special cases before, and now one rule covers all seven.
 - **It is Panini's own way of making words.** He builds derived nouns on the case relations: *tatra bhavah*, found there (in); *tata agatah*, come from there (from); *tasmai hitam*, good for that (for); *tasyedam*, of that (of)\*.
 - **It does not repeat the describers.** *tâguṅka*, he who heated, is one act at one time. *guṅkŭtā* is what heats by nature. Sanskrit parts *-ta* and *-tr̥* in much the same way\*.
 
 **The other idea,** splitting a case more finely (in, into, out of, through), is weaker. The five grades have no natural order there, so each would have to be learned.
 
 ## 7. An ending on an ending: v (the founder, 28 December 2026)
-**v means "one more ending follows".** It has no other use anywhere: v is never in a root, and the glide of u and ŏ is w. A word that already has an ending takes v and a new vowel, which again has a colour and a flavour:
+**v means "one more ending follows".** It has no other use anywhere: v is never in a root, and the glide of u and ŏ is w. The ending after it is the ordinary noun ending, ŭ + person, with its own number, gender, case and flavour:
 
-**whole word + v + vowel**
+**noun, adjective or adverb + v + ŭ + person**
 
 | Word | Built from | Meaning |
 |---|---|---|
-| **guṅkŭtā** | heat + doer, as a quality | what heats, a heater |
-| **guṅkŭtāvu** | + v + done to | I see **the heater** |
-| **guṅkŭtāvi** | + v + for | for the heater |
-| **guṅkŭtāvĭ** | + v + a call | O heater! |
-| **guṅkŭtovu** | hot + v + done to | the hot one, done to. So an adjective can agree in case |
-| **guṅkŭtāvo** | heater + v + *of*, as a quality | heater-like |
-| **guṅkŭtāvovu** | + v + done to | the heater-like one, done to |
-| **tâguṅkavu** | he who heated + v + done to | him who heated |
-| **haguṅkavĕ** | having heated + v + from | from having heated |
-| **guṅkŭtŏ̂vu** | of the heat + v + done to | the one of the heat, done to |
+| **guṅkŭtā** | heat + doer, as a quality | a heater |
+| **guṅkŭtāvŭtû** | a heater + v + ŭ + tû | the heater (m.), done to, as in "I see the heater" |
+| **guṅkŭtāvŭda̱** | a heater + v + ŭ + da̱ | the heaters (f.), as the doers |
+| **guṅkŭtāvŭkâ** | a heater + v + ŭ + kâ | I, the heater |
+| **guṅkŭtāvŭtĭ** | a heater + v + ŭ + tĭ | O heater! |
+| **guṅkŭtovŭtû** | hot + v + ŭ + tû | the hot one (m.), done to |
+| **guṅkŭtŏ̂vŭdû** | of the one heat + v + ŭ + dû | those (m., many) of the one heat, done to |
+| **guṅkŭtāvŭto** | a heater + v + ŭ + to | heater-like |
+| **guṅkŭtāvŭtovŭtû** | heater-like + v + ŭ + tû | the heater-like one (m.), done to |
 
-- **The new ending takes in the whole word before it.** In front of the root the first piece takes in the rest. Behind it, the last one does. Both are the same rule: the outside takes in the inside.
-- **It can be repeated without end,** as in Sanskrit, where a derived noun can be derived again\*. Each v opens one more layer.
-- **Only the vowel is new.** Number and gender were said by the person, and are not said again (Claude's reading). So no pitch falls on a vowel after v.
-- **Describers and forms without a person get their case this way too.** They had none before.
-- A piece that ends in r or l takes ŭ before v, as before any other piece: *guṅkŭtālŭvu*, what is found more in heat, done to.
-- *guṅkŭtŏ̂vu* is a case on a case. Old Georgian and Hurrian do this\*.
+- **The last person is the thing the word names.** An earlier one counts what is inside: in *guṅkŭtŏ̂vŭdû* the heat is one, and those who belong to it are many.
+- **The new ending takes in the whole word before it.** In front of the root the first piece takes in the rest. Behind it, the last one does. The outside takes in the inside.
+- **It can be repeated without end,** as in Sanskrit, where a derived noun can be derived again\*.
+- A piece that ends in r or l takes ŭ before v, as before any other piece: *guṅkŭtālŭvŭtû*, what lives more in heat, done to.
+- *guṅkŭtŏ̂vŭdû* is a case on a case. Old Georgian and Hurrian do this\*.
+
+### Not on a verb or a participle
+**A verb or a participle may never take a second person and case** (the founder, 28 December 2026). They are still verbs: their persons are the ones who act and are acted on, and their vowels are time. This covers forms without a person too, as they are participles with h.
+
+| Allowed | Not allowed |
+|---|---|
+| a noun, a secondary noun, an adjective, an adverb | a verb: *kûntu̱ṅguk* |
+| | a participle: *tâguṅka*, *haguṅka* |
+
+- **So v also tells the word class.** Whoever hears it knows that the word before it is not a verb.
+- "Him who heated" is said with the ṭ row, or with a secondary noun: *guṅkŭtāvŭtû*, the heater.
 
 ## 8. Tested
 | What | Words | With two readings |
 |---|---|---|
 | every colour and flavour on a noun, against describers, prefixes and suffixes ([person_rows_full.py](claude-proposals/tests/person_rows_full.py)) | 2,912,005 | 0 |
 | every colour and flavour on subject and object (the same, verbs) | 5,756,216 | 0 |
-| one or two further endings with v, on nouns, describers, forms without a person and suffixes ([recursive_v.py](claude-proposals/tests/recursive_v.py)), also with ă as a full a, and with no pitch | 5,900,632 | 0 |
+| one or two further endings with v on nouns, adjectives, adverbs and suffixed roots, against participles and verbs ([recursive_v.py](claude-proposals/tests/recursive_v.py)), also with ă as a full a, and with no pitch | 3,136,632 | 0 |
 | forms without a person and describers, every pair of vowels ([pairs.py](claude-proposals/tests/pairs.py)) | see [vowel-pairs.md](vowel-pairs.md) | 0 |
 
 Extra persons and hollow roots in higher grades are in the sample of [extra_slots.py](claude-proposals/tests/extra_slots.py), which had no clash either. The computer checks that words differ. It cannot check that a meaning feels right.

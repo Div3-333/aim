@@ -325,20 +325,20 @@ One ending says it all: the consonant is the number, the pitch the gender, and t
 - **Every person works:** *guṅkŭkâ*, I, the heat; *guṅkŭṭâ*, which heat; *guṅkŭpâ*, some heat, any heat; *guṅkŭbhâ*, some other heat.
 - **The other:** *guṅkŭdhâ*, the other heat; *guṅkŭdha̱*, the other two; *guṅkŭdhà*, the others. Not living: *guṅkŭndhâ*.
 
-### Qualities: adjectives, adverbs and more
-**A higher grade turns the case into a lasting quality:** what stands in that relation to the root, by nature. One rule covers all seven vowels.
+### New nouns, adjectives and adverbs
+***Guna* turns a case into a lasting quality:** the one that stands in that relation to the root, by nature. **Five vowels make nouns, ŏ makes adjectives, and r̥ makes adverbs.**
 
-| Vowel | The case | In *guna*, the quality | |
-|---|---|---|---|
-| **ŏ** | of heat | **guṅkŭto** | hot: the everyday **adjective** |
-| **r̥** | with heat | **guṅkŭtr̥̄** | hotly: the everyday **adverb** |
-| **a** | the doer | **guṅkŭtā** | what heats, a heater |
-| **u** | done to | **guṅkŭtū** | heat-struck |
-| **i** | for heat | **guṅkŭtī** | meant for heating, as fuel is |
-| **l̥** | in heat | **guṅkŭtl̥̄** | found in heat, as a desert animal is |
-| **ĕ** | from heat | **guṅkŭte** | heat-born, as steam is |
+| Vowel | The case | In *guna* | Word class | Meaning |
+|---|---|---|---|---|
+| **a** | the doer | **guṅkŭtā** | **noun** | what heats, a heater |
+| **u** | done to | **guṅkŭtū** | **noun** | what heat acts on, a heated thing |
+| **i** | for, to | **guṅkŭtī** | **noun** | what is meant for heat, such as fuel |
+| **l̥** | in, on, at | **guṅkŭtl̥̄** | **noun** | what lives in heat, such as a desert animal |
+| **ĕ** | from | **guṅkŭte** | **noun** | what comes from heat, such as steam |
+| **ŏ** | of | **guṅkŭto** | **adjective** | hot |
+| **r̥** | with, by | **guṅkŭtr̥̄** | **adverb** | hotly |
 
-**The grade says how much.** Any of the seven can take it:
+**The higher grades say how much,** for all seven. Three of them:
 
 | Grade | | Adjective, from ŏ | Adverb, from r̥ | Heater, from a |
 |---|---|---|---|---|
@@ -352,17 +352,20 @@ One ending says it all: the consonant is the number, the pitch the gender, and t
 - An adjective can agree in number: *guṅkŭdo*, hot, of many. Pitch is optional.
 
 ### An ending on an ending: v
-**whole word + v + vowel.** v means "one more ending follows", and nothing else. The new vowel has a colour and a flavour like any other, and it takes in the whole word before it.
+**noun, adjective or adverb + v + ŭ + person.** Once *guṅkŭtā* is formed it is a noun in its own right, so it can take a person and a case of its own. v means "one more ending follows", and nothing else.
 
 | Word | Built from | Meaning |
 |---|---|---|
-| **guṅkŭtāvu** | a heater + v + done to | the heater, as in "I see the heater" |
-| **guṅkŭtovu** | hot + v + done to | the hot one, done to: an adjective agrees in case |
-| **guṅkŭtāvo** | a heater + v + *of*, as a quality | heater-like |
-| **guṅkŭtāvovu** | and again + v + done to | the heater-like one, done to |
-| **tâguṅkavu** | he who heated + v + done to | him who heated |
+| **guṅkŭtāvŭtû** | a heater + tû | the heater, done to, as in "I see the heater" |
+| **guṅkŭtāvŭkâ** | a heater + kâ | I, the heater |
+| **guṅkŭtovŭtû** | hot + tû | the hot one, done to |
+| **guṅkŭtŏ̂vŭdû** | of the one heat + dû | those (many) of the one heat, done to |
+| **guṅkŭtāvŭto** | a heater + to | heater-like |
+| **guṅkŭtāvŭtovŭtû** | heater-like + tû | the heater-like one, done to |
 
-It can go on without end. Number and gender were said by the person, and are not said again.
+- **The last person is the thing the word names.** An earlier one counts what is inside.
+- **It can go on without end,** and each new ending takes in the whole word before it.
+- **Never on a verb or a participle.** Their persons are the ones who act and are acted on, and their vowels are time. So v also tells the listener that the word before it is not a verb.
 
 More: [nouns](language/nouns.md), [colour and flavour](language/colour-and-flavour.md).
 
@@ -562,9 +565,8 @@ This is a verb folded into one word. The two vowels keep their time and voice, s
 | **tâguṅkl̥** | he who had heated |
 | **tū̂guṅku** | he who wants to heat |
 | **tā̂uguṅkū** | he who can be heated |
-| **tâguṅkavu** | him who heated: v adds a case (section 7) |
 
-A describer goes with the doer, unless it is passive. It belongs to the higher register: everyday speech uses the adjectives and adverbs of section 7.
+A describer goes with the doer, unless it is passive. It belongs to the higher register: everyday speech uses the adjectives and adverbs of section 7. No form in this section may take a second person and case (section 7).
 
 ---
 
@@ -581,7 +583,7 @@ A describer goes with the doer, unless it is passive. It belongs to the higher r
 | **ĭ**, or **y** or **h** with it | an infix **inside** the root |
 | **ŭ** | the person of a noun or a hollow root is joined on. At the end of a word: no case |
 | **ĭ** at the end of a word | a call |
-| **v** | one more ending follows, on the whole word before it |
+| **v** | the word so far is a noun, adjective or adverb, and one more ending follows |
 | **h** in a person's place | no one. Inside a vowel, it only keeps the two halves apart |
 | **ă** | nothing: it helps the voice |
 
@@ -607,7 +609,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **applicative, for someone** | *ati* on the object | 8 |
 | **because; so that; and so** | ʔa-; ʔi-; ʔu- | 9 |
 | **benedictive, blessing** | ħŏ- | 9 |
-| **case on a case** | v + a vowel | 7 |
+| **case on a case** | v + ŭ + person | 7 |
 | **causative** | *adhika*, long vowel, on the subject | 8 |
 | **comparative; superlative** | *adhika*, long a; *ati*, on ŏ or r̥ | 7 |
 | **completive, wholly** | *vriddhi* on the object | 8 |

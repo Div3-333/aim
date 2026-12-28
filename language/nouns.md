@@ -61,7 +61,7 @@ In a verb the person's vowel is the tense. A noun has no tense, so there it is t
 - **Calling someone (the vocative) takes ĭ** (28 December 2026): *guṅkŭtĭ*, "O heat!" No other word in Aim ends in ĭ.
 - So ŭ and ĭ, the two half-beats kept for grammar, stand beside the seven cases: ŭ for no case, ĭ for a call.
 - In a verb, *ati* on the object says the action reaches someone else. The noun for that person stands in the case of i.
-- **The grades of all seven case vowels make qualities** (28 December 2026): of ŏ, adjectives; of r̥, adverbs; of the other five, words such as *heater* and *heat-born* (below).
+- **The grades of all seven case vowels make qualities** (28 December 2026): of ŏ, adjectives; of r̥, adverbs; of the other five, new nouns such as *a heater* (below).
 
 ## Adjectives and adverbs in everyday speech (decided 28 December 2026)
 The higher register uses describers ([verbs.md](verbs.md), section 10). Everyday speech uses a noun, with its case vowel held longer. ***Guna* means "quality",** and that is what it makes:
@@ -75,17 +75,19 @@ The higher register uses describers ([verbs.md](verbs.md), section 10). Everyday
 - Pitch is optional, as in any noun.
 
 ### The other five case vowels (decided 28 December 2026)
-***Guna* turns any case into a lasting quality:** what stands in that relation to the root, by nature.
+***Guna* turns any case into a lasting quality.** With ŏ it is an adjective, with r̥ an adverb, and **with the other five a new noun:**
 
-| Vowel | Case | In *guna* | |
-|---|---|---|---|
-| a | the doer | **guṅkŭtā** | what heats, a heater |
-| u | done to | **guṅkŭtū** | heat-struck |
-| i | for, to | **guṅkŭtī** | meant for heating |
-| l̥ | in, on, at | **guṅkŭtl̥̄** | found in heat |
-| ĕ | from | **guṅkŭte** | heat-born |
+| Vowel | The case | In *guna* | Word class | Meaning |
+|---|---|---|---|---|
+| **a** | the doer | **guṅkŭtā** | **noun** | what heats, a heater |
+| **u** | done to | **guṅkŭtū** | **noun** | what heat acts on, a heated thing |
+| **i** | for, to | **guṅkŭtī** | **noun** | what is meant for heat, such as fuel |
+| **l̥** | in, on, at | **guṅkŭtl̥̄** | **noun** | what lives in heat, such as a desert animal |
+| **ĕ** | from | **guṅkŭte** | **noun** | what comes from heat, such as steam |
+| **ŏ** | of | **guṅkŭto** | **adjective** | hot |
+| **r̥** | with, by | **guṅkŭtr̥̄** | **adverb** | hotly |
 
-**Such a word takes its own case with v:** *guṅkŭtāvu*, the heater, done to; *guṅkŭtovu*, the hot one, done to. More in [colour-and-flavour.md](colour-and-flavour.md), sections 6 and 7.
+**A secondary noun takes a person and a case of its own, after v:** *guṅkŭtāvŭtû*, the heater, done to. So may a plain noun, an adjective or an adverb. **A verb or a participle may not.** More in [colour-and-flavour.md](colour-and-flavour.md), sections 6 and 7.
 
 ### Comparison and degree (decided 28 December 2026)
 The higher grades of the same vowel show how much, for all seven vowels. Here are the two commonest. Each grade keeps the meaning of its name.

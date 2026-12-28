@@ -137,6 +137,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | v is a holder, flowing (water), with w as its partner; v is the glide of u and ŏ (*kū̂vāu-*) | the founder: v is kept only for an ending on an ending. The Sanskrit sound is w, and stays with y, r and l; the glide is w too (*kū̂wāu-*). Roots have 43 sounds at their edges, not 44 | `f664d3a` |
 | only ŏ and r̥ have grades on a noun; the grades of a, i, u, l̥ and ĕ are free | *guna* turns every case into a quality (*guṅkŭtā*, a heater), one rule for all seven | `f664d3a` |
 | an extra person has a case but no grade | its grade works as on a noun, so an adverb can stand in the verb | `f664d3a` |
+| after v comes only a vowel, on any word (*guṅkŭtāvu*, *tâguṅkavu*) | the founder: *guṅkŭtā* is a noun by then, so a new person and case may follow (*guṅkŭtāvŭtû*). They may not on a verb or a participle | `0848b44` |
 | "flavour" is used for the vowel and for the grade | the founder: **colour** is the vowel, **flavour** is the grade | `f664d3a` |
 | **current** | | see [verbs.md](verbs.md) |
 

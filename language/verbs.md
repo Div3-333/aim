@@ -398,7 +398,7 @@ The two vowels show tense and stem as in any verb. The same vowel twice is the p
 - The consonant agrees with the noun in person and number, and the pitch in gender.
 - The person is joined **without ṁ**. With ṁ it would be part of a whole verb.
 - **A describer always keeps its pitch** (28 December 2026). So do hollow roots and extra persons (section 12). Without it, *takanta* is both a describer and the root takat with *-a*.
-- **A describer takes its own case with v:** *tâguṅkavu*, him who heated ([colour-and-flavour.md](colour-and-flavour.md), section 7).
+- **A describer never takes a second person and case,** and nor does a verb or a form without a person ([colour-and-flavour.md](colour-and-flavour.md), section 7).
 - *takanta*, the root takat with the suffix *-a*, and *tâkanta*, a describer, differ only in pitch.
 - **The person's vowel is the subject's vowel, and the last vowel is the object's** (28 December 2026). So a describer has every tense and stem that a verb has: *tâguṅkl̥*, he who had heated; *tâguṅkahā*, he who heated himself ([vowel-pairs.md](vowel-pairs.md), section 4).
 

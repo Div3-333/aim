@@ -15,7 +15,7 @@ So wherever one is heard, it is grammar and not part of the idea. These have a j
 | ħ | willing: let, may, should ([verbs.md](verbs.md), section 8). It is one of the front prefixes too |
 | q γ ġ ʔ ʕ | at the front, how the speaker stands: asks, knows, doubts, gives a reason, says no ([front-prefixes.md](front-prefixes.md)) |
 | ḥ after a vowel, in the shape of the next sound | at the front, a feeling ([front-prefixes.md](front-prefixes.md)) |
-| v | one more ending follows ([colour-and-flavour.md](colour-and-flavour.md), section 7) |
+| v | one more noun ending follows; never on a verb or a participle ([colour-and-flavour.md](colour-and-flavour.md), section 7) |
 | ŭ | the join before the person of a noun, and the vowel of a noun without case ([nouns.md](nouns.md)) |
 
 **Every one of them now has a job** (28 December 2026). h took over from ʔ as the empty place, because ʔ sounded choppy. ḥ marked infixes in earlier forms of sutra 4.
