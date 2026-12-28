@@ -32,18 +32,20 @@
 | **ṭ: doing** | ṭ bring forth | ṭh let out | ḍ go | ḍh grasp | ṇ speak |
 | **t: sensing** | t to smell | th to taste | d to see | dh to feel | n to hear |
 | **p: the inner person** | p mind | ph the sense of "I" | b understanding | bh nature | m the person |
-| **gum** | ṯ | ṯh | ḏ | ḏh | ṉ |
+| **gum: sensing within** | ṯ to remember | ṯh to crave | ḏ to imagine | ḏh to be moved | ṉ to intuit |
 | **deep**, grammar only | ʔ | q | γ | ġ | ʕ |
 
 **The row is a level. The column is an element.** So g is heat, fire as a thing, and d is seeing, fire as a sense. No two sounds share both.
 
 | | Plain | Partner |
 |---|---|---|
-| **holders** | y moving (air), r changing (fire), l holding firm (earth), w flowing (water) | ḻ, ṟ, ḷ |
-| **hisses** | ś the veil, ṣ knowing, s order | ž, ẓ, z |
+| **holders** | y moving (air), r changing (fire), l holding firm (earth), w flowing (water) | ḻ turning back, ṟ ceasing, ḷ held within |
+| **hisses** | ś the veil, ṣ knowing, s order | ž showing through, ẓ the unknown, z the wild |
 | **breath** | h release | ħ constriction |
 | **marks** | ḥ release, closing a syllable | ṁ joining |
 | **the link** | v | |
+
+**A partner is the shadow of its plain sound:** what that sound leaves out. The gum row is the shadow of the t row in the same way: what is sensed when nothing is there.
 
 *kṣ*, power, is a joined pair and not a letter.
 
@@ -55,7 +57,7 @@
 | **one beat** | a | i | u | r̥ | l̥ | e | o |
 | **two beats** | ā | ī | ū | r̥̄ | l̥̄ | ai | au |
 
-a is the masculine energy, i the feminine, and u dissolution. Held longer, the meaning is sustained.
+a is the masculine energy, i the feminine, and u dissolution. Held longer, the meaning is sustained. **Held for half a beat, it is a flicker:** ĕ a flash of an idea, ŏ a bud, ĭ an impulse, ŭ a first opening, ă a breath.
 
 ### Pitch
 
@@ -84,7 +86,7 @@ Only persons fall or are low. Everything else is raised, and not marked.
 | ħ | a tight h, as in Arabic and Hebrew |
 | ĭ, ŭ, ă, ĕ, ŏ | i, u, a, e, o of half a beat |
 
-The gum row, the partners, ĕ and ŏ have no meaning inside a root yet. The other meanings come from the Paratrimshika and the Tantraloka. More: [the alphabet](language/alphabet.md).
+The meanings of the Sanskrit sounds come from the Paratrimshika and the Tantraloka. Those of the added sounds follow from them, by shadow and flicker. More: [the alphabet](language/alphabet.md).
 
 ## 2. Values
 **Each choice has one value. It never changes, wherever it stands.**
@@ -93,7 +95,7 @@ The gum row, the partners, ĕ and ŏ have no meaning inside a root yet. The othe
 
 | The consonant is in | The row says | The column says |
 |---|---|---|
-| **a root** | the level: things, qualities, doing, sensing, the inner person | the element: earth, water, fire, air, space |
+| **a root** | the level: things, qualities, doing, sensing, sensing within, the inner person | the element: earth, water, fire, air, space |
 | **a person** | who | how many: one, two, many, all |
 
 ### 2.2 The persons
@@ -179,7 +181,7 @@ The gum row, the partners, ĕ and ŏ have no meaning inside a root yet. The othe
 | **ĭ** | the edge of an infix. At the end of a word: a call |
 | **h** inside a word | keeps two vowels apart |
 | **v** | one more ending follows |
-| **ă** | no meaning. It closes a word that ends in a consonant, and joins two roots when their tie is not said |
+| **ă** | adds nothing to the meaning. It closes a word that ends in a consonant, and joins two roots when their tie is not said |
 
 ## 3. Places
 **The same vowel stands in seven places. The place says what it is about.** These two tables, with section 2, give the meaning of every vowel in the grammar.
@@ -1072,7 +1074,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | Piece | Settled | Open |
 |---|---|---|
 | **roots** | shape, layers, sets, families | every real root |
-| **sounds** | all 72, and how they meet | the meaning in a root of the gum row, the partners, ĕ and ŏ |
+| **sounds** | all 72, what they mean, and how they meet | none |
 | **persons, nouns, tenses, voices** | all | none |
 | **pronouns, particles, clauses** | all | none |
 | **front prefixes** | all 294 | none |

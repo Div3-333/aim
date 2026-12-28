@@ -80,6 +80,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | Claude's proposal for shifts: voice = does it, breath = another is involved, nose = a thing, hardening = fully | the same decision: the grid already gives each column its meaning, and the vowels of the persons already do voice and causative, so these would have been second meanings. The page is removed | `4f55694`, claude-proposals/shifts.md |
 | Gemini's idea: ʔ in place of y after a front vowel | the founder: not now, as trained speakers can hear the difference | in [gemini-proposals](gemini-proposals/sutra-4-ear.md) |
 | Claude's ideas for the added sounds, never accepted: the gum row as the five limits (how much, how, when, why, where), ḻ winding, ṟ a cycle, ḷ carrying, ž illusion, ẓ working out, z commanding | the founder set rules: a sound with a Sanskrit pair is its inverse or shadow, a half-beat vowel is a flicker of its full one, and the rest is from Dravidian or the grid. The limits do not follow the elements, and the partners were not inverses | `e02dac8`, claude-proposals/added-sounds.md |
+| the gum row, the partners, ĕ and ŏ have no meaning in a root; ă has none at all | the founder accepted the meanings worked out from his rules: partners and gum row by shadow, half-beats by flicker ([alphabet.md](alphabet.md)) | `834a850` |
 | ʔ may start a root | the founder: ʔ, ṁ and ḥ are forbidden in a root | this page only |
 
 ## Grammar and joining (all Claude's proposals)

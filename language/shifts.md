@@ -58,6 +58,6 @@ This is the grid of [alphabet.md](alphabet.md), read downwards. The p row is a l
 | pitch left out (without describers, which always keep it) | 5,145,099 | **0** |
 
 ## Still open
-- **The gum row** has no meaning in a root yet, so its shifts have none.
+- **The gum row** shifts as the others do, inside sensing within: ṯ to remember, ṯh to crave, ḏ to imagine, ḏh to be moved, ṉ to intuit.
 - **Holders and hisses** have no columns, so they do not shift.
 - **Hardening** (doubling the last consonant) has no job now. It is free.

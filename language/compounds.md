@@ -13,7 +13,7 @@
 | tap + khat, with breath | **tapăkkhat** |
 
 - **It is the only way to put one whole root before or after another.** There is no root used as a prefix or as a suffix.
-- **ă has no meaning.** It is half a beat of a, there so that the word can be said, and it leaves the tie unsaid (section 3). It is forbidden in a root, so between two roots it can only be this join.
+- **ă adds nothing to the meaning.** It is half a beat of a, there so that the word can be said, and it leaves the tie unsaid (section 3). It is forbidden in a root, so between two roots it can only be this join.
 - **Why the doubling:** the consonants of two roots never crash, and the listener hears where the second root begins.
 - **At the end of the word** ă comes as after every consonant: *tapăggukă* ([sutras.md](sutras.md)).
 

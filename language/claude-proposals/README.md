@@ -5,7 +5,7 @@
 | Page | About |
 |---|---|
 | [general.md](general.md) | reading sutra 1, half a beat, the energies, how to test the language, what each source language brings |
-| [added-sounds.md](added-sounds.md) | meanings for the added sounds (ĭ has none yet) |
+| [added-sounds.md](added-sounds.md) | the closest pairs of sounds, to test by ear |
 | [roots.md](roots.md) | reading the five places, the order of the old sets, how many roots, two examples |
 | [verb-coverage.md](verb-coverage.md) | what the verb covers from the seven families, and what has no place yet |
 | [verb-vowels.md](verb-vowels.md) | proposals for what is still open in the verb, with a test of the whole verb |

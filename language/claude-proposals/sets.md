@@ -5,7 +5,7 @@ Items marked * are general knowledge and still need a cited source.
 
 | Set | Size | Members* |
 |---|---|---|
-| limits (*kanchuka*) | 5 | limited doing, knowing, time, wanting, place. An earlier proposal gave these to the gum row ([added-sounds.md](added-sounds.md)) |
+| limits (*kanchuka*) | 5 | limited doing, knowing, time, wanting, place. An earlier proposal gave these to the gum row ([history.md](../history.md)) |
 | states | 5 | waking, dream, deep sleep, *turiya*, beyond the fourth |
 | powers of Shiva | 5 | awareness, bliss, will, knowing, doing |
 | afflictions (*klesha*) | 5 | not knowing, "I am", wanting, aversion, clinging to life |

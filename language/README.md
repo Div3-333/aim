@@ -43,7 +43,7 @@
 
 Before another vowel, a long vowel joins as in Sanskrit (ā + i = e, ā + u = o). No glide is added. Known cost: e can come from a or ā with i or ī, and o from a or ā with u or ū, so the length is not heard after joining. Sutra 1 names short a, so ā + i + ṁ gives eṁ.
 
-**The alphabet (27 December 2026).** 72 sounds in one grid: the whole Sanskrit alphabet and 23 more. One of them, ă, has no meaning: it closes a word, and joins two roots when their tie is not said. See [alphabet.md](alphabet.md).
+**The alphabet (27 December 2026).** 72 sounds in one grid: the whole Sanskrit alphabet and 23 more. One of them, ă, adds nothing to the meaning: it closes a word, and joins two roots when their tie is not said. See [alphabet.md](alphabet.md).
 
 **Shifts (28 December 2026).** Any consonant of a root may move across its row: the idea stays and the element changes. All the forms are one root. Grammar is done by the vowels of the pieces around it. See [shifts.md](shifts.md).
 

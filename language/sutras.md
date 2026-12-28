@@ -3,7 +3,7 @@
 Places in a root are named **C1 V1 C2 V2 C3**.
 
 ## The sounds kept for grammar (decided 27 December 2026)
-*These twelve sounds are forbidden in a root: ṁ, ḥ, ĭ, ŭ, h, ħ, v, and the deep row ʔ q γ ġ ʕ. So is ă, which has no meaning (below).*
+*These twelve sounds are forbidden in a root: ṁ, ḥ, ĭ, ŭ, h, ħ, v, and the deep row ʔ q γ ġ ʕ. So is ă, which adds nothing to the meaning (below).*
 
 So wherever one is heard, it is grammar and not part of the idea. These have a job so far:
 
@@ -45,7 +45,7 @@ Every other syllable is light, and its consonant stays single:
 
 - **Why:** a bare consonant at the end sounds abrupt, and after a heavy vowel a doubled one is easier to say.
 - **Hardening** (doubling the last consonant) has no job now ([shifts.md](shifts.md)). Only a light root could show it: *gukă* against *gukkă*. A heavy one is doubled anyway, *gūkkă*.
-- **ă has no meaning.** It always comes, so it tells the listener nothing new. Most tables on these pages leave out the closing ă and its doubling for the same reason: *guk* is written, *gukă* is said.
+- **ă adds nothing to the meaning.** It is a flicker of a, only a breath. It always comes, so it tells the listener nothing new. Most tables on these pages leave out the closing ă and its doubling for the same reason: *guk* is written, *gukă* is said.
 - **A sound with breath doubles as in Sanskrit:** kh becomes kkh.
 - **It is not the suffix *-a*.** *guk* with *-a* is *guṅka*. *kan* with *-a* is *kanna*, and alone it is *kană*.
 - ṁ and ḥ are not counted as consonants here. In Sanskrit they belong to the vowel before them, so *aiṁ* stays *aiṁ*.

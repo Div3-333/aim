@@ -3,7 +3,7 @@
 72 sounds: the whole Sanskrit alphabet, and 23 added to it. **Added sounds are in bold.**
 
 **Decided:** the sounds, their places in the grid, the lengths, and the use of sandhi for ḥ and ṁ (27 December 2026).
-**Meanings:** those of the Sanskrit sounds come from the mantra books; the short English words are Claude's glosses. Of the added sounds only ħ has an accepted meaning, constriction. The others kept for grammar have a job instead ([sutras.md](sutras.md)). Ideas for them are in [claude-proposals/added-sounds.md](claude-proposals/added-sounds.md).
+**Meanings:** those of the Sanskrit sounds come from the mantra books; the short English words are Claude's glosses. Those of the added sounds follow from the Sanskrit ones by the rules in "What the added sounds mean" (accepted 28 December 2026). ħ is constriction. ʔ, q, γ, ġ, ʕ and v have a job in grammar instead ([sutras.md](sutras.md)).
 Items marked * are general knowledge and still need a cited source.
 
 ## Vowels
@@ -23,7 +23,7 @@ A long vowel is the same meaning, sustained.
 - In aiṁ and auṁ, sutra 1 goes straight to the sustained form.
 - This differs from Sanskrit, where e and o take two beats.
 - ŭ is the Tamil kutriyalugaram, and ĭ is its partner, the kutriyalikaram: a u and an i of half a beat.*
-- **ă is an a of half a beat (28 December 2026). It has no meaning, and helps the voice.** It closes every word that ends in a consonant, and joins two roots when their tie is not said: *guk* is said **gukă**, and tap + guk is **tapăgguk**. See [sutras.md](sutras.md), "The half-beat ă". It is forbidden in a root.
+- **ă is an a of half a beat (28 December 2026). It adds nothing to the meaning, and helps the voice.** It closes every word that ends in a consonant, and joins two roots when their tie is not said: *guk* is said **gukă**, and tap + guk is **tapăgguk**. See [sutras.md](sutras.md), "The half-beat ă". It is forbidden in a root.
 - ĭ and ŭ are kept for grammar, and are forbidden in a root: ĭ marks an infix and a call, ŭ joins a person on behind, follows a hollow root, and marks a noun without case. ĕ and ŏ are allowed, as Dravidian roots have them.
 
 ## Pitch (decided 28 December 2026)
@@ -38,11 +38,11 @@ Aim has grammatical tone. The vowel of a person falls or is low: *dirgha svarita
 | k, from a: things | k क solid | kh ख liquid | g ग heat | gh घ wind | ṅ ङ space | **x**, Semitic kh | ṅ |
 | c, from i: qualities | c च a smell | ch छ a taste | j ज a form | jh झ a texture | ñ ञ a sound | ś | ñ |
 | ṭ, from r̥: doing | ṭ ट bring forth | ṭh ठ let out | ḍ ड go | ḍh ढ grasp | ṇ ण speak | ṣ | ṇ |
-| **gum** | **ṯ** | **ṯh** | **ḏ** | **ḏh** | **ṉ ऩ ன** | s, made at the gum | ṉ |
+| **gum**, the shadow of t: sensing within | **ṯ** to remember | **ṯh** to crave | **ḏ** to imagine | **ḏh** to be moved | **ṉ ऩ ன** to intuit | s, made at the gum | ṉ |
 | t, from l̥: sensing | t त to smell | th थ to taste | d द to see | dh ध to feel | n न to hear | s | n |
 | p, from u: the inner person | p प mind | ph फ the sense of "I" | b ब understanding | bh भ nature | m म the person | **f** | m |
 
-**Each stop is its row and its column together.** The row says the level (things, qualities, doing, sensing). The column says the element. So g is heat, fire as a thing, and d is seeing, fire as a sense. No two sounds share both.
+**Each stop is its row and its column together.** The row says the level (things, qualities, doing, sensing, sensing within). The column says the element. So g is heat, fire as a thing, and d is seeing, fire as a sense. No two sounds share both.
 
 The p row is a ladder and does not follow the elements.
 
@@ -71,9 +71,9 @@ The x shape is *jihvamuliya* and the f shape is *upadhmaniya*.
 
 | | Plain | Added |
 |---|---|---|
-| air | y य moving | **ḻ ऴ ழ** |
-| fire | r र changing | **ṟ ऱ ற** |
-| earth | l ल holding firm | **ḷ ळ ள** |
+| air | y य moving | **ḻ ऴ ழ** turning back, circling |
+| fire | r र changing | **ṟ ऱ ற** ceasing, coming to an end |
+| earth | l ल holding firm | **ḷ ळ ள** held within |
 | water | w व flowing | none |
 
 **v is no longer a holder** (the founder, 28 December 2026). The Sanskrit sound व, flowing, is **w**, made with both lips, and it stays with y, r and l. **v**, made with lip and teeth, is the added sound. It is kept for grammar and forbidden in a root: it only ever means that one more ending follows ([nouns.md](nouns.md), section 7). The other three holders have one partner each.
@@ -82,9 +82,9 @@ The x shape is *jihvamuliya* and the f shape is *upadhmaniya*.
 
 | | Plain | Voiced |
 |---|---|---|
-| veil | ś श what hides, a boundary | **ž** |
-| knowledge | ṣ ष knowing | **ẓ** |
-| order | s स ruling | **z ज़** |
+| veil | ś श what hides, a boundary | **ž** showing through |
+| knowledge | ṣ ष knowing | **ẓ** the unknown |
+| order | s स ruling | **z ज़** the wild, what no one rules |
 
 **The breath in the throat.** h and ħ are a pair:
 
@@ -97,6 +97,51 @@ The x shape is *jihvamuliya* and the f shape is *upadhmaniya*.
 **Both are kept for grammar, and are forbidden in a root (28 December 2026).** Their meanings fit their work: h, release, is an open place with nothing in it. ħ, constriction, presses a will on someone ([verbs.md](verbs.md), section 8).
 
 **kṣ क्ष, power,** is a joined pair (k + ṣ) and is not counted as a letter.
+
+## What the added sounds mean
+**The rules** (the founder, 28 December 2026):
+1. **An added sound that has a Sanskrit pair means the inverse, or the shadow, of that pair.**
+2. **A half-beat vowel means what its one-beat vowel means, but as a short flicker.**
+3. **Otherwise the meaning comes from Dravidian tradition, from the place on the grid, or from both.**
+
+Claude worked the meanings out from these rules, and the founder accepted them (28 December 2026).
+
+### The partners: the shadow
+**The shadow is what the first sound leaves out.** One rule for all six:
+
+| Sound | Its pair says | Its shadow says | Dravidian words that agree* |
+|---|---|---|---|
+| **ḻ** ழ | y, moving on | **turning back**, circling | *cuḻal* whirl, *uḻal* go round and round |
+| **ṟ** ற | r, changing, becoming | **ceasing**, coming to an end | *aṟu* be cut off, *iṟu* come to an end. Against it: *māṟu* change |
+| **ḷ** ள | l, holding firm | **held within** | *uḷ* inside, *koḷ* take in, contain |
+| **ž** | ś, the veil, what hides | **showing through** | |
+| **ẓ** | ṣ, knowing | **the unknown** | |
+| **z** | s, order, ruling | **the wild**, what no one rules | |
+
+### The gum row: the senses turned inwards
+The gum row stands behind the t row, sensing, and is its shadow: **what is sensed when nothing is there.** The column stays the element.
+
+| | earth | water | fire | air | space |
+|---|---|---|---|---|---|
+| **t row: sensing** | t to smell | th to taste | d to see | dh to feel | n to hear |
+| **gum row: sensing within** | **ṯ** to remember, the trace that stays | **ṯh** to crave | **ḏ** to imagine, to dream | **ḏh** to be moved, emotion | **ṉ** to intuit, the voice within |
+
+It agrees with the two jobs that the row already has: its set is the channels, what flows inside the body, and its person is *the other one*. Dravidian words that agree*: *paṟṟu* cling, attachment (ṯ); *kaṉavu* dream and *niṉai* think, remember (ṉ).
+
+### The half-beats: a flicker
+
+| Sound | Its full vowel | The flicker | It agrees with its work |
+|---|---|---|---|
+| **ĕ** | e, making | **a flash of an idea**, made for a moment | in grammar: *would*, *in the mind* |
+| **ŏ** | o, growth | **a bud**, growth just showing | in grammar: *going on* |
+| **ĭ** | i, will | **an impulse** | it calls someone, and marks where an infix goes in |
+| **ŭ** | u, unfolding | **a first opening** | it opens a word for the person that follows |
+| **ă** | a, source | **a breath**, the source barely heard | it only helps the voice |
+
+ĭ, ŭ and ă are still kept for grammar and never stand in a root. The flicker only says why each has its work.
+
+### What was looked for and not found
+No old Tamil or other Dravidian book that gives ḻ ṟ ḷ ṯ or ṉ a meaning of its own was found. This was a short search of the web and of the letter books already gathered. The Tirumantiram gives meanings to a and u (verse 975: a is the soul, u the Supreme). So "Dravidian" here means the sense of common words, from general knowledge, and not a traditional list.
 
 ## Where it comes from
 - **Base text:** the Paratrimshika, verses 5 to 8, with Abhinavagupta's commentary, and his Tantraloka, chapter 3, read in Sanskrit Wikisource copies. This system was chosen because it is an **order**, not a list.
