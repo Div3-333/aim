@@ -17,19 +17,27 @@
 | Sign | Where | It says |
 |---|---|---|
 | **nothing** | | a |
-| **one stroke with a turned end** | top right **ā**, top left **e**, both **o**; foot right **u**, foot left **r̥** | the vowel |
-| **the same, turned up** | top right | **i** |
-| **a second stroke** | beside the first | the longer vowel: **ī ū r̥̄ ai**, and **au** at the left |
+| **a stroke to the right** | at the top | **ā** |
+| **the same, turned up** | at the top | **i**, and turned up twice **ī** |
+| **a stroke to the left** | at the top | **e**, and two strokes **ai** |
+| **left and right together** | at the top | **o**, and two at the left **au** |
+| **a stroke to the right, or down** | at the foot | **u**, and two strokes **ū** |
+| **a stroke to the left** | at the foot | **r̥**, and two strokes **r̥̄** |
 | **a wave** | below | **l̥**, with a tail **l̥̄** |
 | **the stroke of the vowel, ending in a point** | where the vowel has it | half a beat: **ĭ ŭ ĕ ŏ** |
-| **a point alone** | below | **ă**, as a has no stroke |
+| **two points** | below | **ă**, as a has no stroke |
 | **a short bar** | above | no vowel. At the end of a word it is said ă |
 | **two strokes, one stroke** | above | the pitch: masculine, neuter |
 | **a line** | below | the pitch: feminine |
 | **a dot** | upper right | **ṁ**: a root is still to come |
 | **two dots** | right | **ḥ**: a feeling |
 
-**So half a beat is one sign, and nothing new to learn:** a full vowel ends in a turn, and a half-beat stops at a point.
+**Where a stroke joins follows the shape of the letter,** as in Brahmi:
+- **u goes right from a straight leg** (k, g, t), **and down from a round or flat foot** (p, m, l, n).
+- **e and ā join in the middle** where the top is taken or open (ṅ, ṭ, ṇ), and ā at the side of a round letter (th, dh).
+- **r̥ joins the stem** where the foot is flat (n, ṇ, ṉ, v).
+
+**So half a beat is one sign, and nothing new to learn:** the stroke is the one of the full vowel, and it stops at a point.
 
 **A shadow is its partner in a mirror,** as its meaning is what the partner leaves out:
 
@@ -53,13 +61,14 @@
 From northern Brahmi, Tamil Brahmi and Hebrew, drawn anew in one line width, so that they are one alphabet.
 
 **Claude's choices, still to be checked by the founder:**
-1. The half-beats have one sign that ends in a point. The founder left the choice open between two marks and one: "which ever is more usable". One mark leaves the space under the letter free. The founder also named old Malayalam for ṯ. The mirror was taken for the whole row instead, as it is one rule and not one more shape to learn.
-2. The strokes have a turned end. In Brahmi they are plain, but on a letter that already has a stroke there, such as n, a plain one only made it longer: *no* looked like *ṇa*.
+1. The half-beats have one sign that ends in a point. The founder left the choice open between two marks and one: "which ever is more usable". One mark is clearer in small print. The founder also named old Malayalam for ṯ. The mirror was taken for the whole row instead, as it is one rule and not one more shape to learn.
+2. On n, the right stroke of ā, o and au is a little lower than in Brahmi. There, *no* looks like *ṇa*, and *nā* like *ṅr̥*.
 3. r is a wavy line, so that *ru* is not the same as the letter u.
 
 ## Tested
 - [test.py](../font/test.py) types 124,115 words in the font, with joined and with loose accents, and reads the letters back: every Aim word on the readme, the core lexis, numbers, persons, and every letter with every vowel, pitch, ṁ and ḥ. None is wrong, and no two are written alike.
-- All 1,039 shapes were compared with each other. **The closest are e and ai, and o and au, on letters with a round top,** such as j and kh: the second stroke is short there.
+- All 1,039 shapes were compared with each other. **Three pairs are still a little close:** *ṇā* and *no*, *ṇa* and *ne*, *ḍu* and *ḷu*.
+- Every vowel sign on every Brahmi letter was laid beside the Brahmi letters that come with macOS, and corrected to match them.
 - Not tested: writing by hand, very small print, and programs other than Chrome and HarfBuzz.
 
 [build.py](../font/build.py) draws the font from lines and arcs. Nothing in it is copied from another font.

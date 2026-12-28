@@ -81,7 +81,7 @@ Only persons fall or are low. Everything else is raised, and not marked.
 ![The Aim alphabet](language/script.png)
 
 - **A letter alone holds a.** A stroke on it changes the vowel, and a second stroke makes it longer.
-- **A stroke that ends in a point is half a beat.** ă has no stroke, so it is a point below.
+- **A stroke that ends in a point is half a beat.** ă has no stroke, so it is two points below.
 - **A bar above means no vowel.** At the end of a word it is said ă.
 - **Pitch:** two strokes above are masculine, one is neuter, a line below is feminine.
 - **A dot at the upper right is ṁ:** a root is still to come. Two dots are ḥ.

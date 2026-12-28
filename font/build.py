@@ -9,7 +9,7 @@ from shapely.affinity import scale,translate
 from fontTools.fontBuilder import FontBuilder
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.feaLib.builder import addOpenTypeFeaturesFromString
-W=7.4;H=66;DOT=5.2;SIDE=6.5;STEP=18;TIP=13;UP=21;BALL=9.6          # line width, height, dot radius, space at each side, length of a sign, its turned end, the end of i, the point of a half-beat
+W=7.4;H=66;DOT=5.2;SIDE=6.5;STEP=19;GAP=13;UP=17;BALL=9          # line width, height, dot radius, space at each side, length of a sign, between two strokes, the end of i, the point of a half-beat
 def arc(cx,cy,rx,ry,a,b):
     n=max(6,int(abs(b-a)/8));return [(cx+rx*math.cos(math.radians(a+(b-a)*i/n)),cy+ry*math.sin(math.radians(a+(b-a)*i/n))) for i in range(n+1)]
 def L(*p):return LineString(p).buffer(W/2,cap_style='flat',join_style='mitre')
@@ -23,7 +23,7 @@ OVAL=Polygon(arc(25,33,21,29.3,0,360)).exterior.buffer(W/2)
 CON={
 'k':J(L((20,0),(20,H)),L((0,33),(40,33))),
 'kh':C([(28,0),(28,46)]+arc(15,46,13,T-46,0,180)+[(2,40)]),
-'g':L((0,0),(20,H-4),(40,0)),
+'g':L((0,0),(20,H-2),(40,0)).intersection(box(-9,0,99,H)),
 'gh':J(hook(4,38,H,30),L((21,0),(21,46))),
 'ṅ':L((30,T),(4,T),(4,F),(30,F)),
 'c':J(L((30,0),(30,H)),C([(30,36)]+arc(18,19.8,14,16,90,270)+[(30,F)])),
@@ -47,10 +47,10 @@ CON={
 'bh':J(L((4,0),(4,38),(42,38),(42,H)),L((26,38),(26,0))),
 'm':J(O(21,18,14.5),C([(4,H)]+arc(21,54,16,21.5,190,350)+[(38,H)])),
 'y':J(L((26,2),(26,H)),C([(4,34),(4,16)]+arc(15,16,11,12.3,180,360)),C(arc(37,16,11,12.3,180,360)+[(48,34)])),
-'r':C([(7+4.2*math.sin(i/24*math.pi*4),H*i/24) for i in range(25)]),
+'r':C([(9+6.2*math.sin(i/24*math.pi*4),H*i/24) for i in range(25)]),
 'l':C([(38,H),(38,17)]+arc(25,17,13,17-F,0,-180)+[(12,32),(0,32)]),
 'w':J(O(20,20,16),L((20,34),(20,H))),
-'ś':J(L((2,0),(21,H-4),(40,0)),L((21,0),(21,H-8))),
+'ś':J(L((2,0),(21,H-2),(40,0)),L((21,0),(21,H-8))).intersection(box(-9,0,99,H)),
 'ṣ':J(hook(5,37,H,34),L((5,34),(27,50))),
 's':J(L((4,0),(4,38),(22,38)),C([(20,H),(20,17)]+arc(33,17,13,17-F,180,360)+[(46,34)])),
 'ḻ':J(O(24,46,15),L((24,H),(24,20),(4,20),(4,0))),
@@ -80,33 +80,42 @@ VOW['l̥̄']=J(VOW['l̥'],L((20,34),(42,34)));VOW['ai']=J(VOW['e'],L((-14,T),(6,
 HALF=dict(zip('ă ĭ ŭ ĕ ŏ'.split(),'a i u e o'.split()))     # a half-beat has the sign of its vowel, ending in a point
 def edge(g,y,side):                                      # where the ink ends at height y
     c=g.intersection(box(-99,y-1.5,199,y+1.5));return c.bounds[2] if side>0 else c.bounds[0]
+# Where the signs join, as in the old inscriptions. Without an entry: the top for a, i, e, o, the foot for u and r̥.
+# On n the right stroke is lower than in Brahmi, where no looks like ṇa, and nā like ṅr̥.
+# R, E: the height of the right stroke (ā) and of the left one (e). O: both, in o and au. X: they start at this stem, not at the edge.
+# D: the foot is round or flat, so u goes down from here. V: r̥ is at this height, from this stem.
+AT={'kh':dict(R=54,E=26,O=26,X=28),'gh':dict(D=21),'ṅ':dict(R=33,E=33,X=4,D=26),'c':dict(D=20),'ch':dict(D=20),'j':dict(E=52,D=22),
+'ñ':dict(R=50,E=36,X=14),'ṭ':dict(R=33,E=33,X=4,D=31),'ṭh':dict(R=42,D=25),'ḍh':dict(D=20),'ṇ':dict(R=44,E=44,X=17,D=30,V=(20,17)),
+'th':dict(R=42,D=25),'dh':dict(R=46,D=15),'n':dict(R=T-17,D=36,V=(20,20)),'p':dict(D=20),'ph':dict(D=20),'b':dict(R=44,E=54,I=54,D=23,F=8),
+'m':dict(D=21),'y':dict(D=37),'l':dict(D=25),'w':dict(D=20),'ṣ':dict(D=21),'s':dict(D=33),'ḻ':dict(R=46,E=46),'ṟ':dict(E=51),
+'ṉ':dict(R=38,E=46,D=36,V=(20,14)),'ṯh':dict(R=42,D=25),'ḏh':dict(E=46,D=25),'ẓ':dict(D=20),'z':dict(D=17),'ʕ':dict(D=14),'v':dict(D=40,V=(20,33))}
 def sign(c,g,v):                                         # the letter g with the sign of the vowel v
-    x0,y0,x1,_=g.bounds
-    m=(x0+x1)/2;s=[g];low=min(y0,0);top=T
-    if c in ('b',):top=54
-    if c in ('g','ś'):top=T-8
-    if c=='bh':ltop=38
-    else:ltop=top
-    if c=='ž':top=ltop=T
-    foot=8 if c in ('b','ž') else F
-    half=v in HALF;v=HALF.get(v,v)
-    if v=='a':return J(g,P(m,low-15,BALL)),low-24
-    def two(y,d,side):                                    # one stroke with a turned end, or two plain ones; both end in one line
-        ys=[y] if d is None else [y,y+d];es=[edge(g,k,side) for k in ys]
-        x=es[0]+side*STEP if d is None else side*max(side*es[0]+STEP,side*es[1]+STEP+2)
-        for k,e in zip(ys,es):s.append(L((e-side*3,k),(x,k),*([(x,y-TIP)] if d is None and not half else [])))
-        if half:s.append(P(x+side*5,y,BALL))
+    a=AT.get(c,{});half=v in HALF;v=HALF.get(v,v);x0,y0,x1,_=g.bounds;m=(x0+x1)/2;s=[g];low=min(y0,0);foot=a.get('F',F)
+    if v=='a':return J(g,P(m-10,low-14,6),P(m+10,low-14,6)),low-22              # ă: no stroke, so two points
+    def bar(y,side,n,x=None,end=None):                    # n strokes from the letter to one side, ending in one line
+        ys=[y] if n==1 else [y+4,y+4-GAP] if x is not None else [y,y-GAP] if y>30 else [y,y+GAP]
+        e=[edge(g,k,side)-side*3 if x is None else x for k in ys];z=side*max(side*k for k in e)+side*(STEP+3)
+        for k,q in zip(ys,e):s.append(L((q,k),(z,k)))
+        if half:s.append(P(z+side*4,y,BALL))
+    top=a.get('I',T);R=a.get('R',top);E=a.get('E',top);X=a.get('X')
+    if v in ('o','au') and 'O' in a:R=E=a['O']
     if v in ('i','ī'):
-        e=edge(g,top,1);x=e+(13 if v=='i' else 23);s.append(L((e-3,top),(x,top),(x,top+UP-(8 if half else 0))))
-        if half:s.append(P(x,top+UP-3,BALL))
-        if v=='ī':s.append(L((x-14,top),(x-14,top+UP)))
-    if v in ('ā','o','au'):two(top,None,1)
-    if v in ('e','o'):two(ltop,None,-1)
-    if v in ('ai','au'):two(ltop,-14,-1)
-    if v=='u':two(foot,None,1)
-    if v=='ū':two(foot,14,1)
-    if v=='r̥':two(foot,None,-1)
-    if v=='r̥̄':two(foot,14,-1)
+        e=edge(g,top,1)-3;x=e+(13 if v=='i' else 21);s.append(L((e,top),(x,top),(x,top+UP-(4 if half else 0))))
+        if half:s.append(P(x,top+UP,BALL))
+        if v=='ī':s.append(L((x-GAP,top),(x-GAP,top+UP)))
+    if v in ('ā','o','au'):
+        if c=='j':s+=[L((18,35.7),(46,35.7)),L((35,24),(35,47))]+([P(48,35.7,BALL)] if half else [])
+        else:bar(R,1,1,X)
+    if v in ('e','o'):bar(E,-1,1,X)
+    if v in ('ai','au'):bar(E,-1,2,X)
+    if v in ('u','ū'):
+        n=1 if v=='u' else 2
+        if 'D' in a:
+            for x in ([a['D']] if n==1 else [a['D']-GAP/2,a['D']+GAP/2]):
+                s.append(L((x,foot+3),(x,-15)));low=-15
+                if half:s.append(P(x,-20,BALL));low=-29
+        else:bar(foot,1,n)
+    if v in ('r̥','r̥̄'):bar(*((a['V'][0],-1,1 if v=='r̥' else 2,a['V'][1]) if 'V' in a else (foot,-1,1 if v=='r̥' else 2)))
     if v in ('l̥','l̥̄'):
         y=low-11;s.append(C([(m-15,y-4)]+arc(m-8,y-3,7,6,180,0)+arc(m+7,y-3,8,7,180,360)));low=y-10
         if v=='l̥̄':s.append(L((m+15,y-6),(m+15,y+6),(m+29,y+6)))
