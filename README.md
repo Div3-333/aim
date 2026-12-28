@@ -257,7 +257,8 @@ More: [roots](language/roots.md), [shifts](language/shifts.md), [sets](language/
 - **A suffix always ends in a vowel, and a root in a consonant.** That tells the two nasals apart: *guṅkat* is *gu-* + kat, and *guṅkati* is guk + *-ati*. Both at once: *saṅguṅkati*.
 - **A whole root is never a prefix or a suffix.** Putting it in front or behind is compounding, and the order shows in the word: *tapăgguk* or *gukăttap*.
 - **In a compound the last root leads,** and the one before says which kind: *tapăgguk* is a *guk* of the *tap* kind, *gukăttap* a *tap* of the *guk* kind, as a houseboat is a boat and a boathouse is a house. Once joined it is treated as one root: endings go on the last root, and prefixes and persons in front of the whole. 
-- **The vowel between them may say the tie.** ă leaves it unsaid. A case vowel in its place says it: **tapagguk** done by *tap*, **tapugguk** done to it, **tapigguk** for it, **tapr̥gguk** with it, **tapl̥gguk** in it, **tapĕgguk** from it, **tapŏgguk** its own. Its higher grades say how much: **taplāgguk**, below it; **tapahĕgguk**, just like it. More, with the Proto-Indo-European types: [compounds](language/compounds.md).
+- **The vowel between them may say the tie.** ă leaves it unsaid. A case vowel in its place says it: **tapagguk** done by *tap*, **tapugguk** done to it, **tapigguk** for it, **tapr̥gguk** with it, **tapl̥gguk** in it, **tapĕgguk** from it, **tapŏgguk** its own. 
+- **The grade of that vowel** says one of two things. *Guna*: the tie holds always, by nature (**tapŏgguk** its own for now, **tapogguk** its own for good). Higher: how much of the tie there is, fully, over, under or beyond. a measures power, u extent, i fit, r̥ share, l̥ position, ĕ likeness, ŏ kind: **taprāgguk**, with only a touch of it; **taplāgguk**, below it; **tapahĕgguk**, just like it. More, with the Proto-Indo-European types: [compounds](language/compounds.md).
 - **A root that ends in a nasal** takes one too: kan + a = *kanna*. Alone it is said *kană*.
 - **A root that ends in a holder or a hiss** takes n after it: *kalna, kasna, karṇa, kaṣṇa*. s stays s.
 
@@ -721,7 +722,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **comparative; superlative** | *adhika*, long a; *ati*, on ŏ or r̥ | 7 |
 | **comparing actions**: more, less than he does | *adhika* of ĕ | 7 |
 | **completive, wholly** | *vriddhi* on the object | 8 |
-| **compound** | root + ă + root, the last leads; a case vowel for ă says the tie | 5 |
+| **compound** | root + ă + root, the last leads; a case vowel for ă says the tie, its grade how much or how lasting | 5 |
 | **compound, possessive** (redhead) | the compound with *guna* of ŏ at its end | 5, 7 |
 | **conditional, would** | ĕ, ĕ | 8 |
 | **conjunctions: when, before, while, after, therefore, although** | a pronoun for the clause, ending in ṭ (it follows) or t (it was said) | 7 |
@@ -794,7 +795,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **front prefixes** | all 294 | none |
 | **auxiliaries** | a verb without a person, in the same sentence; any root | none |
 | **prefixes, suffixes and infixes that make words** | how they join | which ones: they come with the roots |
-| **compounds** | one way to join any two roots; the last one leads; the vowel between says the tie | what *guna* on the link means |
+| **compounds** | one way to join any two roots; the last one leads; the vowel between says the tie | none |
 
 - **Free for new work:** copying a syllable, doubling a root's last consonant, and the nasals in a person's place.
 - **Tested by computer,** with small sets of sounds: words built by these rules do not have two readings. **Not tested yet:** people's ears.

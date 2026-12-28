@@ -30,7 +30,7 @@
 - **Three roots or more:** each one says which kind of the next. **tapăggukăkkat** is a deed of the stone-heat kind.
 
 ## 3. The tie: the vowel between the roots
-**ă leaves the tie between two roots unsaid. Any of the seven case vowels in its place says it** (accepted 28 December 2026).
+**ă leaves the tie between two roots unsaid. Any of the seven case vowels in its place says it** (accepted 28 December 2026, with the grades below).
 
 **root + tie vowel + root, with the next consonant doubled.** The colours and grades are those of every noun and pronoun ([nouns.md](nouns.md), [pronouns.md](pronouns.md)).
 
@@ -47,15 +47,62 @@
 | **ĕ** | it comes from the first | **tapĕgguk** | heat out of stone |
 | **ŏ** | it belongs to the first | **tapŏgguk** | the stone's heat |
 
-**Grade: how much of the tie,** with the same four words as on a noun: fully, over, under, beyond.
+### The grade of the tie
+**The colour says which tie. The grade says one of two things about it, and never anything else:**
 
-| Example | Grade | Reads as |
+| Grade | Question | Answer |
 |---|---|---|
-| **tapahĕgguk** | ĕ, *fully*: just as | heat just like stone's: a simile in one word |
-| **tapālŭgguk** | l̥, *over* | heat above the stone |
-| **taplāgguk** | l̥, *under* | heat below the stone |
+| **bare** | | the tie, and nothing more |
+| ***guna*** | **how long does it hold?** | always: it is in the nature of the thing |
+| ***vriddhi*, *adhika*, *ati*** | **how much of it is there?** | fully, over, under, beyond, on the scale of that vowel |
 
-*Guna* on the link is left out: it makes a new word, and that is done at the end of the whole.
+*Guna* on a noun turns a case into a lasting quality. On a link it does the same to the tie.
+
+### The seven scales
+**Each vowel measures the one thing that its tie can have more or less of.** Each cell follows from its row and its column:
+
+| Tie | Scale | *guna*: by nature | fully | over | under | beyond |
+|---|---|---|---|---|---|---|
+| **a** the first does it | **power**: whose strength it is | of itself: the first does it by nature | by the first with all its strength | the first overpowers all else in it | the first only helps | by the first as nothing else could |
+| **u** it is done to the first | **extent**: how much of the first is reached | it is always done to the first: a trade, a habit | the whole of the first, right through | too far: overdone | only partly, half done | past saving: the first is used up |
+| **i** it is for the first | **fit**: whether it is enough | made for the first and nothing else | just enough for it | more than enough for it | not enough for it | far past any need of it |
+| **r̥** it goes with the first | **share**: how much of the first is in it | always goes with the first: a fixed pair | wholly by means of it, nothing else | mostly by means of it | with only a touch of it | with the most of it there can be |
+| **l̥** it is at the first | **position**: where exactly | at home there: it lives in the first | all through it | above it | below it | on the far side of it |
+| **ĕ** it comes from the first | **likeness**: how it measures against its source | born of the first | just like it | more than it | less than it | beyond compare with it |
+| **ŏ** it belongs to the first | **kind**: how much it is of that kind | its own, never apart from it, as a hand is | very much of its kind | more of its kind | less so, only somewhat | most of all of its kind |
+
+**Four things to notice**
+- **a and u look at the two ends of one act.** a measures the doer, u measures the one it is done to.
+- **r̥ measures a share.** On an adverb, *more hotly* is "with more heat". On a link that is how much of the first is used.
+- **ŏ parts two kinds of belonging.** Bare: it happens to belong to it. *Guna*: it is a part of it and cannot be given away. Many languages mark this difference\*.
+- **ĕ has two halves, as on a noun.** Bare and *guna*: where it comes from. Higher: measured against it.
+
+### All the forms
+*tap*, "stone", with *guk*, "heat". A grid to look at, not to learn: every form is the vowel's usual grade.
+
+| | bare | *guna* | fully | over | under | beyond |
+|---|---|---|---|---|---|---|
+| **a** | tapagguk | tapāgguk | tapahagguk | tapāhagguk | tapahāgguk | tapāhāgguk |
+| **u** | tapugguk | tapūgguk | tapaugguk | tapāugguk | tapaūgguk | tapāhūgguk |
+| **i** | tapigguk | tapīgguk | tapaigguk | tapāigguk | tapaīgguk | tapāhīgguk |
+| **r̥** | tapr̥gguk | tapr̥̄gguk | taparŭgguk | tapārŭgguk | taprāgguk | tapārāgguk |
+| **l̥** | tapl̥gguk | tapl̥̄gguk | tapalŭgguk | tapālŭgguk | taplāgguk | tapālāgguk |
+| **ĕ** | tapĕgguk | tapegguk | tapahĕgguk | tapāhĕgguk | tapahegguk | tapāhegguk |
+| **ŏ** | tapŏgguk | tapogguk | tapahŏgguk | tapāhŏgguk | tapahogguk | tapāhogguk |
+
+### Seen at work
+
+| Word | Link | Meaning |
+|---|---|---|
+| **tapugguṅkŭtā** | u, bare | a heater, and what it heats is stone |
+| **tapūgguṅkŭtā** | u, *guna* | a heater whose work is always stone |
+| **tapaūgguk** | u, under | a half heating of the stone |
+| **tapŏgguk** | ŏ, bare | the stone's heat, which it was given |
+| **tapogguk** | ŏ, *guna* | the stone's own heat |
+| **taprāgguk** | r̥, under | heat with only a touch of stone |
+
+- **The end of the word keeps its own job.** *Guna* on the link is about the tie. *Guna* on the last vowel makes a new word (a heater, hot).
+- **a, *beyond*, is close to a, *fully*:** the first is a matter of rank, above all others, and the second of effort.
 
 ## 4. The Proto-Indo-European types, and how each comes out
 **The founder: compounding should rest on the richer PIE forms.** Each type is built from rules that were there already.
@@ -117,8 +164,7 @@
 - **ă and a are close:** *tapăgguk* and *tapagguk* differ by half a beat. If ă is heard as a full a, 10,479 of 460,101 words have two readings, in the test with the seven plain vowels.
 - **No overlap with the unsaid link:** ă is for when the tie is plain or does not matter, the vowel for when it does.
 
-## 8. Still to decide
-A more exact use of the grades on the link, *guna* included: proposed in [compound-grades.md](claude-proposals/compound-grades.md).
-
 [1] [Sanskrit compound](https://en.wikipedia.org/wiki/Sanskrit_compound), Wikipedia, citing Burrow and Fortson. [2] [Catt 2023](https://doaj.org/article/80a76ff05cc24d61b1d8fd7b364eea98), *Bhasha*; only the summary was read. [3] [Proto-Indo-European nominals](https://en.wikipedia.org/wiki/Proto-Indo-European_nominals), Wikipedia, citing Meier-Brügger and Fortson. [4] [Indo-European negative composition](https://www.cambridge.org/core/journals/language/article/indoeuropean-negative-composition/9999A5BD30A352751F7F3233F84E0FD3), *Language*; seen in a search summary only.
 The books themselves were not checked.
+
+\* General knowledge; still needs a cited source.
