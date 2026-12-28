@@ -52,7 +52,7 @@ So g is heat, fire as a thing, and d is seeing, fire as a sense. No two sounds s
 | **holders** | y moving (air), r changing (fire), l holding firm (earth), w flowing (water) | ḻ, ṟ, ḷ |
 | **hisses** | ś the veil, ṣ knowing, s order | ž, ẓ, z |
 | **breath**, grammar only | h release | ħ constriction |
-| **marks**, grammar only | ḥ release, closing a syllable | ṁ joining |
+| **marks**, grammar only | ḥ release, closing a syllable | ṁ joining: what comes before reaches into what comes next |
 | **the link**, grammar only | v: one more ending follows | |
 
 *kṣ*, power, is a joined pair and not a letter.
@@ -415,7 +415,9 @@ More: [nouns](language/nouns.md), [colour and flavour](language/colour-and-flavo
 ## 8. The verb
 **(front prefixes) - subject - object - (extra persons) - (auxiliary) - (prefix) - root, with any infix - (suffix)**
 
-**Only the subject, the object and the root must be there.** Every piece in front of the root is joined with ṁ. The root itself never changes.
+**Only the subject, the object and the root must be there.** Every piece in front of the root is joined with ṁ, except a feeling, which has ḥ. The root itself never changes.
+
+**ṁ always means the same: what comes before reaches into what comes next.** It does not say who does what. The first two persons are known by their place, and every extra person by its vowel.
 
 > **kûntu̱ṅguk** = kû + ṁ + tu̱ + ṁ + guk: I, now, masculine · her, at that time · heat
 

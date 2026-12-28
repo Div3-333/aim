@@ -30,7 +30,7 @@ A long vowel is the same meaning, sustained.
 Aim has grammatical tone. The vowel of a person falls or is low: *dirgha svarita* â for masculine, *anudatta* a̱ for feminine, *svarita* à for neuter. Every other vowel is *udatta*, raised, and is not marked. Gender may be left out, but saying it is respectful and literary. See [verbs.md](verbs.md).
 
 ## Stops, with ḥ and ṁ worked out for each row
-ḥ (*visarga*) is release. ṁ (*anusvara*) is joining. Each takes the shape of the row that follows it, as in Sanskrit sandhi, so these are not extra letters.
+ḥ (*visarga*) is release. ṁ (*anusvara*) is joining: what comes before reaches into what comes next (28 December 2026; [sutras.md](sutras.md), sutra 3). Each takes the shape of the row that follows it, as in Sanskrit sandhi, so these are not extra letters.
 
 | Row | 1 earth | 2 water | 3 fire | 4 air | 5 space | ḥ before it | ṁ before it |
 |---|---|---|---|---|---|---|---|

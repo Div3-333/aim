@@ -71,7 +71,7 @@ Before another vowel, a long vowel joins as in Sanskrit (ā + i = e, ā + u = o)
 |---|---|---|
 | **a** | beginning, source; the masculine energy | decided |
 | **i** | the will to create, creation; the feminine energy | decided |
-| **ṁ** | joining: the nasal that takes the place of the sound after it | proposed by the founder |
+| **ṁ** | joining: what comes before reaches into what comes next. It is said in the place of the sound after it | proposed by the founder; one meaning accepted 28 December 2026 |
 | **aiṁ** | source and creation, joined: the first act of making | **decided:** the name, by sutra 1 |
 
 ### What the old books say

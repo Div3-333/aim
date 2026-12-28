@@ -88,7 +88,8 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | every compound joins with ŭ | not needed after form 7; then only beside a nasal | `a6281e6` |
 | ŭ only after a nasal (Claude) | the founder: always, on 28 December. One rule instead of a special case | `d97b7de` |
 | ŭ in every compound | the founder: ă, with the next consonant doubled, so that one rule covers joins and endings and ŭ is kept for grammar | `2b8b07f` |
-| **current:** ă in every compound | | see [sutras.md](sutras.md) |
+| ṁ is joining, with no closer meaning | the founder asked whether the joining nasal could have a case. Three ways were compared: one fixed meaning; five nasals for five cases (they are lost, as ṁ takes the row of the next sound); ṁ and ḥ as two joiners (2,778 of 2,352,918 words with two readings). The founder chose one fixed meaning: *what comes before reaches into what comes next* | `e60ea57` |
+| **current:** ă in every compound; ṁ has one meaning | | see [sutras.md](sutras.md) |
 
 ## Verbs
 

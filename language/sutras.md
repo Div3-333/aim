@@ -86,6 +86,20 @@ See [README.md](README.md): a + i + ṁ, all at once, is **aiṁ**; a + u + ṁ 
 - **What the listener knows:** a nasal followed by a consonant means *the root starts at that consonant*.
 - **It agrees with the alphabet:** ṁ is joining, and it takes the shape of the row that follows, as in the grid.
 
+### The one meaning of ṁ (28 December 2026)
+***What comes before ṁ reaches into what comes next.*** It is the same for every ṁ in front of a root:
+
+| Join | Read as | Example |
+|---|---|---|
+| front prefix + ṁ + the rest | the will, the question or the knowing reaches the whole verb | ʕa + ṁ + kûntu̱ṅguk = **ʕaṅkûntu̱ṅguk**, I do not heat her |
+| subject + ṁ + object | the first person takes in the second | kû + ṁ + tu̱ + ... = **kûntu̱ṅguk**, I heat her |
+| the last person + ṁ + root | the person meets the action | ... tu̱ + ṁ + guk |
+| prefix + ṁ + root | the first sets the scene for the second | sa + ṁ + guk = **saṅguk** |
+
+- **ṁ is not a case.** It never changes, so it cannot tell "by him" from "with it". The first two persons are known by their place, and an extra person by its vowel ([verbs.md](verbs.md), sections 6 and 12).
+- **In a passive** the chain is the same. The long a on the subject turns the direction round: the first person is the one reached.
+- **A feeling has no ṁ.** It is joined by ḥ ([front-prefixes.md](front-prefixes.md)).
+
 ## The two signals together
 
 | Heard | What follows the nasal | It means |
