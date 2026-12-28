@@ -1,6 +1,6 @@
 # A script: Brahmi and Hebrew, a trial
 
-**Not accepted. A trial by Claude, 28 December 2026.** The founder: "can we try brahmi (both northern and tamil) + aramaic combined ?", and then "actually swap the aramaic with hebrew".
+**Not accepted. A trial by Claude, 28 December 2026.** The founder: "can we try brahmi (both northern and tamil) + aramaic combined ?", then "actually swap the aramaic with hebrew", then "can we make hebrew letters recieve brahmi diacritics".
 
 ![Every letter, the pitch marks, one verb taken apart, and words and sentences](script-brahmi-hebrew.png)
 
@@ -30,7 +30,7 @@ Persons are the exception to a clean split: they are grammar too, but use the sa
 ## How it is written
 - **From left to right,** the Hebrew letters too.
 - **A Brahmi consonant alone holds a.** A bar above takes the vowel away. A half-beat after it takes the place of the a.
-- **A Hebrew consonant holds no vowel,** as in Hebrew. The vowel after it is a full Brahmi letter.
+- **A Hebrew consonant works in the same way.** Alone it holds a, and it takes the Brahmi vowel signs, the bar, ṁ, ḥ and the pitch marks. So *ʕaṁ-* (not) and *qaṁ-* (question) are one letter with a dot each. In a first version (commit `2e05fc5`) it held no vowel, and a full Brahmi vowel followed. That made two rules where one is enough, and longer words.
 - **ṁ is a dot at the upper right:** a root is still to come. The nasal of a root is a full letter: an ending follows.
 
 ## Tested
@@ -38,9 +38,10 @@ Persons are the exception to a clean split: they are grammar too, but use the sa
 
 ## Weak points
 1. **Many small dots and strokes.** ṁ, the dot of ĕ ŏ, the bar and the pitch marks all stand above the letter.
-2. **i alone is only three dots,** so ṁ after it is hard to see, as in *ħiṁ-*.
+2. **Some signs only make a line longer:** r̥ on ʕ, whose foot already points left.
 3. **l̥ and l̥̄ look almost the same** under a consonant.
-4. **It cannot be typed well yet.** The letters are all in Unicode, but Hebrew runs from right to left on a computer, and no font puts the pitch marks on Brahmi. The picture places them by hand. It would need a font of its own.
+4. **It cannot be typed well yet.** The letters are all in Unicode, but Hebrew runs from right to left on a computer, and no font puts Brahmi signs on Hebrew letters or pitch marks on Brahmi. The picture draws them by hand. It would need a font of its own. The Hebrew letters are plain in shape there, so that the strokes of Brahmi join them.
+5. **ŭ and r are both one upright line.** Only the two points under ŭ tell them apart when all is in one colour.
 
 ## Beside the Devanagari trial
 

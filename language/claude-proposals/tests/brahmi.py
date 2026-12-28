@@ -1,8 +1,8 @@
 """Aim in Brahmi (northern and Tamil) with Hebrew, a trial. Letters to script and back.
 Run from the main folder: python3 language/claude-proposals/tests/brahmi.py [WORD ...]
 Brahmi: every sound that a root may hold, with ṁ and ḥ. Hebrew: the sounds that are only grammar.
-A Hebrew letter holds no vowel, so the vowel after it is a full Brahmi letter. The half-beats ă ĭ ŭ are Hebrew too,
-and take the place of the a in the Brahmi letter before them."""
+A Hebrew letter works as a Brahmi one: alone it holds a, and it takes the Brahmi vowel signs. The half-beats ă ĭ ŭ are Hebrew too,
+and take the place of the a in the letter before them."""
 import re,sys
 from devanagari import split,heard,N,D
 B=lambda *x:[chr(0x11000+i) for i in x]
@@ -19,25 +19,23 @@ def parts(w):                                             # [(script, text, lett
     while i<len(L):
         k,x,p=L[i];i+=1
         if x in HALF:o.append(('he',HALF[x],x));continue
-        if k=='c' and x in HE:o.append(('he',HE[x],x));continue
         if k=='m':o.append(('br',MARK[x],x));continue
         if k=='c':
-            t=BR[x];r=x
-            if i<len(L) and L[i][1] in HALF:o.append(('br',t,r));continue
+            sc='he' if x in HE else 'br';t={**BR,**HE}[x];r=x
+            if i<len(L) and L[i][1] in HALF:o.append((sc,t,r));continue
             if i<len(L) and L[i][0]=='v':_,v,p=L[i];i+=1;t+=VOW[v][1];r+=v
-            else:o.append(('br',t+VIR,r));continue
-        else:t=VOW[x][0];r=x
+            else:o.append((sc,t+VIR,r));continue
+        else:sc='br';t=VOW[x][0];r=x
         if i<len(L) and L[i][0]=='m':t+=MARK[L[i][1]];r+=L[i][1];i+=1
-        o.append(('br',t+(PITCH[p] if p else ''),r))
+        o.append((sc,t+(PITCH[p] if p else ''),r))
     return o
 def write(w):return ''.join(t for _,t,_ in parts(w))
 def roman(s):
-    b={v:k for k,v in BR.items()};h={v:k for k,v in HE.items()};hf={v:k for k,v in HALF.items()};l={a:k for k,(a,_) in VOW.items()};sg={a:k for k,(_,a) in VOW.items() if a};pt={v:k for k,v in PITCH.items()};mk={v:k for k,v in MARK.items()}
+    b={v:k for k,v in {**BR,**HE}.items()};hf={v:k for k,v in HALF.items()};l={a:k for k,(a,_) in VOW.items()};sg={a:k for k,(_,a) in VOW.items() if a};pt={v:k for k,v in PITCH.items()};mk={v:k for k,v in MARK.items()}
     o='';i=0
     while i<len(s):
         if s[i:i+2] in hf:o+=hf[s[i:i+2]];i+=2;continue
         two=s[i:i+2]
-        if two in h or s[i] in h:c=two if two in h else s[i];o+=h[c];i+=len(c);continue
         if s[i] in mk:o+=mk[s[i]];i+=1;continue
         if s[i] in l:v=l[s[i]];i+=1
         else:
