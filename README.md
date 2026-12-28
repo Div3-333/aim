@@ -1349,7 +1349,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **compounds** | one way to join any two roots; the last one leads; the vowel between says the tie | none |
 
 - **Free for new work:** copying a syllable, doubling a root's last consonant, and the nasals in a person's place.
-- **A script:** perhaps an extended Devanagari, later.
+- **A script:** a [trial in extended Devanagari](language/claude-proposals/script-devanagari.md), not accepted yet.
 - **Checked against other languages:** nothing is missing from the [small words of Sanskrit and Hindi](language/claude-proposals/word-sets.md). Of the 69 tests of the Grammar Atlas Aim does 43 and leaves out 26 on purpose: [the list](language/claude-proposals/catalogue-gaps.md).
 - **Not proven yet:** that the 169 cover 90% of literature. The first test had 192 words, and Claude both made the meanings and judged them.
 - **Tested by computer,** with small sets of sounds: words built by these rules do not have two readings. **Not tested yet:** an infix inside one root of a compound, and people's ears. A core word inside another one was tested with the 32 single core words: 67,530 words, none with two readings.
