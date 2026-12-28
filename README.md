@@ -7,7 +7,7 @@ This page is the whole system in order: sounds, then roots, then nouns, then ver
 | Group | Sections |
 |---|---|
 | **The parts** | 1 [Sounds](#1-sounds) · 2 [How sounds meet](#2-how-sounds-meet) · 3 [The four choices](#3-the-four-choices) |
-| **Words** | 4 [The root](#4-the-root) · 5 [New words from roots](#5-new-words-from-roots) · 6 [Persons](#6-persons) · 7 [The noun](#7-the-noun) |
+| **Words** | 4 [The root](#4-the-root) · 5 [New words from roots](#5-new-words-from-roots) · 6 [Persons](#6-persons) · 7 [Nouns and pronouns](#7-nouns-and-pronouns) |
 | **Sentences** | 8 [The verb](#8-the-verb) · 9 [How the speaker stands](#9-how-the-speaker-stands) · 10 [Forms that lean on a verb](#10-forms-that-lean-on-a-verb) |
 | **Using it** | 11 [Reading any word](#11-reading-any-word) · 12 [Grammar names, A to Z](#12-grammar-names-a-to-z) · 13 [Settled and open](#13-settled-and-open) |
 
@@ -19,6 +19,7 @@ This page is the whole system in order: sounds, then roots, then nouns, then ver
 | **guk** | nothing | heat |
 | **guṅkŭtâ** | a person **behind** | one heat, as the doer: a noun in a sentence |
 | **kûntu̱ṅguk** | two persons **in front** | I heat her: a verb |
+| **tàk** | no root: a person at my side | this: a pronoun |
 | **qaṅkûntu̱ṅguk** | the speaker in front of that | do I heat her? |
 | **tâguṅka** | a person in front, a vowel behind | he who heated |
 
@@ -300,11 +301,11 @@ More: [the sutras](language/sutras.md).
 - **Someone** is "any" after not, if or a question: **pûntu̱ṅguk**, someone heats her; **ʕampûntu̱ṅguk**, no one heats her. In neuter it is "something": **tûmpùṅguk**, he heats something.
 - **h is an empty place:** no person at all.
 
-**When pitch is needed.** In verbs and nouns it may be left out: *kuntuṅguk*, I heat him, her or it. Saying it is much preferred, as respectful and literary speech. It is always needed on describers, extra persons and hollow roots.
+**When pitch is needed.** In verbs and nouns it may be left out: *kuntuṅguk*, I heat him, her or it. Saying it is much preferred, as respectful and literary speech. It is always needed on describers, pronouns, extra persons and hollow roots.
 
 **Respect has three signs.** Pitch honours everyone, the listener too. "Many" for one person honours the one talked about: **kûndûṅguk**, I heat him (honoured). The *ati* of a front prefix is for a god or a king (section 9).
 
-## 7. The noun
+## 7. Nouns and pronouns
 **root, with a nasal before its last consonant + ŭ + person**
 
 One ending says it all: the consonant is the number, the pitch the gender, and the vowel the case. **The vowel's colour gives the case. Its flavour turns the case into a new word, and then says fully, over, under or beyond.**
@@ -408,7 +409,25 @@ Beside a verb, ĕ is about the doer. For another part, say its case first and ad
 - **It can go on without end,** and each new ending takes in the whole word before it.
 - **Never on a verb or a participle.** Their persons are the ones who act and are acted on, and their vowels are time. So v also tells the listener that the word before it is not a verb.
 
-More: [nouns](language/nouns.md), [colour and flavour](language/colour-and-flavour.md).
+### Pronouns and pointing words
+**person consonant + case vowel, with the gender pitch + last consonant.** A pronoun is a word of its own, never part of a verb. The first consonant says who it is. **The last says whose side it is on,** with the same five rows of persons:
+
+| Last | At | The doer | In: l̥ | From: ĕ | Manner: r̥ in *guna* |
+|---|---|---|---|---|---|
+| **k** | my side | **tàk** this | **tl̥̀k** here | **tĕ̀k** hence | **tr̥̄̀k** thus |
+| **c** | your side | **tàc** that, by you | **tl̥̀c** there by you | **tĕ̀c** from there by you | **tr̥̄̀c** in your way |
+| **t** | neither of us | **tàt** that | **tl̥̀t** there | **tĕ̀t** thence | **tr̥̄̀t** in that way |
+| **ṭ** | not known yet | **tàṭ** which | **tl̥̀ṭ** where | **tĕ̀ṭ** whence | **tr̥̄̀ṭ** how |
+| **p** | any side | **tàp** any one | **tl̥̀p** anywhere | **tĕ̀p** from anywhere | **tr̥̄̀p** in any way |
+
+- **A plain pronoun is at its own side,** so its consonant comes twice: **kâk** I, **câc** you, **tât** he, **ṭâṭ** who, **pâp** someone.
+- **Every case and flavour of the noun works:** **kûk** me, **kŏ̂k** my, **tàhĕk** just like this.
+- **Number and "the other"** show on the first consonant: **thâk** these two, **dâk** these many, **dhâk** the other one, here.
+- **Beside a noun** it matches it: **tâk guṅkŭtâ**, this heat. **Beside a verb** it only points or stresses, as the verb already holds its persons.
+- **It asks with *qa-*:** **qantl̥̀ṭ**, where?
+- **Its pitch is always kept:** *tak* without it is a root.
+
+More: [nouns](language/nouns.md), [pronouns](language/pronouns.md), [colour and flavour](language/colour-and-flavour.md).
 
 ---
 
@@ -620,7 +639,7 @@ A describer goes with the doer, unless it is passive. It belongs to the higher r
 |---|---|
 | **a vowel at the start of a word** | a feeling |
 | **q γ ġ ʔ ʕ ħ** | a front prefix: asks, knows, doubts, gives a reason, says no, wills |
-| **a fall or a low pitch** | a person |
+| **a fall or a low pitch** | a person. With one more consonant and nothing else, a pronoun |
 | **ṁ**, in the shape of the next sound | the piece before it stands **in front of** the root |
 | **a nasal before the last consonant** | something comes **after** the root |
 | **ĭ**, or **y** or **h** with it | an infix **inside** the root |
@@ -678,6 +697,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **conditional, would** | ĕ, ĕ | 8 |
 | **converb, absolutive (having done, while doing)** | h in the person's place | 10 |
 | **dative** | the case of i | 7 |
+| **demonstrative: this, that** | a pronoun that ends in k, c or t | 7 |
 | **derived nouns:** a heated thing, fuel, a desert animal, steam | *guna* of u, i, l̥, ĕ on a noun | 7 |
 | **desiderative, wants to** | *guna* on the subject | 8 |
 | **dubitative, maybe** | ġu- | 9 |
@@ -689,6 +709,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **genitive** | the case of ŏ | 7 |
 | **gerundive**, -able | passive on the subject, *guna* on the object | 8 |
 | **habitual** | ŏ, r̥ | 8 |
+| **here, there, where; hence; thus, how** | a pronoun in l̥; ĕ; *guna* of r̥ | 7 |
 | **honorific** | pitch; "many" for one; *ati* in front | 6 |
 | **if, it may happen; in case** | ġa-; ġi- | 9 |
 | **if, not real** | ĕ in both verbs | 8 |
@@ -713,9 +734,11 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **perfect** | l̥, l̥ | 8 |
 | **perlative, through; past, beyond** | *vriddhi*; *ati*, on l̥ | 7 |
 | **permissive, may** | ħu- | 9 |
+| **possessive: my, its** | a pronoun in ŏ | 7 |
 | **potential, can** | *guna* on the object | 8 |
 | **present** | u, u | 8 |
-| **question: yes or no; who** | qa-; qa- with the ṭ row | 9 |
+| **pronoun: I, you, he** | the person's consonant twice, with a case vowel between | 7 |
+| **question: yes or no; who; which, where** | qa-; qa- with the ṭ row; qa- with a pronoun that ends in ṭ | 9, 6, 7 |
 | **reciprocal, each other** | the reflexive with a real person | 8 |
 | **reflexive** | *adhika*, long vowel, on the object | 8 |
 | **relative, who, which** | the ṭ row | 6 |
@@ -733,6 +756,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **roots** | shape, layers, sets | every real root; what shifting the last consonant means |
 | **sounds** | all 72, and how they meet | the meaning in a root of the gum row, the partners, ĕ and ŏ |
 | **persons, nouns, tenses, voices** | all | none |
+| **pronouns** | the shape and all three places | how "I" and "you" can leave their gender unsaid |
 | **front prefixes** | all 294 | none |
 | **auxiliaries** | their place | which roots |
 | **prefixes, suffixes and infixes that make words** | how they join | which ones: they come with the roots |

@@ -123,7 +123,7 @@ Aim has grammatical tone, with the pitches of the Veda. **A person's vowel falls
 | **everything without gender** | *udatta* | raised | not marked | roots, prefixes, auxiliaries, suffixes, h of "no object" |
 
 - All three persons and all three numbers take gender, so "I" can be masculine, feminine or neuter.
-- **Gender may be left out** (28 December 2026), in verbs and in nouns, but not in describers (section 10), hollow roots or extra persons (section 12). The vowel is then raised, like everything without gender: *kuntuṅguk*, I heat him, her or it.
+- **Gender may be left out** (28 December 2026), in verbs and in nouns, but not in describers (section 10), hollow roots or extra persons (section 12), nor in pronouns ([pronouns.md](pronouns.md)). The vowel is then raised, like everything without gender: *kuntuṅguk*, I heat him, her or it.
 - **But saying it is much preferred.** It is the mark of respectful and literary speech. **It shows respect to the listener too,** even when the listener has no part in the sentence.
 - **Why masculine is not *udatta*:** then *takanta* could be the root takat with a suffix, or a describer with "him" (section 10). Now a listener who hears a fall or a low pitch knows it is a person.
 - *Dirgha svarita* is a kind of fall here, not extra length. A short vowel stays short, so *shunya* and *guna* stay apart.

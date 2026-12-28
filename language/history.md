@@ -163,4 +163,5 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | calling someone is the bare root (Claude's reading) | the founder: it takes ĭ | `20969bc` |
 | comparison uses the higher grades, but which is which was open. A simpler choice (*vriddhi* more, *ati* most) was offered | the founder chose the full set, because it covers both comparison and degree | `bc0c0e3` |
 | *as hot as* puts the other thing in the case of r̥, "with" (Claude's suggestion, never a rule) | the founder wanted something more elegant. It is ĕ in *vriddhi*, "just as": *rambŭtahĕ guṅkŭto*. The group in "hottest of all" was accepted in l̥ | `1f4dc8c` |
-| **current** | | see [nouns.md](nouns.md) |
+| no pronouns or pointing words | the founder: person consonant + case vowel with the gender pitch + a last consonant, as a word of its own. For the last consonant Claude compared the five persons (whose side it is on), the holders (l near to y far, but no "which" or "any") and the deep row (what is known, not how far). The founder chose the persons | `b9e69f4` |
+| **current** | | see [nouns.md](nouns.md) and [pronouns.md](pronouns.md) |

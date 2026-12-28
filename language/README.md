@@ -59,6 +59,8 @@ Before another vowel, a long vowel joins as in Sanskrit (ā + i = e, ā + u = o)
 
 **Persons (28 December 2026).** Five rows (I, you, he or she, who, someone) and four columns (one, two, many, the other one). For the other one, pitch is number, and a nasal in front makes it not living. See [verbs.md](verbs.md), section 2.
 
+**Pronouns (28 December 2026).** Person consonant + case vowel with the gender pitch + a last consonant that says whose side it is on: *tàk*, this. See [pronouns.md](pronouns.md).
+
 **Front prefixes (28 December 2026).** ħ q γ ġ ʔ ʕ ḥ, each with seven vowels and every grade, say how the speaker stands. See [front-prefixes.md](front-prefixes.md).
 
 **Sets (28 December 2026).** The row of the first consonant says which set of three or five a root is read by. See [sets.md](sets.md).

@@ -21,8 +21,8 @@ def run(part):
     for q,tq in P:
         add(q,'person alone',tq,free=part=='flat')
         for c in CONS:
-            add(q+c,'pronoun',tq,c,free=part=='flat')
-            add(pre('Qa',q+c),'asked pronoun',tq,c,free=part=='flat')
+            add(Y(q)+c,'pronoun',tq,c,free=part=='flat')
+            add(pre('Qa',Y(q)+c),'asked pronoun',tq,c,free=part=='flat')
     RV=['a',"a'",'i',"i'",'u',"u'",'e','o','ai','au',"R","E","O"]
     R3=[a+v+b for a in CONS+['s','y','m'] for v in RV for b in CONS+['s','r','m']]
     R5=['puwak','Zatip','takat','gutak','kagat']
@@ -35,7 +35,7 @@ def run(part):
     for r in SM:
         for q,tq in P:
             add(suf(r)+'Y'+q,'noun',r,tq,free=True)
-            for c in CONS[::1 if r in('guk','tak') else 7]:add(suf(r)+'Y'+q+c,'pointed noun',r,tq,c,free=part!='pitch')
+            for c in CONS[::1 if r in('guk','tak') else 7]:add(suf(r)+'Y'+Y(q)+c,'pointed noun',r,tq,c,free=part!='pitch')
             for z in list(F.values())[::3]:add(Y(q)+suf(r)+z,'describer',tq,r,z)
         for q,tq in P[::13]+N:
             for s,ts in P[::7]:add(pre(s,pre(q,r)),'verb',ts,tq,r,free=True)
