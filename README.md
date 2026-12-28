@@ -46,7 +46,7 @@ The p row is a ladder and does not follow the elements.
 - The gum row, the partners and ĕ ŏ have no meaning of their own in a root yet.
 - **Energies:** a is masculine, i is feminine, u is dissolution.
 - **ṁ takes the shape of the next sound:** ṅ before k, ñ before c, ṇ before ṭ, ṉ before the gum row, n before t, m before p. Before anything else it stays ṁ.
-- **ḥ too:** *x* before k kh, ś before c ch, ṣ before ṭ ṭh, s before t th, *f* before p ph. Before a voiced sound it is r, and aḥ is o. *kṣ*, power, is a joined pair, not a letter.
+- **ḥ too:** *x* before k kh, ś before c ch, ṣ before ṭ ṭh, s before t th, *f* before p ph. Before q ʔ ħ it is ħ. Before a voiced sound (h too) it is r, and aḥ is o. *kṣ*, power, is a joined pair, not a letter.
 - **Vowels join as in Sanskrit:** a + i = e, a + u = o, a + e = ai, a + o = au, and a vowel that meets itself is long. A long ā joins as a does.
 - **Sutra 1:** a + i + ṁ or a + u + ṁ, all at once as a whole word, is **aiṁ** or **auṁ**. If e or o was made first, it is *eṁ* or *oṁ*.
 
@@ -153,7 +153,7 @@ One line builds them all: the vowel, short or long; then the same with a in fron
 
 The subject and object are always there (ħ- can take the subject's place). What is in brackets is optional.
 
-**The front prefixes say how the speaker stands.** Three choices build every one: **consonant + vowel in a grade + ṁ.** The consonant is the job, and the vowel is the way it points. No one has to learn this grid: each cell is its row's job with its column's flavour.
+**The front prefixes say how the speaker stands.** Three choices build every one: **consonant + vowel in a grade + ṁ.** Only ḥ is turned round: **vowel + ḥ**, in the shape of the next sound, with no ṁ. The consonant is the job, and the vowel is the way it points. No one has to learn this grid: each cell is its row's job with its column's flavour.
 
 | | a, from what is there | i, ahead | u, open | r̥, at once | l̥, settled | ĕ, in the mind | ŏ, going on |
 |---|---|---|---|---|---|---|---|
@@ -176,10 +176,12 @@ The subject and object are always there (ħ- can take the subject's place). What
 
 7 x 7 x 6 = 294 prefixes from 20 things. They may be stacked, and **the first takes in the rest:** *γuṁʕantûntu̱ṅguk*, I am told that he does not heat her. More in [front prefixes](language/front-prefixes.md).
 
+**A word that opens with a vowel is a feeling,** and nothing else begins so but *aiṁ* and *auṁ*: *astûntu̱ṅguk* (aḥ + tû), how he heats her!; *axkûntu̱ṅguk* (aḥ + kû), how I heat her!; *ogûntu̱ṅguk* (aḥ + gû), how we heat her! A feeling is said once in a word.
+
 <details>
 <summary><b>Finer rules for the verb</b></summary>
 
-- **Every piece in front of the root is joined with ṁ,** with no exceptions.
+- **Every piece in front of the root is joined with ṁ,** but for the feeling, which ends in ḥ.
 - **Name each person once** before using the fourth column: t on the first noun, dh on the other. A third needs a noun.
 - **A passive moves the object up** into the subject's place, and h fills the place it left.
 - **One auxiliary at a time.** It is a root.
@@ -419,7 +421,7 @@ Everything the machine can say, under the name a grammar book would use.
 | **ability**, can | *guna* on the object | **kûntū̱ṅguk**, I can heat her |
 | **applicative**, for someone | *ati* on the object | **kûntā̱hūṅguk**, I heat it for her |
 | **negative**: not, not yet, never | ʕa-; ʕu-; ʕl̥- | **ʕaṅkûntu̱ṅguk**, I do not heat her; **ʕuṅkûntu̱ṅguk**; **ʕl̥ṅkûntu̱ṅguk** |
-| **exclamative**: how ...!, oh! | ḥa-; ḥr̥- | **ḥantûntu̱ṅguk**, how he heats her!; **ḥr̥ntûntu̱ṅguk** |
+| **exclamative**: how ...!, oh! | aḥ-; r̥ḥ- | **astûntu̱ṅguk**, how he heats her!; **r̥stûntu̱ṅguk** |
 | **no object** (intransitive) | h as the object | **kûṁhuṅguk**, I heat |
 | **middle**, for one's own good | *adhika*, long a, on the object | **kûṁhāuṅguk**, I heat for my own good |
 | **reflexive**, oneself | *adhika*, long vowel, on the object | **kûṁhaūṅguk**, I heat myself |
@@ -501,7 +503,7 @@ Everything the machine can say, under the name a grammar book would use.
 ### 12. Still open
 - **Sounds to choose:** the auxiliaries (motion and others).
 - **Meanings to choose:** what shifting a root's last consonant does, the added sounds, and then the roots themselves.
-- **Small points:** the *a* that lets a whole root stand as a prefix, suffix or auxiliary; ḥ before the deep row and the gum row.
+- **Small points:** the *a* that lets a whole root stand as a prefix, suffix or auxiliary; ḥ before the gum row.
 - **Free for new work:** copying a syllable, the grades of five case vowels, and the nasals in a person's place.
 - **Not tested yet:** people's ears. The word tests are by computer, with small sets of sounds.
 

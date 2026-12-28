@@ -4,7 +4,7 @@
 
 ## Three choices build every prefix
 
-**consonant + vowel in a grade + ṁ**
+**consonant + vowel in a grade + ṁ.** Only ḥ is turned round: **vowel + ḥ**, with no ṁ.
 
 ### 1. The consonant: what the speaker does
 | | Sound | Job |
@@ -18,7 +18,7 @@
 | **ḥ** | release | lets a **feeling** out |
 
 - **ʕ is a full member.** "Not" is no longer a special piece.
-- **ḥ is the seventh** (the founder, 28 December 2026). It is the visarga, "release", so it lets out what the speaker feels. It says that there is feeling, and which way it points, but not whether it is glad or sad: the root and the voice tell that.
+- **ḥ is the seventh, and stands after its vowel:** *aḥ, iḥ, uḥ* (the founder, 28 December 2026). At the start of a word it would only be heard as h. It is the visarga, "release", so it lets out what the speaker feels. It says that there is feeling, and which way it points, but not whether it is glad or sad: the root and the voice tell that.
 - ħ stands in the subject's place, and who should act comes after it ([verbs.md](verbs.md), section 8). The other six stand before the whole verb.
 
 ### 2. The vowel: from where, or which way
@@ -46,6 +46,25 @@ These are the grades of ħ, said once for all seven. They also match the adjecti
 | *adhika*, long vowel | close, to a friend or a child | **qahā**, is it so, dear? |
 | *ati* | beyond, to or from a god or a king | **qāhā**, asked of a god |
 
+### The feeling: vowel + ḥ
+**ḥ closes its syllable, as it does everywhere else, and takes the shape of the next sound** ([alphabet.md](alphabet.md)). So no ṁ is needed.
+
+| Before | aḥ becomes | iḥ becomes | Example |
+|---|---|---|---|
+| k kh | ax | ix | **axkûntu̱ṅguk**, how I heat her! |
+| c ch | aś | iś | **aścu̱ntùṅguk**, how you heat it! |
+| ṭ ṭh | aṣ | iṣ | |
+| t th | as | is | **astûntu̱ṅguk**, how he heats her! |
+| p ph | af | if | **afpûntu̱ṅguk**, how someone heats her! |
+| q ʔ ħ | aħ | iħ | |
+| a voiced sound, h too | **o** | **ir** | **ogûntu̱ṅguk**, how we heat her!; **irhaguṅka**, having heated, with feeling for what is ahead |
+
+- **A word that opens with a vowel is a feeling.** No other verb or noun of Aim begins with one. Only *aiṁ* and *auṁ* do.
+- Only a short a makes o, as in Sanskrit. A long one keeps r: *ārgûntu̱ṅguk*. The other vowels and grades take r too: *urgûntu̱ṅguk*.
+- **A feeling is said once in a word.** Twice, *āḥ* + *āḥ* before a voiced sound would sound like the *ati* of r̥, *ārār-*.
+- After another prefix, ṁ before the vowel is m: *qamastûntu̱ṅguk*, is it that "how he heats her!"?
+- Before q, ʔ and ħ the shape is ħ, the unvoiced sound of the deep row (Claude's reading; the alphabet had left it open).
+
 ## What comes out
 **This grid is not to be learned.** Every cell is the row's job with the column's flavour. The words in it are only the nearest English.
 
@@ -70,13 +89,13 @@ The cells of ħ, and the a, i and u of q, γ, ġ and ʔ, were accepted before th
 | **ʕuntûntu̱ṅguk** | denies + open | he does not heat her yet |
 | **ʕahantûntu̱ṅguk** | denies + from what is there + with force | he does **not** heat her |
 | **ġĕntûntu̱ṅguk** | doubts + in the mind | as if he heats her |
-| **ḥantûntu̱ṅguk** | feels + from what is there | how he heats her! |
-| **ḥr̥ntûntu̱ṅguk** | feels + at once | oh, he heats her! |
+| **astûntu̱ṅguk** | feels + from what is there | how he heats her! |
+| **r̥stûntu̱ṅguk** | feels + at once | oh, he heats her! |
 | **ʔāhāntûntu̱ṅguk** | reason + from what is there + beyond | because, by a god's or a king's grace, he heats her |
 
 Seven consonants x seven vowels x six grade forms = **294 prefixes from 20 things**, and 13 of those (the vowels and the grades) are already known from the verb.
 
-## ṁ after every prefix
+## ṁ after every prefix but ḥ
 At first *ʕa, q, γ, ġ* and *ʔ* stood straight before the word, and only *ħ* took ṁ. With all the grades in use that broke:
 
 | Written | Could be |
@@ -84,7 +103,7 @@ At first *ʕa, q, γ, ġ* and *ʔ* stood straight before the word, and only *ħ*
 | *ʔahaguṅka* | **ʔa** + haguṅka, because of having heated |
 | *ʔahaguṅka* | **ʔaha** + guṅka, because (with force) of guṅka |
 
-With ṁ they part: **ʔaṁhaguṅka** and **ʔahaṅguṅka**. It is also simpler: every piece in front of the root is joined in the same way, with no exception. Before h and the deep sounds, ṁ stays ṁ. Prefixes that end in r or l take ŭ first, as persons do: *qarŭṅkûntu̱ṅguk*.
+With ṁ they part: **ʔaṁhaguṅka** and **ʔahaṅguṅka**. It is also simpler: every piece in front of the root that ends in a vowel is joined in the same way. Before h and the deep sounds, ṁ stays ṁ. Prefixes that end in r or l take ŭ first, as persons do: *qarŭṅkûntu̱ṅguk*.
 
 | Before | Now |
 |---|---|
@@ -93,7 +112,7 @@ With ṁ they part: **ʔaṁhaguṅka** and **ʔahaṅguṅka**. It is also simp
 | γuʕatûntu̱ṅguk | **γuṁʕantûntu̱ṅguk** |
 | ʕaħiñcu̱ṅguk | **ʕaṁħiñcu̱ṅguk** |
 
-**Test** ([front_machine.py](claude-proposals/tests/front_machine.py)): all 294 prefixes, alone before every kind of word and in every pair, about 2 million words. Without ṁ: 2,646 words with two readings. With ṁ: **none**, also with ă heard as a full a. The computer checks the words, not people's ears.
+**Test** ([front_machine.py](claude-proposals/tests/front_machine.py)): all 294 prefixes, alone before every kind of word and in every pair, about 2 million words. Without ṁ: 2,646 words with two readings. With ṁ: **none**, also with ă heard as a full a. With ḥ after its vowel and all its shapes: 2.85 million words, **none**. The computer checks the words, not people's ears.
 
 ## More than one prefix: the first takes in the rest
 This is the rule that two grades on one vowel already follow.

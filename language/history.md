@@ -131,6 +131,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | *ʕa-, q, γ, ġ, ʔ* stand straight before the word (*ʕakûntu̱ṅguk*) | with all the grades in use, *ʔahaguṅka* had two readings. Now every one takes ṁ (*ʕaṅkûntu̱ṅguk*) | `4714391` |
 | "the other one" does not show number; its pitch is gender | the founder: its pitch is number, because its consonant cannot say it | `4714391` |
 | royal and divine favour has a suffix | *ati* on *ʔa-* already says it | `4714391` |
+| the feeling prefix is ḥ + vowel + ṁ (*ḥantûntu̱ṅguk*) | the founder: at the start of a word ḥ sounds like h. It is now vowel + ḥ, with no ṁ (*astûntu̱ṅguk*) | `324f270` |
 | **current** | | see [verbs.md](verbs.md) |
 
 ## Settled on 28 December 2026, after a full reread

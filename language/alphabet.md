@@ -34,7 +34,7 @@ Aim has grammatical tone. The vowel of a person falls or is low: *dirgha svarita
 
 | Row | 1 earth | 2 water | 3 fire | 4 air | 5 space | ḥ before it | ṁ before it |
 |---|---|---|---|---|---|---|---|
-| **deep** | **ʔ** | **q क़** | **γ** | **ġ** | **ʕ** | not set | not set |
+| **deep** | **ʔ** | **q क़** | **γ** | **ġ** | **ʕ** | ħ | not set |
 | k, from a: things | k क solid | kh ख liquid | g ग heat | gh घ wind | ṅ ङ space | **x**, Semitic kh | ṅ |
 | c, from i: qualities | c च a smell | ch छ a taste | j ज a form | jh झ a texture | ñ ञ a sound | ś | ñ |
 | ṭ, from r̥: doing | ṭ ट bring forth | ṭh ठ let out | ḍ ड go | ḍh ढ grasp | ṇ ण speak | ṣ | ṇ |
@@ -46,7 +46,7 @@ Aim has grammatical tone. The vowel of a person falls or is low: *dirgha svarita
 
 The p row is a ladder and does not follow the elements.
 
-**When ḥ takes these shapes:** only before the first two sounds of a row (k kh, c ch, ṭ ṭh, t th, p ph). Before a voiced sound, Sanskrit turns ḥ into r, and aḥ into o. The x shape is *jihvamuliya* and the f shape is *upadhmaniya*.
+**When ḥ takes these shapes:** only before the first two sounds of a row (k kh, c ch, ṭ ṭh, t th, p ph), and as ħ before q, ʔ and ħ. Before a voiced sound, Sanskrit turns ḥ into r, and aḥ into o. The x shape is *jihvamuliya* and the f shape is *upadhmaniya*.
 **Decided for now:** x and f are not letters of their own. They are heard only before k kh and p ph, and always mean release.
 
 **The added rows**

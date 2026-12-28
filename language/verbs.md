@@ -8,7 +8,7 @@
 
 | Slot | Shape | Must it be filled? |
 |---|---|---|
-| **front prefixes** | ħ, q, γ, ġ, ʔ, ʕ or ḥ + vowel | optional: how the speaker stands to what is said, "not" included (sections 7 to 9) |
+| **front prefixes** | ħ, q, γ, ġ, ʔ or ʕ + vowel; or vowel + ḥ | optional: how the speaker stands to what is said, "not" included (sections 7 to 9) |
 | **subject** | consonant + vowel | **always**. An empty subject is not allowed. For let, may and should it is *ħi-* (section 8) |
 | **object** | consonant + vowel | **always**. With no object, its consonant is h |
 | **extra persons** | as the subject and object | optional, for poetry or emphasis (section 12) |
@@ -17,7 +17,7 @@
 | **root** | CVC or CVCVC, with infixes (sutra 4) | always. **Its vowels are never touched** here. A root in a person's place is different (section 12) |
 | **suffix** | as in sutra 2; it ends in a vowel | optional |
 
-- Each piece in front of the root is joined with ṁ (sutra 3), which takes the shape of the sound after it. There are no exceptions.
+- Each piece in front of the root is joined with ṁ (sutra 3), which takes the shape of the sound after it. Only the feeling prefix ends in ḥ and takes no ṁ (section 9).
 - **The person stands in front of the root** (27 December 2026). A prefix leaves the root whole.
 - A suffix keeps the last consonant too, since the second form of sutra 2: *guk* + *-a* = *guṅka*, *gug* + *-a* = *guṅga*.
 
@@ -306,7 +306,7 @@ Each kind follows from what the vowel already means.
 | **let him** (command) | the speaker, and expects it to happen | ħi | ħintûṅguk, let him heat |
 
 ## 9. The front prefixes: one machine (28 December 2026)
-**consonant + vowel in a grade + ṁ.** Three choices build every front prefix, and each choice has one fixed flavour. The full page is [front-prefixes.md](front-prefixes.md).
+**consonant + vowel in a grade + ṁ** (for a feeling, **vowel + ḥ**). Three choices build every front prefix, and each choice has one fixed flavour. The full page is [front-prefixes.md](front-prefixes.md).
 
 | Choice | What it says |
 |---|---|
@@ -324,9 +324,11 @@ Each kind follows from what the vowel already means.
 | **ʔantûntu̱ṅguk** | because he heats her |
 | **ʔintûntu̱ṅguk** | so that he heats her |
 | **ʕl̥ntûntu̱ṅguk** | he never heats her |
-| **ḥantûntu̱ṅguk** | how he heats her! |
+| **astûntu̱ṅguk** | how he heats her! (aḥ + tû) |
+| **ogûntu̱ṅguk** | how we heat her! (aḥ + gû) |
 | **ʔaṁhaguṅka** | because of having heated |
 
+- **A word that opens with a vowel is a feeling:** ḥ stands after its vowel, since at the start of a word it would only be heard as h. It takes the shape of the next sound, so it needs no ṁ.
 - **They may be stacked. The first takes in the rest:** *γuṁʕantûntu̱ṅguk*, I am told that he does not heat her; *ʕaṁγuntûntu̱ṅguk*, I am not told that he heats her.
 - **Why in front:** everything the speaker adds is in one place, and the listener knows from the first sound that a question is coming.
 - **Royal and divine favour** needs no suffix of its own: it is *ʔāhā-*, "because of what is beyond".
