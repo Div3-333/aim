@@ -174,8 +174,9 @@ for v in list(VOW)+list(HALF):
 for p,g in PIT.items():rules[KEY[p]]=[g];rules['a'+KEY[p]]=[nm('a'),g]
 for q in spell('ṁ')|keyed('ṁ'):rules[q]=['dotM']
 for q in spell('ḥ')|keyed('ḥ'):rules[q]=['dotsH']
+def sign(o):return 0xE000+(o if o<0x400 else o-0x1A00)     # the same letter in the private area, so that a page can hold script and Roman side by side
 chars=sorted({ch for q in rules for ch in q})
-for ch in chars:CM[ord(ch)]=raw(ch);G[raw(ch)]=None;ADV[raw(ch)]=0
+for ch in chars:CM[ord(ch)]=CM[sign(ord(ch))]=raw(ch);G[raw(ch)]=None;ADV[raw(ch)]=0
 fea=['languagesystem DFLT dflt;languagesystem latn dflt;languagesystem grek dflt;']
 liga=[];one=[]
 for i,(q,out) in enumerate(sorted(rules.items(),key=lambda r:(-len(r[0]),r[0]))):

@@ -119,6 +119,12 @@ A sign has the colour of the letter it stands on.
 
 Every sign, every letter and the tests: [the script](language/script.md).
 
+In a page or an app, the font also has every letter in the private area of Unicode, U+E000 to U+E4FF. So one text can hold the script and Roman side by side. `sign()` in [font/build.py](font/build.py) gives the number of each letter.
+
+### Learn it: the book
+
+[Aim: the ladder](book/aim-ladder.pdf) teaches the whole machine from the first sentence to stories read alone: 53 short chapters, 713 questions with answers. You learn 80 small pieces by heart and work out the rest. Its sentences and texts were made for the book. A program builds every Aim word in it, and a second one reads each word back. The English is the nearest sense, written by Claude, and no speaker has checked it yet. To make the book again: `python book/pages.py`.
+
 ### How to say the added letters
 
 | Added letter | Sound |

@@ -35,7 +35,7 @@ def keys(w,late=False):                                  # the plain keys for a 
         b,h=(x[:-1],'h') if len(x)>1 and x[-1]=='h' else (x,'');k=KEY.get(b,b)+h;p=KEY[p] if p else ''
         o+=x[0]+p+x[1] if x in('ai','au') and not late else k+p
     return o
-FORMS={'Roman, joined accents':lambda w:w,'Roman, loose accents':lambda w:U.normalize('NFD',w),'plain keys':keys,'plain keys, late pitch':lambda w:keys(w,True)}
+FORMS={'Roman, joined accents':lambda w:w,'Roman, loose accents':lambda w:U.normalize('NFD',w),'plain keys':keys,'plain keys, late pitch':lambda w:keys(w,True),'private code points':lambda w:''.join(chr(0xE000+(ord(c) if ord(c)<0x400 else ord(c)-0x1A00)) for c in w.replace('γ','ɣ'))}
 bad=0
 js='const fs=require("fs");const KEYS=JSON.parse(fs.readFileSync("keyboard/keys.json","utf8"));'+open('keyboard/convert.js',encoding='utf-8').read()+'process.stdout.write(fs.readFileSync(0,"utf8").split("\\n").map(toRoman).join("\\n"))'
 for late in (False,True):
