@@ -433,7 +433,7 @@ The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix
 | ĕ | from | tĕ̂ |
 | ŏ | of | tŏ̂ |
 
-**Its grade works as on a noun** (28 December 2026): *guna* makes a quality, so an adverb or adjective can stand inside the verb: **kûntu̱ṅgr̥̄̂ṅkŭṅkat**, I do her hotly ([colour-and-flavour.md](colour-and-flavour.md), section 5).
+**Its grade works as on a noun** (28 December 2026): *guna* makes a quality, so an adverb or adjective can stand inside the verb: **kûntu̱ṅgr̥̄̂ṅkŭṅkat**, I do her hotly ([colour-and-flavour.md](colour-and-flavour.md), section 5). The higher grades say fully, over, under and beyond ([nouns.md](nouns.md), section 5).
 
 a and u are not used, because the doer and the one it is done to have their own places. The one exception is u after *ħi-* (section 8).
 
@@ -468,7 +468,8 @@ a and u are not used, because the doer and the one it is done to have their own 
 - A root that ends in a nasal, a holder or a hiss cannot show number this way. A noun beside the verb can.
 
 ## 13. Still open
-The sounds of the auxiliary roots.
+- The sounds of the auxiliary roots.
+- **A passive with a real person in the object's place.** The object has moved up, so h stands there now. A real person could be the one who does it, "by her" ([colour-and-flavour.md](colour-and-flavour.md), section 3).
 
 Proposals for these, and problems found in testing, are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
 

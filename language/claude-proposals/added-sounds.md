@@ -22,13 +22,13 @@ Items marked * are general knowledge and still need a cited source.
 Sanskrit has no such rows, so these follow the same place in the mouth: before the deep row, ḥ is ħ and ṁ is a deep n (ɴ); before the gum row, ḥ is s made at the gum.
 
 ## The partners
+**Overtaken (28 December 2026):** w is now the holder "flowing" itself, and v is kept for endings on endings. So water has no partner, and "washing over, filling" has left this table.
 
 | Sound | Built from | Meaning |
 |---|---|---|
 | ḻ (ழ) | y, moving, with the curled tongue of the row of doing | turning, winding |
 | ḷ (ள) | l, holding firm, curled | carrying, supporting |
 | ṟ (ற) | r, changing, rolled again and again | a cycle |
-| w | v, flowing, with both lips | washing over, filling |
 | ž | ś, the veil, at work | disguise, illusion |
 | ẓ | ṣ, knowing, at work | working out, discerning |
 | z | s, order, at work | commanding |

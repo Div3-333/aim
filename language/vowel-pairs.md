@@ -5,12 +5,12 @@
 *guk* stands in for "heat". Items marked * are general knowledge and still need a cited source.
 
 ## The machine
-A verb already has two vowels, and each one has a **quality** (a i u r̥ l̥ ĕ ŏ) and a **grade**.
+A verb already has two vowels, and each one has a **colour** (which vowel: a i u r̥ l̥ ĕ ŏ) and a **flavour** (its grade). See [colour-and-flavour.md](colour-and-flavour.md).
 
 | | On the subject | On the object |
 |---|---|---|
-| **quality: time** | when, seen from now | when, seen from that moment |
-| **grade: stem** | who drives the action | where the action lands |
+| **colour: time** | when, seen from now | when, seen from that moment |
+| **flavour: stem** | who drives the action | where the action lands |
 
 7 x 7 = **49 tenses**, and 6 x 6 = **36 stems**. Nothing is listed: each one is read from its two halves.
 

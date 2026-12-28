@@ -8,12 +8,12 @@
 |---|---|---|
 | who does it | all but Tibetan, Old Javanese and modern Malayalam | subject consonant |
 | whom it is done to | Nahuatl, Zulu, Hebrew, Cree | object consonant |
-| tense, mood, aspect | all, in different amounts | vowels of the subject and object: 40 forms on each |
+| tense, mood, aspect | all, in different amounts | vowels of the subject and object: 42 forms on each |
 | a prefix that changes the idea | Sanskrit, Greek, Latin | (prefix) |
 | a piece inside the root | Old Javanese | infix, in four slots |
 | the Semitic shift and ablaut | Hebrew; Sanskrit, Greek | which vowel, and its grade |
 
-The places are decided. What each consonant, vowel and grade **means** is not.
+The places are decided, and since 28 December 2026 so is what each consonant, vowel and grade means.
 
 ## Placed since, by the founder (28 December 2026)
 
@@ -27,13 +27,13 @@ The places are decided. What each consonant, vowel and grade **means** is not.
 | motion (towards here, away) | an auxiliary root |
 | wanting to, strongly, modals, switch reference | the other grades |
 | "having done", "while doing" | h in the person's place, and a vowel on each side of the root |
-| adjectives and participles | the object, the root with its nasal, and a vowel |
+| participles | the person, the root with its nasal, and a vowel |
 | "had done", "will have done" | two vowels that need not agree |
 | asking, how one knows, maybe, because, if, feeling | a front prefix ([front-prefixes.md](../front-prefixes.md)) |
 | royal and divine favour | *ʔāhā-* in front |
 | someone, something | the p row |
 | who, which | the ṭ row |
-| nearer and further person | the fourth column: gh, jh, dh |
+| nearer and further person | the fourth column: gh, jh, dh, ḍh, bh; with a nasal in front, not living |
 | respect | pitch, and the plural for one person |
 | commands, let, may, should | *ħi-* in place of the subject, and who should act after it |
 | for or to someone | *ati* on the object, or an extra person |
@@ -49,5 +49,5 @@ The places are decided. What each consonant, vowel and grade **means** is not.
 ## Tools that are still free
 - the shifts of the last consonant: voice, breath, nose, hardening
 - copying a syllable
-- the nasals ṅ ñ n ṇ m in the subject and object
-- the infix
+- the nasals ṅ ñ n ṇ m alone in the subject and object
+- which roots serve as infixes

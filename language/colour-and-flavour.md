@@ -61,7 +61,7 @@ This grid is not to be learned. Each cell is its row around its column, in the n
 | **tântī̱ṅguk** | past | ahead, can | he was going to be able to heat her |
 | **tī̂ntl̥̱ṅguk** | future, wants | done | he will want to have heated her |
 
-**How many?** One flavour on each vowel, so two in a verb. A second flavour on the same vowel uses the glide (*kū̂vāu-*, I want to be ...ed), so four are possible. More than two is for poetry.
+**How many?** One flavour on each vowel, so two in a verb. A second flavour on the same vowel uses the glide (*kū̂wāu-*, I want to be ...ed), so four are possible. More than two is for poetry.
 
 ## 4. Forms without a person, and describers
 **Nothing new is needed.** They keep both vowels of the verb: the first is the subject's, the last is the object's. So all three rules hold, and all 36 cells are here too.

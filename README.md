@@ -145,7 +145,7 @@ This is the heart of Aim. Whoever knows the seven vowels and the grades below kn
 | **u** | unfolding | present | what it is done to | open, still spreading |
 | **r̥** | a flash | once, at a stroke | with, by means of | all at once |
 | **l̥** | stillness | done, and it stands | in, on, at | settled |
-| **ĕ** | a with i: the will at its source | would | from | only in the mind |
+| **ĕ** | a with i: the will at its source | would | from, than | only in the mind |
 | **ŏ** | a with u: growth | has been doing | of | going on and on |
 
 ### The flavours: the grades
@@ -628,7 +628,24 @@ A describer goes with the doer, unless it is passive. It belongs to the higher r
 | **h** in a person's place | no one. Inside a vowel, it only keeps the two halves apart |
 | **ă** | nothing: it helps the voice |
 
-**A long one, taken apart: γuṁʕantûndhùṅguk**
+### Every affix, by its place
+**The grammar pieces are all settled. The pieces that make new words are not chosen yet:** any root can be one, so they come with the roots.
+
+| Place | Affix | What there is | Section |
+|---|---|---|---|
+| **in front of everything** | front prefix | 7 consonants x 7 vowels x 6 grade forms = 294 | 9 |
+| **in front of the root** | subject and object | 20 person consonants, 5 more for the other that is not living, and h for no one; each with 7 vowels x 6 grade forms and a pitch | 6, 8 |
+| | extra persons, hollow roots | the same persons with a case vowel; any CVC root without its vowel | 8 |
+| | auxiliary | its place only: **none chosen** | 8 |
+| | prefix that makes a word | + ṁ: **none chosen** | 5 |
+| **inside the root** | infix | four slots, marked with ĭ, y or h: **none chosen** | 5 |
+| **behind the root** | noun ending | ŭ + person: 7 cases x 6 grade forms; ŭ for no case; ĭ for a call | 7 |
+| | a further ending | v + ŭ + person, as often as needed | 7 |
+| | last vowel of a leaning form | the object's vowel, 7 x 6 grade forms | 10 |
+| | suffix that makes a word | ends in a vowel: **none chosen** | 5 |
+
+### A long one, taken apart
+**γuṁʕantûndhùṅguk**
 
 | γu | ʕa | tû | dhù | guk |
 |---|---|---|---|---|
@@ -646,6 +663,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **accusative** | the case of u | 7 |
 | **adjective; adverb** | ŏ; r̥ on a noun, from *guna* up | 7 |
 | **agent noun**, a heater | *guna* of a on a noun | 7 |
+| **animate; inanimate** | the fourth column, plain; with a nasal in front | 6 |
 | **aorist** | r̥, r̥ | 8 |
 | **applicative, for someone** | *ati* on the object | 8 |
 | **because; so that; and so** | ʔa-; ʔi-; ʔu- | 9 |
@@ -658,6 +676,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **conditional, would** | ĕ, ĕ | 8 |
 | **converb, absolutive (having done, while doing)** | h in the person's place | 10 |
 | **dative** | the case of i | 7 |
+| **derived nouns:** a heated thing, fuel, a desert animal, steam | *guna* of u, i, l̥, ĕ on a noun | 7 |
 | **desiderative, wants to** | *guna* on the subject | 8 |
 | **dubitative, maybe** | ġu- | 9 |
 | **enough; too much; too little** | i on a noun, in *vriddhi*; long a; long vowel | 7 |
@@ -690,6 +709,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **passive** | *adhika*, long a, on the subject | 8 |
 | **past; past perfect** | a, a; a, l̥ | 8 |
 | **perfect** | l̥, l̥ | 8 |
+| **perlative, through; past, beyond** | *vriddhi*; *ati*, on l̥ | 7 |
 | **permissive, may** | ħu- | 9 |
 | **potential, can** | *guna* on the object | 8 |
 | **present** | u, u | 8 |
@@ -710,7 +730,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 |---|---|---|
 | **roots** | shape, layers, sets | every real root; what shifting the last consonant means |
 | **sounds** | all 72, and how they meet | the meaning in a root of the gum row, the partners, ĕ and ŏ |
-| **persons, nouns, tenses, voices** | all | none |
+| **persons, nouns, tenses, voices** | all but one point | a passive with a real person in the object's place: does it say who did it? |
 | **front prefixes** | all 294 | none |
 | **auxiliaries** | their place | which roots |
 | **prefixes, suffixes and infixes that make words** | how they join | which ones: they come with the roots |

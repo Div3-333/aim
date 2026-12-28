@@ -225,7 +225,7 @@ A form that ends in r or l is said with ă, and the consonant doubles after a lo
 | a noun, a secondary noun, an adjective, an adverb | a verb, *kûntu̱ṅguk*; a participle, *tâguṅka*, *haguṅka* |
 
 - **So v also tells the word class.** Whoever hears it knows that the word before it is not a verb.
-- "Him who heated" is said with the ṭ row. A secondary noun, *guṅkŭtāvŭtû*, the heater, is close, but it means one who heats by nature.
+- "Him who heated" is said with the ṭ row, as two verbs: **kûntûṅkat ṭâṁhaṅguk**, I do him, who heated. A secondary noun, *guṅkŭtāvŭtû*, the heater, is close, but it means one who heats by nature.
 
 ## 8. One word, taken apart
 **guṅkŭtāhŏvŭdî**, for the hotter ones (m.)

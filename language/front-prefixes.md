@@ -35,7 +35,7 @@ Each keeps the meaning it has everywhere in Aim.
 | **ŏ** | a with u | **going on and on** |
 
 ### 3. The grade: how much, and to whom
-These are the grades of ħ, said once for all seven. They also match the adjectives: very, more, less, most.
+These are the grades of ħ, said once for all seven. They also match the four words on a noun: fully, over, under, beyond ([nouns.md](nouns.md), section 5).
 
 | Grade | Flavour | With *qa*, is it so? |
 |---|---|---|

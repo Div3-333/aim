@@ -46,12 +46,12 @@ Moved to [sets.md](sets.md). The founder decided on 28 December 2026 that the ro
 So bliss and turiya are not the same thing there. In the table of states turiya sits at V2 and "beyond the fourth" at C3. The layers are a different set and keep bliss at C3.
 
 ## How many roots
-Any of 44 consonants can come first: all but the deep row, h and ħ, which are kept for grammar. 20 can come last: six rows of stops, eight holders and six hisses. Time and grammar are not counted, as they are forms of one root.
+Any of 43 consonants can come first: all but the deep row, h, ħ and v, which are kept for grammar. 19 can come last: six rows of stops, seven holders and six hisses. Time and grammar are not counted, as they are forms of one root.
 
 | Shape | Roots |
 |---|---|
-| CVC | 44 x 20 = **880** |
-| CVCVC | 44 x 43 x 3 x 20 = **113,520** (y cannot be C2) |
+| CVC | 43 x 19 = **817** |
+| CVCVC | 43 x 42 x 3 x 19 = **102,942** (y cannot be C2) |
 
 Nobody learns these. They learn the sounds and the five places.
 

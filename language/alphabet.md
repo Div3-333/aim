@@ -3,7 +3,7 @@
 72 sounds: the whole Sanskrit alphabet, and 23 added to it. **Added sounds are in bold.**
 
 **Decided:** the sounds, their places in the grid, the lengths, and the use of sandhi for ḥ and ṁ (27 December 2026).
-**Meanings:** those of the Sanskrit sounds come from the mantra books; the short English words are Claude's glosses. Of the added sounds only ħ has an accepted meaning, constriction. Ideas for them are in [claude-proposals/added-sounds.md](claude-proposals/added-sounds.md).
+**Meanings:** those of the Sanskrit sounds come from the mantra books; the short English words are Claude's glosses. Of the added sounds only ħ has an accepted meaning, constriction. The others kept for grammar have a job instead ([sutras.md](sutras.md)). Ideas for them are in [claude-proposals/added-sounds.md](claude-proposals/added-sounds.md).
 Items marked * are general knowledge and still need a cited source.
 
 ## Vowels
