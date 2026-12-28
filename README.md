@@ -296,9 +296,10 @@ More: [the sutras](language/sutras.md).
 | **you** | c | ch | j | **jh** all of you |
 | **he, she, it, they** | t | th | d | **dh** all of them |
 | **who, which** | ṭ | ṭh | ḍ | **ḍh** who, all of them |
-| **someone, any** | p | ph | b | **bh** everyone, whoever they are |
+| **someone, any** | p someone, something | ph some two, any two | b anyone, anything | **bh** everyone, everything |
 | **the other one** | ṯ | ṯh | ḏ | **ḏh** all the others |
-| **no one** | h | | | |
+| **lack of person** | h | | | |
+| **negation** | ʕ, in front of any of them | | | |
 
 **The row is who, the column is how many, the pitch is the gender.** Each does one job, everywhere.
 
@@ -312,10 +313,10 @@ More: [the sutras](language/sutras.md).
 - **All** is the last step of one, two, many: **dhûntu̱ṅguk**, they all heat her; **kûmbhûṅguk**, I heat everyone. "Not all" is *ʕa-* in front: **ʕandhûntu̱ṅguk**, not all of them heat her.
 - **The other one** is the second of two in the story. Name each once, with t on the first noun and ṯ on the second (*guṅkŭtâ, guṅkŭṯû*). After that the verb is enough: **tûṉṯûṅguk**, he heats the other one; **ṯûntûṅguk**, the other one heats him; **tûṉṯùṅguk**, he heats the other thing. A third and a fourth are told apart by a pronoun (section 7).
 - **Who** links two sentences: **ṭûntu̱ṅguk**, who heats her; **kûṇṭûṅguk**, whom I heat. With *qa-* in front it asks: **qaṇṭûntu̱ṅguk**, who heats her?
-- **Someone** is "any" after not, if or a question: **pûntu̱ṅguk**, someone heats her; **ʕampûntu̱ṅguk**, no one heats her. In neuter it is "something": **tûmpùṅguk**, he heats something.
-- **h is an empty place:** no person at all.
+- **The p row** names no one, so its columns read: **pûntu̱ṅguk**, someone heats her; **phûntu̱ṅguk**, some two, any two; **bûntu̱ṅguk**, anyone, however many; **bhûntu̱ṅguk**, everyone. In neuter it is a thing: **tûmpùṅguk**, he heats something; **tûmbùṅguk**, anything.
+- **h is lack of person:** the place is empty. **ʕ is negation:** a person is named, and denied. **hukantu**, doing, with no one said; **ʕampûntu̱ṅguk**, no one heats her.
 
-**When pitch is needed.** In verbs and nouns it may be left out: *kuntuṅguk*, I heat him, her or it. Saying it is much preferred, as respectful and literary speech. It is always needed on describers, pronouns, extra persons and hollow roots.
+**When pitch is needed.** In verbs and nouns it may be left out: *kuntuṅguk*, I heat him, her or it. Saying it is much preferred, as respectful and literary speech. The same holds for hollow roots. It is always needed on describers, pronouns and extra persons.
 
 **Respect has three signs.** Pitch honours everyone, the listener too. "Many" for one person honours the one talked about: **kûndûṅguk**, I heat him (honoured). The *ati* of a front prefix is for a god or a king (section 9).
 
@@ -337,7 +338,7 @@ One ending says it all: the consonant is the number, the pitch the gender, and t
 | **calling** (vocative) | ĭ | **guṅkŭtĭ**, O heat! |
 
 - **Number:** *guṅkŭta* one, *guṅkŭtha* two, *guṅkŭda* many, *guṅkŭdha* all.
-- **Every person works:** *guṅkŭkâ*, I, the heat; *guṅkŭṭâ*, which heat; *guṅkŭpâ*, some heat, any heat; *guṅkŭṯâ*, the other heat.
+- **Every person works:** *guṅkŭkâ*, I, the heat; *guṅkŭṭâ*, which heat; *guṅkŭpâ*, some heat; *guṅkŭbâ*, any heat; *guṅkŭṯâ*, the other heat.
 
 ### New nouns, adjectives and adverbs
 ***Guna* turns a case into a lasting quality:** the one that stands in that relation to the root, by nature. **Five vowels make nouns, ŏ makes adjectives, and r̥ makes adverbs.**
@@ -521,9 +522,9 @@ For an "if" that is not real, both verbs take ĕ: *if he would come, I would see
 
 ### For poetry
 - **Extra persons** follow the object, and their vowel is a case: **kûntu̱ntîṅguk**, I heat her for him. They use i r̥ l̥ ĕ ŏ, as a and u belong to the subject and object. Their flavour works as on a noun.
-- **A hollow root** lets a thing itself stand as a person. Take a CVC root without its vowel, such as g-k, and put the person in the middle, with the vowel of its place on both sides: **g + a + t + a + k**. It joins with its nasal and ŭ: **gâtaṅkŭnta̱ṅkat**, the heat did her.
-  - **The middle consonant** is any person of section 6: *gatak* one, *gathak* two, *gadak* many, *gadhak* all. **The pitch,** on the first vowel, is gender, and is always kept.
-  - **The vowel** has the colour and flavour of its place: **gā̂tāṅkŭnta̱ṅkat**, the heat wanted to do her; as an extra person, **kûntu̱ṅgr̥̄̂tr̥̄ṅkŭṅkat**, I do her hotly.
+- **A hollow root** lets a thing itself stand as a person. Take a CVC root without its vowel, such as g-k, and put the person in the middle, with the vowel of its place on both sides: **g + a + t + a + k**. It joins with ŭ alone: **gâtakŭnta̱ṅkat**, the heat did her.
+  - **The middle consonant** is any person of section 6: *gatak* one, *gathak* two, *gadak* many, *gadhak* all. **The pitch,** on the first vowel, is gender. It may be left out, as on verbs and nouns, but saying it is preferred.
+  - **The vowel** has the colour and flavour of its place: **gā̂tākŭnta̱ṅkat**, the heat wanted to do her; as an extra person, **kûntu̱ṅgr̥̄̂tr̥̄kŭṅkat**, I do her hotly.
   - It means the idea shared by every root with those two consonants. A CVCVC root is never hollow.
 
 More: [verbs](language/verbs.md), [vowel pairs](language/vowel-pairs.md), [colour and flavour](language/colour-and-flavour.md).
@@ -665,7 +666,7 @@ A describer goes with the doer, unless it is passive. It belongs to the higher r
 | **ŭ** | the person of a noun or a hollow root is joined on. At the end of a word: no case |
 | **ĭ** at the end of a word | a call |
 | **v** | the word so far is a noun, adjective or adverb, and one more ending follows |
-| **h** in a person's place | no one. Inside a vowel, it only keeps the two halves apart |
+| **h** in a person's place | lack of person. Inside a vowel, it only keeps the two halves apart |
 | **ă** | nothing: it helps the voice |
 
 ### Every affix, by its place
@@ -674,7 +675,7 @@ A describer goes with the doer, unless it is passive. It belongs to the higher r
 | Place | Affix | What there is | Section |
 |---|---|---|---|
 | **in front of everything** | front prefix | 7 consonants x 7 vowels x 6 grade forms = 294 | 9 |
-| **in front of the root** | subject and object | 24 person consonants, 6 rows x 4 columns, and h for no one; each with 7 vowels x 6 grade forms and a pitch | 6, 8 |
+| **in front of the root** | subject and object | 24 person consonants, 6 rows x 4 columns, and h for lack of person; each with 7 vowels x 6 grade forms and a pitch | 6, 8 |
 | | extra persons, hollow roots | the same persons with a case vowel; any CVC root, with a person in place of its vowel | 8 |
 | | auxiliary | its place only: **none chosen** | 8 |
 | | prefix that makes a word | + ṁ: **none chosen** | 5 |
@@ -735,7 +736,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **if, not real** | ĕ in both verbs | 8 |
 | **imperative** | ħi- | 9 |
 | **incorporation, a noun inside the verb** | a hollow root | 8 |
-| **indefinite: some, any** | the p row | 6 |
+| **indefinite: some, any, every** | the p row: p, b, bh | 6 |
 | **injunctive** | ħr̥- | 9 |
 | **instrumental** | the case of r̥ | 7 |
 | **intensive** | *vriddhi* on the subject | 8 |

@@ -9,7 +9,7 @@
 - **Each slot does one job** and never changes the job of another. So a form is read slot by slot.
 - **It ends like any word:** ă closes it. *Tàk* is said **tàkă** ([sutras.md](sutras.md)).
 - **r and l take ŭ before the last consonant,** as before any piece: *tàl* + ṭ = **tàlŭṭ**.
-- **The pitch is always kept,** as on describers, extra persons and hollow roots. *tâk* is a pronoun, *tak* is a root.
+- **The pitch is always kept,** as on describers and extra persons. *tâk* is a pronoun, *tak* is a root.
 
 ## 2. Slot 1, the first consonant and the pitch: what X is
 
@@ -19,7 +19,7 @@
 | | c | X is the listener |
 | | t | X is neither of them |
 | | ṭ | X is still to be named |
-| | p | X is anyone or anything |
+| | p | X is not named: someone, any two, anyone, everyone, by the column |
 | | ṯ | X is the other one, not the one before |
 | **column** | plain, breath, voice, voice with breath | X is one, two, many, all |
 | **pitch** | long fall, low, fall | X is masculine, feminine, neuter |

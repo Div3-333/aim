@@ -4,7 +4,7 @@ Run: python3 language/claude-proposals/tests/derive.py            (builds all, c
 import sys,unicodedata as U
 N=lambda s:U.normalize('NFC',s)
 # Slot 1: X, the one meant = row x column x pitch
-ROW={'k':'the speaker','c':'the listener','t':'neither of the two','ṭ':'one still to be named','p':'anyone or anything','ṯ':'the other one'}
+ROW={'k':'the speaker','c':'the listener','t':'neither of the two','ṭ':'one still to be named','p':'someone or something not named','ṯ':'the other one'}
 COLUMN=['one','two','many','all']
 FORM={'k':'k kh g gh','c':'c ch j jh','t':'t th d dh','ṭ':'ṭ ṭh ḍ ḍh','p':'p ph b bh','ṯ':'ṯ ṯh ḏ ḏh'}
 PITCH={'\u0302':'masculine','\u0331':'feminine','\u0300':'neuter'}

@@ -185,7 +185,7 @@ So no fixed order has to be remembered.
 
 | ʕa- + | One | Two | Many | All |
 |---|---|---|---|---|
-| **p,** any | not any one: **no one** | not any two | not any number of them | not everyone |
+| **p,** not named | not someone: **no one** | not any two | not just anyone | not everyone |
 | **t,** the ones meant | **not one** of them; not him | not two of them | not many of them | not all of them |
 | **ṯ,** the other | not the other one | not the other two | not many others | not all the others |
 
@@ -197,6 +197,7 @@ The k, c and ṭ rows work as t does: not I, not you, not which. So "no one" and
 | **t, one** | **ʕantât** not he, not one of them | **ʕaṅguṅkŭtâ** not one heat |
 | **t, all** | **ʕandhât** not all of them | **ʕaṅguṅkŭdhâ** not all the heats |
 
+- **No one and not just anyone** (Claude's reading): p says that there is someone, so *ʕa-* over p is "there is no one". b says that anyone will do, so *ʕa-* over b is "not just anyone will do": **ʕambûntu̱ṅguk,** not just anyone heats her.
 - **The case and the side work as always:** **ʕantl̥̀p,** not at any place, is "nowhere".
 - **In a verb, deny the verb.** ʕa- there denies the whole sentence: **ʕampûntu̱ṅguk,** no one heats her. The separate word is for where no verb says it: an answer, or a case the verb does not hold. So one denial is said once (Claude's reading).
 - **Tested** ([not_words.py](claude-proposals/tests/not_words.py)): nouns, pronouns, describers, verbs and roots, each bare, with *not* and with *asks*: 696,981 words, none with two readings.

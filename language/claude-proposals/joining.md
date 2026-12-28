@@ -42,14 +42,4 @@ The founder chose Sanskrit sandhi here. One limit is suggested:
 - **At the end of *aiṁ*** nothing comes next, so ṁ reaches on, and the word stays open.
 - **The nasal of a suffix** (*guṅkati*) can be read the same way: the root reaches into its ending.
 
-## Two marks a hollow root may no longer need (not accepted)
-Since the person stands in the middle ([verbs.md](../verbs.md), section 12), two older marks have lost their reason. `hollow_middle.py` finds no word with two readings without them:
-
-| Mark | Why it was needed | Without it | Two readings |
-|---|---|---|---|
-| **the nasal** before the last consonant | *gârŭ-* was both g-r and "we" with *vriddhi* of r̥ | *gâtakŭ-* for *gâtaṅkŭ-* | **0** of 7,550,720 |
-| **the pitch,** always kept | the hollow root looked like a prefix | *gataṅkŭ-,* gender not said | **0** of 7,339,040 |
-
-- **For dropping the nasal:** it tells the listener that something comes after the root, and here nothing does. **For keeping it:** a hollow root then joins just as a noun does.
-
 \* General knowledge; still needs a cited source.

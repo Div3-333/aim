@@ -1,6 +1,6 @@
 """Hollow roots with the person in the middle (the founder, 28 December 2026): C + vowel + person consonant + the same vowel + C, so g-k with t is gatak.
 Run: python3 language/claude-proposals/tests/hollow_middle.py pitch|flat nasal|plain
-pitch = pitches kept (on the first vowel only); flat = every pitch left out. nasal = joined as a noun is (gata9kY-); plain = without the nasal (gatakY-).
+pitch = pitches kept (on the first vowel only); flat = every pitch left out. nasal = joined as a noun is (gata9kY-); plain = without the nasal (gatakY-), the rule since later that day.
 Whole families of g-k, all 24 persons in the middle, all 42 vowel forms; against verbs, describers and nouns, with the long roots that look the same (gatak, gutuk). Letters as in verb.py and root_family.py."""
 import re,sys
 from verb import G,pre,put,suf,end,pitch

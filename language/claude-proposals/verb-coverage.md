@@ -31,7 +31,7 @@ The places are decided, and since 28 December 2026 so is what each consonant, vo
 | "had done", "will have done" | two vowels that need not agree |
 | asking, how one knows, maybe, because, if, feeling | a front prefix ([front-prefixes.md](../front-prefixes.md)) |
 | royal and divine favour | *ʔāhā-* in front |
-| someone, something | the p row |
+| someone, any two, anyone, everyone | the p row, by its column |
 | who, which | the ṭ row |
 | nearer and further person | the gum row: ṯ, ṯh, ḏ, ḏh |
 | everyone, all | the fourth column: gh, jh, dh, ḍh, bh, ḏh |

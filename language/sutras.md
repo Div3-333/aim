@@ -49,7 +49,7 @@ Every other syllable is light, and its consonant stays single:
 - **A sound with breath doubles as in Sanskrit:** kh becomes kkh.
 - **It is not the suffix *-a*.** *guk* with *-a* is *guṅka*. *kan* with *-a* is *kanna*, and alone it is *kană*.
 - ṁ and ḥ are not counted as consonants here. In Sanskrit they belong to the vowel before them, so *aiṁ* stays *aiṁ*.
-- **ŭ stays where grammar is joined on:** before the person of a noun (*guṅkŭta*), after a hollow root (*gâtaṅkŭ-*), and after ar and al before ṁ (*kârŭṅguk*). At the end of a word it means a noun without case.
+- **ŭ stays where grammar is joined on:** before the person of a noun (*guṅkŭta*), after a hollow root (*gâtakŭ-*), and after ar and al before ṁ (*kârŭṅguk*). At the end of a word it means a noun without case.
 - ă is forbidden in a root, like the twelve sounds above.
 
 ## Sutra 1. The first words

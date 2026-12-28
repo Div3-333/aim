@@ -59,7 +59,8 @@ A verb has its person in front. A noun has the same person behind.
 |---|---|
 | **guṅkŭkâ** | I, the heat. The c row gives "you, the heat". Nahuatl does this: *nitlācatl*, I am a person\* |
 | **guṅkŭṭâ** | which heat; with *qa-* in front, *qaṅguṅkŭṭâ*, which heat? |
-| **guṅkŭpâ** | some heat, any heat; with *ʕa-* in front, *ʕaṅguṅkŭpâ*, no heat |
+| **guṅkŭbâ** | any heat |
+| **guṅkŭpâ** | some heat; with *ʕa-* in front, *ʕaṅguṅkŭpâ*, no heat |
 | **guṅkŭdhâ** | all the heats meant |
 | **guṅkŭbhâ** | every heat, whichever |
 | **guṅkŭṯâ** | the other heat ([verbs.md](verbs.md), section 2) |
@@ -235,7 +236,7 @@ A form that ends in r or l is said with ă, and the consonant doubles after a lo
 | heat, with the nasal of an ending | an ending joins | one | of, *over*: hotter | one more ending | an ending joins | many | for, masculine |
 
 ## 9. Inside a verb
-**An extra person or a hollow root in a verb uses the same colours and flavours as a noun ending:** *kûntu̱ṅgr̥̂tr̥ṅkŭṅkat*, I do her with heat; *kûntu̱ṅgr̥̄̂tr̥̄ṅkŭṅkat*, I do her hotly. See [colour-and-flavour.md](colour-and-flavour.md), section 5.
+**An extra person or a hollow root in a verb uses the same colours and flavours as a noun ending:** *kûntu̱ṅgr̥̂tr̥kŭṅkat*, I do her with heat; *kûntu̱ṅgr̥̄̂tr̥̄kŭṅkat*, I do her hotly. See [colour-and-flavour.md](colour-and-flavour.md), section 5.
 
 ## 10. Tested
 

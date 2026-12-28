@@ -30,9 +30,10 @@
 | **you** | c | ch | j | **jh** all of you |
 | **he, she, it, they** | t | th | d | **dh** all of them |
 | **who, which** | ṭ | ṭh | ḍ | **ḍh** who, all of them |
-| **someone, any** | p | ph | b | **bh** everyone, whoever they are |
+| **someone, any** | p someone, something | ph some two, any two | b anyone, anything | **bh** everyone, everything |
 | **the other one** | ṯ | ṯh | ḏ | **ḏh** all the others |
-| **no one** | h | | | |
+| **lack of person** | h | | | |
+| **negation** | ʕ, in front of any of them | | | |
 
 Unvoiced, breathed, voiced, and voiced **with** breath: one, two, many, all. **The row is who, the column is how many, and the pitch is the gender (section 3). Each does one job, in every row** (the founder, 28 December 2026).
 
@@ -47,7 +48,7 @@ Unvoiced, breathed, voiced, and voiced **with** breath: one, two, many, all. **T
 | **ʕandhûntu̱ṅguk** | not all of them heat her |
 
 - **dh is all of the ones meant, bh is everyone at all.** The row says which.
-- **"Not all" and "no one" stay apart:** *ʕa-* over *all* is "not all", and *ʕa-* over *any* (p) is "no one". The first piece takes in the rest.
+- **"Not all" and "no one" stay apart:** *ʕa-* over *all* is "not all", and *ʕa-* over *someone* (p) is "no one". The first piece takes in the rest.
 
 ### The other one: the ṯ row
 **When two of the same kind are in the story, the second one takes the row at the gum.** Cree calls this the further person, or obviative\*. As a row it has every number and every gender, like the rest.
@@ -83,12 +84,15 @@ Unvoiced, breathed, voiced, and voiced **with** breath: one, two, many, all. **T
 |---|---|
 | **pûntu̱ṅguk** | someone heats her |
 | **tûmpùṅguk** | he heats something |
+| **phûntu̱ṅguk** | some two, any two, heat her |
+| **bûntu̱ṅguk** | anyone heats her |
+| **tûmbùṅguk** | he heats anything |
 | **bhûntu̱ṅguk** | everyone heats her |
-| **ʕampûntu̱ṅguk** | no one heats her (not + anyone) |
+| **ʕampûntu̱ṅguk** | no one heats her (not + someone) |
 
-- **"Some" and "any" are one form.** After *not*, *if* or a question it is "any", as nothing definite is meant.
-- Neuter pitch is "something", the other two are "someone".
-- p is a person of unknown name. h is no one at all.
+- **The column tells some from any** (the founder, 28 December 2026): p, one, is someone; ph is some two or any two; b, many, is anyone, however many; bh, all, is everyone.
+- Neuter pitch is a thing: something, anything, everything.
+- p is a person of unknown name. **h is lack of person:** the place is empty. **ʕ is negation:** it stands in front and denies the person that is named ([front-prefixes.md](front-prefixes.md)).
 
 ### Respect: the plural for one person (28 December 2026)
 **Use the "many" consonant for one person to honour the one you are talking about.** It works in the subject and in the object.
@@ -119,7 +123,7 @@ Aim has grammatical tone, with the pitches of the Veda. **A person's vowel falls
 | **everything without gender** | *udatta* | raised | not marked | roots, prefixes, auxiliaries, suffixes, h of "no object" |
 
 - All six rows and all four columns take gender, so "I" can be masculine, feminine or neuter.
-- **Gender may be left out** (28 December 2026), in verbs and in nouns, but not in describers (section 10), hollow roots or extra persons (section 12), nor in pronouns ([pronouns.md](pronouns.md)). The vowel is then raised, like everything without gender: *kuntuṅguk*, I heat him, her or it.
+- **Gender may be left out** (28 December 2026), in verbs and in nouns, and in hollow roots, but not in describers (section 10) or extra persons (section 12), nor in pronouns ([pronouns.md](pronouns.md)). The vowel is then raised, like everything without gender: *kuntuṅguk*, I heat him, her or it.
 - **But saying it is much preferred.** It is the mark of respectful and literary speech. **It shows respect to the listener too,** even when the listener has no part in the sentence.
 - **Why masculine is not *udatta*:** then *takanta* could be the root takat with a suffix, or a describer with "him" (section 10). Now a listener who hears a fall or a low pitch knows it is a person.
 - *Dirgha svarita* is a kind of fall here, not extra length. A short vowel stays short, so *shunya* and *guna* stay apart.
@@ -252,7 +256,7 @@ One vowel holds one grade. To say two things, such as "wants to" and passive, **
 | no doer named | tā̱u + ṁ + hu + ṁ + guk | **tā̱uṁhuṅguk** | she is heated |
 | the doer named | tā̱u + ṁ + tû + ṁ + guk | **tā̱untûṅguk** | she is heated **by him** |
 | and with what | tā̱u + ṁ + tû + ṁ + tr̥̀ + ṁ + guk | **tā̱untûntr̥̀ṅguk** | she is heated by him **with it** |
-| the thing as a hollow root | tā̱u + ṁ + tû + ṁ + gr̥̂tr̥ṅkŭ + ṁ + kat | **tā̱untûṅgr̥̂tr̥ṅkŭṅkat** | she is done by him **with heat** |
+| the thing as a hollow root | tā̱u + ṁ + tû + ṁ + gr̥̂tr̥kŭ + ṁ + kat | **tā̱untûṅgr̥̂tr̥kŭṅkat** | she is done by him **with heat** |
 
 - The long a on the subject says that it is a passive, so the second person cannot be taken for the object.
 - **By him and with it stay apart:** the doer is the second person. The means is an extra person with r̥ (section 12), or a noun in r̥ beside the verb.
@@ -356,7 +360,7 @@ Each kind follows from what the vowel already means.
 - For an "if" that is not real, both verbs take ĕ (section 4).
 
 ## 10. Forms without a person
-For "having done", "while doing" and the like. **They are participles with h in the person's place** (28 December 2026): h is "no one here", as it is for an empty object.
+For "having done", "while doing" and the like. **They are participles with h in the person's place** (28 December 2026): h is lack of person, as it is for an empty object.
 
 **h + the subject's vowel + root with its nasal + the object's vowel**
 
@@ -392,7 +396,7 @@ The two vowels show tense and stem as in any verb. The same vowel twice is the p
 
 | Pieces | Word | It goes with |
 |---|---|---|
-| ha + kant + a | **hakanta** | no one: having done |
+| ha + kant + a | **hakanta** | lack of person: having done |
 | kâ + kant + a | **kâkanta** | me (m.) |
 | jâ + kant + a | **jâkanta** | you, many (m.) |
 | tu̱ + kant + u | **tu̱kantu** | her |
@@ -407,7 +411,7 @@ The two vowels show tense and stem as in any verb. The same vowel twice is the p
 
 - The consonant agrees with the noun in person and number, and the pitch in gender.
 - The person is joined **without ṁ**. With ṁ it would be part of a whole verb.
-- **A describer always keeps its pitch** (28 December 2026). So do hollow roots and extra persons (section 12). Without it, *takanta* is both a describer and the root takat with *-a*.
+- **A describer always keeps its pitch** (28 December 2026). So do extra persons (section 12). Without it, *takanta* is both a describer and the root takat with *-a*.
 - **A describer never takes a second person and case,** and nor does a verb or a form without a person ([nouns.md](nouns.md), section 7).
 - *takanta*, the root takat with the suffix *-a*, and *tâkanta*, a describer, differ only in pitch.
 - **The person's vowel is the subject's vowel, and the last vowel is the object's** (28 December 2026). So a describer has every tense and stem that a verb has: *tâguṅkl̥*, he who had heated; *tâguṅkahā*, he who heated himself ([vowel-pairs.md](vowel-pairs.md), section 4).
@@ -443,7 +447,7 @@ The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix
 | ĕ | from | tĕ̂ |
 | ŏ | of | tŏ̂ |
 
-**Its grade works as on a noun** (28 December 2026): *guna* makes a quality, so an adverb or adjective can stand inside the verb: **kûntu̱ṅgr̥̄̂tr̥̄ṅkŭṅkat**, I do her hotly ([colour-and-flavour.md](colour-and-flavour.md), section 5). The higher grades say fully, over, under and beyond ([nouns.md](nouns.md), section 5).
+**Its grade works as on a noun** (28 December 2026): *guna* makes a quality, so an adverb or adjective can stand inside the verb: **kûntu̱ṅgr̥̄̂tr̥̄kŭṅkat**, I do her hotly ([colour-and-flavour.md](colour-and-flavour.md), section 5). The higher grades say fully, over, under and beyond ([nouns.md](nouns.md), section 5).
 
 a and u are not used, because the doer and the one it is done to have their own places. The one exception is u after *ħi-* (section 8).
 
@@ -463,20 +467,20 @@ a and u are not used, because the doer and the one it is done to have their own 
 | **the vowel,** its grade | as on any person | g**a**t**a**k plain, g**ā**t**ā**k wants to, g**āha**t**āha**k passive |
 
 - So the thing itself becomes the subject or the object, with its own number, gender, time and grade. This is a noun's ending, moved inside.
-- **Every row works,** as on a noun: with k it is "I, the heat", with p "some heat", with ṯ "the other heat".
+- **Every row works,** as on a noun: with k it is "I, the heat", with p "some heat", with b "any heat", with ṯ "the other heat".
 - **Every CVC root can do it,** whatever it ends in. Its own consonants are not touched, so each member of a root family ([shifts.md](shifts.md)) keeps its own hollow form.
 - **CVCVC roots can never be hollow** (the founder). A hollow root has that shape itself.
-- **It always has a pitch.** This keeps it apart from a prefix, which is raised. Extra persons follow the same rule: without pitch, *ti* could be "for him" or a prefix.
+- **The pitch may be left out,** as on verbs and nouns: *gatakŭ-*, gender not said. Saying it is preferred (the founder, 28 December 2026). The person in the middle already shows what it is. An extra person has no such sign and keeps its pitch: without it, *ti* could be "for him" or a prefix.
 - This does not break the rule that a root's vowels are never touched. That rule is about the root the verb is built on. A hollow root has no vowel of its own.
 - **It means the idea shared by every root with those two consonants.** *guk*, *gik* and *gāk* all become g-k. If the exact root matters, say it as a noun beside the verb.
 - **This is for poetry, metre and literature only.** That is why a wider meaning is no problem: everyday speech uses the full noun, which is exact.
 
-**It joins as a noun does, with its nasal and ŭ.** *gâtak* becomes **gâtaṅkŭ-**.
+**It joins with ŭ alone** (the founder, 28 December 2026). *gâtak* becomes **gâtakŭ-**. A nasal before the last consonant says that something comes after the root. Here nothing does, as the person is inside.
 
 | Pieces | Word | Meaning, if g-k is heat and *kat* is to do |
 |---|---|---|
-| gâtaṅkŭ + ṁ + ta̱ + ṁ + kat | **gâtaṅkŭnta̱ṅkat** | the heat did her |
-| kû + ṁ + tu̱ + ṁ + gr̥̂tr̥ṅkŭ + ṁ + kat | **kûntu̱ṅgr̥̂tr̥ṅkŭṅkat** | I (m.) do her **with heat** |
+| gâtakŭ + ṁ + ta̱ + ṁ + kat | **gâtakŭnta̱ṅkat** | the heat did her |
+| kû + ṁ + tu̱ + ṁ + gr̥̂tr̥kŭ + ṁ + kat | **kûntu̱ṅgr̥̂tr̥kŭṅkat** | I (m.) do her **with heat** |
 
 - **Tested** ([hollow_middle.py](claude-proposals/tests/hollow_middle.py)): 34 roots, 24 persons and 42 vowel forms give 34,272 hollow forms, all different. In 7,550,720 words, with long roots that look the same (*gatak, gutuk*), none has two readings. With every pitch left out, none of 7,339,040.
 
