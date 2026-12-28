@@ -59,7 +59,7 @@ The first three columns are unvoiced, breathed and voiced. The fourth is voiced 
 | as the subject | **ṭûntu̱ṅguk**, who heats her | **qaṭûntu̱ṅguk**, who heats her? |
 | as the object | **kûṇṭûṅguk**, whom I heat | **qakûṇṭûṅguk**, whom do I heat? |
 
-- The founder left the choice between question and relative to Claude. One row does both, as *who* does in English and *quis, qui* nearly do in Latin\*.
+- The founder left the choice between question and relative to Claude, and accepted this answer (28 December 2026). One row does both, as *who* does in English and *quis, qui* nearly do in Latin\*.
 - "He who heated" can still be a describer: *tâguṅka* (section 10). The ṭ row is needed when the one described is not the doer.
 
 ### Someone and any: the p row
@@ -298,7 +298,7 @@ Each kind follows from what the vowel already means.
 | **let him** (command) | the speaker, and expects it to happen | ħi | ħintûṅguk, let him heat |
 
 ## 9. How the speaker stands: q, γ, ġ, ʔ (28 December 2026)
-Four deep sounds stand at the very front, each with a vowel, **as ħ does for willing.** The founder left their use to Claude. Giving the four one family of work is Gemini's idea ([discourse-row.md](gemini-proposals/discourse-row.md)).
+Four deep sounds stand at the very front, each with a vowel, **as ħ does for willing.** The founder left their use to Claude, and accepted this set (28 December 2026). Giving the four one family of work is Gemini's idea ([discourse-row.md](gemini-proposals/discourse-row.md)).
 
 | | The speaker | **a**, source | **i**, will | **u**, unfolding |
 |---|---|---|---|---|
