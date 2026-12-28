@@ -115,7 +115,7 @@ The end of the word tells them apart: a root ends in a consonant, a suffix in a 
 ## Compounds (decided 28 December 2026)
 *Two whole roots side by side are always joined with ă, and the consonant after it is doubled. The last root leads.*
 
-tap + guk = **tapăgguk**. It is the only way to put one whole root before or after another. The whole of it, with every place where grammar goes: [compounds.md](compounds.md).
+tap + guk = **tapăgguk**. It is the only way to put one whole root before or after another. A case vowel in place of ă says how the two are tied: **tapl̥gguk**, *guk* in *tap*. The whole of it: [compounds.md](compounds.md).
 
 ## Roots that end in a holder or a hiss (decided 27 December 2026)
 *They keep their sound and add n after it, before a suffix. The n becomes ṇ after r and ṣ, as in Sanskrit. s stays s.*

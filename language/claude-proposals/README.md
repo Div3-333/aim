@@ -12,5 +12,5 @@
 | [sutra-4-fixes.md](sutra-4-fixes.md) | notes on how sutra 4 was tested and how it sounds |
 | [sets.md](sets.md) | more sets of three and five that have no row yet |
 | [sutra-4.md](sutra-4.md) | two older versions of the infix, with a test |
-| [compound-ties.md](compound-ties.md) | compounds after Proto-Indo-European: a vowel that says the tie |
+| [compound-grades.md](compound-grades.md) | what each grade means on the link of a compound |
 | [joining.md](joining.md) | suffixes and shifts, limits on sandhi, the joining nasal |
