@@ -218,7 +218,8 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | Brahmi with Aramaic | founder | the founder: "actually swap the aramaic with hebrew" | never drawn |
 | Brahmi for roots, Hebrew for grammar. A Hebrew letter held no vowel | founder, with Claude's signs | the founder: "can we make hebrew letters recieve brahmi diacritics" | `2e05fc5` |
 | the same, with the Brahmi signs on Hebrew letters; ă ĭ ŭ were letters of their own; ĕ ŏ had the Tamil dot | founder | the founder: "can you make the brahmi take the hebrew diacritics too", and one alphabet, not two | `8f4f779` |
-| **one Aim alphabet, with its own font** | founder, drawn by Claude | **current** | see [script.md](script.md) |
+| one Aim alphabet, with its own font. A dot under a letter made its shadow, and a half-beat was two points beside a vowel point | founder, drawn by Claude | the founder: "remove the nuktas", and the vowel point with the shva "is over crowding" | `ca6a4dd` |
+| **the same, with shadows as mirrors, and one sign for each half-beat** | founder, drawn by Claude | **current** | see [script.md](script.md) |
 
 ## The readme
 

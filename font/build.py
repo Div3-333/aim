@@ -5,11 +5,11 @@ Units: 100 to an em. A letter is 66 high and stands on 0."""
 import itertools,math,os,unicodedata as U
 from shapely.geometry import LineString,Point,Polygon,box
 from shapely.ops import unary_union
-from shapely.affinity import translate
+from shapely.affinity import scale,translate
 from fontTools.fontBuilder import FontBuilder
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.feaLib.builder import addOpenTypeFeaturesFromString
-W=7.4;H=66;DOT=5.2;SIDE=6.5;STEP=18;TIP=13;UP=21          # line width, height, dot radius, space at each side, length of a sign, its turned end, the end of i
+W=7.4;H=66;DOT=5.2;SIDE=6.5;STEP=18;TIP=13;UP=21;BALL=9.6          # line width, height, dot radius, space at each side, length of a sign, its turned end, the end of i, the point of a half-beat
 def arc(cx,cy,rx,ry,a,b):
     n=max(6,int(abs(b-a)/8));return [(cx+rx*math.cos(math.radians(a+(b-a)*i/n)),cy+ry*math.sin(math.radians(a+(b-a)*i/n))) for i in range(n+1)]
 def L(*p):return LineString(p).buffer(W/2,cap_style='flat',join_style='mitre')
@@ -24,7 +24,7 @@ CON={
 'k':J(L((20,0),(20,H)),L((0,33),(40,33))),
 'kh':C([(28,0),(28,46)]+arc(15,46,13,T-46,0,180)+[(2,40)]),
 'g':L((0,0),(20,H-4),(40,0)),
-'gh':J(hook(4,38,H,30),L((21,0),(21,30))),
+'gh':J(hook(4,38,H,30),L((21,0),(21,46))),
 'ṅ':L((30,T),(4,T),(4,F),(30,F)),
 'c':J(L((30,0),(30,H)),C([(30,36)]+arc(18,19.8,14,16,90,270)+[(30,F)])),
 'ch':J(L((20,0),(20,H)),O(20,22,16)),
@@ -65,9 +65,11 @@ CON={
 'ħ':L((4,0),(4,T),(38,T),(38,0)),
 'v':J(L((2,T),(33,T),(33,F)),L((0,F),(46,F))),
 }
-CON['ġ']=J(CON['ʕ'],L((9,H+24),(3,H+7)))
-for a,b in zip('ṯ ṯh ḏ ḏh ž ẓ z'.split(),'t th d dh ś ṣ s'.split()):
-    g=CON[b];x=(g.bounds[0]+g.bounds[2])/2;CON[a]=J(g,P(x,-13))
+# a shadow is its partner in a mirror: left to right, or upside down where left and right are the same
+def mirror(g,x=-1,y=1):h=scale(g,x,y,origin=(0,0));return translate(h,-h.bounds[0],H if y<0 else 0)
+for a,b in zip('ḏ ḏh ẓ z ġ'.split(),'d dh ṣ s γ'.split()):CON[a]=mirror(CON[b])
+for a,b in zip('ṯ ž'.split(),'t ś'.split()):CON[a]=mirror(CON[b],1,-1)
+CON['ṯh']=J(OVAL,L((4,33),(46,33)))                      # a circle is its own mirror, so its point becomes a line
 A=J(L((34,0),(34,H)),L((2,H),(33,33),(2,0)))
 VOW={'a':A,'ā':J(A,L((34,33),(52,33))),'i':J(P(5,52,6),P(5,14,6),P(32,33,6)),'ī':J(P(5,33,6),L((25,0),(25,H)),P(45,33,6)),
 'u':L((4,H),(4,F),(32,F)),'ū':J(L((4,H),(4,F),(32,F)),L((4,22),(32,22))),
@@ -75,30 +77,28 @@ VOW={'a':A,'ā':J(A,L((34,33),(52,33))),'i':J(P(5,52,6),P(5,14,6),P(32,33,6)),'�
 'l̥':C([(5,50)]+arc(18,48,13,14.3,165,-30)+[(8,18)]+arc(18,15,13,11.3,170,350)),
 'e':Polygon([(4,6),(4,60),(40,33)]).exterior.buffer(W/2,join_style='mitre'),'o':L((0,T),(18,T),(18,F),(42,F))}
 VOW['l̥̄']=J(VOW['l̥'],L((20,34),(42,34)));VOW['ai']=J(VOW['e'],L((-14,T),(6,T)));VOW['au']=J(VOW['o'],L((18,26),(38,26)))
-HALF='ă ĭ ŭ ĕ ŏ'.split()
-def points(v,x,y):                                       # a half-beat: two points, and the point of its vowel at their left
-    r=4.8;s=[P(x+14,y,r),P(x+14,y-16,r)];q=x-8
-    s+={'ă':[L((q-11,y-2),(q+9,y-2))],'ĭ':[P(q,y-7,r)],'ŭ':[P(q-11,y+1,r),P(q,y-8,r),P(q+11,y-17,r)],
-        'ĕ':[P(q-9,y,r),P(q+7,y,r),P(q-1,y-15,r)],'ŏ':[L((q-11,y-2),(q+9,y-2)),L((q-1,y-2),(q-1,y-19))]}[v]
-    return J(*s)
+HALF=dict(zip('ă ĭ ŭ ĕ ŏ'.split(),'a i u e o'.split()))     # a half-beat has the sign of its vowel, ending in a point
 def edge(g,y,side):                                      # where the ink ends at height y
     c=g.intersection(box(-99,y-1.5,199,y+1.5));return c.bounds[2] if side>0 else c.bounds[0]
 def sign(c,g,v):                                         # the letter g with the sign of the vowel v
     x0,y0,x1,_=g.bounds
-    if c in('ġ',):x0=CON['ʕ'].bounds[0]
     m=(x0+x1)/2;s=[g];low=min(y0,0);top=T
     if c in ('b',):top=54
     if c in ('g','ś'):top=T-8
     if c=='bh':ltop=38
     else:ltop=top
-    foot=8 if c=='b' else F
-    if v in HALF:return J(g,points(v,m,low-13)),low-36
+    if c=='ž':top=ltop=T
+    foot=8 if c in ('b','ž') else F
+    half=v in HALF;v=HALF.get(v,v)
+    if v=='a':return J(g,P(m,low-15,BALL)),low-24
     def two(y,d,side):                                    # one stroke with a turned end, or two plain ones; both end in one line
         ys=[y] if d is None else [y,y+d];es=[edge(g,k,side) for k in ys]
         x=es[0]+side*STEP if d is None else side*max(side*es[0]+STEP,side*es[1]+STEP+2)
-        for k,e in zip(ys,es):s.append(L((e-side*3,k),(x,k),*([(x,y-TIP)] if d is None else [])))
+        for k,e in zip(ys,es):s.append(L((e-side*3,k),(x,k),*([(x,y-TIP)] if d is None and not half else [])))
+        if half:s.append(P(x+side*5,y,BALL))
     if v in ('i','ī'):
-        e=edge(g,top,1);x=e+(13 if v=='i' else 23);s.append(L((e-3,top),(x,top),(x,top+UP)))
+        e=edge(g,top,1);x=e+(13 if v=='i' else 23);s.append(L((e-3,top),(x,top),(x,top+UP-(8 if half else 0))))
+        if half:s.append(P(x,top+UP-3,BALL))
         if v=='ī':s.append(L((x-14,top),(x-14,top+UP)))
     if v in ('ā','o','au'):two(top,None,1)
     if v in ('e','o'):two(ltop,None,-1)
@@ -117,15 +117,14 @@ G={};ADV={};ABOVE={};BELOW={}
 def put(name,g,m=None,low=0,top=H):
     x0,_,x1,_=g.bounds;m=(x0+x1)/2 if m is None else m
     G[name]=translate(g,SIDE-x0,0);ADV[name]=x1-x0+2*SIDE;ABOVE[name]=(m-x0+SIDE,top);BELOW[name]=(m-x0+SIDE,low)
-SIGNS=[v for v in VOW if v!='a']+HALF
+SIGNS=[v for v in VOW if v!='a']+list(HALF)
 for c,g in CON.items():
     x0,y0,x1,y1=g.bounds;m=(x0+x1)/2
-    if c=='ġ':m=20
     put(nm(c)+'.a',g,m,min(y0,0))
-    put(nm(c),J(g,L((m-14,H+13),(m+14,H+13))) if c!='ġ' else J(g,L((12,H+13),(38,H+13))),m)
+    put(nm(c),J(g,L((m-14,H+13),(m+14,H+13))),m)
     for v in SIGNS:s,low=sign(c,g,v);put(nm(c)+'.'+nm(v),s,m,low)
 for v,g in VOW.items():put(nm(v),g)
-for v in HALF:put(nm(v),J(A,points(v,18,-13)),None,-36)
+for v in HALF:g,low=sign('',A,v);put(nm(v),g,18,low)
 put('dotM',P(0,T+1));ADV['dotM']=DOT*2+SIDE;G['dotM']=translate(P(0,T+1),DOT-SIDE*.5,0)
 put('dotsH',J(P(0,48),P(0,14)))
 MARKS={'pM':(J(L((-5.5,8),(-5.5,30)),L((5.5,8),(5.5,30))),'above'),'pN':(L((0,8),(0,30)),'above'),'pF':(L((-21,-13),(21,-13)),'below')}
@@ -151,7 +150,7 @@ for c in CON:
     else:
         for q in spell(c):rules[q]=[nm(c)]
 rules['ɣ']=[nm('γ')]                                      # programs cut a word at a Greek letter; this Latin one is safe
-for v in list(VOW)+HALF:
+for v in list(VOW)+list(HALF):
     for p,g in [('','')]+list(PIT.items()):
         if v in ('ai','au'):
             for q in spell('a'+p):rules[q+v[1]]=[nm(v)]+([g] if g else [])
@@ -176,7 +175,7 @@ for q,n in diph:
     h=q[:-1];aset[(raw(h) if len(h)==1 else R[h],raw(q[-1]))]=n
 fea.append('lookup B {\n'+'\n'.join('sub %s %s by %s;'%(a,b,n) for (a,b),n in sorted(aset.items()))+'\n} B;')
 fea.append('lookup D {\n'+'\n'.join('sub %s by %s;'%(a,' '.join(o)) for a,o in one)+'\n} D;')
-fea.append('lookup E {\n'+'\n'.join(f'sub {nm(c)} {nm(v)} by {nm(c)}.{"a" if v=="a" else nm(v)};' for c in CON for v in list(VOW)+HALF)+'\n} E;')
+fea.append('lookup E {\n'+'\n'.join(f'sub {nm(c)} {nm(v)} by {nm(c)}.{"a" if v=="a" else nm(v)};' for c in CON for v in list(VOW)+list(HALF))+'\n} E;')
 fea.append('} ccmp;')
 base=[g for g in ABOVE if g not in('dotM','dotsH')]
 fea.append('table GDEF { GlyphClassDef [%s],,[%s],; } GDEF;'%(' '.join(base+['dotM','dotsH']),' '.join(MARKS)))
