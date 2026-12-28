@@ -95,6 +95,59 @@ The cells of ħ, and the a, i and u of q, γ, ġ and ʔ, were accepted before th
 
 Seven consonants x seven vowels x six grade forms = **294 prefixes from 20 things**, and 13 of those (the vowels and the grades) are already known from the verb.
 
+## Every prefix in a sentence
+Each line is built by the three choices, so none has to be learned. The seven of ħ are in [verbs.md](verbs.md), section 8.
+
+| Name | How | Example |
+|---|---|---|
+| **question**, yes or no | qa- | **qantûntu̱ṅguk**, does he heat her? |
+| **question**: who, whom | qa- with the ṭ row | **qaṇṭûntu̱ṅguk**, who heats her? |
+| **request** | qi- | **qintûntu̱ṅguk**, will he please heat her? |
+| **wondering** (deliberative) | qu- | **quntûntu̱ṅguk**, I wonder if he heats her |
+| **surprised question** | qr̥- | **qr̥ntûntu̱ṅguk**, what, he heats her? |
+| **tag question** | ql̥- | **ql̥ntûntu̱ṅguk**, he heats her, doesn't he? |
+| **supposing** | qĕ- | **qĕntûntu̱ṅguk**, what if he heats her? |
+| **still?** | qŏ- | **qŏntûntu̱ṅguk**, does he still heat her? |
+| **direct evidence** | γa- | **γantûntu̱ṅguk**, he heats her, I saw it |
+| **expectation** (inferential) | γi- | **γintûntu̱ṅguk**, he heats her, I expect |
+| **hearsay** (reportative) | γu- | **γuntûntu̱ṅguk**, he heats her, I am told |
+| **sudden discovery** (mirative) | γr̥- | **γr̥ntûntu̱ṅguk**, he heats her, I just realised |
+| **common knowledge** | γl̥- | **γl̥ntûntu̱ṅguk**, he heats her, as is well known |
+| **imagined** | γĕ- | **γĕntûntu̱ṅguk**, he heats her, I picture it |
+| **long known** | γŏ- | **γŏntûntu̱ṅguk**, he heats her, I have long known |
+| **if** (conditional, it may happen) | ġa- | **ġantûntu̱ṅguk**, if he heats her |
+| **in case** | ġi- | **ġintûntu̱ṅguk**, in case he heats her |
+| **maybe** (dubitative) | ġu- | **ġuntûntu̱ṅguk**, maybe he heats her |
+| **if ever** | ġr̥- | **ġr̥ntûntu̱ṅguk**, if ever he heats her |
+| **no one can say** | ġl̥- | **ġl̥ntûntu̱ṅguk**, whether he heats her, no one can say |
+| **as if** | ġĕ- | **ġĕntûntu̱ṅguk**, as if he heats her |
+| **as long as** | ġŏ- | **ġŏntûntu̱ṅguk**, as long as he heats her |
+| **because** (causal) | ʔa- | **ʔantûntu̱ṅguk**, because he heats her |
+| **so that** (purposive) | ʔi- | **ʔintûntu̱ṅguk**, so that he heats her |
+| **and so** (consecutive) | ʔu- | **ʔuntûntu̱ṅguk**, and so he heats her |
+| **as soon as** | ʔr̥- | **ʔr̥ntûntu̱ṅguk**, as soon as he heats her |
+| **by the rule that** | ʔl̥- | **ʔl̥ntûntu̱ṅguk**, by the rule that he heats her |
+| **supposedly because** | ʔĕ- | **ʔĕntûntu̱ṅguk**, supposedly because he heats her |
+| **all along because** | ʔŏ- | **ʔŏntûntu̱ṅguk**, all along because he heats her |
+| **by divine or royal favour** | ʔāhā- | **ʔāhāntûntu̱ṅguk**, because, by a god's or a king's grace, he heats her |
+| **not** (negative) | ʕa- | **ʕantûntu̱ṅguk**, he does not heat her |
+| **refusal** | ʕi- | **ʕintûntu̱ṅguk**, he will not heat her |
+| **not yet** | ʕu- | **ʕuntûntu̱ṅguk**, he does not heat her yet |
+| **not once** | ʕr̥- | **ʕr̥ntûntu̱ṅguk**, not once does he heat her |
+| **never** | ʕl̥- | **ʕl̥ntûntu̱ṅguk**, he never heats her |
+| **only seemingly not** | ʕĕ- | **ʕĕntûntu̱ṅguk**, he only seems not to heat her |
+| **no longer** (cessative) | ʕŏ- | **ʕŏntûntu̱ṅguk**, he no longer heats her |
+| **exclamation**: how ...! | aḥ- | **astûntu̱ṅguk**, how he heats her! |
+| **feeling for what is ahead** | iḥ- | **istûntu̱ṅguk**, he heats her, and I look to it with feeling |
+| **growing feeling** | uḥ- | **ustûntu̱ṅguk**, he heats her, and it moves me more and more |
+| **sudden feeling**: oh! | r̥ḥ- | **r̥stûntu̱ṅguk**, oh, he heats her! |
+| **at peace with it** | l̥ḥ- | **l̥stûntu̱ṅguk**, he heats her, and I am at peace with it |
+| **ah, to think of it** | ĕḥ- | **ĕstûntu̱ṅguk**, ah, to think that he heats her |
+| **lasting feeling** | ŏḥ- | **ŏstûntu̱ṅguk**, he heats her, and it moves me still |
+| softly; with force | *guna*; *vriddhi* of any of them | **qāntûntu̱ṅguk**; **qahantûntu̱ṅguk** |
+| to someone honoured; to someone close | *adhika*, two forms | **qāhantûntu̱ṅguk**; **qahāntûntu̱ṅguk** |
+| two at once | the first takes in the rest | **γuṁʕantûntu̱ṅguk**, I am told that he does not heat her |
+
 ## ṁ after every prefix but ḥ
 At first *ʕa, q, γ, ġ* and *ʔ* stood straight before the word, and only *ħ* took ṁ. With all the grades in use that broke:
 
