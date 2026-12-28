@@ -480,11 +480,11 @@ a and u are not used, because the doer and the one it is done to have their own 
 
 - So the thing itself becomes the subject or the object, with its own number, gender, time and grade. This is a noun's ending, moved inside.
 - **Every row works,** as on a noun: with k it is "I, the heat", with p "some heat", with b "any heat", with ṯ "the other heat".
-- **Every CVC root can do it,** whatever it ends in. Its own consonants are not touched, so each member of a root family ([shifts.md](shifts.md)) keeps its own hollow form.
+- **Every CVC root can do it,** whatever it ends in. Its own consonants are not touched, so each shifted form of a pure root ([shifts.md](shifts.md)) keeps its own hollow form.
 - **CVCVC roots can never be hollow** (the founder), as a hollow root has that shape itself. Nor can a compound.
 - **The pitch may be left out,** as on verbs and nouns: *gatakŭ-*, gender not said. Saying it is preferred (the founder, 28 December 2026). The person in the middle already shows what it is. An extra person has no such sign and keeps its pitch: without it, *ti* could be "for him" or a prefix.
 - This does not break the rule that a root's vowels are never touched. That rule is about the root the verb is built on. A hollow root has no vowel of its own.
-- **It means the idea shared by every root with those two consonants.** *guk*, *gik* and *gāk* all become g-k. If the exact root matters, say it as a noun beside the verb.
+- **It means the root before any vowel narrows it.** *guk*, *gik* and *gāk* are one pure root ([roots.md](roots.md)), and all become g-k. If the vowel matters, say the root as a noun beside the verb.
 - **This is for poetry, metre and literature only.** That is why a wider meaning is no problem: everyday speech uses the full noun, which is exact.
 
 **It joins with ŭ alone** (the founder, 28 December 2026). *gâtak* becomes **gâtakŭ-**. A nasal before the last consonant says that something comes after the root. Here nothing does, as the person is inside.

@@ -6,7 +6,7 @@
 |---|---|
 | [general.md](general.md) | reading sutra 1, half a beat, the energies, how to test the language, what each source language brings |
 | [added-sounds.md](added-sounds.md) | the closest pairs of sounds, to test by ear |
-| [roots.md](roots.md) | reading the five places, the order of the old sets, how many roots, two examples |
+| [roots.md](roots.md) | what a vowel does inside a root, reading the five places, the order of the old sets, how many roots, two examples |
 | [easy-roots.md](easy-roots.md) | the root families that are easiest to say and to tell apart: 211, cut from a first list of 360. No meanings yet |
 | [verb-coverage.md](verb-coverage.md) | what the verb covers from the seven families, and what has no place yet |
 | [verb-vowels.md](verb-vowels.md) | proposals for what is still open in the verb, with a test of the whole verb |

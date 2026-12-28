@@ -229,7 +229,7 @@ The meanings of the Sanskrit sounds come from the Paratrimshika and the Tantralo
 
 | | Kind of word | Formula | Example |
 |---|---|---|---|
-| **F1** | **root,** a bare noun | C V C, or C V C V C | **guk**, heat |
+| **F1** | **root,** a bare noun | a pure root, C-C or C-C-C, with its operations: C V C, or C V C V C | k-k, voice on the first, u: **guk**, heat |
 | **F2** | **compound** | root + **link** + root, the next consonant doubled. The link is ă, or a vowel in a colour and grade | **tapăgguk**, stone-heat |
 | **F3** | **prefix** (sutra 3) | prefix + **ṁ** + root | sa + guk = **saṅguk** |
 | **F4** | **suffix** (sutra 2) | root with its **nasal** + suffix. A suffix ends in a vowel | guk + ati = **guṅkati** |
@@ -249,7 +249,7 @@ The meanings of the Sanskrit sounds come from the Paratrimshika and the Tantralo
 
 | Slot | Options |
 |---|---|
-| **root** | first and last consonant: 43. Vowels: 16. Middle consonant of CVCVC: 42, not y |
+| **root** | pure consonants: 19, and 18 in the middle, not y. With voice, breath and nose: 43 and 42. Vowels: 16 |
 | **the root slot** of F4 to F15 | a root, or a compound, with any infixes. A compound counts as one root: what goes behind stands on its last root, and what goes in front stands before the whole |
 | **person** | 24 consonants (section 2.2) x 42 vowel forms x 4 pitches. An empty place has h |
 | **subject and object** | never missing. With nothing that it is done to, the object is h |
@@ -369,7 +369,19 @@ The meanings of the Sanskrit sounds come from the Paratrimshika and the Tantralo
 **Nothing here is to be learned.** Each table is section 3 multiplied out, in the nearest English.
 
 ## 7. Roots
-**A root is an idea, and on its own it is a noun.** Anyone can build one on the spot. Most are CVC, and the long ones are for special purposes. A dictionary needs one entry for each: its meaning as a noun.
+**A pure root is consonants only: C-C, or C-C-C.** It is the bare idea, and the one entry a dictionary needs. A consonant from the grid is always the plain stop of its row, in the earth column: k c ṭ t p ṯ. Holders and hisses stand as they are.
+
+**Everything else is an operation on it.** Each is done on its own, and each has one meaning:
+
+| Operation | On | What it does | On k-k |
+|---|---|---|---|
+| **breath** | a stop | earth becomes water | kh-k |
+| **voice** | a stop | earth becomes fire | g-k |
+| **voice and breath** | a stop | earth becomes air | gh-k |
+| **nose** | a stop | earth becomes space | ṅ-k |
+| **a vowel** | each gap between two consonants | fills the layer between them, so that the root can be said | kuk |
+
+So **guk** is the pure root k-k, with voice on the first consonant and u in the gap. A root with its vowels in is a noun. It is what the formulas call a root: CVC from C-C, and CVCVC from C-C-C. Most are short, and the long ones are for special purposes.
 
 ### The places are layers of being
 A root is read from the body inwards.
@@ -413,8 +425,8 @@ The fifth is for deep compression: a whole teaching in a few words.
 - **Order:** from the heaviest to the finest. The powers and the acts follow each other in time.
 - **Example:** *guk* is short and starts in the k row, so g is *kapha*, u is *vata* and k is *pitta*. *takat* is long and starts in the t row, so it is read by the senses.
 
-### A shift: one root, many essences
-**Move a consonant across its row: the idea stays, and the element changes.** All the forms made so are one root, a family.
+### Voice, breath and nose: one root, many essences
+**They move a consonant across its row: the idea stays, and the element changes.** This is a *shift*. Here is k-k with u:
 
 | First, then last | k | kh | g | gh | ṅ |
 |---|---|---|---|---|---|
@@ -424,14 +436,17 @@ The fifth is for deep compression: a whole teaching in a few words.
 | **gh** | ghuk | ghukh | ghug | ghugh | ghuṅ |
 | **ṅ** | ṅuk | ṅukh | ṅug | ṅugh | ṅuṅ |
 
-- **5 x 5 = 25 members** for CVC, and 125 for CVCVC. A member never gets a meaning of its own.
-- **Vowels never shift.** *gik* and *gīk* are two roots. Holders and hisses have no columns, so they do not shift.
-- **A shift is not grammar.** Case, time and the rest come from the pieces around the root.
+- **5 x 5 = 25 forms** for each vowel, and a form never gets a meaning that its operations do not give.
+- **The vowel is an operation too.** *gik* and *guk* are one pure root, g being k with voice. There are 16 vowels to choose from.
+- **Holders and hisses have no columns,** so voice, breath and nose do not work on them.
+- **None of this is grammar.** Case, time and the rest come from the pieces around the root.
 
-| Shape | Forms | Families |
-|---|---|---|
-| CVC | 43 x 16 x 43 = 29,584 | 5,776 |
-| CVCVC | 43 x 16 x 42 x 16 x 43 = 19,880,448 | 1,663,488 |
+| Pure root | How many | Forms of k-k, or k-k-k | Forms in all |
+|---|---|---|---|
+| **C-C** | 19 x 19 = **361** | 5 x 16 x 5 = 400 | 29,584 |
+| **C-C-C** | 19 x 18 x 19 = **6,498** | 5 x 16 x 5 x 16 x 5 = 32,000 | 19,880,448 |
+
+The 19 are six stops, seven holders and six hisses. y is never in the middle, as it marks the edge of an infix. **6,859 ideas make every root there is.**
 
 ### Adding to a root
 
@@ -608,7 +623,7 @@ For example **tapogguk**, the stone's own heat; **taprāgguk**, heat with only a
 - **Once joined it is treated as one root.** Endings and suffixes go on the last root, once for the whole: **tapăgguṅkŭdû**, many stone-heats, done to. Prefixes, front prefixes and persons go in front of the whole: **kûntu̱ntapăgguk**, I stone-heat her.
 - **The end of the word keeps its own job.** A grade on the link is about the tie. A grade on the last vowel makes a new word.
 - **Three roots or more:** each says which kind of the next: **tapăggukăkkat**, a deed of the stone-heat kind.
-- **Each root keeps its own set,** and may shift inside its own family.
+- **Each root keeps its own set,** and may take voice, breath and nose of its own.
 
 **The Proto-Indo-European types come out of these rules:**
 
@@ -826,7 +841,7 @@ For example **tū̂ntū̱ṅguk**, he wants to be able to heat her; **tā̱uṁh
 **For poetry and emphasis.** Their vowel is a case, and their grade works as on a noun: **kûntu̱ntîṅguk**, I heat her for him.
 
 ### Hollow roots
-**F10, for poetry: a thing itself stands as a person.** Take a CVC root without its vowel, such as g-k. Put the person in the middle, with the vowel of its place on both sides: **g + a + t + a + k**, then ŭ.
+**F10, for poetry: a thing itself stands as a person.** Take a short root and leave its vowel out, such as g-k: a pure root, with voice, breath or nose where wanted. Put the person in the middle, with the vowel of its place on both sides: **g + a + t + a + k**, then ŭ.
 
 | The place | Example |
 |---|---|
@@ -837,7 +852,7 @@ For example **tū̂ntū̱ṅguk**, he wants to be able to heat her; **tā̱uṁh
 | **extra person,** ŏ in *guna* | **kûntu̱ṅgôtokŭṅkat**, I do her, the hot one |
 
 - **The middle consonant** is any person: *gatak* one, *gathak* two, *gadak* many, *gadhak* all.
-- **It means the idea shared by every root with those two consonants.** If the exact root matters, say it as a noun beside the verb.
+- **It means the root before any vowel narrows it.** If the vowel matters, say the root as a noun beside the verb.
 
 More: [verbs](language/verbs.md), [vowel pairs](language/vowel-pairs.md), [colour and flavour](language/colour-and-flavour.md).
 
@@ -1073,7 +1088,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 
 | Piece | Settled | Open |
 |---|---|---|
-| **roots** | shape, layers, sets, families | every real root |
+| **roots** | pure roots and their operations, layers, sets | the meaning of each pure root, and what each vowel does inside one |
 | **sounds** | all 72, what they mean, and how they meet | none |
 | **persons, nouns, tenses, voices** | all | none |
 | **pronouns, particles, clauses** | all | none |

@@ -1,13 +1,36 @@
 # Roots
 
-**Decided (27 December 2026)**
-- A root has the shape **CVC**, and can grow to **CVCVC** at most.
-- Most basic roots are CVC. Longer ones are for special purposes.
+## The pure root
+**Decided by the founder, 28 December 2026.**
+- **A pure root is C-C or C-C-C:** consonants only.
+- **A consonant from the grid must be the unvoiced stop of column 1:** k, c, ṭ, t, p, ṯ.
+- **Vowels, voicing and breath are separate operations.** They are not part of the root.
+
+| Operation | On | What it does | Accepted meaning |
+|---|---|---|---|
+| **breath** | a stop | k to kh | earth becomes water |
+| **voice** | a stop | k to g | earth becomes fire |
+| **voice and breath** | a stop | k to gh | earth becomes air |
+| **nose** | a stop | k to ṅ | earth becomes space |
+| **a vowel** | each gap | k-k to kuk | fills the layer there. What each vowel does is a proposal: [claude-proposals/roots.md](claude-proposals/roots.md) |
+
+- **The meanings of the first four** are the columns of the grid, as they were for a shift ([shifts.md](shifts.md)).
+- **The nose is Claude's reading.** The founder named voicing and breath. The nasals ṅ ñ ṇ n m ṉ are in the grid and are not column 1 stops, so they too must come from an operation.
+- **Holders and hisses are off the grid,** so the rule leaves all 13 as they are, and these operations do not work on them.
+- **To build:** pure root, then voice, breath or nose on any stop, then the vowels. k-k, voice on the first: g-k. Then u: **guk**.
+- **To take apart:** take out the vowels, then move each stop back to column 1. guk, g-k, k-k. There is only ever one answer.
+- **No word changed its form.** Only what counts as the root did: *guk* and *kik* were two roots, and are now two forms of k-k.
+
+**Two words for two things.** The **pure root** is k-k. A **root** on the other pages is the form with its operations done, CVC or CVCVC, which the grammar builds on.
+
+## Decided about the form (27 December 2026)
+- It has the shape **CVC**, and can grow to **CVCVC** at most.
+- Most basic roots are short. Longer ones are for special purposes.
 - Anyone can build a root on the spot, with nothing to memorise.
 - Each place in the root is a layer of being, from the body to bliss.
 - Roots can take prefixes, infixes and suffixes (see [sutras.md](sutras.md)), and join with each other (see [compounds.md](compounds.md)).
 - **A root on its own is a noun** (28 December 2026). The pieces around it make it a verb (see [nouns.md](nouns.md)).
-- **Any consonant may shift across its row** (28 December 2026). The idea stays and the element changes, so one root is a whole family (see [shifts.md](shifts.md)).
+- **Any consonant may shift across its row** (28 December 2026). The idea stays and the element changes (see [shifts.md](shifts.md)). This is now the operations voice, breath and nose.
 - Twelve sounds, and ă, are forbidden in a root, because they are kept for grammar. See "What a root may hold" below.
 
 Ideas for how to read the places are in [claude-proposals/roots.md](claude-proposals/roots.md).
@@ -32,12 +55,14 @@ Ideas for how to read the places are in [claude-proposals/roots.md](claude-propo
 | C2 of CVCVC | 42 (all but y) |
 | V1, V2 | 16 |
 
-**How many that is.** A family is all the forms made by shifting ([shifts.md](shifts.md)), and is one root in the dictionary. For counting families, the 43 consonants fall into 19 groups: six rows, seven holders and six hisses. Without y there are 18.
+**How many that is.** A pure root has 19 consonants to choose from: six stops, seven holders and six hisses. Without y there are 18.
 
-| Shape | Forms | Families |
+| Pure root | How many | Forms in all |
 |---|---|---|
-| CVC | 43 x 16 x 43 = **29,584** | 19 x 16 x 19 = **5,776** |
-| CVCVC | 43 x 16 x 42 x 16 x 43 = **19,880,448** | 19 x 16 x 18 x 16 x 19 = **1,663,488** |
+| C-C | 19 x 19 = **361** | 43 x 16 x 43 = **29,584** |
+| C-C-C | 19 x 18 x 19 = **6,498** | 43 x 16 x 42 x 16 x 43 = **19,880,448** |
+
+Together **6,859**. Of two stops, one pure root has 5 x 16 x 5 = 400 forms, and of three, 32,000. [pure_roots.py](claude-proposals/tests/pure_roots.py) builds every short form from its pure root: all 29,584 are made, none in two ways.
 
 Nobody learns these. They are built when needed.
 
@@ -46,7 +71,7 @@ A root may be built with a sound that is also a shifted form. It needs no ban, b
 
 - *gug* built from scratch, and *guk* with its last consonant moved to fire, are the same word with the same meaning.
 - *kakat* is an ordinary root. (It was *kat* reduplicated until later on 28 December 2026, when copying a syllable lost its job.)
-- Shifting is only about the consonants. A root's vowels never shift (28 December 2026), so *gik* and *gīk* are two different roots. Only a hollow root, in a person's place in a verb, takes other vowels ([verbs.md](verbs.md), section 12).
+- *gik* and *gīk* are two forms of one pure root, k-k, with two different vowel operations. The grammar around a root never touches those vowels. Only a hollow root leaves its gap open for a person ([verbs.md](verbs.md), section 12).
 
 This is the point of the system: a form has one meaning, however the speaker got there. It follows that **a shifted form never gets a meaning of its own.** *gug* may not be given an idea that its places, rows and columns do not give.
 

@@ -145,7 +145,7 @@
 
 - **The first root takes no ending.** Its number and gender are not said.
 - **The vowels of both roots stay as they are,** and each root keeps its own set, chosen by its own first consonant ([sets.md](sets.md)).
-- **Either root may shift** inside its own family, which changes its element ([shifts.md](shifts.md)).
+- **Either root may take voice, breath or nose** of its own, which changes its element ([shifts.md](shifts.md)).
 - **A compound is never hollow.** Only a single CVC root can be ([verbs.md](verbs.md), section 12).
 
 ## 6. What is not a compound

@@ -2,6 +2,8 @@
 
 **Decided by the founder, 28 December 2026.** *Every consonant of a root may move across its row. The row's idea stays, and the element changes.*
 
+**Since later that day a shift is an operation on a pure root** ([roots.md](roots.md)): breath, voice, both, or nose, starting from the plain stop of column 1.
+
 ## The machine
 Each consonant of a root answers three questions, and each answer comes from a chart that is known already:
 
@@ -22,7 +24,7 @@ Each consonant of a root answers three questions, and each answer comes from a c
 This is the grid of [alphabet.md](alphabet.md), read downwards. The p row is a ladder and not the elements, so there a shift moves along the ladder.
 
 ## A family
-**All the forms made by shifting are one root.** Its rows and its vowels hold it together. For a root of two k row sounds and one vowel, here u:
+**All the forms made by shifting are one pure root.** Its rows hold it together. For k-k with one vowel, here u:
 
 | First, then last | k | kh | g | gh | ṅ |
 |---|---|---|---|---|---|
@@ -33,10 +35,10 @@ This is the grid of [alphabet.md](alphabet.md), read downwards. The p row is a l
 | **ṅ** | ṅuk | ṅukh | ṅug | ṅugh | ṅuṅ |
 
 - **Down the table** the essence of the first layer changes. **Across,** that of the last. So *guk* and *kug* are never the same thing.
-- CVC has 5 x 5 = **25** members, and CVCVC has 5 x 5 x 5 = **125.** All are worked out, none is learned.
+- With the vowels kept the same, CVC has 5 x 5 = **25** members, and CVCVC has 5 x 5 x 5 = **125.** All are worked out, none is learned.
 - **The set never changes,** because the row of the first consonant chooses it and a shift stays in its row.
-- **The vowels never shift.** Another vowel is another root.
-- **The dictionary lists one root for the family.** A member never gets a meaning that its place, row and column do not give.
+- **A vowel is an operation of its own.** Another vowel is the same pure root, seen another way.
+- **The dictionary lists the pure root.** A member never gets a meaning that its place, row and column do not give.
 
 ## What a shift does not do
 **It is not grammar.** It does not say who, when, or for whom. More exact meanings come from the parts that do that already:

@@ -2,6 +2,12 @@
 
 **A proposal (28 December 2026). No root here has a meaning yet, and none is chosen. The list to use is [the clear list](#the-clear-list-211-roots).** The founder asked for as many easy roots as a Vedic year has days. That is **360**: the wheel with twelve rims and 360 spokes in Rigveda 1.164.48, which Sayana reads as the year, its months and its days ([translation and commentary](https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc830791.html)). Some modern readers take the spokes as degrees.
 
+**Since later that day a root is a pure root, consonants only** ([roots.md](../roots.md)). The lists below are forms, vowels included. The 211 clear ones come from only **47 pure roots**, easiest first:
+
+p-p k-k t-t p-t t-p k-p p-k y-p k-t t-k y-k y-t w-p w-k w-t l-p p-l l-t t-l p-s s-p t-s s-t y-l k-s s-k p-r r-p k-l l-k y-s w-l w-s l-s s-l c-p p-c c-k k-c c-t t-c y-c w-c c-l l-c p-ś ś-p
+
+*mam* is p-p with the nose on both sides, and *mim* the same with another vowel.
+
 ## How they were chosen
 1. **All 5,776 short families** were built. Each is shown by its easiest member, so *mam* stands for every form with a p-row sound, a, and a p-row sound.
 2. **y beside i, and w beside u, are left out:** the two melt together (*yi, wu*). That takes away 74.
