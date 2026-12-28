@@ -19,11 +19,13 @@
 
 - **The meanings of the first four,** on a stop, are the columns of the grid, as they were for a shift ([shifts.md](shifts.md)).
 - **The nose** is an operation too, as a nasal is not a column 1 stop (accepted by the founder, 28 December 2026).
-- **The partners** ([alphabet.md](alphabet.md)): the founder said that the operation switches a holder or hiss to its partner, where it has one. **That this operation is voice is Claude's reading:** ž ẓ z are ś ṣ s with voice, and with one operation there is one way to each form. Breath and nose do nothing there. w has no partner.
+- **The partners** ([alphabet.md](alphabet.md)): the founder said that the operation switches a holder or hiss to its partner, where it has one. **That operation is voice** (accepted, 28 December 2026): ž ẓ z are ś ṣ s with voice, and with one operation there is one way to each form. Breath and nose do nothing there. w has no partner.
 - **Voice has one job on the grid and one off it:** fire for a stop, the shadow for a holder or hiss. Which it is can always be seen from the consonant.
 - **To build:** pure root, then voice, breath or nose on any stop, then the vowels. k-k, voice on the first: g-k. Then u: **guk**. s-k, voice on the first: z-k. Then u: **zuk**.
 - **To take apart:** take out the vowels, then move each stop back to column 1, and each partner back to its plain sound. guk, g-k, k-k. There is only ever one answer.
 - **No word changed its form.** Only what counts as the root did: *guk* and *kik* were two roots, and are now two forms of k-k.
+
+**The core.** The 13 x 13 = **169 short pure roots are the core lexis of Aim** (the founder, 28 December 2026). The aim is that they cover 90% of literature. Meanings for them are a proposal: [claude-proposals/core-roots.md](claude-proposals/core-roots.md).
 
 **Two words for two things.** The **pure root** is k-k. A **root** on the other pages is the form with its operations done, CVC or CVCVC, which the grammar builds on.
 

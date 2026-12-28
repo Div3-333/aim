@@ -476,6 +476,8 @@ The fifth is for deep compression: a whole teaching in a few words.
 
 The 13 are six stops, four holders and three hisses: **k c ṭ t p ṯ, y r l w, ś ṣ s**. A y in the middle always takes voice, and is said ḻ, as a bare y there marks the edge of an infix. **2,366 ideas make every root there is.**
 
+**The 169 short ones are the core lexis.** The aim is that they cover 90% of literature.
+
 ### Adding to a root
 
 | | What it adds |
@@ -1116,7 +1118,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 
 | Piece | Settled | Open |
 |---|---|---|
-| **roots** | pure roots and their operations, layers, sets | the meaning of each pure root |
+| **roots** | pure roots and their operations, layers, sets | the meaning of each pure root. For the 169 there is a [proposal](language/claude-proposals/core-roots.md) |
 | **sounds** | all 72, what they mean, and how they meet | none |
 | **persons, nouns, tenses, voices** | all | none |
 | **pronouns, particles, clauses** | all | none |

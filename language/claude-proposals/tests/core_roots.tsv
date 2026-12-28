@@ -1,0 +1,169 @@
+k	k	matter, a solid body, stone
+k	c	material: wood, metal, gold
+k	ṭ	tool, weapon, hand
+k	t	sense organ, face
+k	p	living being, person, body
+k	ṯ	mark, trace, token
+k	y	animal, vehicle
+k	r	plant, food, seed
+k	l	vessel, house, seat
+k	w	blood, milk, juice
+k	ś	skin, cloth, wall, door
+k	ṣ	sign, letter, book
+k	s	made thing, goods, property
+c	k	size: big, heavy, hard
+c	c	kind, likeness, colour
+c	ṭ	strength, power, ability
+c	t	beauty, sweetness, what pleases
+c	p	goodness, character
+c	ṯ	mood, air of a place
+c	y	speed
+c	r	newness, youth
+c	l	firmness, lastingness
+c	w	plenty, ease, softness
+c	ś	darkness, depth
+c	ṣ	cleverness
+c	s	rightness, straightness
+ṭ	k	make, build, take in hand
+ṭ	c	improve, adorn, turn into
+ṭ	ṭ	act, work, deed
+ṭ	t	show, point out
+ṭ	p	treat someone, help, parent
+ṭ	ṯ	rite, offering, vow
+ṭ	y	send, lead, drive
+ṭ	r	cut, break, cook
+ṭ	l	put, join, bind
+ṭ	w	give, pour
+ṭ	ś	cover, guard, steal
+ṭ	ṣ	teach, tell
+ṭ	s	command, arrange
+t	k	perceive: see, hear, touch
+t	c	tell apart, compare
+t	ṭ	try, test
+t	t	awareness, being awake
+t	p	meet, recognise someone
+t	ṯ	impression, experience
+t	y	watch, follow with the eyes
+t	r	notice, be startled
+t	l	attend, gaze
+t	w	enjoy, savour
+t	ś	suspect, fear
+t	ṣ	find, find out
+t	s	measure, count
+p	k	self, heart
+p	c	nature, temper
+p	ṭ	intend, decide, will
+p	t	feel, pleasure and pain
+p	p	think, thought
+p	ṯ	miss, long for
+p	y	desire, hope
+p	r	passion, anger, change of heart
+p	l	trust, patience, courage
+p	w	love, joy, kindness
+p	ś	sleep, shame
+p	ṣ	understand
+p	s	calm, duty
+ṯ	k	what happened, event, the past
+ṯ	c	fame, reputation
+ṯ	ṭ	habit, consequence of deeds
+ṯ	t	image, dream
+ṯ	p	kin, ancestor, friend
+ṯ	ṯ	tradition
+ṯ	y	impulse, emotion
+ṯ	r	grief, regret
+ṯ	l	keep, treasure, be faithful
+ṯ	w	story, song
+ṯ	ś	soul, inmost secret
+ṯ	ṣ	remember, recognise
+ṯ	s	conscience, promise
+y	k	walk, go, foot
+y	c	way of going, manner
+y	ṭ	set out, approach, attack
+y	t	appear, arrive in sight
+y	p	journey, traveller, companion
+y	ṯ	come back
+y	y	run, motion itself
+y	r	pass, day, time going by
+y	l	come, reach, stop
+y	w	sail, swim, fly
+y	ś	flee, leave, be lost
+y	ṣ	seek, ask
+y	s	road, following, dance
+r	k	be born, grow, become
+r	c	ripen, fade, wear out
+r	ṭ	transform, craft
+r	t	sign of change, dawn, weather
+r	p	child, growing up
+r	ṯ	history, age, era
+r	y	turn, year
+r	r	time, change itself
+r	l	heal, settle
+r	w	melt, rot, burn away
+r	ś	death
+r	ṣ	learn, news
+r	s	season, cycle, exchange
+l	k	earth, land, mountain
+l	c	truth, reality
+l	ṭ	stand, endure, resist
+l	t	be present, place
+l	p	household, marriage, friendship
+l	ṯ	record, monument
+l	y	catch, hold back, rest
+l	r	feed, bring up, keep alive
+l	l	be, stay, remain
+l	w	sea, lake, well
+l	ś	hold inside, protect, womb
+l	ṣ	certainty, proof
+l	s	support, foundation
+w	k	water, river, rain
+w	c	wetness, smoothness
+w	ṭ	serve, hand out
+w	t	music, scent, sound
+w	p	affection, company, crowd
+w	ṯ	tears, longing
+w	y	current, wind, breath
+w	r	life
+w	l	wealth, abundance
+w	w	ocean, the endless
+w	ś	spring, source
+w	ṣ	speech, word, language
+w	s	verse, rhythm
+ś	k	cloud, shadow, night
+ś	c	secrecy, dimness
+ś	ṭ	trick, theft
+ś	t	silence, the unseen
+ś	p	stranger, enemy, spirit
+ś	ṯ	forget
+ś	y	ambush, go astray
+ś	r	vanish, end
+ś	l	border, prison, trap
+ś	w	undercurrent, poison
+ś	ś	illusion, the veil itself
+ś	ṣ	mystery, riddle
+ś	s	fate, magic
+ṣ	k	knowledge of things, name
+ṣ	c	judgement, opinion
+ṣ	ṭ	skill, art
+ṣ	t	witness, observation
+ṣ	p	sage, teacher, knowing someone
+ṣ	ṯ	learning kept, scripture
+ṣ	y	reasoning, inquiry
+ṣ	r	discovery
+ṣ	l	doctrine, certainty of mind
+ṣ	w	advice, talk
+ṣ	ś	secret teaching
+ṣ	ṣ	wisdom, consciousness
+ṣ	s	science, number
+s	k	city, country
+s	c	rank, honour, worth
+s	ṭ	rule, govern
+s	t	harmony, pattern
+s	p	king, people, society
+s	ṯ	custom, religion
+s	y	army, procession
+s	r	justice, repayment
+s	l	law, peace
+s	w	trade, share, portion
+s	ś	the sacred, taboo
+s	ṣ	lawbook, counsel
+s	s	cosmic order, the divine
