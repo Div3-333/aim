@@ -465,7 +465,7 @@ For an "if" that is not real, both verbs take ĕ: *if he would come, I would see
 | **ati** | **tā̂hūṁhuṅguk** ..., he heats, and then someone else ... | **kûntā̱hūṅguk**, I heat it for her |
 
 - **Each other** is the reflexive with a real person: **kûnta̱ūṅguk**, she and I heat each other.
-- **In a passive** the object moves up into the subject's place, and h fills the place it left.
+- **In a passive** the object moves up into the subject's place. The place it left holds h, or the one who did it: **tā̱uṁhuṅguk**, she is heated; **tā̱untûṅguk**, she is heated **by him**. What it was done with is an extra person in r̥: **tā̱untûnndhr̥̀ṅguk**, she is heated by him with it.
 - **With *ati* on the object,** a noun for that person takes the case of i, for.
 - ***Ati* on the subject** warns that the subject is about to change. The fourth column of persons says to whom.
 
@@ -706,7 +706,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **obviative, the other one** | the fourth column | 6 |
 | **optative, if only** | ħĕ- | 9 |
 | **participle** | person + root + vowel | 10 |
-| **passive** | *adhika*, long a, on the subject | 8 |
+| **passive** | *adhika*, long a, on the subject; h or the doer in the object's place | 8 |
 | **past; past perfect** | a, a; a, l̥ | 8 |
 | **perfect** | l̥, l̥ | 8 |
 | **perlative, through; past, beyond** | *vriddhi*; *ati*, on l̥ | 7 |
@@ -730,7 +730,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 |---|---|---|
 | **roots** | shape, layers, sets | every real root; what shifting the last consonant means |
 | **sounds** | all 72, and how they meet | the meaning in a root of the gum row, the partners, ĕ and ŏ |
-| **persons, nouns, tenses, voices** | all but one point | a passive with a real person in the object's place: does it say who did it? |
+| **persons, nouns, tenses, voices** | all | none |
 | **front prefixes** | all 294 | none |
 | **auxiliaries** | their place | which roots |
 | **prefixes, suffixes and infixes that make words** | how they join | which ones: they come with the roots |

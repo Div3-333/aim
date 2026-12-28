@@ -140,6 +140,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | after v comes only a vowel, on any word (*guṅkŭtāvu*, *tâguṅkavu*) | the founder: *guṅkŭtā* is a noun by then, so a new person and case may follow (*guṅkŭtāvŭtû*). They may not on a verb or a participle | `0848b44` |
 | the higher grades of every noun vowel are degree: *guṅkŭtāha*, more of a heater | the founder: that makes little sense on a noun. Fully, over, under and beyond now measure power (a), extent (u), enough (i), place (l̥) and likeness (ĕ). The first idea, all five as similes, was turned down: only one vowel should mean that | `d5611bf` |
 | "flavour" is used for the vowel and for the grade | the founder: **colour** is the vowel, **flavour** is the grade | `f664d3a` |
+| in a passive, h always fills the object's place | the founder: h when no doer is named, or a normal person, who is then the doer (*tā̱untûṅguk*, she is heated by him) | `707eb04` |
 | **current** | | see [verbs.md](verbs.md) |
 
 ## Settled on 28 December 2026, after a full reread

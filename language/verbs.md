@@ -242,12 +242,26 @@ One vowel holds one grade. To say two things, such as "wants to" and passive, **
 
 | | How |
 |---|---|
-| **passive** (*karmani*) | *adhika* with the long a. The object moves up to the subject's place, and h fills the object's place |
+| **passive** (*karmani*) | *adhika* with the long a. The object moves up to the subject's place. In the object's place stands **h if no doer is named, or the doer** (28 December 2026) |
 | **causative** | *adhika* with the long vowel |
 | **middle** | *adhika* with the long a, on the object: **kûṁhāuṅguk**, I heat for my own good |
 | **reflexive** | *adhika* with the long vowel, on the object: **kûṁhaūṅguk**, I heat myself |
 | **each other** | the reflexive, with a real person as the object: **kûnta̱ūṅguk**, she and I heat each other |
 | **motion and others** | one auxiliary root in the auxiliary slot |
+
+**Who did it, in a passive** (28 December 2026). The place that the object left is free, so the doer can take it:
+
+| | Pieces | Word | English |
+|---|---|---|---|
+| no doer named | tā̱u + ṁ + hu + ṁ + guk | **tā̱uṁhuṅguk** | she is heated |
+| the doer named | tā̱u + ṁ + tû + ṁ + guk | **tā̱untûṅguk** | she is heated **by him** |
+| and with what | tā̱u + ṁ + tû + ṁ + ndhr̥̀ + ṁ + guk | **tā̱untûnndhr̥̀ṅguk** | she is heated by him **with it** |
+| the thing as a hollow root | tā̱u + ṁ + tû + ṁ + gr̥̂ṅkŭ + ṁ + kat | **tā̱untûṅgr̥̂ṅkŭṅkat** | she is done by him **with heat** |
+
+- The long a on the subject says that it is a passive, so the second person cannot be taken for the object.
+- **By him and with it stay apart:** the doer is the second person. The means is an extra person with r̥ (section 12), or a noun in r̥ beside the verb.
+- The second vowel keeps its colour and flavour, as in every verb: **tā̱untū̂ṅguk**, she can be heated by him.
+- The same words would be active without the long a: *tu̱ntûṅguk*, she heats him.
 
 The subject's grade says who drives the action, and the object's grade says where it lands. The two mix freely: 6 x 6 = 36 stems ([vowel-pairs.md](vowel-pairs.md)). **How several grades work together** is in [colour-and-flavour.md](colour-and-flavour.md): each works on its own place, the subject takes in the object, and each happens at the time of its own vowel.
 
@@ -469,7 +483,6 @@ a and u are not used, because the doer and the one it is done to have their own 
 
 ## 13. Still open
 - The sounds of the auxiliary roots.
-- **A passive with a real person in the object's place.** The object has moved up, so h stands there now. A real person could be the one who does it, "by her" ([colour-and-flavour.md](colour-and-flavour.md), section 3).
 
 Proposals for these, and problems found in testing, are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
 
