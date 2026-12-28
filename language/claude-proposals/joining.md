@@ -30,7 +30,7 @@ The founder chose Sanskrit sandhi here. One limit is suggested:
 
 **The founder's question.** In "she is heated by him with fire" three persons stand in a row. If the nasal that joins them had a case of its own, each piece would be person + case: CV-N + CV-N ...
 
-**What the rules already give.** The first person is known by the long a, the second by its place, and the third by its vowel: **tā̱untûnndhr̥̀ṅguk**. So nothing is unclear without a new rule. `joiner.py doer` built 16,121,160 such verbs, every person as the doer: **0** with two readings.
+**What the rules already give.** The first person is known by the long a, the second by its place, and the third by its vowel: **tā̱untûntr̥̀ṅguk**. So nothing is unclear without a new rule. `joiner.py doer` built 16,121,160 such verbs, every person as the doer: **0** with two readings.
 
 | Way | How | For | Against |
 |---|---|---|---|

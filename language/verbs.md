@@ -24,51 +24,47 @@
 ## 2. Who: the consonant of the subject and object
 **The row says the person. The column says the number.**
 
-| | One | Two | Many | **The other** |
+| | One | Two | Many | **All** |
 |---|---|---|---|---|
-| **I, we** | k | kh | g | **gh** |
-| **you** | c | ch | j | **jh** |
-| **he, she, it, they** | t | th | d | **dh** |
-| **who, which** | ṭ | ṭh | ḍ | **ḍh**, who else |
-| **someone, any** | p | ph | b | **bh**, someone else |
+| **I, we** | k | kh | g | **gh** all of us |
+| **you** | c | ch | j | **jh** all of you |
+| **he, she, it, they** | t | th | d | **dh** all of them |
+| **who, which** | ṭ | ṭh | ḍ | **ḍh** who, all of them |
+| **someone, any** | p | ph | b | **bh** everyone, whoever they are |
+| **the other one** | ṯ | ṯh | ḏ | **ḏh** all the others |
 | **no one** | h | | | |
 
-The first three columns are unvoiced, breathed and voiced. The fourth is voiced **and** breathed. The fourth column and the last two rows were decided on 28 December 2026.
+Unvoiced, breathed, voiced, and voiced **with** breath: one, two, many, all. **The row is who, the column is how many, and the pitch is the gender (section 3). Each does one job, in every row** (the founder, 28 December 2026).
 
-### The other one: the fourth column
-**When two people of the same kind are in the story, the second one takes voice and breath together.** Cree calls this the further person, or obviative\*. The row stays, so the person is still heard.
+### All: the fourth column
+**Voice and breath together leave no one out.**
+
+| Word | Meaning |
+|---|---|
+| **dhûntu̱ṅguk** | they all heat her |
+| **ghûntu̱ṅguk** | we all heat her |
+| **kûmbhûṅguk** | I heat everyone, whoever they are |
+| **ʕandhûntu̱ṅguk** | not all of them heat her |
+
+- **dh is all of the ones meant, bh is everyone at all.** The row says which.
+- **"Not all" and "no one" stay apart:** *ʕa-* over *all* is "not all", and *ʕa-* over *any* (p) is "no one". The first piece takes in the rest.
+
+### The other one: the ṯ row
+**When two of the same kind are in the story, the second one takes the row at the gum.** Cree calls this the further person, or obviative\*. As a row it has every number and every gender, like the rest.
 
 | Word | Pieces | Meaning |
 |---|---|---|
-| **tûndhûṅguk** | tû + ṁ + dhû + ṁ + guk | he heats the other one |
-| **dhûntûṅguk** | dhû + ṁ + tû + ṁ + guk | the other one heats him |
-| **kûndhûṅguk** | kû + ṁ + dhû + ṁ + guk | I heat the other one |
+| **tûṉṯûṅguk** | tû + ṁ + ṯû + ṁ + guk | he heats the other one |
+| **ṯûntûṅguk** | ṯû + ṁ + tû + ṁ + guk | the other one heats him |
+| **tûṉṯùṅguk** | tû + ṁ + ṯù + ṁ + guk | he heats the other thing |
+| **kûṉḏhûṅguk** | kû + ṁ + ḏhû + ṁ + guk | I heat all the others |
 
-- **Name each one once,** with the same consonants on the nouns: the first with t, the other with dh (*guṅkŭtâ, guṅkŭdhû*). After that the verb alone is enough. A third person needs a noun.
-- **Its pitch is its number** (the founder, 28 December 2026). **The pitch says what the consonant has not said:** in the first three columns the consonant has said the number, so the pitch is the gender. In the fourth it has not, so the pitch is the number.
-
-| Pitch | First three columns | The other one |
-|---|---|---|
-| long fall, â | masculine | **one**: tûndhûṅguk, he heats the other one |
-| low, a̱ | feminine | **two**: tûndhu̱ṅguk, he heats the other two |
-| fall, à | neuter | **many**: tûndhùṅguk, he heats the others |
-| raised, unmarked | gender not said | number not said: tûndhuṅguk |
-
-- **Its gender is living or not living** (the founder, 28 December 2026). Masculine, feminine and neuter need the pitch, which is busy with number. So the other has two genders only: **plain is living (animate), and a nasal in front of the consonant is not living (inanimate).**
-
-| | Living | Not living |
-|---|---|---|
-| on a noun | guṅkŭdhâ | **guṅkŭndhâ** |
-| as the subject | dhûntûṅguk, the other one heats him | **ndhûntûṅguk**, the other thing heats him |
-| as the object | tûndhûṅguk, he heats the other one | **tûnndhûṅguk**, he heats the other thing |
-| in a describer | dhâguṅka, the other one, who heated | **ndhâguṅka**, the other thing, which heated |
-| someone, something else | tûmbhûṅguk | **tûmmbhûṅguk** |
-
-- **It works in all five rows:** ṅgh, ñjh, ndh, ṇḍh, mbh. As the object it follows ṁ, so the nasal is heard long: *ndh* living, *nndh* not living. Sinhala keeps a short and a long nasal before a stop apart in the same way\*.
-- **Tested:** 5.8 million verbs and 2.9 million nouns and describers, none with two readings, also with every pitch left out.
-- **gh and jh** are the other of us, and the other of you (Claude's reading): *cûñjhûṅguk*, you heat the other one of you.
-- **It works with *ati*.** *Ati* on the subject warns that the next verb has a new subject, and the fourth column says who that is.
-- The founder chose a column. ChatGPT had proposed a row ([person-rows.md](chatgpt-proposals/person-rows.md)).
+- **Name each one once,** with the same consonants on the nouns: the first with t, the other with ṯ (*guṅkŭtâ, guṅkŭṯû*). After that the verb alone is enough.
+- **A third, a fourth and more** are told apart by a pronoun beside the verb, with its last consonant ([pronouns.md](pronouns.md), section 5).
+- **It works with *ati*.** *Ati* on the subject warns that the next verb has a new subject, and the ṯ row says who that is.
+- **"The other of us", "someone else" and "who else"** are pronouns with ṯ at the end: *gâṯ, pâṯ, ṭâṯ*.
+- **Tested** with six rows and four columns ([gum_row.py](claude-proposals/tests/gum_row.py)): 5,378,444 verbs, 2,742,083 nouns, describers and affixes, and 2,246,136 with every pitch left out. None has two readings.
+- **What this replaced:** the other one was the fourth column first. Then its pitch had to be the number, and living and not living needed a nasal in front. Now neuter is the thing, as everywhere ([history.md](history.md)).
 
 ### Who and which: the ṭ row
 **ṭ points at someone the sentence is about to identify.** Alone it links, and with *qa-* in front it asks:
@@ -87,11 +83,11 @@ The first three columns are unvoiced, breathed and voiced. The fourth is voiced 
 |---|---|
 | **pûntu̱ṅguk** | someone heats her |
 | **tûmpùṅguk** | he heats something |
-| **bhûntu̱ṅguk** | someone else heats her |
+| **bhûntu̱ṅguk** | everyone heats her |
 | **ʕampûntu̱ṅguk** | no one heats her (not + anyone) |
 
 - **"Some" and "any" are one form.** After *not*, *if* or a question it is "any", as nothing definite is meant.
-- Neuter pitch is "something", the other two are "someone". (For someone else, *bh* is living and *mbh* is not.)
+- Neuter pitch is "something", the other two are "someone".
 - p is a person of unknown name. h is no one at all.
 
 ### Respect: the plural for one person (28 December 2026)
@@ -113,7 +109,7 @@ There are three ways to show respect, and each one has its own job:
 *kûndûṅguk* can also mean "I heat them". The noun or the situation tells which.
 
 ## 3. Gender: the pitch of the vowel
-Aim has grammatical tone, with the pitches of the Veda. **A person's vowel falls or is low. Every other vowel is raised.** (In the fourth column the pitch is the number instead: section 2.)
+Aim has grammatical tone, with the pitches of the Veda. **A person's vowel falls or is low. Every other vowel is raised.**
 
 | | Pitch | Sound | Written | 3rd person, one, with u |
 |---|---|---|---|---|
@@ -255,7 +251,7 @@ One vowel holds one grade. To say two things, such as "wants to" and passive, **
 |---|---|---|---|
 | no doer named | tā̱u + ṁ + hu + ṁ + guk | **tā̱uṁhuṅguk** | she is heated |
 | the doer named | tā̱u + ṁ + tû + ṁ + guk | **tā̱untûṅguk** | she is heated **by him** |
-| and with what | tā̱u + ṁ + tû + ṁ + ndhr̥̀ + ṁ + guk | **tā̱untûnndhr̥̀ṅguk** | she is heated by him **with it** |
+| and with what | tā̱u + ṁ + tû + ṁ + tr̥̀ + ṁ + guk | **tā̱untûntr̥̀ṅguk** | she is heated by him **with it** |
 | the thing as a hollow root | tā̱u + ṁ + tû + ṁ + gr̥̂ṅkŭ + ṁ + kat | **tā̱untûṅgr̥̂ṅkŭṅkat** | she is done by him **with heat** |
 
 - The long a on the subject says that it is a passive, so the second person cannot be taken for the object.
@@ -479,6 +475,7 @@ a and u are not used, because the doer and the one it is done to have their own 
 - A hollow root is a third person.
 - **Number is on the last consonant: breath for two, voice for many** (28 December 2026), as in the persons. g-k is **gâṅkŭ-** for one, **gâṅkhŭ-** for two, **gâṅgŭ-** for many.
 - Why the last one: only the last consonant shifts for grammar, and a shifted one never has a meaning of its own. On the first consonant *g-k* would be one g-k, or many k-k.
+- **"All" on a hollow root** would be the fourth column, *gâṅghŭ-*. It is not decided.
 - A root that ends in a nasal, a holder or a hiss cannot show number this way. A noun beside the verb can.
 
 ## 13. Still open

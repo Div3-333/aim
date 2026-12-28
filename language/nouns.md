@@ -40,7 +40,7 @@ A verb has its person in front. A noun has the same person behind.
 
 | Part of the person | It says | Example |
 |---|---|---|
-| **consonant** | who, and how many | t one, th two, d many |
+| **consonant** | who, and how many | t one, th two, d many, dh all |
 | **pitch** | gender | â masculine, a̱ feminine, à neuter |
 | **vowel** | the case (section 3) | a, the doer |
 
@@ -53,16 +53,16 @@ A verb has its person in front. A noun has the same person behind.
 - **The pitch may be left out:** *guṅkŭta*, one heat, gender not said. With it, the speech is respectful and literary ([verbs.md](verbs.md), section 3).
 - **Why ŭ:** without it three consonants meet, *guṅktâ*.
 
-**All five person rows and the fourth column work here:**
+**All six person rows and all four columns work here:**
 
 | Word | Meaning |
 |---|---|
 | **guṅkŭkâ** | I, the heat. The c row gives "you, the heat". Nahuatl does this: *nitlācatl*, I am a person\* |
 | **guṅkŭṭâ** | which heat; with *qa-* in front, *qaṅguṅkŭṭâ*, which heat? |
 | **guṅkŭpâ** | some heat, any heat |
-| **guṅkŭdhâ** | the other heat. Here the pitch is the number: *guṅkŭdha̱*, the other two; *guṅkŭdhà*, the others |
-| **guṅkŭndhâ** | the other heat, not living: a nasal before the consonant ([verbs.md](verbs.md), section 2) |
-| **guṅkŭbhâ** | some other heat |
+| **guṅkŭdhâ** | all the heats meant |
+| **guṅkŭbhâ** | every heat, whichever |
+| **guṅkŭṯâ** | the other heat ([verbs.md](verbs.md), section 2) |
 
 ## 3. Colour: the seven cases
 **In a verb the person's vowel is the time. A noun has no time, so there it is the case.** Each case follows from what its vowel always means. They match Panini's seven, and no second ending is needed.

@@ -1,85 +1,129 @@
-# Pronouns and pointing words
-**Decided by the founder, 28 December 2026.** A pronoun is a word of its own. It is never part of a verb.
+# The pronoun machine
+**Pronouns, pointing words, particles and the words that join clauses.** Decided by the founder, 28 December 2026. Every form is worked out from three slots, and none is remembered. Each is a word of its own, and never part of a verb.
 
-## 1. The shape
-**person consonant + case vowel, with the gender pitch + last consonant = CVC**
+## 1. The rule
+**person (X) + tie (colour x grade) + side = CVC**
 
-| Piece | Says | The same as in |
-|---|---|---|
-| **first consonant** | who it is, and how many | the persons ([verbs.md](verbs.md), section 2) |
-| **vowel** | the case | the noun ([nouns.md](nouns.md), section 3) |
-| **pitch on that vowel** | the gender | the persons |
-| **last consonant** | whose side it is on | the five rows of persons again |
+> **Meaning = how the sentence is tied to X + who or what X is + whose side X is on.**
 
-**t + à + k = tàk,** this (neuter, the doer): it, at my side.
-
+- **Each slot does one job** and never changes the job of another. So a form is read slot by slot.
 - **It ends like any word:** ă closes it. *Tàk* is said **tàkă** ([sutras.md](sutras.md)).
 - **r and l take ŭ before the last consonant,** as before any piece: *tàl* + ṭ = **tàlŭṭ**.
 - **The pitch is always kept,** as on describers, extra persons and hollow roots. *tâk* is a pronoun, *tak* is a root.
 
-## 2. The last consonant: whose side
-| Last | The row | At | Neuter, the doer | English |
-|---|---|---|---|---|
-| **k** | I | my side | **tàk** | this |
-| **c** | you | your side | **tàc** | that, by you |
-| **t** | he, she, it | neither of us | **tàt** | that, over there |
-| **ṭ** | who, which | a side not known yet | **tàṭ** | which |
-| **p** | someone, any | any side | **tàp** | any one, whichever |
+## 2. Slot 1, the first consonant and the pitch: what X is
 
-- **Nothing new to learn:** the rows are the persons.
-- **Languages do this:** Japanese *kore, sore, are, dore* (by me, by you, over there, which) and Latin *hic, iste, ille* (by me, by you, over there)\*. Sanskrit *tat* is also "that"\*.
-
-## 3. The first consonant: who
-**A plain pronoun is at its own side, so its consonant comes twice.**
-
-| Plain | | Pointing | |
-|---|---|---|---|
-| **kâk** | I | **tâk** | this one (m.), he here |
-| **câc** | you | **ta̱t** | that one (f.), she over there |
-| **tât** | he | **thâk** | these two |
-| **ṭâṭ** | who | **dâk** | these many |
-| **pâp** | someone | **ṭâk** | who, of those here |
-
-- **Number and "the other" show on the first consonant,** as in every person: **dhâk**, the other one, here. The last consonant stays plain.
-- *tât* is both "he" and "that one over there", as *ille* became "he" in the languages that came from Latin\*.
-
-## 4. The vowel: the case
-| Case | I | this (n.) |
+| Choice | Options | What it does |
 |---|---|---|
-| **a**, the doer | **kâk** I | **tàk** |
-| **u**, done to | **kûk** me | **tùk** |
-| **i**, for | **kîk** for me | **tìk** |
-| **r̥**, with | **kr̥̂k** with me | **tr̥̀k** |
-| **l̥**, in | **kl̥̂k** in me | **tl̥̀k** here |
-| **ĕ**, from | **kĕ̂k** from me | **tĕ̀k** hence |
-| **ŏ**, of | **kŏ̂k** of me, my | **tŏ̀k** of this, its |
+| **row** | k | X is the speaker |
+| | c | X is the listener |
+| | t | X is neither of them |
+| | ṭ | X is still to be named |
+| | p | X is anyone or anything |
+| | ṯ | X is the other one, not the one before |
+| **column** | plain, breath, voice, voice with breath | X is one, two, many, all |
+| **pitch** | long fall, low, fall | X is masculine, feminine, neuter |
 
-**Flavour works as on a noun** ([nouns.md](nouns.md), sections 4 and 5). So here, hence and thus need no words of their own:
+## 3. Slot 2, the vowel: how the sentence is tied to X
+**Colour is which tie. Grade is how much of it.**
 
-| | by me, k | by you, c | over there, t | which, ṭ | any, p |
-|---|---|---|---|---|---|
-| **l̥**, in | **tl̥̀k** here | **tl̥̀c** there by you | **tl̥̀t** there | **tl̥̀ṭ** where | **tl̥̀p** anywhere |
-| **ĕ**, from | **tĕ̀k** hence | **tĕ̀c** from there by you | **tĕ̀t** thence | **tĕ̀ṭ** whence | **tĕ̀p** from anywhere |
-| **r̥**, in *guna*: manner | **tr̥̄̀k** thus | **tr̥̄̀c** in your way | **tr̥̄̀t** in that way | **tr̥̄̀ṭ** how | **tr̥̄̀p** in any way |
-| **ĕ**, in *vriddhi*: just like | **tàhĕk** just like this | **tàhĕc** just like that, by you | **tàhĕt** just like that | **tàhĕṭ** like what | **tàhĕp** like anything |
+| Colour | The tie | What a grade measures on it |
+|---|---|---|
+| **a** | X brings it about | power |
+| **u** | it reaches X | extent |
+| **i** | it is for X | enough or not |
+| **r̥** | it goes with X | manner |
+| **l̥** | it is at X | position |
+| **ĕ** | it starts from X | likeness |
+| **ŏ** | it belongs to X | quality |
 
-This grid is not to be learned. Each cell is its row and its column.
+| Grade | What it does to any tie |
+|---|---|
+| ***shunya*** | the bare tie |
+| ***guna*** | the tie becomes a lasting quality, and so a new word: the thing, kind or manner that has this tie to X |
+| ***vriddhi*** | **fully**: the measure is met, all of it |
+| ***adhika*,** long a | **over**: the measure is passed |
+| ***adhika*,** long vowel | **under**, its mirror: the measure is not reached |
+| ***ati*** | **beyond**: far past the measure |
 
-## 5. In a sentence
+**The product.** This grid is only the two tables above multiplied. Nothing in it is new:
+
+| | bare | *guna* | fully | over | under | beyond |
+|---|---|---|---|---|---|---|
+| **a** power | X does it | what does X | by X's full power | X has more than the power for it | X has too little power for it | X above all powers |
+| **u** extent | reaches X | what X acts on | all the way to X | further than X | only part of the way to X | far past X |
+| **i** enough | for X | what is for X | just enough for X | more than enough for X | not enough for X | far past X's need |
+| **r̥** manner | with X | in X's manner | exactly in X's manner | more so than X | less so than X | most of all in X's manner |
+| **l̥** position | at X | what lives in X | all through X | above X | below X | on the far side of X |
+| **ĕ** likeness | from X | what comes from X | just as X | more than X | less than X | beyond compare with X |
+| **ŏ** quality | of X | of X's kind | wholly of X's kind | more of X's kind | less of X's kind | most of X's kind |
+
+**One rule for all seven vowels:** *guna* makes a new word, and every other grade measures the tie. On a noun, a u i stay nouns in the higher grades (a strong heater), because a noun has a root that can be done more or less strongly. A pronoun has none, so only its tie can be measured (accepted 28 December 2026).
+
+## 4. Slot 3, the last consonant: whose side X is on
+
+| Side | X is a thing: where it is | X is a clause: where it is in the talk |
+|---|---|---|
+| **k**, mine | here, by me | still with me: I am about to say it |
+| **c**, yours | there, by you | you said it |
+| **t**, neither | over there | out between us: already said |
+| **ṭ**, still to be named | which | the next clause names it |
+| **p**, any | any place | whatever clause it may be |
+| **ṯ**, the other one's | by the other one: further off | another said it |
+
+Slots 1 and 3 use the same six rows. Languages point by person too: Japanese *kore, sore, are, dore* (by me, by you, over there, which), Latin *hic, iste, ille* (by me, by you, over there)\*.
+
+## 5. A plain pronoun, and one that points
+- **A plain pronoun is at its own side,** so its consonant comes twice: **kâk** I, **câc** you, **tât** he, **ṭâṭ** who, **pâp** someone. *tât* is both "he" and "that one over there", as *ille* became "he" in the languages that came from Latin\*.
+- **Two different consonants point:** **tâk**, he here, this one.
+- **Number shows on the first consonant.** The last stays plain.
 - **Beside a noun** it has the same person, case and pitch as the noun: **tâk guṅkŭtâ**, this heat.
-- **Beside a verb** it is only needed to point or to stress. The verb already holds its persons: *kûntu̱ṅguk* is a whole sentence, I heat her.
-- **ṭ links, and *qa-* asks,** as in a verb: **tl̥̀ṭ**, where, the place in which; **qantl̥̀ṭ**, where?
+- **Beside a verb** it only points or stresses. The verb already holds its persons.
+- **It asks with *qa-*:** **qantl̥̀ṭ**, where?
 
-## 6. Tested
-`python3 language/claude-proposals/tests/pronouns.py PART`: every person, every vowel form and all 20 last consonants, against 6,882 roots, nouns, describers, verbs, prefixes, suffixes, infixes and compounds.
+### The other one, at many distances
+**In a verb, every other one is ṯ. A pronoun beside it says which, by its side** (the founder, 28 December 2026):
 
-| Pitch on pronouns | Words | With two readings |
+| | Side | |
 |---|---|---|
-| **always kept** (the rule) | 3,755,180 | **0** |
-| left out | 3,858,140 | 10,440, such as *tak* |
+| **ṯâk** | mine | the other one by me |
+| **ṯâc** | yours | the other one by you |
+| **ṯât** | neither | the other one over there |
+| **ṯâṯ** | the other's own | the further one still, and the plain form |
+| **ṯâṭ** | still to be named | which other one |
+| **ṯâp** | any | any other one |
+
+- **So one story can hold four others,** each with its own number and gender, before a noun is needed again. In a story the sides need not be real places: they are given once and kept.
+- **ṯ at the end of another row** means at the other's side, so: **pâṯ** someone else, **ṭâṯ** who else, **gâṯ** the others of us, **jâṯ** the others of you.
+
+## 6. When X is a clause
+Three steps, always the same:
+
+1. **A clause is one not-human thing,** so it is always t, one, neuter. Only slots 2 and 3 are left to choose.
+2. **It is a clause when no noun or person fits it:** with ṭ, a clause follows; with t, a clause came before.
+3. **A thing has a place, and an event has a time.** So l̥, position, is place for a thing and time for a clause: at it, all through it, under it (not reached yet, before), over it (already passed, after), beyond it (long after).
+
+**A person inside a clause is not this machine.** That is the ṭ row in the verb ([verbs.md](verbs.md), section 2). ṭ **in the verb** is a thing or person in the clause. ṭ **at the end of a pronoun outside it** is the whole clause.
+
+**Front prefixes** say how the speaker stands to one verb. A pronoun says how two clauses are tied. "If", "maybe" and "not" are no tie, so they stay prefixes.
+
+## 7. Is it really worked out?
+`python3 language/claude-proposals/tests/derive.py` knows only the options above. It has no list of words. It builds every form and its literal meaning, and reads any form back.
+
+| | |
+|---|---|
+| pieces, all known before | 6 rows + 4 columns + 3 pitches + 7 colours + 6 grades = **26** |
+| forms built | 6 x 4 x 3 x 42 x 6 = **18,144** |
+| forms with two meanings | **0** |
+| meanings with two forms | **0** |
+| clash with roots, nouns, verbs and all other words, pitch kept (`gum_row.py pronouns`) | **0** of 3,611,420 |
+| pitch left out, tested before the ṯ row was added ([pronouns.py](claude-proposals/tests/pronouns.py)) | 10,440 of 3,858,140, such as *tak* |
+
+The program gives the literal meaning. Which English word is nearest is a matter of translation, not of Aim.
 
 ## Still open
 - **"I" and "you" have to show a gender.** A way to leave it unsaid is not chosen.
+- **"Or" and "even"** come from no tie. They need another machine.
 - The last consonant could shift too, such as g for "at our side". It has no meaning yet.
 
 \* General knowledge; still needs a cited source.

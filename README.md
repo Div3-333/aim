@@ -131,7 +131,7 @@ These rules hold everywhere in the language, and most are Sanskrit's.
 | | The consonant | The vowel: **colour** | The grade: **flavour** | The pitch |
 |---|---|---|---|---|
 | **in general** | who, or what job | which way | how strongly, and for whom | what the consonant left unsaid |
-| **a person in a verb** | person and number | time | voice | gender; for "the other", number |
+| **a person in a verb** | person and number | time | voice | gender |
 | **a person on a noun** | person and number | case | a new word; then fully, over, under, beyond | the same |
 | **a front prefix** | what the speaker does | the direction | force and respect | none |
 
@@ -277,26 +277,27 @@ More: [the sutras](language/sutras.md).
 ## 6. Persons
 **A person is one consonant. The row says who, and the column says how many.** The same persons serve nouns, verbs and describers.
 
-| | One | Two | Many | **The other** |
+| | One | Two | Many | **All** |
 |---|---|---|---|---|
-| **I, we** | k | kh | g | **gh** |
-| **you** | c | ch | j | **jh** |
-| **he, she, it, they** | t | th | d | **dh** |
-| **who, which** | ṭ | ṭh | ḍ | **ḍh**, who else |
-| **someone, any** | p | ph | b | **bh**, someone else |
+| **I, we** | k | kh | g | **gh** all of us |
+| **you** | c | ch | j | **jh** all of you |
+| **he, she, it, they** | t | th | d | **dh** all of them |
+| **who, which** | ṭ | ṭh | ḍ | **ḍh** who, all of them |
+| **someone, any** | p | ph | b | **bh** everyone, whoever they are |
+| **the other one** | ṯ | ṯh | ḏ | **ḏh** all the others |
 | **no one** | h | | | |
 
-**The pitch says what the consonant has not said.**
+**The row is who, the column is how many, the pitch is the gender.** Each does one job, everywhere.
 
-| Pitch | One, two, many: **gender** | The other: **number** |
-|---|---|---|
-| â, long fall | masculine | one: **tûndhûṅguk**, he heats the other one; **dhûntûṅguk**, the other one heats him |
-| a̱, low | feminine | two: **tûndhu̱ṅguk**, he heats the other two |
-| à, fall | neuter | many: **tûndhùṅguk**, he heats the others |
-| a, unmarked | not said | not said: **tûndhuṅguk** |
+| Pitch | Gender |
+|---|---|
+| â, long fall | masculine |
+| a̱, low | feminine |
+| à, fall | neuter: a thing |
+| a, unmarked | not said |
 
-- **The other has two genders of its own: living and not living.** Plain is living. A nasal in front is not living: *guṅkŭdhâ*, *guṅkŭndhâ*; **tûndhûṅguk**, he heats the other one; **tûnndhûṅguk**, he heats the other thing; **tûmmbhûṅguk**, he heats something else.
-- **The other** is the second of two in the story. Name each once, with t on the first noun and dh on the second (*guṅkŭtâ, guṅkŭdhû*). After that the verb is enough. A third needs a noun. *gh* is the other of us, and *jh* the other of you.
+- **All** is the last step of one, two, many: **dhûntu̱ṅguk**, they all heat her; **kûmbhûṅguk**, I heat everyone. "Not all" is *ʕa-* in front: **ʕandhûntu̱ṅguk**, not all of them heat her.
+- **The other one** is the second of two in the story. Name each once, with t on the first noun and ṯ on the second (*guṅkŭtâ, guṅkŭṯû*). After that the verb is enough: **tûṉṯûṅguk**, he heats the other one; **ṯûntûṅguk**, the other one heats him; **tûṉṯùṅguk**, he heats the other thing. A third and a fourth are told apart by a pronoun (section 7).
 - **Who** links two sentences: **ṭûntu̱ṅguk**, who heats her; **kûṇṭûṅguk**, whom I heat. With *qa-* in front it asks: **qaṇṭûntu̱ṅguk**, who heats her?
 - **Someone** is "any" after not, if or a question: **pûntu̱ṅguk**, someone heats her; **ʕampûntu̱ṅguk**, no one heats her. In neuter it is "something": **tûmpùṅguk**, he heats something.
 - **h is an empty place:** no person at all.
@@ -322,9 +323,8 @@ One ending says it all: the consonant is the number, the pitch the gender, and t
 | **no case** (indeclinable) | ŭ | **guṅkŭtŭ** |
 | **calling** (vocative) | ĭ | **guṅkŭtĭ**, O heat! |
 
-- **Number:** *guṅkŭta* one, *guṅkŭtha* two, *guṅkŭda* many.
-- **Every person works:** *guṅkŭkâ*, I, the heat; *guṅkŭṭâ*, which heat; *guṅkŭpâ*, some heat, any heat; *guṅkŭbhâ*, some other heat.
-- **The other:** *guṅkŭdhâ*, the other heat; *guṅkŭdha̱*, the other two; *guṅkŭdhà*, the others. Not living: *guṅkŭndhâ*.
+- **Number:** *guṅkŭta* one, *guṅkŭtha* two, *guṅkŭda* many, *guṅkŭdha* all.
+- **Every person works:** *guṅkŭkâ*, I, the heat; *guṅkŭṭâ*, which heat; *guṅkŭpâ*, some heat, any heat; *guṅkŭṯâ*, the other heat.
 
 ### New nouns, adjectives and adverbs
 ***Guna* turns a case into a lasting quality:** the one that stands in that relation to the root, by nature. **Five vowels make nouns, ŏ makes adjectives, and r̥ makes adverbs.**
@@ -409,25 +409,28 @@ Beside a verb, ĕ is about the doer. For another part, say its case first and ad
 - **It can go on without end,** and each new ending takes in the whole word before it.
 - **Never on a verb or a participle.** Their persons are the ones who act and are acted on, and their vowels are time. So v also tells the listener that the word before it is not a verb.
 
-### Pronouns and pointing words
-**person consonant + case vowel, with the gender pitch + last consonant.** A pronoun is a word of its own, never part of a verb. The first consonant says who it is. **The last says whose side it is on,** with the same five rows of persons:
+### Pronouns, particles and clauses
+**person (X) + tie (colour x grade) + side.** A pronoun is a word of its own, never part of a verb. It is read slot by slot: **how the sentence is tied to X, what X is, and whose side X is on.**
 
-| Last | At | The doer | In: l̥ | From: ĕ | Manner: r̥ in *guna* |
-|---|---|---|---|---|---|
-| **k** | my side | **tàk** this | **tl̥̀k** here | **tĕ̀k** hence | **tr̥̄̀k** thus |
-| **c** | your side | **tàc** that, by you | **tl̥̀c** there by you | **tĕ̀c** from there by you | **tr̥̄̀c** in your way |
-| **t** | neither of us | **tàt** that | **tl̥̀t** there | **tĕ̀t** thence | **tr̥̄̀t** in that way |
-| **ṭ** | not known yet | **tàṭ** which | **tl̥̀ṭ** where | **tĕ̀ṭ** whence | **tr̥̄̀ṭ** how |
-| **p** | any side | **tàp** any one | **tl̥̀p** anywhere | **tĕ̀p** from anywhere | **tr̥̄̀p** in any way |
+| Slot | Options | What it does |
+|---|---|---|
+| **first consonant, and pitch** | the rows, columns and pitches of section 6 | says what X is |
+| **vowel: colour** | a · u · i · r̥ · l̥ · ĕ · ŏ | the tie: X brings it about · it reaches X · is for X · goes with X · is at X · starts from X · belongs to X |
+| **vowel: grade** | *guna* | a new word: the thing, kind or manner that has this tie to X |
+| | fully, over, under, beyond | how much of the tie. a measures power, u extent, i enough or not, r̥ manner, l̥ position, ĕ likeness, ŏ quality |
+| **last consonant** | k · c · t · ṭ · p · ṯ | whose side: mine · yours · neither · still to be named · any · the other one's |
 
+- **A thing:** the side is a place. **tàk** this, **tàc** that by you, **tàt** that, **tàṭ** which, **tàp** any one; with l̥, **tl̥̀k** here, **tl̥̀ṭ** where.
+- **A clause:** X is always t, one, neuter, and the side is its place in the talk. k: I am about to say it. c: you said it. t: it was said. ṭ: the next clause names it. p: whatever it may be. ṯ: another said it. **tĕ̀t**, from what was said, therefore; **tĕ̀ṭ**, from what comes next, because.
+- **A thing has a place, an event has a time.** So with a clause l̥ is time: *under* is before, bare is at, *fully* is all through, *over* is after, *beyond* is long after.
+- **The other one, near and far:** with ṯ first, the side tells several others apart. **ṯâk** the other one by me, **ṯâc** by you, **ṯât** over there, **ṯâṯ** further still, **ṯâṭ** which other one, **ṯâp** any other.
 - **A plain pronoun is at its own side,** so its consonant comes twice: **kâk** I, **câc** you, **tât** he, **ṭâṭ** who, **pâp** someone.
-- **Every case and flavour of the noun works:** **kûk** me, **kŏ̂k** my, **tàhĕk** just like this.
-- **Number and "the other"** show on the first consonant: **thâk** these two, **dâk** these many, **dhâk** the other one, here.
-- **Beside a noun** it matches it: **tâk guṅkŭtâ**, this heat. **Beside a verb** it only points or stresses, as the verb already holds its persons.
-- **It asks with *qa-*:** **qantl̥̀ṭ**, where?
+- **Beside a noun** it matches it: **tâk guṅkŭtâ**, this heat. **It asks with *qa-*:** **qantl̥̀ṭ**, where?
 - **Its pitch is always kept:** *tak* without it is a root.
 
-More: [nouns](language/nouns.md), [pronouns](language/pronouns.md), [colour and flavour](language/colour-and-flavour.md).
+26 pieces that were known already give 18,144 forms, each with one meaning. A program with no list of words builds and reads them all.
+
+More: [nouns](language/nouns.md), [the pronoun machine](language/pronouns.md), [colour and flavour](language/colour-and-flavour.md).
 
 ---
 
@@ -486,9 +489,9 @@ For an "if" that is not real, both verbs take ĕ: *if he would come, I would see
 | **ati** | **tā̂hūṁhuṅguk** ..., he heats, and then someone else ... | **kûntā̱hūṅguk**, I heat it for her |
 
 - **Each other** is the reflexive with a real person: **kûnta̱ūṅguk**, she and I heat each other.
-- **In a passive** the object moves up into the subject's place. The place it left holds h, or the one who did it: **tā̱uṁhuṅguk**, she is heated; **tā̱untûṅguk**, she is heated **by him**. What it was done with is an extra person in r̥: **tā̱untûnndhr̥̀ṅguk**, she is heated by him with it.
+- **In a passive** the object moves up into the subject's place. The place it left holds h, or the one who did it: **tā̱uṁhuṅguk**, she is heated; **tā̱untûṅguk**, she is heated **by him**. What it was done with is an extra person in r̥: **tā̱untûntr̥̀ṅguk**, she is heated by him with it.
 - **With *ati* on the object,** a noun for that person takes the case of i, for.
-- ***Ati* on the subject** warns that the subject is about to change. The fourth column of persons says to whom.
+- ***Ati* on the subject** warns that the subject is about to change. The row of the other one, ṯ, says to whom.
 
 **Several flavours at once.** 6 x 6 = 36 stems, by three rules:
 
@@ -655,7 +658,7 @@ A describer goes with the doer, unless it is passive. It belongs to the higher r
 | Place | Affix | What there is | Section |
 |---|---|---|---|
 | **in front of everything** | front prefix | 7 consonants x 7 vowels x 6 grade forms = 294 | 9 |
-| **in front of the root** | subject and object | 20 person consonants, 5 more for the other that is not living, and h for no one; each with 7 vowels x 6 grade forms and a pitch | 6, 8 |
+| **in front of the root** | subject and object | 24 person consonants, 6 rows x 4 columns, and h for no one; each with 7 vowels x 6 grade forms and a pitch | 6, 8 |
 | | extra persons, hollow roots | the same persons with a case vowel; any CVC root without its vowel | 8 |
 | | auxiliary | its place only: **none chosen** | 8 |
 | | prefix that makes a word | + ṁ: **none chosen** | 5 |
@@ -666,9 +669,9 @@ A describer goes with the doer, unless it is passive. It belongs to the higher r
 | | suffix that makes a word | ends in a vowel: **none chosen** | 5 |
 
 ### A long one, taken apart
-**γuṁʕantûndhùṅguk**
+**γuṁʕantûṉḏûṅguk**
 
-| γu | ʕa | tû | dhù | guk |
+| γu | ʕa | tû | ḏû | guk |
 |---|---|---|---|---|
 | I am told | not | he, now | the others, at that time | heat |
 
@@ -684,10 +687,10 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **accusative** | the case of u | 7 |
 | **adjective; adverb** | ŏ; r̥ on a noun, from *guna* up | 7 |
 | **agent noun**, a heater | *guna* of a on a noun | 7 |
-| **animate; inanimate** | the fourth column, plain; with a nasal in front | 6 |
+| **all, everyone** | the fourth column: gh jh dh ḍh bh ḏh | 6 |
 | **aorist** | r̥, r̥ | 8 |
 | **applicative, for someone** | *ati* on the object | 8 |
-| **because; so that; and so** | ʔa-; ʔi-; ʔu- | 9 |
+| **because; so that; and so** | ʔa-; ʔi-; ʔu-; between two clauses, a pronoun in ĕ or i | 9, 7 |
 | **benedictive, blessing** | ħŏ- | 9 |
 | **case on a case** | v + ŭ + person | 7 |
 | **causative** | *adhika*, long vowel, on the subject | 8 |
@@ -695,6 +698,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **comparing actions**: more, less than he does | *adhika* of ĕ | 7 |
 | **completive, wholly** | *vriddhi* on the object | 8 |
 | **conditional, would** | ĕ, ĕ | 8 |
+| **conjunctions: when, before, while, after, therefore, although** | a pronoun for the clause, ending in ṭ (it follows) or t (it was said) | 7 |
 | **converb, absolutive (having done, while doing)** | h in the person's place | 10 |
 | **dative** | the case of i | 7 |
 | **demonstrative: this, that** | a pronoun that ends in k, c or t | 7 |
@@ -726,7 +730,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **negative: not, not yet, never, no longer** | ʕa-; ʕu-; ʕl̥-; ʕŏ- | 9 |
 | **nominative** | the case of a | 7 |
 | **obligation, should** | ħl̥- | 9 |
-| **obviative, the other one** | the fourth column | 6 |
+| **obviative, the other one** | the gum row, ṯ; further ones by the last consonant of a pronoun | 6, 7 |
 | **optative, if only** | ħĕ- | 9 |
 | **participle** | person + root + vowel | 10 |
 | **passive** | *adhika*, long a, on the subject; h or the doer in the object's place | 8 |
@@ -756,7 +760,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **roots** | shape, layers, sets | every real root; what shifting the last consonant means |
 | **sounds** | all 72, and how they meet | the meaning in a root of the gum row, the partners, ĕ and ŏ |
 | **persons, nouns, tenses, voices** | all | none |
-| **pronouns** | the shape and all three places | how "I" and "you" can leave their gender unsaid |
+| **pronouns, particles, clauses** | all three slots | "or" and "even"; how "I" and "you" can leave their gender unsaid |
 | **front prefixes** | all 294 | none |
 | **auxiliaries** | their place | which roots |
 | **prefixes, suffixes and infixes that make words** | how they join | which ones: they come with the roots |

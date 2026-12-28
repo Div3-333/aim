@@ -33,7 +33,7 @@ The places are decided, and since 28 December 2026 so is what each consonant, vo
 | royal and divine favour | *ʔāhā-* in front |
 | someone, something | the p row |
 | who, which | the ṭ row |
-| nearer and further person | the fourth column: gh, jh, dh, ḍh, bh; with a nasal in front, not living |
+| nearer and further person | the gum row: ṯ, ṯh, ḏ, ḏh |
 | respect | pitch, and the plural for one person |
 | commands, let, may, should | *ħi-* in place of the subject, and who should act after it |
 | for or to someone | *ati* on the object, or an extra person |

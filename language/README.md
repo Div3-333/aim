@@ -57,9 +57,9 @@ Before another vowel, a long vowel joins as in Sanskrit (ā + i = e, ā + u = o)
 
 **Colour and flavour (28 December 2026).** Every vowel in the grammar has a colour (which vowel) and a flavour (its grade). How several work together in a verb: see [colour-and-flavour.md](colour-and-flavour.md).
 
-**Persons (28 December 2026).** Five rows (I, you, he or she, who, someone) and four columns (one, two, many, the other one). For the other one, pitch is number, and a nasal in front makes it not living. See [verbs.md](verbs.md), section 2.
+**Persons (28 December 2026).** Six rows (I, you, he or she, who, someone, the other one), four columns (one, two, many, all), and the pitch is the gender. See [verbs.md](verbs.md), section 2.
 
-**Pronouns (28 December 2026).** Person consonant + case vowel with the gender pitch + a last consonant that says whose side it is on: *tàk*, this. See [pronouns.md](pronouns.md).
+**Pronouns, particles and clauses (28 December 2026).** One machine: person + tie (colour x grade) + whose side it is on. *tàk*, this; *tĕ̀t*, therefore. See [pronouns.md](pronouns.md).
 
 **Front prefixes (28 December 2026).** ħ q γ ġ ʔ ʕ ḥ, each with seven vowels and every grade, say how the speaker stands. See [front-prefixes.md](front-prefixes.md).
 

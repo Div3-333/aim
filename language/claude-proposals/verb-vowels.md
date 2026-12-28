@@ -3,7 +3,7 @@
 **Not accepted. These are Claude's ideas, kept here until the founder says yes.** What is decided is in [verbs.md](../verbs.md).
 
 ## 1. Free places in the person rows
-**Placed since (28 December 2026):** gh, jh and dh are "the other one", and the p row is someone. *Before that:* gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be: *we* with or without you; someone, something; the further person, as in Cree; oneself.
+**Placed since (28 December 2026):** gh, jh and dh are "all", the gum row is "the other one", and the p row is someone. *Before that:* gh, jh, dh and ṅ, ñ, n are not used by the subject and object. They could be: *we* with or without you; someone, something; the further person, as in Cree; oneself.
 
 ## How it was tested
 `python3 language/claude-proposals/tests/verb.py`

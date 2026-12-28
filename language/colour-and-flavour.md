@@ -50,7 +50,7 @@ This grid is not to be learned. Each cell is its row around its column, in the n
 - **tū̂ntū̱ṅguk**, he wants to be able to heat her. **tâūntū̱ṅguk**, he makes someone able to heat her.
 - **tā̱uṁhūṅguk**, she can be heated. So "-able" needs no ending of its own.
 - **The weak cell** is passive with "himself". It says that the one heated is also the one who heats.
-- **With a real person in the object's place, a passive names the doer** (28 December 2026): **tā̱untûṅguk**, she is heated by him; **tā̱untū̂ṅguk**, she can be heated by him. With h there, no doer is named. r̥ on an extra person says what it was done with: **tā̱untûnndhr̥̀ṅguk**, she is heated by him with it ([verbs.md](verbs.md), section 6).
+- **With a real person in the object's place, a passive names the doer** (28 December 2026): **tā̱untûṅguk**, she is heated by him; **tā̱untū̂ṅguk**, she can be heated by him. With h there, no doer is named. r̥ on an extra person says what it was done with: **tā̱untûntr̥̀ṅguk**, she is heated by him with it ([verbs.md](verbs.md), section 6).
 
 **Rule 3. A flavour happens at the time of its own colour.** Colour and flavour are one vowel, so they cannot be pulled apart. This gives fine meanings for nothing:
 
