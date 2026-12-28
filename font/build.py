@@ -1,8 +1,8 @@
 """Draws the Aim font from lines and arcs, and writes Aim-Regular.ttf beside this file.
 Needs: pip install fonttools shapely. Run: python3 font/build.py
-Type Aim in Roman letters; the font turns them into the script. Nothing is copied from another font.
+Type Aim in Roman letters, or with the plain keys of ../keyboard/keys.json; the font turns both into the script. Nothing is copied from another font.
 Units: 100 to an em. A letter is 66 high and stands on 0."""
-import itertools,math,os,unicodedata as U
+import itertools,json,math,os,unicodedata as U
 from shapely.geometry import LineString,Point,Polygon,box
 from shapely.ops import unary_union
 from shapely.affinity import scale,translate
@@ -153,21 +153,27 @@ def spell(s):                                            # every order and every
             if len(h)==1:out.add(h+q[i:])
     return out|{q for q in [d,U.normalize('NFC',s)]}
 PIT={'\u0302':'pM','\u0300':'pN','\u0331':'pF'}
+HERE=os.path.dirname(os.path.abspath(__file__))
+KEYS=json.load(open(os.path.join(HERE,'..','keyboard','keys.json'),encoding='utf-8'))
+KEY={U.normalize('NFC',v).replace('ɣ','γ'):k for k,v in KEYS.items()}
+def keyed(x):                                            # the plain keys for a letter, with each kind of apostrophe
+    k=KEY.get(U.normalize('NFC',x));return {k.replace("'",q) for q in "'\u2019\u2018"} if k else set()
 for c in CON:
     if len(U.normalize('NFC',c))==2 and c.endswith('h'):
-        for q in spell(c[:-1]):rules[q+'h']=[nm(c)]
+        for q in spell(c[:-1])|keyed(c[:-1]):rules[q+'h']=[nm(c)]
     else:
-        for q in spell(c):rules[q]=[nm(c)]
+        for q in spell(c)|keyed(c):rules[q]=[nm(c)]
 rules['ɣ']=[nm('γ')]                                      # programs cut a word at a Greek letter; this Latin one is safe
 for v in list(VOW)+list(HALF):
     for p,g in [('','')]+list(PIT.items()):
         if v in ('ai','au'):
-            for q in spell('a'+p):rules[q+v[1]]=[nm(v)]+([g] if g else [])
+            for q in spell('a'+p)|({'a'+KEY[p]} if p else set()):rules[q+v[1]]=[nm(v)]+([g] if g else [])
             continue
         d=U.normalize('NFD',v);k=1+sum(x in '\u0325' for x in d[1:])
-        for q in spell(d+p):rules[q]=[nm(v)]+([g] if g else [])
-for q in spell('ṁ'):rules[q]=['dotM']
-for q in spell('ḥ'):rules[q]=['dotsH']
+        for q in spell(d+p)|(set() if p else keyed(v)):rules[q]=[nm(v)]+([g] if g else [])
+for p,g in PIT.items():rules[KEY[p]]=[g];rules['a'+KEY[p]]=[nm('a'),g]
+for q in spell('ṁ')|keyed('ṁ'):rules[q]=['dotM']
+for q in spell('ḥ')|keyed('ḥ'):rules[q]=['dotsH']
 chars=sorted({ch for q in rules for ch in q})
 for ch in chars:CM[ord(ch)]=raw(ch);G[raw(ch)]=None;ADV[raw(ch)]=0
 fea=['languagesystem DFLT dflt;languagesystem latn dflt;languagesystem grek dflt;']
@@ -207,5 +213,5 @@ def main():
     fb.setupNameTable({'familyName':'Aim','styleName':'Regular','uniqueFontIdentifier':'Aim Regular 0.1','fullName':'Aim Regular','psName':'Aim-Regular','version':'Version 0.1'});fb.setupPost()
     addOpenTypeFeaturesFromString(fb.font,'\n'.join(fea))
     fb.font['head'].created=fb.font['head'].modified=3881000000
-    p=os.path.join(os.path.dirname(os.path.abspath(__file__)),'Aim-Regular.ttf');fb.save(p);print(p,len(order),'glyphs',os.path.getsize(p)//1024,'KB')
+    p=os.path.join(HERE,'Aim-Regular.ttf');fb.save(p);print(p,len(order),'glyphs',os.path.getsize(p)//1024,'KB')
 if __name__=='__main__':main()

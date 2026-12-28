@@ -220,12 +220,15 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | the same, with the Brahmi signs on Hebrew letters; ă ĭ ŭ were letters of their own; ĕ ŏ had the Tamil dot | founder | the founder: "can you make the brahmi take the hebrew diacritics too", and one alphabet, not two | `8f4f779` |
 | one Aim alphabet, with its own font. A dot under a letter made its shadow, and a half-beat was two points beside a vowel point | founder, drawn by Claude | the founder: "remove the nuktas", and the vowel point with the shva "is over crowding" | `ca6a4dd` |
 | shadows as mirrors, and one sign for each half-beat. The strokes of the vowels had turned ends, and stood in the same place on every letter | founder, drawn by Claude | the founder: "some of your brahmi matras are wrong, like for u, *r, e, ai, o, au. look at the original brahmi" | `cd4144b` |
-| **the same, with the vowel signs of Brahmi, letter by letter** | founder, drawn by Claude | **current** | see [script.md](script.md) |
+| **the same, with the vowel signs of Brahmi, letter by letter** | founder, drawn by Claude | **current.** The founder accepted it on 28 December 2026 | see [script.md](script.md) |
+
+**Typing.** The first font took Roman letters with their marks only (`61889ac`). The founder asked to type it "with a standard qwerty keyboard (os neutral), with mappings to shift, ctrl, etc." The keys are Claude's choice: [script.md](script.md).
 
 ## The readme
 
 | Version | Why it changed | Commit |
 |---|---|---|
+| Roman only, with the alphabet as one picture | the founder asked "to include script with roman". Each part now ends with its words in the script | `61889ac` |
 | no core words and no numbers; the roots listed as not chosen | the core words were made. A reread of all messages of 27 and 28 December against every page found no lost decision. It found three things that were not written down: how a long root is read is still open, the nasal after a partner had no rule (it has one now), and most example roots are not the real words | `559e281` |
 | core words told under Roots, numbers under Compounds; the last consonant of a pronoun taught only in part B; auxiliaries before the form they use; A to Z out of order | the founder asked if the page had become patchwork again. Words and numbers have their own section 13, the last consonant is value 2.8, and the rest is in order. Every form was kept. A check against each detail page then added what the readme had left out: *both, neither, unless, since when, until when, the one which*, more pairs of clauses, what does not move in a sentence, and what a heavy syllable is | `8b16c84` |
 | one page that grew with each decision, rewritten once before (`d3b4f84`), with the Grammar Atlas at the end | the founder asked for a clean, codified rewrite. It now goes values, places, formulas, joining, and then what they make. No rule changed. The Atlas text moved to [docs/GRAMMAR-ATLAS.md](../docs/GRAMMAR-ATLAS.md) | `fcf320a` |

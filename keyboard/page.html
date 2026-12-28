@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Type Aim</title>
+<style>
+@font-face{font-family:Aim;src:url(data:font/ttf;base64,%FONT%)}
+:root{color-scheme:light dark;--bg:#faf9f6;--card:#fff;--ink:#1c1b19;--soft:#77736b;--line:#e4e0d8;--on:#1f5f5b;--onink:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#161513;--card:#201f1c;--ink:#f0ede6;--soft:#a09b90;--line:#383530;--on:#7cc4bd;--onink:#10201f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+main{max-width:900px;margin:0 auto;padding:28px 16px 48px}
+header{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+header b{font:400 44px/1.3 Aim}
+h1{font-size:22px;margin:0}
+p{margin:0;color:var(--soft)}
+#box,.out{width:100%;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+#box{display:block;min-height:150px;font:36px/1.6 Aim,system-ui,sans-serif;resize:vertical}
+#box:focus-visible,button:focus-visible{outline:2px solid var(--on);outline-offset:2px}
+.out{margin-top:10px;display:flex;gap:12px;align-items:center;min-height:56px}
+#roman{flex:1;min-width:0;overflow-wrap:anywhere;white-space:pre-wrap;font-size:18px}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:9px;cursor:pointer}
+.act{padding:6px 14px}
+.layers{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 10px}
+.layers button{padding:6px 14px}
+.layers button[aria-pressed=true]{background:var(--on);color:var(--onink);border-color:var(--on)}
+.row{display:flex;gap:6px;margin-bottom:6px;justify-content:center}
+.key{flex:1 1 0;max-width:80px;min-width:0;height:78px;background:var(--card);padding:4px 2px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;overflow:hidden}
+.key b{font:400 27px/1.45 Aim}
+.key span{font-size:13px;line-height:1.2}
+.key small{color:var(--soft);font-size:11px;line-height:1.2}
+.key:disabled{opacity:.35;cursor:default}
+.key:not(:disabled):hover,.act:hover{border-color:var(--on)}
+.rules{margin-top:22px;display:grid;gap:6px 24px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.rules div{border-top:1px solid var(--line);padding-top:8px}
+kbd{font:600 14px ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--line);border-radius:5px;padding:0 6px;background:var(--card);color:var(--ink)}
+@media(max-width:560px){.row{gap:3px}.key{height:66px}.key b{font-size:20px}.key small{display:none}#box{font-size:30px}}
+</style>
+</head>
+<body>
+<main>
+<header><b aria-hidden="true">aiṁ</b><div><h1>Type Aim</h1><p>Any QWERTY keyboard, any computer, no internet.</p></div></header>
+<textarea id="box" aria-label="Aim text" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" autofocus></textarea>
+<div class="out"><div id="roman" aria-live="polite"></div><button class="act" id="copy">Copy</button><button class="act" id="clear">Clear</button></div>
+<div class="layers" role="group" aria-label="Keyboard layer"><button data-l="plain">Plain</button><button data-l="shift">Shift</button><button data-l="mark"><span id="alt">Alt</span>, or ' after the letter</button></div>
+<div id="kb"></div>
+<div class="rules">
+<div><kbd>Shift</kbd> a dot below, or a long vowel: ṭ ḍ ṇ ṣ ẓ ḷ, ā ī ū.</div>
+<div><kbd>'</kbd> an underline, or half a beat: ṯ ḏ ṉ ḻ ṟ, ă ĭ ŭ ĕ ŏ.</div>
+<div><kbd>h</kbd> after a letter is breath: kh, gh, ṯh.</div>
+<div><kbd>x</kbd> is r̥ and <kbd>f</kbd> is l̥. Shift makes them long.</div>
+<div><kbd>^</kbd> <kbd>_</kbd> <kbd>`</kbd> after a vowel: masculine, feminine, neuter.</div>
+<div><kbd>M</kbd> is ṁ and <kbd>H</kbd> is ḥ. Example: <kbd>ku^Mtu_Mguk</kbd></div>
+</div>
+</main>
+<script>
+const KEYS = %KEYS%;
+%CONVERT%
+const $ = id => document.getElementById(id), box = $("box");
+const mac = /Mac|iPhone|iPad/.test(navigator.platform);
+$("alt").textContent = mac ? "Option or Control" : "Alt";
+const VOWEL = /^[aeiouāīūĕŏăĭŭ]|^[rl]\u0325/;
+let layer = "plain", held = null;
+
+function refresh() {                                       // turn new keys into Roman, and keep the cursor in its place
+  const at = toRoman(box.value.slice(0, box.selectionStart)).length, r = toRoman(box.value);
+  if (r !== box.value) { box.value = r; box.setSelectionRange(at, at); }
+  $("roman").textContent = r;
+}
+function put(s) {
+  box.focus();
+  box.setRangeText(s, box.selectionStart, box.selectionEnd, "end");
+  refresh();
+}
+function key(ch) {                                         // what a key gives in the layer that is shown
+  const l = held || layer;
+  if (!/[a-z]/.test(ch)) return ch;
+  return l === "shift" ? ch.toUpperCase() : l === "mark" ? ch + "'" : ch;
+}
+function draw() {
+  const l = held || layer;
+  document.querySelectorAll("[data-l]").forEach(b => b.setAttribute("aria-pressed", b.dataset.l === l));
+  $("kb").replaceChildren(...["^_`", "qwertyuiop", "asdfghjkl", "zxcvbnm"].map(row => {
+    const d = document.createElement("div"); d.className = "row";
+    for (const ch of row) {
+      const k = key(ch), r = KEYS[k] ?? (k === ch ? ch : ""), b = document.createElement("button"), pitch = !/[a-z]/.test(ch);
+      b.className = "key"; b.disabled = !r;
+      const big = document.createElement("b"), rom = document.createElement("span"), cap = document.createElement("small");
+      big.textContent = r ? (pitch ? "a" + r : r === "ṁ" || r === "ḥ" ? "a" + r : VOWEL.test(r) ? r : r + "a") : "";
+      rom.textContent = pitch ? "a" + r : r; cap.textContent = k;
+      b.append(big, rom, cap);
+      b.setAttribute("aria-label", r ? "Key " + k + " gives " + rom.textContent : "Key " + ch + " is empty here");
+      b.onmousedown = e => e.preventDefault();
+      b.onclick = () => put(k);
+      d.append(b);
+    }
+    return d;
+  }));
+}
+box.addEventListener("input", e => { if (!e.isComposing) refresh(); });
+box.addEventListener("compositionend", refresh);
+addEventListener("keydown", e => {
+  const mark = !e.metaKey && (e.altKey || (mac && e.ctrlKey)), h = mark ? "mark" : e.shiftKey ? "shift" : null;
+  if (h !== held) { held = h; draw(); }
+  if (mark && document.activeElement === box && /^Key[A-Z]$/.test(e.code)) {
+    const k = e.code[3].toLowerCase() + "'";
+    if (KEYS[k]) { e.preventDefault(); put(k); }
+  }
+});
+addEventListener("keyup", e => {
+  const h = e.altKey || (mac && e.ctrlKey) ? "mark" : e.shiftKey ? "shift" : null;
+  if (e.key === "Alt") e.preventDefault();                 // or Windows opens the menu bar
+  if (h !== held) { held = h; draw(); }
+});
+addEventListener("blur", () => { held = null; draw(); });
+document.querySelectorAll("[data-l]").forEach(b => b.onclick = () => { layer = b.dataset.l; draw(); box.focus(); });
+$("clear").onclick = () => { box.value = ""; refresh(); box.focus(); };
+$("copy").onclick = async () => {
+  try { await navigator.clipboard.writeText(box.value); }
+  catch { box.select(); document.execCommand("copy"); }
+  $("copy").textContent = "Copied"; setTimeout(() => $("copy").textContent = "Copy", 1200);
+};
+draw();
+</script>
+</body>
+</html>

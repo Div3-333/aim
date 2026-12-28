@@ -5,7 +5,32 @@
 ![The Aim alphabet](script.png)
 
 ## How to type it
-**Install the font and type Aim in Roman letters.** The font turns them into the script: *kûṁtu̱ṁguk* becomes three letters, two dots, two pitch marks and a closed k. The text stays Roman underneath, so it can be searched, copied and read by a program. Change the font, and it is Roman again.
+**Any QWERTY keyboard will do, on any system.** There are two ways, with the same keys.
+
+**1. In any program, with the font.** Install [Aim-Regular.ttf](../font/Aim-Regular.ttf), choose it, and type. The keys are part of the font: *ku^Mtu_Mguk* becomes *kûṁtu̱ṁguk* in the script. Roman letters with their marks work too, and both may be mixed. The text underneath stays what was typed.
+
+**2. In a page, with no install.** Download [aim-keyboard.html](../keyboard/aim-keyboard.html) and open it in a browser. It needs no internet. It shows the script and the Roman as you type, and the keyboard of each layer, to press or to look at. **Copy** gives the Roman, which the font turns into the script in any program.
+
+| Keys | They give |
+|---|---|
+| **the letter itself** | a i u e o, k g c j t d n p b m, y r l w, s z, h q v |
+| **h** after a letter | breath: **kh gh ch jh ṭh ḍh th dh ph bh ṯh ḏh** |
+| **Shift:** A I U | a long vowel: **ā ī ū** |
+| **Shift:** T D N S Z L | the ṭ row, the dot below: **ṭ ḍ ṇ ṣ ẓ ḷ** |
+| **Shift:** K C | the noses of the k and c rows: **ṅ ñ** |
+| **Shift:** M H | **ṁ ḥ** |
+| **Shift:** Q G | **ʔ γ** |
+| **'** after t d n l r | the gum row and the partners, the line below: **ṯ ḏ ṉ ḻ ṟ** |
+| **'** after s z | **ś ž** |
+| **'** after a i u e o | half a beat: **ă ĭ ŭ ĕ ŏ** |
+| **'** after h q g | **ħ ʕ ġ** |
+| **x X** and **f F** | **r̥ r̥̄** and **l̥ l̥̄** |
+| **^** or **_** or **\`** after a vowel | the pitch: masculine **â**, feminine **a̱**, neuter **à** |
+
+- **In the page, Alt with a letter does the same as ' after it.** On a Mac it is Option or Control. On Windows and Linux Control is left out, as the browser keeps Ctrl+T, Ctrl+N and others for itself. Outside the page, use '.
+- **In ai and au** the pitch may stand after the a or after the whole: *ga^ik* and *gai^k* are the same.
+- **A capital is another letter,** so turn off capitals at the start of a sentence in a word processor: *Guk* is *γuk*.
+- **A quotation mark ' right after a letter is read as its sign.** Use " for a quotation.
 
 - **Type words as they are built,** with ṁ and ḥ: *kûṁtu̱ṁguk*, not *kûntu̱ṅguk*.
 - **For γ, type the Latin letter ɣ** (U+0263). Most programs cut a word in two at a Greek letter, and the vowel then falls off.
@@ -66,9 +91,12 @@ From northern Brahmi, Tamil Brahmi and Hebrew, drawn anew in one line width, so 
 3. r is a wavy line, so that *ru* is not the same as the letter u.
 
 ## Tested
-- [test.py](../font/test.py) types 124,115 words in the font, with joined and with loose accents, and reads the letters back: every Aim word on the readme, the core lexis, numbers, persons, and every letter with every vowel, pitch, ṁ and ḥ. None is wrong, and no two are written alike.
+- The keys: the same words were typed with plain keys, in the font and through the page's own converter. None is wrong. The page was tried in Chrome's engine on a Mac, at the width of a computer and of a phone, with every layer. It was not tried on Windows or Linux, nor in Word or Pages.
+- [test.py](../font/test.py) types 124,255 words in the font, in Roman (joined and loose accents) and with plain keys, and reads the letters back: every Aim word on the readme, the core lexis, numbers, persons, and every letter with every vowel, pitch, ṁ and ḥ. None is wrong, and no two are written alike.
 - All 1,039 shapes were compared with each other. **Three pairs are still a little close:** *ṇā* and *no*, *ṇa* and *ne*, *ḍu* and *ḷu*.
 - Every vowel sign on every Brahmi letter was laid beside the Brahmi letters that come with macOS, and corrected to match them.
 - Not tested: writing by hand, very small print, and programs other than Chrome and HarfBuzz.
+
+**To change a key,** edit [keys.json](../keyboard/keys.json). The font and the page are both made from it: run [font/build.py](../font/build.py), then [keyboard/build.py](../keyboard/build.py). [font/words.py](../font/words.py) draws the words on the readme.
 
 [build.py](../font/build.py) draws the font from lines and arcs. Nothing in it is copied from another font.

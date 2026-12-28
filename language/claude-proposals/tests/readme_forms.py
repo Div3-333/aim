@@ -102,50 +102,51 @@ def lean(w):                                              # F11, F12
             for v in V:
                 if w.endswith(v) and w[i:len(w)-len(v)] in NAS:return True
     return False
-def bare(w):
-    if w in STEM:return 'root'
+def bare(w):                                              # the word as it is built, or None
+    if w in STEM:return w
     for s in SUFFIX:
-        if w.endswith(s) and w[:-len(s)] in NAS:return 'suffix'
+        if w.endswith(s) and w[:-len(s)] in NAS:return w
     for p in PREFIX:
         r=w[len(p)+1:]
-        if w.startswith(p) and r and w[len(p)]==nas(r) and bare(r):return 'prefix'
+        if w.startswith(p) and r and w[len(p)]==nas(r) and bare(r):return p+'ṁ'+bare(r)
 @lru_cache(None)
 def parse(w,state='front'):
-    """state: front (anything may come), subj, obj, extra"""
+    """The names of the pieces, and the word as it is built, with ṁ and ḥ.
+    state: front (anything may come), subj, obj, extra"""
     if state=='front':
-        if bare(w):return ('bare',)
-        if noun(w):return ('noun',)
-        if w in PRO:return ('pronoun',)
-        if lean(w):return ('leaning',)
-    elif state=='extra' and bare(w):return ('root',)
+        if bare(w):return ('bare',),bare(w)
+        if noun(w):return ('noun',),w
+        if w in PRO:return ('pronoun',),w
+        if lean(w):return ('leaning',),w
+    elif state=='extra' and bare(w):return ('root',),bare(w)
     for i in range(1,len(w)):
         r=w[i:]
         if state=='front':
             for v in V:
                 if w[:i]==vis(v,r):
                     x=parse(r,'front')
-                    if x:return ('feeling '+v,)+x
+                    if x:return ('feeling '+v,)+x[0],v+'ḥ'+x[1]
         a=w[:i-1]
         if i<2 or w[i-1]!=nas(r):continue
         a2=a[:-1] if a.endswith('ŭ') and a[-2:-1] in ('r','l') else a
         if u(a2)!=a:continue
         if state=='front' and a2 in FRONT:
             x=parse(r,'obj' if a2[0]=='ħ' else 'front')
-            if x:return (FRONT[a2],)+x
+            if x:return (FRONT[a2],)+x[0],a+'ṁ'+x[1]
         nxt={'front':'obj','obj':'extra','extra':'extra'}[state]
         if a in HOL or a2 in IN or a2 in TWO:
             x=parse(r,nxt)
-            if x:return (IN.get(a2) or HOL.get(a) or TWO[a2],)+x
+            if x:return (IN.get(a2) or HOL.get(a) or TWO[a2],)+x[0],a+'ṁ'+x[1]
     return None
-def reads(w):
+def reads(w):                                             # as parse, for a whole word as it is said
     w=N(w)
-    if w in (N('aiṁ'),N('auṁ'),N('eṁ'),N('oṁ')):return ('sutra 1',)
-    if w in (N('aṁ'),N('amaṁ'),N('ʕaṁ')):return ('one, each, no',)
+    if w in (N('aiṁ'),N('auṁ'),N('eṁ'),N('oṁ')):return ('sutra 1',),w
+    if w in (N('aṁ'),N('amaṁ'),N('ʕaṁ')):return ('one, each, no',),w
     x=parse(w)
     if x:return x
     if w.endswith('ă'):
         for b in (w[:-1],w[:-2] if len(w)>2 and w[-2]==w[-3] else ''):
-            if b and parse(b) and close(b)==w:return parse(b)+('closed',)
+            if b and parse(b) and close(b)==w:return parse(b)[0]+('closed',),parse(b)[1]+w[len(b):]
 if __name__=='__main__':
     f=[a for a in sys.argv[1:] if a!='-v'];t=N(open(f[0] if f else 'README.md',encoding='utf-8').read())
     t=t.split('\n## 14.')[0] if not f else t
@@ -155,4 +156,4 @@ if __name__=='__main__':
     good=[w for w in aim if reads(w)];rest=[w for w in aim if not reads(w)];bad=[w for w in rest if not piece(w)]
     print(len(aim),'with Aim letters |',len(good),'words built from the formulas |',len(rest)-len(bad),'single pieces | not built:',len(bad));print(' '.join(bad))
     if '-v' in sys.argv:
-        for w in good:print(w,reads(w))
+        for w in good:print(w,*reads(w))

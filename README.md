@@ -18,6 +18,8 @@
 
 ---
 
+![In the script: Aim](language/words/aim.svg)
+
 # A. The machine
 
 ## 1. Alphabet
@@ -76,7 +78,7 @@ Only persons fall or are low. Everything else is raised, and not marked.
 **Thirteen sounds are kept for grammar and are never in a root: ṁ ḥ, ĭ ŭ ă, h ħ, v, and the deep row ʔ q γ ġ ʕ.** Whoever hears one knows that it is grammar. All the others may stand in a root.
 
 ### Script
-**Aim has one alphabet of its own, and a font.** Install [Aim-Regular.ttf](font/Aim-Regular.ttf) and type Aim in Roman letters: the font turns them into the script. For γ, type ɣ.
+**Aim has one alphabet of its own, and a font.** The words of each part of this page stand in it at the end of the part, above their Roman. The Roman has each word as it is said, *kûntu̱ṅguk*; the script has it as it is built, with ṁ and ḥ: *kûṁtu̱ṁguk*.
 
 ![The Aim alphabet](language/script.png)
 
@@ -87,7 +89,31 @@ Only persons fall or are low. Everything else is raised, and not marked.
 - **A dot at the upper right is ṁ:** a root is still to come. Two dots are ḥ.
 - **A shadow is its partner in a mirror:** t and ṯ, s and z.
 
+**To type it, any QWERTY keyboard will do,** on Windows, Mac or Linux:
+- **In any program:** install [Aim-Regular.ttf](font/Aim-Regular.ttf), choose it, and use the keys below. The font turns them into the script, and Roman letters with their marks too.
+- **With no install:** download [aim-keyboard.html](keyboard/aim-keyboard.html) and open it. It works without the internet, shows the keys, and gives the Roman to copy. There, Alt with a letter does the same as ' after it; on a Mac, Option or Control.
+
+| Keys | They give |
+|---|---|
+| **the letter itself** | a i u e o, k g c j t d n p b m, y r l w, s z, h q v |
+| **h** after a letter | breath: **kh gh ch jh ṭh ḍh th dh ph bh ṯh ḏh** |
+| **Shift:** A I U | a long vowel: **ā ī ū** |
+| **Shift:** T D N S Z L | the ṭ row, the dot below: **ṭ ḍ ṇ ṣ ẓ ḷ** |
+| **Shift:** K C | the noses of the k and c rows: **ṅ ñ** |
+| **Shift:** M H | **ṁ ḥ** |
+| **Shift:** Q G | **ʔ γ** |
+| **'** after t d n l r | the gum row and the partners, the line below: **ṯ ḏ ṉ ḻ ṟ** |
+| **'** after s z | **ś ž** |
+| **'** after a i u e o | half a beat: **ă ĭ ŭ ĕ ŏ** |
+| **'** after h q g | **ħ ʕ ġ** |
+| **x X** and **f F** | **r̥ r̥̄** and **l̥ l̥̄** |
+| **^** or **_** or **\`** after a vowel | the pitch: masculine **â**, feminine **a̱**, neuter **à** |
+
+*ku^Mtu_Mguk* gives *kûṁtu̱ṁguk*, I heat her.
+
 Every sign, every letter and the tests: [the script](language/script.md).
+
+![In the script: Script](language/words/script.svg)
 
 ### How to say the added letters
 
@@ -152,6 +178,8 @@ The meanings of the Sanskrit sounds come from the Paratrimshika and the Tantralo
 **On a thing without life the pitch is its size:** masculine is big, feminine is small, neuter does not say. **gūṅkŭtâ** a big sun, **gūṅkŭta̱** a small one, **gūṅkŭtà** a sun.
 
 **Saying the pitch at all is respect, and only for the listener.** The person talked about is honoured with breath, on the last consonant of a pronoun (2.8).
+
+![In the script: The pitch: gender](language/words/2-3-the-pitch-gender.svg)
 
 ### 2.4 The vowel: colour
 **Colour is which vowel it is. It says *which one*.**
@@ -226,6 +254,8 @@ The meanings of the Sanskrit sounds come from the Paratrimshika and the Tantralo
 | **without you** | **gâk** | **gâkh** |
 | **you too** | **gâg** | **gâgh** |
 
+![In the script: The last consonant of a pronoun: where](language/words/2-8-the-last-consonant-of-a-pronoun-where.svg)
+
 ## 3. Places
 **The same vowel works in eight places, and the place says what it is about.** Inside a root it says how the idea is there (section 7). The other seven are in these two tables: a noun and an extra person share a column. Together with section 2 they give the meaning of every vowel in the grammar.
 
@@ -266,6 +296,8 @@ The meanings of the Sanskrit sounds come from the Paratrimshika and the Tantralo
 3. **A grade happens at the time of its own colour,** as the two are one vowel.
 
 **Two grades in one place.** Say the vowel twice, joined by a glide: y for a i ĕ, w for u ŏ, r for r̥, l for l̥. The first takes in the second: *kū̂wāu-*, I want to be ...ed. A third is not used.
+
+![In the script: When several stand in one word](language/words/3-4-when-several-stand-in-one-word.svg)
 
 ## 4. Formulas
 **C is a consonant and V a vowel. ( ) means it may be left out. "Person" is a person consonant + a vowel in a colour and grade + a pitch.** The nasal of F4, F6, F11 and F12 is the one before the root's last consonant.
@@ -318,6 +350,8 @@ The meanings of the Sanskrit sounds come from the Paratrimshika and the Tantralo
 | | last vowel of a form without a person, or a describer | 42 vowel forms | F11, F12 |
 | | suffix that makes a word | no short piece has a meaning yet | F4 |
 
+![In the script: Formulas](language/words/4-formulas.svg)
+
 ## 5. Joining
 **Apply these from the first piece to the last, J1 to J8.** Most are Sanskrit's.
 
@@ -352,6 +386,8 @@ The meanings of the Sanskrit sounds come from the Paratrimshika and the Tantralo
 
 **J8. A word that ends in a consonant is closed with ă.** *guk* is said *gukă*. If its last syllable is heavy, the consonant doubles: *gūk* is said *gūkkă*, and one with breath as *kkh*. So *kan* alone is *kană*, and with the suffix *-a* it is *kanna*. Heavy means a long or joined vowel, a half-beat vowel, or a glide before the consonant. This page leaves the closing ă out, except where the consonant doubles.
 
+![In the script: Joining](language/words/5-joining.svg)
+
 ## 6. Building and reading
 
 ### From a meaning to a word
@@ -363,6 +399,8 @@ The meanings of the Sanskrit sounds come from the Paratrimshika and the Tantralo
 | **3** | fill each slot: consonant (2.1, 2.2, 2.6), colour (3.1), grade (3.2), pitch (2.3) | I, masculine, now, plain = **kû**. She, now, plain = **tu̱** |
 | **4** | write the pieces in the order of the formula | kû + ṁ + tu̱ + ṁ + guk |
 | **5** | join them, J1 to J8 | **kûntu̱ṅguk**, said *kûntu̱ṅgukă* |
+
+![In the script: From a meaning to a word](language/words/from-a-meaning-to-a-word.svg)
 
 ### From a word to a meaning
 **The joints tell you where you are.**
@@ -407,6 +445,8 @@ The meanings of the Sanskrit sounds come from the Paratrimshika and the Tantralo
 **The name** is the first word the system makes: **a**, the source, + **i**, the will to create, + **ṁ**, joining = **aiṁ**.
 
 ---
+
+![In the script: Three words taken apart](language/words/three-words-taken-apart.svg)
 
 # B. What it makes
 **The tables here are for looking at, not for learning.** The English in them is only the nearest.
@@ -481,6 +521,8 @@ So **k-y** is a thing of moving, an animal, and **y-k** is a movement of matter,
 - **In a long root** the first vowel says how the first idea passes to the second, and the second vowel how that passes to the third.
 - **It is not time or case.** Those are the same colours in other places, and a root's own vowels stand between its own consonants.
 
+![In the script: The vowel in a root: how the idea is there](language/words/the-vowel-in-a-root-how-the-idea-is-there.svg)
+
 ### The places are layers of being
 A root is read from the body inwards.
 
@@ -544,6 +586,8 @@ The 13 are six stops, four holders and three hisses: **k c ṭ t p ṯ, y r l w,
 
 *guṅkait* is *gu-* + kait, and *guṅkati* is guk + *-ati*, because a suffix always ends in a vowel and a root in a consonant. Both at once: *saṅguṅkati*.
 
+![In the script: Adding to a root](language/words/adding-to-a-root.svg)
+
 ### Infixes: changing one layer
 **An infix goes in right after the layer it changes, and changes the member of the set in that place:** *takĭkl̥kyat* is *takat* with seeing changed. The last layer is closed, so a short root has slots 1 and 2, and a long one all four.
 
@@ -567,6 +611,8 @@ The 13 are six stops, four holders and three hisses: **k c ṭ t p ṯ, y r l w,
 - **Several at once:** *kl̥k* in slot 1 and *ata* in slot 2 = **gĭkl̥kyuhataykkă**. *kl̥k* in all four slots = **gĭkl̥kyuykl̥kĭtĭkl̥kyaykl̥kĭkkă**.
 - **In a verb** the root goes in with its infix: **kûntu̱ṅgĭkl̥kyuk**, I heat her, with the body of the heat changed.
 
+![In the script: Infixes: changing one layer](language/words/infixes-changing-one-layer.svg)
+
 More: [roots](language/roots.md), [shifts](language/shifts.md), [sets](language/sets.md), [the sutras](language/sutras.md).
 
 ## 8. Nouns, adjectives, adverbs
@@ -574,6 +620,8 @@ More: [roots](language/roots.md), [shifts](language/shifts.md), [sets](language/
 
 - **Number:** *guṅkŭta* one, *guṅkŭtha* two, *guṅkŭda* many, *guṅkŭdha* all.
 - **Every person works:** *guṅkŭkâ*, I, the heat; *guṅkŭṭâ*, which heat; *guṅkŭpâ*, some heat; *guṅkŭbâ*, any heat; *guṅkŭbhâ*, every heat; *guṅkŭṯâ*, the other heat.
+
+![In the script: Nouns, adjectives, adverbs](language/words/8-nouns-adjectives-adverbs.svg)
 
 ### The colour: seven cases
 
@@ -591,6 +639,8 @@ More: [roots](language/roots.md), [shifts](language/shifts.md), [sets](language/
 
 ŭ and ĭ are half-beats beside the seven. They have no grades.
 
+![In the script: The colour: seven cases](language/words/the-colour-seven-cases.svg)
+
 ### The grade *guna*: a new word
 **The case becomes a lasting quality: the one that stands in that relation to the root, by nature.** Five vowels make nouns, ŏ makes adjectives, and r̥ makes adverbs.
 
@@ -603,6 +653,8 @@ More: [roots](language/roots.md), [shifts](language/shifts.md), [sets](language/
 | **ĕ** | from | **guṅkŭte** | **noun** | what comes from heat, such as steam |
 | **ŏ** | of | **guṅkŭto** | **adjective** | hot |
 | **r̥** | with, by | **guṅkŭtr̥̄** | **adverb** | hotly |
+
+![In the script: The grade guna: a new word](language/words/the-grade-guna-a-new-word.svg)
 
 ### The higher grades: fully, over, under, beyond
 
@@ -631,6 +683,8 @@ More: [roots](language/roots.md), [shifts](language/shifts.md), [sets](language/
 - **a, u and i stay nouns,** ŏ an adjective and r̥ an adverb. **l̥ and ĕ** make a noun in *guna* only: higher up they are finer cases, *above the heat*, *just as heat*.
 - **An adjective can agree in number:** *guṅkŭdo*, hot, of many. Pitch is optional.
 
+![In the script: The higher grades: fully, over, under, beyond](language/words/the-higher-grades-fully-over-under-beyond.svg)
+
 ### Place
 
 | Where | Grade of l̥ | Example |
@@ -640,6 +694,8 @@ More: [roots](language/roots.md), [shifts](language/shifts.md), [sets](language/
 | above | over | **gūṅkŭtāllă** |
 | below | under | **gūṅkŭtlā** |
 | past, on the far side | beyond | **gūṅkŭtālā** |
+
+![In the script: Place](language/words/place.svg)
 
 ### Comparison and likeness
 **Everything is measured from ĕ, "from".** A quality is compared with the grade on the adjective or adverb. An action is compared with the grade on ĕ.
@@ -657,6 +713,8 @@ More: [roots](language/roots.md), [shifts](language/shifts.md), [sets](language/
 
 Beside a verb, ĕ is about the doer. For another part, say its case first and add the likeness with v: *gl̥ñcŭtuvŭtahĕ*, as one does to iron.
 
+![In the script: Comparison and likeness](language/words/comparison-and-likeness.svg)
+
 ### An ending on an ending: v
 **F7.** Once *guṅkŭtā* is formed it is a noun in its own right, so it can take a person and a case of its own, and the machine starts again.
 
@@ -673,6 +731,8 @@ Beside a verb, ĕ is about the doer. For another part, say its case first and ad
 - **The last person is the thing the word names.** An earlier one counts what is inside.
 - **It can go on without end.** A form in r or l takes ŭ first (J2): *guṅkŭtālŭvŭtû*, the one above the heat, done to.
 - **Never on a verb, a describer or a form without a person.** So v also tells the listener that the word before it is not a verb.
+
+![In the script: An ending on an ending: v](language/words/an-ending-on-an-ending-v.svg)
 
 More: [nouns](language/nouns.md).
 
@@ -724,6 +784,8 @@ For example **kl̥kogguk**, the stone's own heat; **kl̥krāgguk**, heat with on
 | **and so on; X and his people** | the root *yus*, what follows, last | **gukăyyusnŭdà**, heat and so on |
 | **two side by side** (*dvandva*) | not a compound: two words with **tr̥̀ṭ**, and | |
 
+![In the script: Compounds](language/words/9-compounds.svg)
+
 More: [compounds](language/compounds.md).
 
 ## 10. Pronouns, particles, clauses
@@ -752,6 +814,8 @@ So **câch** you, honoured; **tâth** he, honoured; **bhâb** everyone, you too.
 
 24 consonants x 3 pitches x 42 vowel forms x 24 last consonants = **72,576 forms,** each with one meaning. A program with no list of words builds and reads them all.
 
+![In the script: Pronouns, particles, clauses](language/words/10-pronouns-particles-clauses.svg)
+
 ### Pronouns
 - **A plain pronoun has its consonant twice:** **kâk** I, **câc** you, **tât** he, **ṭâṭ** who, **pâp** someone, **ṯâṯ** the other one.
 - **Two different consonants point:** **tàk** this, **tàc** that, in sight, **tàt** that, yonder, **tàṯ** that, out of sight, **tàṭ** which, **tàp** any one. In l̥: **tl̥̀k** here, **tl̥̀ṭ** where.
@@ -760,6 +824,8 @@ So **câch** you, honoured; **tâth** he, honoured; **bhâb** everyone, you too.
 - **Beside a noun** it matches its person, case and pitch: **tâk guṅkŭtâ**, this heat. **Beside a verb** it only points or stresses, as the verb already holds its persons.
 - **It asks with *qa-*:** **qantl̥̀ṭ**, where? **It denies with *ʕa-*:** section 12.
 - **Its pitch is always kept:** *tak* without it is a root. So "I" and "you" as pronouns always show a gender.
+
+![In the script: Pronouns](language/words/pronouns.svg)
 
 ### The sets: here, there, where
 **The vowel gives the row and the last consonant the column,** so this is no list. *qa-* makes the linking word a question. In Hindi: *yahā̃, vahā̃, kahā̃, jahā̃*.
@@ -811,6 +877,8 @@ So **câch** you, honoured; **tâth** he, honoured; **bhâb** everyone, you too.
 | **I myself, you yourself, he himself** | **kâhak, câhac, tâhat** | by my, your, his own full power |
 | **above that; below that** | **tā̀lŭt; tlā̀t** | l̥, over; under |
 
+![In the script: The sets: here, there, where](language/words/the-sets-here-there-where.svg)
+
 ### Clauses
 **A clause as X is always t, one, neuter.** Only the tie and the last consonant are left to choose: **tĕ̀t**, from what was said, therefore; **tĕ̀ṭ**, from what comes next, because.
 
@@ -854,6 +922,8 @@ For example **tĕ̀ṭ tûntu̱ṅguk, kûntùṇṭuṭ**: because he heats her
 
 **Quoting.** **tùṯ** after the words closes a quotation: another said this. **tùc**: this was said in front of me. Nothing opens it. The words inside keep the persons, times and front prefixes of the one who said them. *γu-*, I am told, is different: it is said in your own words.
 
+![In the script: Clauses](language/words/clauses.svg)
+
 ### Particles
 
 | | Form | Read as | Where it stands |
@@ -873,6 +943,8 @@ For example **tĕ̀ṭ tûntu̱ṅguk, kûntùṇṭuṭ**: because he heats her
 | **no** | **ʕaṁ** | *not*, alone | alone |
 
 *guṅkŭtâ phŏ̀ṭ ṭuṇṭŭtâ*, the heat or the deed; *guṅkŭtâ tàut*, even the heat; *tl̥̀k tàrŭt*, right here.
+
+![In the script: Particles](language/words/particles.svg)
 
 More: [the pronoun machine](language/pronouns.md).
 
@@ -911,6 +983,8 @@ More: [the pronoun machine](language/pronouns.md).
 
 For an "if" that is not real, both verbs take ĕ: *if he would come, I would see him*. For one that may happen, use *ġa-* (section 12).
 
+![In the script: The colours: time](language/words/the-colours-time.svg)
+
 ### The grades: voice
 
 | Grade | On the subject | On the object |
@@ -939,6 +1013,8 @@ For example **tū̂ntū̱ṅguk**, he wants to be able to heat her; **tā̱uṁh
 - **With *ati* on the object,** a noun for that person takes the case of i, for.
 - ***Ati* on the subject** warns that the subject is about to change. The row of the other one, ṯ, says to whom.
 
+![In the script: The grades: voice](language/words/the-grades-voice.svg)
+
 ### The persons at work
 
 | Row or column | Example |
@@ -954,6 +1030,8 @@ For example **tū̂ntū̱ṅguk**, he wants to be able to heat her; **tā̱uṁh
 **Following two people through a story:** name each once, with t on the first noun and ṯ on the second (*guṅkŭtâ, guṅkŭṯû*). After that the verb is enough. A third and a fourth are told apart by a pronoun (section 10).
 
 **Respect.** Pitch, said and not left out, honours only the listener. Breath on the last consonant of a pronoun honours the person involved (2.8). Inside a verb, "many" for one person does that: **kûndûṅguk**, I heat him (honoured). The *ati* of a front prefix is for a god or a king.
+
+![In the script: The persons at work](language/words/the-persons-at-work.svg)
 
 ### Forms without a person
 **F11.** The two vowels keep their time and voice, so all 49 tenses and 36 stems are here too. There is no ṁ after h: with it, the word would be a whole verb. The form leans on a whole verb in the same sentence: *having heated it, he goes*.
@@ -975,8 +1053,12 @@ For example **tū̂ntū̱ṅguk**, he wants to be able to heat her; **tā̱uṁh
 | a, can a | **haguṅkā** | having been able to heat |
 | *ati* a, a | **hāhāguṅka** | he having heated, **someone else** ... (an absolute) |
 
+![In the script: Forms without a person](language/words/forms-without-a-person.svg)
+
 ### A second verb beside it: auxiliaries
 **An auxiliary is a form without a person (F11), as a word of its own in the same sentence:** **huyuṅku kûntu̱ṅguk**, going, I heat her; **hayuṅka kûntu̱ṅguk**, having gone, I heat her; **hiyuṅki kûntu̱ṅguk**, about to go, I heat her. Any root can do it, so there is no list, and more than one may stand in a sentence. *Being, having, becoming* are **hululnu, huluṅku, huruṅku**.
+
+![In the script: A second verb beside it: auxiliaries](language/words/a-second-verb-beside-it-auxiliaries.svg)
 
 ### Describers
 **F12: the same, with a real person** (a participle). It goes with the doer, unless it is passive, and it belongs to the higher register. Everyday speech uses the adjectives and adverbs of section 8.
@@ -991,8 +1073,12 @@ For example **tū̂ntū̱ṅguk**, he wants to be able to heat her; **tā̱uṁh
 | **tū̂guṅku** | he who wants to heat |
 | **tā̂uguṅkū** | he who can be heated |
 
+![In the script: Describers](language/words/describers.svg)
+
 ### Extra persons
 **For poetry and emphasis.** Their vowel is a case, and their grade works as on a noun: **kûntu̱ntîṅguk**, I heat her for him.
+
+![In the script: Extra persons](language/words/extra-persons.svg)
 
 ### Hollow roots
 **F10, for poetry: a thing itself stands as a person.** Take a short root and leave its vowel out, such as g-k: a pure root, with voice, breath or nose where wanted. Put the person in the middle, with the vowel of its place on both sides: **g + a + t + a + k**, then ŭ.
@@ -1007,6 +1093,8 @@ For example **tū̂ntū̱ṅguk**, he wants to be able to heat her; **tā̱uṁh
 
 - **The middle consonant** is any person: *gatak* one, *gathak* two, *gadak* many, *gadhak* all.
 - **It means the root before any vowel narrows it.** If the vowel matters, say the root as a noun beside the verb.
+
+![In the script: Hollow roots](language/words/hollow-roots.svg)
 
 ### To be, to have, to become
 **The standard way has no verb,** as a noun already holds its person: **guṅkŭkâ**, I am the heat. **gūṅkŭtà guṅkŭtò**, the sun is hot. **gūṅkŭtà**, there is a sun. **kŏ̂k gūṅkŭtà**, I have a sun: of me, a sun.
@@ -1023,10 +1111,14 @@ For example **tū̂ntū̱ṅguk**, he wants to be able to heat her; **tā̱uṁh
 
 **A subject may stand in another case,** for what someone does not do but undergoes. The case keeps its meaning: **kîk guṅkŭtà**, to me, heat: I feel hot. **kĕ̂k tàṁhaṅguk**, from me it heated: I did not mean to.
 
+![In the script: To be, to have, to become](language/words/to-be-to-have-to-become.svg)
+
 ### The order of words
 **Free. The neutral order is subject, object, verb,** and every other order is emphatic: **gūṅkŭtâ guṅkŭtu̱ tûntu̱ṇṭuṭ**, the sun does the heat; **guṅkŭtu̱ gūṅkŭtâ tûntu̱ṇṭuṭ**, the *heat* is what the sun does; **tûntu̱ṇṭuṭ gūṅkŭtâ guṅkŭtu̱**, the sun *does* it. The endings carry the roles, so no order is unclear.
 
 **What does not move:** the pieces inside a word; *even*, *only*, *just* and the close of a quotation, which follow their word; and the words that open a clause.
+
+![In the script: The order of words](language/words/the-order-of-words.svg)
 
 More: [verbs](language/verbs.md), [vowel pairs](language/vowel-pairs.md), [colour and flavour](language/colour-and-flavour.md).
 
@@ -1064,6 +1156,8 @@ More: [verbs](language/verbs.md), [vowel pairs](language/vowel-pairs.md), [colou
 
 7 jobs x 7 vowels x 6 grade forms = **294 prefixes from 20 things.**
 
+![In the script: Front prefixes](language/words/12-front-prefixes.svg)
+
 ### Several at once
 **The first takes in the rest,** so there is no order to remember.
 
@@ -1072,6 +1166,8 @@ More: [verbs](language/verbs.md), [vowel pairs](language/vowel-pairs.md), [colou
 - **qamastûntu̱ṅguk**, is it that "how he heats her!"?
 
 **They stand before nouns, pronouns and forms without a person too:** **qaṅguṅkŭṭâ**, which heat? **ʔaṁhaguṅka**, because of having heated.
+
+![In the script: Several at once](language/words/several-at-once.svg)
 
 ### A feeling opens with its vowel
 **F14: ḥ stands after its vowel, with no ṁ.** At the start of a word it would only be heard as h.
@@ -1085,6 +1181,8 @@ More: [verbs](language/verbs.md), [vowel pairs](language/vowel-pairs.md), [colou
 
 - **So a word that opens with a vowel is a feeling.** Only *aiṁ*, *auṁ*, *aṁ* one and *amaṁ* each also begin so.
 - It says that there is a feeling and which way it points, not whether it is glad or sad.
+
+![In the script: A feeling opens with its vowel](language/words/a-feeling-opens-with-its-vowel.svg)
 
 ### Willing
 **F15: ħ stands in the subject's place, and who should act comes after it.** English does the same in *let him go*. Anyone may stand there.
@@ -1103,6 +1201,8 @@ More: [verbs](language/verbs.md), [vowel pairs](language/vowel-pairs.md), [colou
 - **Do not** is *ʕa-* in front: **ʕaṁħiñcu̱ṅguk**, do not heat!
 - **The person keeps its own time and voice:** **ħl̥ntâṅguk**, he should have heated.
 - **Three kinds of wanting:** he wants to, *guna* on the subject; if only he would, *ħĕ-*; let him, *ħi-*.
+
+![In the script: Willing](language/words/willing.svg)
 
 ### Not
 **ʕa- denies what stands after it. Over a person, the row says who is denied and the column how many.**
@@ -1125,6 +1225,8 @@ The k, c and ṭ rows work as t does.
 **Where it stands is where the stress falls.** On the verb it denies what happens: **ʕantûntu̱ṅguk**, he does not heat her. On a pronoun beside the verb it denies the person: **ʕantât tûntu̱ṅguk**, it is not he who heats her. On both, the two cancel: **ʕantât ʕantûntu̱ṅguk**, he *does* heat her. That is kept for wordplay in poetry.
 
 **Gods and kings:** *ħāhī-* is what you ask of them. *ʔāhā-* is what they give: **ʔāhāntûntu̱ṅguk**, because, by their grace, he heats her.
+
+![In the script: Not](language/words/not.svg)
 
 More: [every front prefix in a sentence](language/front-prefixes.md).
 
@@ -1152,6 +1254,8 @@ More: [every front prefix in a sentence](language/front-prefixes.md).
 | **east; west** | **rl̥d; yl̥ś** | the place of dawn; the place of leaving |
 | **south; north** | **rl̥dăccl̥s; rl̥dăccl̥z** | right, and left, when you face the dawn |
 
+![In the script: The core words](language/words/the-core-words.svg)
+
 ### Again, days, directions, a greeting
 
 | To say | Aim | Read as |
@@ -1167,6 +1271,8 @@ More: [every front prefix in a sentence](language/front-prefixes.md).
 | **to the right, to the left** | **cl̥snŭtì, cl̥znŭtì** | for, to: i |
 | **from the east** | **rl̥ndŭtĕ̀** | from: ĕ |
 | **a greeting** | **salnŭtà cîc** | peace, to you |
+
+![In the script: Again, days, directions, a greeting](language/words/again-days-directions-a-greeting.svg)
 
 ### Numbers
 **Base ten, all from one root, t-s, to count.** The consonant is the finger, and s takes voice for the second hand:
@@ -1197,6 +1303,8 @@ More: [every front prefix in a sentence](language/front-prefixes.md).
 More: [core words and numbers](language/core-words.md).
 
 ---
+
+![In the script: Numbers](language/words/numbers.svg)
 
 # C. Look it up
 
