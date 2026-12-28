@@ -19,7 +19,7 @@ Items marked * are general knowledge and still need a cited source.
 **ʔ no longer needs a meaning of its own in roots:** the founder has kept it out of them (27 December 2026). It marked a join until h took that over (28 December 2026). It is free now.
 
 ## ḥ and ṁ before the new rows
-Sanskrit has no such rows, so these follow the same place in the mouth: before the deep row, ḥ is ħ and ṁ is a deep n (ɴ); before the gum row, ḥ is s made at the gum.
+**Settled (28 December 2026):** before the deep row ḥ is ħ and ṁ stays ṁ; before the gum row they are s at the gum and ṉ ([alphabet.md](../alphabet.md)). *The earlier idea:* Sanskrit has no such rows, so these follow the same place in the mouth: before the deep row, ḥ is ħ and ṁ is a deep n (ɴ); before the gum row, ḥ is s made at the gum.
 
 ## The partners
 **Overtaken (28 December 2026):** w is now the holder "flowing" itself, and v is kept for endings on endings. So water has no partner, and "washing over, filling" has left this table.

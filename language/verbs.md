@@ -13,7 +13,7 @@
 | **object** | consonant + vowel | **always**. With no object, its consonant is h |
 | **extra persons** | as the subject and object | optional, for poetry or emphasis (section 12) |
 | **prefix** | as in sutra 3 | optional |
-| **root** | CVC or CVCVC, with infixes (sutra 4) | always. **Its vowels are never touched** here. A root in a person's place is different (section 12) |
+| **root** | CVC or CVCVC, with infixes (sutra 4), or a compound ([compounds.md](compounds.md)) | always. **Its vowels are never touched** here. A root in a person's place is different (section 12) |
 | **suffix** | as in sutra 2; it ends in a vowel | optional |
 
 - Each piece in front of the root is joined with ṁ (sutra 3), which takes the shape of the sound after it. Only the feeling prefix ends in ḥ and takes no ṁ (section 9).
@@ -268,6 +268,8 @@ The subject's grade says who drives the action, and the object's grade says wher
 ## 7. Not
 **ʕ at the very front,** like the Sanskrit augment *a-*: ʕa + ṁ + the whole verb, *ʕaṅkûntu̱ṅguk*, I do not heat her. It takes all seven vowels and every grade, as the other front prefixes do (section 9): *ʕu-*, not yet; *ʕl̥-*, never.
 
+**On the verb it denies what happens. On a pronoun beside the verb it denies the person,** for stress: **ʕantât tûntu̱ṅguk**, it is not he who heats her. On both, the two cancel, for wordplay in poetry ([front-prefixes.md](front-prefixes.md)).
+
 ## 8. Willing: let, may, should
 **ħi- stands in the subject's place and does the willing. Whoever should act stands right after it, in the object's place** (28 December 2026). English does the same: in "let *him* go", *him* is the object of "let".
 
@@ -282,7 +284,7 @@ The subject's grade says who drives the action, and the object's grade says wher
 | you (f., one), it | ħi + ṁ + cu̱ + ṁ + tù + ṁ + guk | **ħiñcu̱ntùṅguk**, heat it! |
 | not | ʕa + ṁ + ħi + ṁ + cu̱ + ṁ + tù + ṁ + guk | **ʕaṁħiñcu̱ntùṅguk**, do not heat it! |
 
-- **All three persons, numbers and genders** can stand there, so one form does the work of let, may and should.
+- **Every person, number and gender** can stand there, so one form does the work of let, may and should.
 - **Why ħi-:** ħ is constriction and i is will: the will is pressed on someone, and binds them. (It was *hi-* first; h now marks an empty place.) Sanskrit has the close sound *-hi* for commands, as in *śṛṇuhi*, hear!\*
 - **ħi- has no pitch of its own.** It is not a person. The person after it has one, and keeps it when a second person follows.
 - **What it is done to** comes next, as an extra person with the vowel u, which is "what it is done to" in a noun too. Unlike the other extra persons, this one is everyday speech.
@@ -479,7 +481,7 @@ a and u are not used, because the doer and the one it is done to have their own 
 - So the thing itself becomes the subject or the object, with its own number, gender, time and grade. This is a noun's ending, moved inside.
 - **Every row works,** as on a noun: with k it is "I, the heat", with p "some heat", with b "any heat", with ṯ "the other heat".
 - **Every CVC root can do it,** whatever it ends in. Its own consonants are not touched, so each member of a root family ([shifts.md](shifts.md)) keeps its own hollow form.
-- **CVCVC roots can never be hollow** (the founder). A hollow root has that shape itself.
+- **CVCVC roots can never be hollow** (the founder), as a hollow root has that shape itself. Nor can a compound.
 - **The pitch may be left out,** as on verbs and nouns: *gatakŭ-*, gender not said. Saying it is preferred (the founder, 28 December 2026). The person in the middle already shows what it is. An extra person has no such sign and keeps its pitch: without it, *ti* could be "for him" or a prefix.
 - This does not break the rule that a root's vowels are never touched. That rule is about the root the verb is built on. A hollow root has no vowel of its own.
 - **It means the idea shared by every root with those two consonants.** *guk*, *gik* and *gāk* all become g-k. If the exact root matters, say it as a noun beside the verb.

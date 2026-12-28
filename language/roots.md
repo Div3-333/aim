@@ -5,7 +5,7 @@
 - Most basic roots are CVC. Longer ones are for special purposes.
 - Anyone can build a root on the spot, with nothing to memorise.
 - Each place in the root is a layer of being, from the body to bliss.
-- CVC roots can take prefixes, infixes and suffixes (see [sutras.md](sutras.md)).
+- Roots can take prefixes, infixes and suffixes (see [sutras.md](sutras.md)), and join with each other (see [compounds.md](compounds.md)).
 - **A root on its own is a noun** (28 December 2026). The pieces around it make it a verb (see [nouns.md](nouns.md)).
 - **Any consonant may shift across its row** (28 December 2026). The idea stays and the element changes, so one root is a whole family (see [shifts.md](shifts.md)).
 - Twelve sounds, and ă, are forbidden in a root, because they are kept for grammar. See "What a root may hold" below.
@@ -31,6 +31,15 @@ Ideas for how to read the places are in [claude-proposals/roots.md](claude-propo
 | C1, and the last consonant | 43 |
 | C2 of CVCVC | 42 (all but y) |
 | V1, V2 | 16 |
+
+**How many that is.** A family is all the forms made by shifting ([shifts.md](shifts.md)), and is one root in the dictionary. For counting families, the 43 consonants fall into 19 groups: six rows, seven holders and six hisses. Without y there are 18.
+
+| Shape | Forms | Families |
+|---|---|---|
+| CVC | 43 x 16 x 43 = **29,584** | 19 x 16 x 19 = **5,776** |
+| CVCVC | 43 x 16 x 42 x 16 x 43 = **19,880,448** | 19 x 16 x 18 x 16 x 19 = **1,663,488** |
+
+Nobody learns these. They are built when needed.
 
 ## Shifted sounds in a root
 A root may be built with a sound that is also a shifted form. It needs no ban, because **the meaning comes out the same either way:**

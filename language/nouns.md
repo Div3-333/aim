@@ -235,8 +235,10 @@ A form that ends in r or l is said with ă, and the consonant doubles after a lo
 |---|---|---|---|---|---|---|---|
 | heat, with the nasal of an ending | an ending joins | one | of, *over*: hotter | one more ending | an ending joins | many | for, masculine |
 
-## 9. Inside a verb
+## 9. Inside a verb, and on a compound
 **An extra person or a hollow root in a verb uses the same colours and flavours as a noun ending:** *kûntu̱ṅgr̥̂tr̥kŭṅkat*, I do her with heat; *kûntu̱ṅgr̥̄̂tr̥̄kŭṅkat*, I do her hotly. See [colour-and-flavour.md](colour-and-flavour.md), section 5.
+
+**A compound takes these endings as one root,** on its last root: *tapăgguṅkŭtâ*. The vowel between its roots uses the same colours and grades to say how they are tied ([compounds.md](compounds.md)).
 
 ## 10. Tested
 

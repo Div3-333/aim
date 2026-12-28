@@ -3,7 +3,7 @@
 Places in a root are named **C1 V1 C2 V2 C3**.
 
 ## The sounds kept for grammar (decided 27 December 2026)
-*These twelve sounds are forbidden in a root: ṁ, ḥ, ĭ, ŭ, h, ħ, v, and the deep row ʔ q γ ġ ʕ.*
+*These twelve sounds are forbidden in a root: ṁ, ḥ, ĭ, ŭ, h, ħ, v, and the deep row ʔ q γ ġ ʕ. So is ă, which has no meaning (below).*
 
 So wherever one is heard, it is grammar and not part of the idea. These have a job so far:
 
@@ -11,12 +11,12 @@ So wherever one is heard, it is grammar and not part of the idea. These have a j
 |---|---|
 | ṁ, in the shape of the next sound | a piece in front of the root: a prefix (sutra 3), or a front prefix, subject or object ([verbs.md](verbs.md)) |
 | ĭ, or the y it becomes | the edge of an infix (sutra 4); at the end of a noun, a call ([nouns.md](nouns.md)) |
-| h | an empty place: "no object" in a verb, "no person" in a participle; also the edge of an infix where two vowels would meet (sutra 4), and the a of a grade held apart ([verbs.md](verbs.md)) |
+| h | lack of person: "no object" in a verb, no one said in a form without a person; also the edge of an infix where two vowels would meet (sutra 4), and the a of a grade held apart ([verbs.md](verbs.md)) |
 | ħ | willing: let, may, should ([verbs.md](verbs.md), section 8). It is one of the front prefixes too |
 | q γ ġ ʔ ʕ | at the front, how the speaker stands: asks, knows, doubts, gives a reason, says no ([front-prefixes.md](front-prefixes.md)) |
 | ḥ after a vowel, in the shape of the next sound | at the front, a feeling ([front-prefixes.md](front-prefixes.md)) |
 | v | one more noun ending follows; never on a verb or a participle ([nouns.md](nouns.md), section 7) |
-| ŭ | the join before the person of a noun, and the vowel of a noun without case ([nouns.md](nouns.md)) |
+| ŭ | the join before the person of a noun, and the vowel of a noun without case ([nouns.md](nouns.md)); the join after a hollow root ([verbs.md](verbs.md), section 12) |
 
 **Every one of them now has a job** (28 December 2026). h took over from ʔ as the empty place, because ʔ sounded choppy. ḥ marked infixes in earlier forms of sutra 4.
 
@@ -115,7 +115,7 @@ The end of the word tells them apart: a root ends in a consonant, a suffix in a 
 ## Compounds (decided 28 December 2026)
 *Two whole roots side by side are always joined with ă, and the consonant after it is doubled. The last root leads.*
 
-tap + guk = **tapăgguk**. It is the only way to put one whole root before or after another. A case vowel in place of ă says how the two are tied: **tapl̥gguk**, *guk* in *tap*. The whole of it: [compounds.md](compounds.md).
+tap + guk = **tapăgguk**. It is the only way to put one whole root before or after another. A case vowel in place of ă says how the two are tied: **tapl̥gguk**, *guk* in *tap*. The grade of that vowel says whether the tie holds by nature, or how much of it there is. The whole of it: [compounds.md](compounds.md).
 
 ## Roots that end in a holder or a hiss (decided 27 December 2026)
 *They keep their sound and add n after it, before a suffix. The n becomes ṇ after r and ṣ, as in Sanskrit. s stays s.*
@@ -148,7 +148,7 @@ tap + guk = **tapăgguk**. It is the only way to put one whole root before or af
 
 | Way | Flavour |
 |---|---|
-| compound | the last root leads, the one before says which kind |
+| compound | the last root leads, the one before says which kind; the vowel between may say the tie |
 | prefix | the first sets the scene for the second |
 | suffix | the second says what the first is for |
 | infix | the inner root changes one layer of the outer one |

@@ -43,19 +43,19 @@
 
 Before another vowel, a long vowel joins as in Sanskrit (ā + i = e, ā + u = o). No glide is added. Known cost: e can come from a or ā with i or ī, and o from a or ā with u or ū, so the length is not heard after joining. Sutra 1 names short a, so ā + i + ṁ gives eṁ.
 
-**The alphabet (27 December 2026).** 72 sounds in one grid: the whole Sanskrit alphabet and 23 more. One of them, ă, only helps the voice, at the end of a word and between two roots. See [alphabet.md](alphabet.md).
+**The alphabet (27 December 2026).** 72 sounds in one grid: the whole Sanskrit alphabet and 23 more. One of them, ă, has no meaning: it closes a word, and joins two roots when their tie is not said. See [alphabet.md](alphabet.md).
 
 **Shifts (28 December 2026).** Any consonant of a root may move across its row: the idea stays and the element changes. All the forms are one root. Grammar is done by the vowels of the pieces around it. See [shifts.md](shifts.md).
 
 **Nouns (28 December 2026).** The root on its own is the noun. One ending gives number, gender and case. Its vowel, made longer, gives new nouns, adjectives and adverbs, then power, extent, enough, place, likeness and degree. The whole machine: see [nouns.md](nouns.md).
 
-**Verbs (28 December 2026).** Subject and object stand in front of the root. Their consonant shows person and number, their vowel tense and mood, and their pitch gender. See [verbs.md](verbs.md).
+**Verbs (28 December 2026).** Subject and object stand in front of the root. Their consonant shows person and number, their vowel the time, its grade the voice and the wanting or being able, and their pitch gender. An auxiliary is a second verb without a person, a word of its own. See [verbs.md](verbs.md).
 
 **Vowel pairs (28 December 2026).** Any two vowels and any two grades may be combined: 49 tenses and 36 stems, in verbs and in participles. See [vowel-pairs.md](vowel-pairs.md).
 
 **Roots (27 December 2026).** CVC, up to CVCVC. Each place is a layer of being, from body to bliss. See [roots.md](roots.md).
 
-**Compounds (28 December 2026).** Two whole roots join in one way, *tapăgguk*, and the last one leads. A case vowel between them says how they are tied. See [compounds.md](compounds.md).
+**Compounds (28 December 2026).** Two whole roots join in one way, *tapăgguk*, and the last one leads. A case vowel between them says how they are tied, and its grade says whether the tie holds by nature, or how much of it there is. See [compounds.md](compounds.md).
 
 **Colour and flavour (28 December 2026).** Every vowel in the grammar has a colour (which vowel) and a flavour (its grade). How several work together in a verb: see [colour-and-flavour.md](colour-and-flavour.md).
 
@@ -97,7 +97,7 @@ Read in Sanskrit Wikisource copies. Translations are ours.
 | aiṁ | Woodroffe, Hymns to the Goddess (note) | the *vagbhava*, the seed of speech, of Sarasvati | yes: a fitting name for a language |
 
 ### The nasal
-The word is right: *homorganic* means made in the same place as its neighbour. ṁ becomes ṅ before k, ñ before c, n before t and m before p. At the end of a word there is no neighbour, so it rests as m. It is written **ṁ** so that it is never confused with the plain sound m, which will have its own meaning.
+The word is right: *homorganic* means made in the same place as its neighbour. ṁ becomes ṅ before k, ñ before c, n before t and m before p. At the end of a word there is no neighbour, so it rests as m. It is written **ṁ** so that it is never confused with the plain sound m, which means the person.
 
 ## Working together
-One question at a time, on its own branch. The founder decides, and only decisions go on these pages. Open ideas go in the folder of whoever made them. Every earlier version, with the reason it changed, is in [history.md](history.md). The Grammar Atlas in the rest of this repository is the evidence: what real languages do.
+One question at a time. The founder decides, and only decisions go on these pages. Open ideas go in the folder of whoever made them. Every earlier version, with the reason it changed, is in [history.md](history.md). The Grammar Atlas in the rest of this repository is the evidence: what real languages do.

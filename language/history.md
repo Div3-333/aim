@@ -19,7 +19,7 @@ Shown with *tap* and *ata* in the root *guk*. "Clashes" are test words with two 
 | 9 | founder | guttappuk, gutapuḥk | gataʔuk, gunnatak | 30,534 of 1,822,458 | the founder: "getting too complicated". Each case had its own mark, and long roots and infixes needed more fixes | `1f964e6` |
 | 10 | founder | gĭtapyuk, guytapĭkŭ | gatok, gvatak, by sandhi (not spelled out) | 131,088 of 2,712,768 | the founder added ʔ for infixes that start with a vowel, so that vowels no longer melt together | `6991926` |
 | 11 | founder | gĭtapyuk, guytapĭkŭ | gataʔuk, guʔatak | 47,136 of 2,849,784 | a vowel-first infix had a mark at one end only, so *gataʔatak* had two readings | `e9a325f` |
-| **12** | **founder, with Claude's ĭ at the open end** | **gĭtapyuk, guytapĭkŭ** | **gyataʔuk, guʔataykŭ** | 480 of 2,896,440, none with an infix | **current** | see [sutras.md](sutras.md) |
+| **12** | **founder, with Claude's ĭ at the open end** | **gĭtapyuk, guytapĭkŭ** | **gyataʔuk, guʔataykŭ** | 480 of 2,896,440, none with an infix | **current** | see [sutras.md](sutras.md). Now **guytapĭkkă, gyatahuk, guhataykkă**: see "The ending" below |
 
 **The shapes, as the founder wrote them** (h is visarga, ? the glottal stop, n a nasal)
 
@@ -91,7 +91,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | ŭ only after a nasal (Claude) | the founder: always, on 28 December. One rule instead of a special case | `d97b7de` |
 | ŭ in every compound | the founder: ă, with the next consonant doubled, so that one rule covers joins and endings and ŭ is kept for grammar | `2b8b07f` |
 | ṁ is joining, with no closer meaning | the founder asked whether the joining nasal could have a case. Three ways were compared: one fixed meaning; five nasals for five cases (they are lost, as ṁ takes the row of the next sound); ṁ and ḥ as two joiners (2,778 of 2,352,918 words with two readings). The founder chose one fixed meaning: *what comes before reaches into what comes next* | `e60ea57` |
-| **current:** ă in every compound; ṁ has one meaning | | see [sutras.md](sutras.md) |
+| **current:** ă in a compound, or a case vowel that says the tie; ṁ has one meaning | | see [sutras.md](sutras.md) |
 
 ## Verbs
 

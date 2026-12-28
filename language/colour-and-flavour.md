@@ -19,6 +19,8 @@
 | **object** | when, seen from that moment | where the action lands |
 | **noun ending** | the case | a new word from the case; then fully, over, under, beyond |
 | **extra person** | the case | the same as on a noun (section 5) |
+| **pronoun** | the tie to X | a new word from the tie; then how much of it |
+| **link of a compound** | the tie to the first root | whether it holds by nature; then how much of it |
 | **front prefix** | the direction | the force, and to whom |
 
 ## 2. Subject or object? Both, and they say different things
@@ -99,7 +101,10 @@ This grid is not to be learned. Each cell is its row around its column, in the n
 ## 6. On a noun
 **Colour is the case. Flavour turns the case into a new noun, an adjective or an adverb, and then says fully, over, under or beyond.** After v, a noun takes one more ending and the machine starts again. The whole of it is in [nouns.md](nouns.md): cases in section 3, word classes in 4, the higher grades in 5, comparison and likeness in 6, and endings on endings in 7.
 
-## 7. Tested
+## 7. On a pronoun, and between two roots
+**There the colour is a tie, and the flavour measures it.** The seven ties read as the seven cases do. *Guna* makes the tie last: on a pronoun that is a new word, and in a compound a tie by nature. The higher grades say how much of it there is, on a scale that each colour has of its own: power, extent, enough or not, likeness and position are the same everywhere. r̥ and ŏ are manner and quality on nouns and pronouns, and share and kind in a compound. See [pronouns.md](pronouns.md), section 3, and [compounds.md](compounds.md), section 3.
+
+## 8. Tested
 | What | Words | With two readings |
 |---|---|---|
 | every colour and flavour on subject and object (the same, verbs) | 5,756,216 | 0 |

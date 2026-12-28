@@ -23,11 +23,11 @@ A long vowel is the same meaning, sustained.
 - In aiṁ and auṁ, sutra 1 goes straight to the sustained form.
 - This differs from Sanskrit, where e and o take two beats.
 - ŭ is the Tamil kutriyalugaram, and ĭ is its partner, the kutriyalikaram: a u and an i of half a beat.*
-- **ă is an a of half a beat (28 December 2026). It is only there to help the voice.** It closes every word that ends in a consonant, and joins two roots: *guk* is said **gukă**, and tap + guk is **tapăgguk**. See [sutras.md](sutras.md), "The half-beat ă". It carries no meaning, and is forbidden in a root.
-- ĭ and ŭ are kept for grammar, and are forbidden in a root: ĭ marks an infix and a call, ŭ joins a person on behind and marks a noun without case. ĕ and ŏ are allowed, as Dravidian roots have them.
+- **ă is an a of half a beat (28 December 2026). It has no meaning, and helps the voice.** It closes every word that ends in a consonant, and joins two roots when their tie is not said: *guk* is said **gukă**, and tap + guk is **tapăgguk**. See [sutras.md](sutras.md), "The half-beat ă". It is forbidden in a root.
+- ĭ and ŭ are kept for grammar, and are forbidden in a root: ĭ marks an infix and a call, ŭ joins a person on behind, follows a hollow root, and marks a noun without case. ĕ and ŏ are allowed, as Dravidian roots have them.
 
 ## Pitch (decided 28 December 2026)
-Aim has grammatical tone. The vowel of a person falls or is low: *dirgha svarita* â for masculine, *anudatta* a̱ for feminine, *svarita* à for neuter. Every other vowel is *udatta*, raised, and is not marked. Gender may be left out, but saying it is respectful and literary. See [verbs.md](verbs.md).
+Aim has grammatical tone. The vowel of a person falls or is low: *dirgha svarita* â for masculine, *anudatta* a̱ for feminine, *svarita* à for neuter. Every other vowel is *udatta*, raised, and is not marked. Gender may be left out in verbs, nouns and hollow roots, but saying it is respectful and literary. Describers, pronouns and extra persons always keep it. See [verbs.md](verbs.md).
 
 ## Stops, with ḥ and ṁ worked out for each row
 ḥ (*visarga*) is release. ṁ (*anusvara*) is joining: what comes before reaches into what comes next (28 December 2026; [sutras.md](sutras.md), sutra 3). Each takes the shape of the row that follows it, as in Sanskrit sandhi, so these are not extra letters.
@@ -56,7 +56,7 @@ The p row is a ladder and does not follow the elements.
 | h | **o** | **ār**, the one exception | **ir** |
 
 **The exception:** Sanskrit loses ḥ after ā before h as well. In Aim that gave 298 test words two readings: *āhāguṅka* could be *āḥ* + *hāguṅka*, or *āhāḥ* + *guṅka*. With r there are none. The gum row has no Sanskrit model, so it follows the same principle, the hiss of its own place.
- The x shape is *jihvamuliya* and the f shape is *upadhmaniya*.
+The x shape is *jihvamuliya* and the f shape is *upadhmaniya*.
 **Decided for now:** x and f are not letters of their own. They are heard only before k kh and p ph, and always mean release.
 
 **The added rows**

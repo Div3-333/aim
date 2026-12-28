@@ -18,6 +18,7 @@ This page is the whole system in order: sounds, then roots, then nouns, then ver
 |---|---|---|
 | **guk** | nothing | heat |
 | **guṅkŭtâ** | a person **behind** | one heat, as the doer: a noun in a sentence |
+| **tapăgguk** | another root in front of it | stone-heat: a compound |
 | **kûntu̱ṅguk** | two persons **in front** | I heat her: a verb |
 | **tàk** | no root: a person at my side | this: a pronoun |
 | **qaṅkûntu̱ṅguk** | the speaker in front of that | do I heat her? |
@@ -25,7 +26,7 @@ This page is the whole system in order: sounds, then roots, then nouns, then ver
 
 **The name** is the first word the system makes: **a**, the source, + **i**, the will to create, + **ṁ**, joining = **aiṁ**.
 
-**About the examples.** No real root has been chosen yet. *guk*, "heat", *kat*, "do", *rab*, "sun", and *lod*, "iron", are stand-ins, and so are *tap*, *kap*, *tapal*, *ata*, *sa-*, *-a* and *-ati* as added pieces. "I" and "you" have a gender in Aim, and the English leaves it out.
+**About the examples.** No real root has been chosen yet. *guk*, "heat", *kat*, "do", *rab*, "sun", *lod*, "iron", *tap*, "stone", and *gam*, "go", are stand-ins, and so are *kap*, *tapal*, *ata*, *sa-*, *-a* and *-ati* as added pieces. "I" and "you" have a gender in Aim, and the English leaves it out.
 
 ---
 
@@ -121,6 +122,8 @@ These rules hold everywhere in the language, and most are Sanskrit's.
 
 **A word that ends in a consonant is said with ă.** *guk* is said *gukă*. After a heavy syllable the consonant doubles: *gūk* is said *gūkkă*, and a breathed one doubles as *kkh*. Heavy means a long or joined vowel, a half-beat vowel, or a glide before the consonant. ă has no meaning, so it is mostly not written here.
 
+**Between two roots** ă doubles the consonant after it: *tapăgguk* (section 5).
+
 **r and l take ŭ before the next piece:** *kâr-* + ṁ = *kârŭṅ-*. At the end of a word they take ă.
 
 ## 3. The four choices
@@ -133,9 +136,11 @@ These rules hold everywhere in the language, and most are Sanskrit's.
 | **in general** | who, or what job | which way | how strongly, and for whom | gender |
 | **a person in a verb** | person and number | time | voice | gender |
 | **a person on a noun** | person and number | case | a new word; then fully, over, under, beyond | the same |
+| **a pronoun** | who or what it is; the last one, whose side it is on | the tie | a new word; then how much of the tie | gender |
+| **the link of a compound** | none | the tie | by nature; then how much of the tie | none |
 | **a front prefix** | what the speaker does | the direction | force and respect | none |
 
-This is the heart of Aim. Whoever knows the seven vowels and the grades below knows tense, case, voice, comparison and mood.
+This is the heart of Aim. Whoever knows the seven vowels and the grades below knows tense, case, voice, comparison, mood, pronouns and compounds.
 
 ### The seven colours: the vowels
 
@@ -148,6 +153,8 @@ This is the heart of Aim. Whoever knows the seven vowels and the grades below kn
 | **l̥** | stillness | done, and it stands | in, on, at | settled |
 | **ĕ** | a with i: the will at its source | would | from, than | only in the mind |
 | **ŏ** | a with u: growth | has been doing | of | going on and on |
+
+**On a pronoun and in a compound the colour is a tie,** and it reads as the case does: a by, u to, i for, r̥ with, l̥ in, ĕ from, ŏ of.
 
 ### The flavours: the grades
 **A grade is the same vowel made stronger.** First the vowel, short then long. Then the same with a in front, short or long.
@@ -176,6 +183,8 @@ This is the heart of Aim. Whoever knows the seven vowels and the grades below kn
 | **adhika**, long vowel | its mirror | **causative** | **reflexive**: oneself | to someone close | **under**: less hot, below |
 | **ati** | beyond | the next verb has a new subject | for someone else | to or from a god or a king | **beyond**: hottest, past |
 
+**On a pronoun and in a compound** the higher grades say how much of the tie there is. *Guna* makes a new word of a pronoun, and in a compound says that the tie holds by nature (sections 7 and 5).
+
 **Two grades at once.** Use the vowel twice, joined by a glide: y for a i ĕ, w for u ŏ, r for r̥, l for l̥. The first takes in the second: *kū̂wāu-*, I want to be ...ed.
 
 ---
@@ -184,6 +193,7 @@ This is the heart of Aim. Whoever knows the seven vowels and the grades below kn
 **A root is CVC, and can grow to CVCVC.** Anyone can build one on the spot. Most are CVC, and the long ones are for special purposes. A dictionary needs one entry for each: its meaning as a noun.
 
 - **The first and last consonant** can be any of 43 sounds. **The vowels** can be any of 16. **The middle consonant** of CVCVC can be any of 42: not y, which marks an infix.
+- **How many:** 43 x 16 x 43 = 29,584 roots of the short shape, and 19,880,448 of the long one. Counted as families (below), that is 5,776 and 1,663,488. Nobody learns them: they are built when needed.
 - **Root vowels never change.** *gik* and *gīk* are two roots.
 
 ### Any consonant can shift
@@ -255,12 +265,41 @@ More: [roots](language/roots.md), [shifts](language/shifts.md), [sets](language/
 | **infix** (sutra 4) | inside, with **ĭ** at each end | tap in guk = **gĭtapyuk** | one layer is changed from inside |
 
 - **A suffix always ends in a vowel, and a root in a consonant.** That tells the two nasals apart: *guṅkat* is *gu-* + kat, and *guṅkati* is guk + *-ati*. Both at once: *saṅguṅkati*.
-- **A whole root is never a prefix or a suffix.** Putting it in front or behind is compounding, and the order shows in the word: *tapăgguk* or *gukăttap*.
-- **In a compound the last root leads,** and the one before says which kind: *tapăgguk* is a *guk* of the *tap* kind, *gukăttap* a *tap* of the *guk* kind, as a houseboat is a boat and a boathouse is a house. Once joined it is treated as one root: endings go on the last root, and prefixes and persons in front of the whole. 
-- **The vowel between them may say the tie.** ă leaves it unsaid. A case vowel in its place says it: **tapagguk** done by *tap*, **tapugguk** done to it, **tapigguk** for it, **tapr̥gguk** with it, **tapl̥gguk** in it, **tapĕgguk** from it, **tapŏgguk** its own. 
-- **The grade of that vowel** says one of two things. *Guna*: the tie holds always, by nature (**tapŏgguk** its own for now, **tapogguk** its own for good). Higher: how much of the tie there is, fully, over, under or beyond. a measures power, u extent, i fit, r̥ share, l̥ position, ĕ likeness, ŏ kind: **taprāgguk**, with only a touch of it; **taplāgguk**, below it; **tapahĕgguk**, just like it. More, with the Proto-Indo-European types: [compounds](language/compounds.md).
 - **A root that ends in a nasal** takes one too: kan + a = *kanna*. Alone it is said *kană*.
 - **A root that ends in a holder or a hiss** takes n after it: *kalna, kasna, karṇa, kaṣṇa*. s stays s.
+
+### Compounds: a root with a root
+**root + link + root, with the next consonant doubled. The last root leads, and the one before says which kind.** *tap* is "stone" here: *tapăgguk* is heat of the stone kind, and *gukăttap* is stone of the heat kind, as a houseboat is a boat and a boathouse is a house.
+
+**The link says how the two are tied.** ă leaves it unsaid. A case vowel in its place says it. **Its colour is which tie. Its grade is one of two things:** *guna* says that the tie holds always, by nature, and the higher grades say how much of it there is.
+
+| Link | The last root is ... the first | Scale | *Guna*: by nature | Fully | Over | Under | Beyond |
+|---|---|---|---|---|---|---|---|
+| **a**, tapagguk | done **by** | **power** | does it of itself | with all its strength | overpowers all else | only helps | as nothing else could |
+| **u**, tapugguk | done **to** | **extent** | always done to it: a trade | the whole of it | overdone | half done | past saving |
+| **i**, tapigguk | **for** | **fit** | made for it alone | just enough | more than enough | not enough | far past any need |
+| **r̥**, tapr̥gguk | **with** | **share** | always goes with it | wholly by means of it | mostly | only a touch of it | the most there can be |
+| **l̥**, tapl̥gguk | **in** | **position** | lives in it | all through it | above it | below it | on its far side |
+| **ĕ**, tapĕgguk | **from** | **likeness** | born of it | just like it | more than it | less than it | beyond compare |
+| **ŏ**, tapŏgguk | belonging **to** | **kind** | its own, as a hand is | very much of its kind | more so | less so | most of all |
+
+- **The forms** are the usual grades: **tapogguk**, the stone's own heat; **taprāgguk**, heat with only a touch of stone; **taplāgguk**, heat below the stone; **tapahĕgguk**, heat just like stone. *ar, ār, al* and *āl* take ŭ: *taparŭgguk*.
+- **Once joined it is treated as one root.** Endings and suffixes go on the last root, once for the whole: **tapăgguṅkŭdû**, many stone-heats, done to. Prefixes, front prefixes and persons go in front of the whole: **kûntu̱ntapăgguk**, I stone-heat her.
+- **Three roots or more:** each says which kind of the next: **tapăggukăkkat**, a deed of the stone-heat kind, if *kat* is "deed".
+- **A whole root is never a prefix or a suffix.** Putting it in front or behind is always compounding. A compound is never hollow (section 8).
+
+**The Proto-Indo-European types come out of these rules:**
+
+| Type | In Aim | Example |
+|---|---|---|
+| **the first narrows the last** (*tatpurusha*) | any link | **tapl̥gguk**, heat in stone |
+| **the first describes the last** (*karmadharaya*) | ŏ, or ă | **gukŏttap**, hot stone |
+| **one who has it,** as in *redhead* (*bahuvrihi*) | *guna* of ŏ at the end | **gukăttampŭto**, having hot stones |
+| **a doer,** as in *cowherd* | the link u, and *guna* of a at the end | **tapugguṅkŭtā**, a stone-heater |
+| **again and again** (*amredita*) | the same root twice, with ĕ | **gukĕgguk**, heat after heat |
+| **two side by side** (*dvandva*) | not a compound: two words with **tr̥̀ṭ**, and | |
+
+More: [compounds](language/compounds.md).
 
 ### Infixes: changing one layer
 **An infix goes in right after the layer it changes.** It also changes the member of the set in that place: *takĭkapyat* is *takat* with seeing changed.
@@ -446,7 +485,8 @@ Beside a verb, ĕ is about the doer. For another part, say its case first and ad
 - **The other one, near and far:** with ṯ first, the side tells several others apart. **ṯâk** the other one by me, **ṯâc** by you, **ṯât** over there, **ṯâṯ** further still, **ṯâṭ** which other one, **ṯâp** any other.
 - **A plain pronoun is at its own side,** so its consonant comes twice: **kâk** I, **câc** you, **tât** he, **ṭâṭ** who, **pâp** someone.
 - **Beside a noun** it matches it: **tâk guṅkŭtâ**, this heat. **It asks with *qa-*:** **qantl̥̀ṭ**, where?
-- **Its pitch is always kept:** *tak* without it is a root.
+- **Its pitch is always kept:** *tak* without it is a root. So "I" and "you" as pronouns always show a gender.
+- **r and l take ŭ** before the last consonant: *tàl* + ṭ = **tàlŭṭ**.
 
 26 pieces that were known already give 18,144 forms, each with one meaning. A program with no list of words builds and reads them all.
 
@@ -455,7 +495,7 @@ More: [nouns](language/nouns.md), [the pronoun machine](language/pronouns.md), [
 ---
 
 ## 8. The verb
-**(front prefixes) - subject - object - (extra persons) - (prefix) - root, with any infix - (suffix)**
+**(front prefixes) - subject - object - (extra persons) - (prefix) - root or compound, with any infix - (suffix)**
 
 **Only the subject, the object and the root must be there.** Every piece in front of the root is joined with ṁ, except a feeling, which has ḥ. The root itself never changes.
 
@@ -530,7 +570,7 @@ For an "if" that is not real, both verbs take ĕ: *if he would come, I would see
 - **A hollow root** lets a thing itself stand as a person. Take a CVC root without its vowel, such as g-k, and put the person in the middle, with the vowel of its place on both sides: **g + a + t + a + k**. It joins with ŭ alone: **gâtakŭnta̱ṅkat**, the heat did her.
   - **The middle consonant** is any person of section 6: *gatak* one, *gathak* two, *gadak* many, *gadhak* all. **The pitch,** on the first vowel, is gender. It may be left out, as on verbs and nouns, but saying it is preferred.
   - **The vowel** has the colour and flavour of its place: **gā̂tākŭnta̱ṅkat**, the heat wanted to do her; as an extra person, **kûntu̱ṅgr̥̄̂tr̥̄kŭṅkat**, I do her hotly.
-  - It means the idea shared by every root with those two consonants. A CVCVC root is never hollow.
+  - It means the idea shared by every root with those two consonants. A CVCVC root or a compound is never hollow.
 
 More: [verbs](language/verbs.md), [vowel pairs](language/vowel-pairs.md), [colour and flavour](language/colour-and-flavour.md).
 
@@ -613,7 +653,7 @@ The grade works as everywhere, here with *qa-*, is it so?
 - **ʕaṁγuntûntu̱ṅguk**, I am not told that he heats her
 - Before a feeling, ṁ is m: **qamastûntu̱ṅguk**, is it that "how he heats her!"?
 
-**They stand before nouns and leaning forms too:** **qaṅguṅkŭṭâ**, which heat? **ʔaṁhaguṅka**, because of having heated. *ʕa-* there denies only that word, and its row and column say what is denied: **ʕampâp** no one, **ʕampàp** nothing (p, any); **ʕantât** not one of them (t); **ʕandhât** not all of them (dh). On a noun: **ʕaṅguṅkŭpâ** no heat, **ʕaṅguṅkŭtâ** not one heat.
+**They stand before nouns and leaning forms too:** **qaṅguṅkŭṭâ**, which heat? **ʔaṁhaguṅka**, because of having heated. *ʕa-* there denies only that word, and its row and column say what is denied: **ʕampâp** no one, **ʕampàp** nothing (p, any); **ʕantât** not one of them (t); **ʕandhât** not all of them (dh); over b, not just anyone: **ʕambûntu̱ṅguk**, not just anyone heats her. **ʕantl̥̀p** is nowhere. On a noun: **ʕaṅguṅkŭpâ** no heat, **ʕaṅguṅkŭtâ** not one heat.
 
 **Where *ʕa-* stands is where the stress falls.** On the verb it denies what happens: **ʕantûntu̱ṅguk**, he does not heat her. On a pronoun beside the verb it denies the person: **ʕantât tûntu̱ṅguk**, it is not he who heats her. On both, the two cancel: **ʕantât ʕantûntu̱ṅguk**, he *does* heat her. That is kept for wordplay in poetry.
 
@@ -674,7 +714,8 @@ A describer goes with the doer, unless it is passive. It belongs to the higher r
 | **ĭ** at the end of a word | a call |
 | **v** | the word so far is a noun, adjective or adverb, and one more ending follows |
 | **h** in a person's place | lack of person. Inside a vowel, it only keeps the two halves apart |
-| **ă** | nothing: it helps the voice |
+| **ă** at the end | nothing: it helps the voice |
+| **a vowel and then a doubled consonant**, inside a word | a second root starts there: a compound. ă leaves the tie unsaid, a case vowel says it |
 
 ### Every affix, by its place
 **The grammar pieces are all settled. The pieces that make new words are not chosen yet:** any root can be an infix, but prefixes and suffixes are short pieces of their own. They come with the roots.
@@ -686,6 +727,7 @@ A describer goes with the doer, unless it is passive. It belongs to the higher r
 | | extra persons, hollow roots | the same persons with a case vowel; any CVC root, with a person in place of its vowel | 8 |
 | | prefix that makes a word | + ṁ: **none chosen** | 5 |
 | **inside the root** | infix | four slots, marked with ĭ, y or h: **none chosen** | 5 |
+| **between two roots** | the link of a compound | ă, or 7 vowels x 6 grade forms = 42 ties | 5 |
 | **behind the root** | noun ending | ŭ + person: 7 cases x 6 grade forms; ŭ for no case; ĭ for a call | 7 |
 | | a further ending | v + ŭ + person, as often as needed | 7 |
 | | last vowel of a leaning form | the object's vowel, 7 x 6 grade forms | 10 |
@@ -711,11 +753,13 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **adjective; adverb** | ŏ; r̥ on a noun, from *guna* up | 7 |
 | **agent noun**, a heater | *guna* of a on a noun | 7 |
 | **all, everyone** | the fourth column: gh jh dh ḍh bh ḏh | 6 |
+| **always true** (gnomic) | l̥, u | 8 |
 | **and; or; even; only** | **tr̥̀ṭ**; **phŏ̀ṭ**, **bŏ̀ṭ**; **tàut**; **ʕantā̀ut** | 7 |
 | **aorist** | r̥, r̥ | 8 |
 | **applicative, for someone** | *ati* on the object | 8 |
 | **auxiliary verb** | a second verb without a person, beside the main one | 8, 10 |
 | **because; so that; and so** | ʔa-; ʔi-; ʔu-; between two clauses, a pronoun in ĕ or i | 9, 7 |
+| **begins to; about to** (inceptive; prospective) | r̥, u; u, i | 8 |
 | **benedictive, blessing** | ħŏ- | 9 |
 | **case on a case** | v + ŭ + person | 7 |
 | **causative** | *adhika*, long vowel, on the subject | 8 |
@@ -723,9 +767,10 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **comparing actions**: more, less than he does | *adhika* of ĕ | 7 |
 | **completive, wholly** | *vriddhi* on the object | 8 |
 | **compound** | root + ă + root, the last leads; a case vowel for ă says the tie, its grade how much or how lasting | 5 |
-| **compound, possessive** (redhead) | the compound with *guna* of ŏ at its end | 5, 7 |
-| **conditional, would** | ĕ, ĕ | 8 |
+| **compound types**: *tatpurusha, karmadharaya, bahuvrihi, amredita, dvandva* | a link; the link ŏ; *guna* of ŏ at the end; one root twice with ĕ; two words with *and* | 5 |
+| **conditional: would; would have** | ĕ, ĕ; ĕ, l̥ | 8 |
 | **conjunctions: when, before, while, after, therefore, although** | a pronoun for the clause, ending in ṭ (it follows) or t (it was said) | 7 |
+| **continuous: is, was, will be, has been doing** | u, u; a, u; i, u; ŏ, ŏ | 8 |
 | **converb, absolutive (having done, while doing)** | h in the person's place | 10 |
 | **dative** | the case of i | 7 |
 | **demonstrative: this, that** | a pronoun that ends in k, c or t | 7 |
@@ -736,7 +781,8 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **equative**, as ... as; **simile** | *vriddhi* of ĕ | 7 |
 | **evidential: saw, expect, am told** | γa-; γi-; γu- | 9 |
 | **exclamative** | aḥ-; r̥ḥ- | 9 |
-| **future; future perfect** | i, i; i, l̥ | 8 |
+| **future; future perfect; on a set day** (*luṭ*) | i, i; i, l̥; i, r̥ | 8 |
+| **gender** | the pitch of the person | 6 |
 | **genitive** | the case of ŏ | 7 |
 | **gerundive**, -able | passive on the subject, *guna* on the object | 8 |
 | **habitual** | ŏ, r̥ | 8 |
@@ -745,6 +791,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **if, it may happen; in case** | ġa-; ġi- | 9 |
 | **if, not real** | ĕ in both verbs | 8 |
 | **imperative** | ħi- | 9 |
+| **inalienable: its own part** | *guna* of ŏ as the link of a compound | 5 |
 | **incorporation, a noun inside the verb** | a hollow root | 8 |
 | **indefinite: some, any, every** | the p row: p, b, bh | 6 |
 | **injunctive** | ħr̥- | 9 |
@@ -754,16 +801,17 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **locative** | the case of l̥ | 7 |
 | **middle** | *adhika*, long a, on the object | 8 |
 | **mirative, sudden discovery** | γr̥- | 9 |
-| **negative: not, not yet, never, no longer** | ʕa-; ʕu-; ʕl̥-; ʕŏ- | 9 |
 | **negation, stressed; double** | ʕa- on the pronoun beside the verb; on both, which makes yes | 9 |
+| **negative: not, not yet, never, no longer** | ʕa-; ʕu-; ʕl̥-; ʕŏ- | 9 |
 | **no one, nothing; not one; not all** | ʕa- over p; over t; over the fourth column. On the verb, or on a noun or pronoun | 6, 9 |
 | **nominative** | the case of a | 7 |
+| **number: one, two, many, all** | the column of the person | 6 |
 | **obligation, should** | ħl̥- | 9 |
 | **obviative, the other one** | the gum row, ṯ; further ones by the last consonant of a pronoun | 6, 7 |
 | **optative, if only** | ħĕ- | 9 |
 | **participle** | person + root + vowel | 10 |
 | **passive** | *adhika*, long a, on the subject; h or the doer in the object's place | 8 |
-| **past; past perfect** | a, a; a, l̥ | 8 |
+| **past; past perfect; was going to** | a, a; a, l̥; a, i | 8 |
 | **perfect** | l̥, l̥ | 8 |
 | **perlative, through; past, beyond** | *vriddhi*; *ati*, on l̥ | 7 |
 | **permissive, may** | ħu- | 9 |
@@ -776,6 +824,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **reciprocal, each other** | the reflexive with a real person | 8 |
 | **reflexive** | *adhika*, long vowel, on the object | 8 |
 | **relative, who, which** | the ṭ row | 6 |
+| **request; refusal** | qi-; ʕi- | 9 |
 | **someone else, who else** | a pronoun that ends in ṯ | 7 |
 | **subjunctive, shall** | ħa- | 9 |
 | **superessive, subessive**, above, below | *adhika* of l̥, two forms | 7 |
@@ -797,10 +846,11 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **prefixes, suffixes and infixes that make words** | how they join | which ones: they come with the roots |
 | **compounds** | one way to join any two roots; the last one leads; the vowel between says the tie | none |
 
-- **Free for new work:** copying a syllable, doubling a root's last consonant, and the nasals in a person's place.
-- **Tested by computer,** with small sets of sounds: words built by these rules do not have two readings. **Not tested yet:** people's ears.
+- **Free for new work:** copying a syllable, doubling a root's last consonant, the nasals in a person's place, and a shift of the last consonant of a pronoun.
+- **Waiting for roots:** number words, and so compounds such as *three-footed*.
+- **Tested by computer,** with small sets of sounds: words built by these rules do not have two readings. **Not tested yet:** an infix inside one root of a compound, and people's ears.
 
-More: [all language pages](language/README.md) · [every change and why](language/history.md) · [ideas not accepted yet](language/claude-proposals/README.md)
+More: [all language pages](language/README.md) · [how other languages build a verb](language/verb-templates.md) · [sounds that Sanskrit lacks](language/sounds-beyond-sanskrit.md) · [every change and why](language/history.md) · [ideas not accepted yet](language/claude-proposals/README.md)
 
 ## The evidence base
 The rest of this repository is the research behind Aim.
@@ -868,3 +918,5 @@ Create an empty remote repository when ready. Connect it using your host’s ins
 The source databases use different questions, samples and units. Totals cannot be added into a number of universal operations. A broad language label does not establish usage in a particular period. Consult [the data guide](docs/DATA.md) before making comparisons.
 
 Included datasets retain their upstream terms. [Credits and licences](data/CREDITS.md) apply to those materials. No general licence has been chosen for the original code and editorial writing. Choose one before inviting public reuse.
+
+**The rest of this repository** is the Grammar Atlas: the evidence of what real languages do, which Aim draws on. See [its charter](docs/PROJECT.md) and [its data](docs/DATA.md).

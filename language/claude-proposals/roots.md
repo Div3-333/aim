@@ -46,19 +46,12 @@ Moved to [sets.md](sets.md). The founder decided on 28 December 2026 that the ro
 So bliss and turiya are not the same thing there. In the table of states turiya sits at V2 and "beyond the fourth" at C3. The layers are a different set and keep bliss at C3.
 
 ## How many roots
-Any of 43 consonants can come first: all but the deep row, h, ħ and v, which are kept for grammar. 19 can come last: six rows of stops, seven holders and six hisses. Time and grammar are not counted, as they are forms of one root.
-
-| Shape | Roots |
-|---|---|
-| CVC | 43 x 19 = **817** |
-| CVCVC | 43 x 42 x 3 x 19 = **102,942** (y cannot be C2) |
-
-Nobody learns these. They learn the sounds and the five places.
+Counted in [roots.md](../roots.md). An earlier count here (817 and 102,942) came from before the first consonant could shift, and had only one vowel or three.
 
 ## Two examples
 For illustration only. No root is decided.
 
-**CVC: g + k.** Heat (C1), taken as a thing (C2). With u for now: *gukŭ*, it is hot.
+**CVC: g + k.** Heat (C1), taken as a thing (C2). *(An older line made it "it is hot" with ŭ. A root alone is a noun now, so guk is only "heat".)*
 
 *(h has been kept out of roots since 28 December 2026, so this example is no longer a possible root. It stays to show how five places are read.)*
 

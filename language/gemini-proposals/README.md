@@ -19,3 +19,5 @@ These earlier notes are retired because `d9f7b58` already handled them:
 
 ---
 *Added when filing, not by Gemini.* The first set, written against `7cc7709`, is kept here: [ablaut and Semitic shifts](ablaut-and-semitic.md), [sutra 4 by ear](sutra-4-ear.md), [the deep row](deep-row.md). The first version of this page is in the git history.
+
+**What became of the three (28 December 2026, added when filing).** The deep row now holds one family of front prefixes ([front-prefixes.md](../front-prefixes.md)). The other one and the indefinites each have a row of their own, away from k, c and t ([verbs.md](../verbs.md), section 2). *Ati* has h in the middle ([verbs.md](../verbs.md), section 5).
