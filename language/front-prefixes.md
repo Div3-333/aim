@@ -63,7 +63,7 @@ These are the grades of ħ, said once for all seven. They also match the adjecti
 - Only a short a makes o, as in Sanskrit. A long one keeps r: *ārgûntu̱ṅguk*. The other vowels and grades take r too: *urgûntu̱ṅguk*.
 - **A feeling is said once in a word.** Twice, *āḥ* + *āḥ* before a voiced sound would sound like the *ati* of r̥, *ārār-*.
 - After another prefix, ṁ before the vowel is m: *qamastûntu̱ṅguk*, is it that "how he heats her!"?
-- Before q, ʔ and ħ the shape is ħ, the unvoiced sound of the deep row (Claude's reading; the alphabet had left it open).
+- Before q, ʔ and ħ the shape is ħ, the unvoiced sound of the deep row (proposed by Claude and accepted; the alphabet had left it open).
 
 ## What comes out
 **This grid is not to be learned.** Every cell is the row's job with the column's flavour. The words in it are only the nearest English.
@@ -78,7 +78,7 @@ These are the grades of ħ, said once for all seven. They also match the adjecti
 | **ʕ** denies | not | will not | not yet | not once | never | only seemingly not | no longer |
 | **ḥ** feels | how ...! | I look to it with feeling | it moves me more and more | oh! | I am at peace with it | ah, to think of it | it moves me still |
 
-The cells of ħ, and the a, i and u of q, γ, ġ and ʔ, were accepted before the machine. None of them had to change: the flavours reproduce them. The row of ḥ is Claude's reading of the founder's yes.
+The cells of ħ, and the a, i and u of q, γ, ġ and ʔ, were accepted before the machine. None of them had to change: the flavours reproduce them. The row of ḥ was Claude's reading, and the founder accepted it the same day.
 
 **The weakest cells,** where the flavour gives a meaning but English has no close word: *ġr̥, ʔr̥, ʕĕ*, and most of ḥ. "No longer" for *ʕŏ* is "the not goes on".
 

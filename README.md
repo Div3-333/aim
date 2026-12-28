@@ -45,7 +45,7 @@ The p row is a ladder and does not follow the elements.
 
 - The gum row, the partners and ĕ ŏ have no meaning of their own in a root yet.
 - **Energies:** a is masculine, i is feminine, u is dissolution.
-- **ṁ takes the shape of the next sound:** ṅ before k, ñ before c, ṇ before ṭ, ṉ before the gum row, n before t, m before p. Before anything else it stays ṁ.
+- **ṁ takes the shape of the next sound:** ṅ before k, ñ before c, ṇ before ṭ, ṉ before the gum row, n before t, m before p. Before a vowel it is m. Before anything else, h and the deep row too, it stays ṁ.
 - **ḥ too:** *x* before k kh, ś before c ch, ṣ before ṭ ṭh, s before t th, *f* before p ph. Before q ʔ ħ it is ħ. Before a voiced sound (h too) it is r, and aḥ is o. *kṣ*, power, is a joined pair, not a letter.
 - **Vowels join as in Sanskrit:** a + i = e, a + u = o, a + e = ai, a + o = au, and a vowel that meets itself is long. A long ā joins as a does.
 - **Sutra 1:** a + i + ṁ or a + u + ṁ, all at once as a whole word, is **aiṁ** or **auṁ**. If e or o was made first, it is *eṁ* or *oṁ*.
@@ -77,27 +77,29 @@ The meanings come from the Paratrimshika and the Tantraloka. Which passage says 
 </details>
 
 ### 2. The seven vowels
-| | Means | In a verb: **time** | On a noun: **case** | After ħ: **willing** |
-|---|---|---|---|---|
-| **a** | source | past | the doer | *ħa*, shall |
-| **i** | will | future | for, to | *ħi*, do! let |
-| **u** | unfolding | present | what it is done to | *ħu*, may |
-| **r̥** | a flash | once, at a stroke | with, by | *ħr̥*, now! |
-| **l̥** | stillness | has done | in, on, at | *ħl̥*, should |
-| **ĕ** | a + i | would | from | *ħĕ*, if only |
-| **ŏ** | a + u | has been doing | of | *ħŏ*, may you prosper |
+| | Means | In a verb: **time** | On a noun: **case** | In a front prefix: **which way** | With ħ, willing |
+|---|---|---|---|---|---|
+| **a** | source | past | the doer | from what is there | *ħa*, shall |
+| **i** | will | future | for, to | ahead | *ħi*, do! let |
+| **u** | unfolding | present | what it is done to | open | *ħu*, may |
+| **r̥** | a flash | once, at a stroke | with, by | all at once | *ħr̥*, now! |
+| **l̥** | stillness | has done | in, on, at | settled | *ħl̥*, should |
+| **ĕ** | a + i | would | from | only in the mind | *ħĕ*, if only |
+| **ŏ** | a + u | has been doing | of | going on | *ħŏ*, may you prosper |
+
+The front prefixes are in section 5.
 
 On a noun, **ŭ** means no case, and **ĭ** is a call.
 
 ### 3. The five grades: the same vowel, made stronger
-| Grade | From i | Subject | Object | After ħ | Adjective, adverb |
+| Grade | From i | Subject | Object | Front prefix | Adjective, adverb |
 |---|---|---|---|---|---|
 | **shunya** | i | plain | plain | plain | (case only) |
-| **guna** | ī | **wants to** | **can** | please | hot, hotly |
-| **vriddhi** | ai | strongly | wholly | must | very hot |
-| **adhika**, long a | āi | **passive** | **middle**, for oneself | to someone above | hotter |
+| **guna** | ī | **wants to** | **can** | softly: please | hot, hotly |
+| **vriddhi** | ai | strongly | wholly | with force: must | very hot |
+| **adhika**, long a | āi | **passive** | **middle**, for oneself | to someone honoured | hotter |
 | **adhika**, long vowel | aī | **causative** | **reflexive**, oneself | to someone close | less hot |
-| **ati** | āhī | next verb has a new subject | for someone else | a prayer | hottest |
+| **ati** | āhī | next verb has a new subject | for someone else | to or from a god or a king | hottest |
 
 **The subject's grade says who drives the action. The object's says where it lands.** Mix them freely: 6 x 6 = 36 stems.
 
@@ -117,7 +119,7 @@ One line builds them all: the vowel, short or long; then the same with a in fron
 | **l̥** | l̥ | l̥̄ | al | āl | lā | ālā |
 
 - **h** holds two vowels apart where they would melt, and is in every *ati* but those of r̥ and l̥.
-- *ar, ār, al, āl* take ŭ before ṁ: *kârŭṅguk*.
+- *ar, ār, al, āl* take ŭ before ṁ, before ḥ and before a root: *kârŭṅguk*, *qarŭntûntu̱ṅguk*.
 - **Two grades at once:** use the vowel twice, joined by a glide (y for a i ĕ, v for u ŏ, r for r̥, l for l̥). *kū̂vāu-*, I want to be ...ed. The first takes in the second: *wants* (*to be heated*).
 - The pitch is written once, on the first vowel.
 - The names are Aim's own. In Sanskrit, *guna* turns i into e; here it makes i long.
@@ -134,15 +136,21 @@ One line builds them all: the vowel, short or long; then the same with a in fron
 | **someone, any** | p | ph | b | **bh**, someone else |
 | **no one** | h | | | |
 
-**The other one** is the second of two people in the story: *tûndhûṅguk*, he heats the other one. **Its pitch is its number,** as its consonant cannot say it: *dhû* one, *dhu̱* two, *dhù* many. **Who** links two sentences, and asks with *qa-* in front. **Any** is "someone" after not, if or a question.
+**The row says the person. The column says the number.**
 
-**Pitch is gender,** except for "the other": â masculine (long fall), a̱ feminine (low), à neuter (fall). Everything without gender is raised, and not marked.
+- **The other one** is the second of two people in the story: *tûndhûṅguk*, he heats the other one; *dhûntûṅguk*, the other one heats him. *gh* is the other of us, *jh* the other of you.
+- **Its pitch is its number,** as its consonant cannot say it: *tûndhûṅguk*, one; *tûndhu̱ṅguk*, two; *tûndhùṅguk*, many. Its gender is on its noun.
+- **Who** links two sentences: *ṭûntu̱ṅguk*, who heats her. With *qa-* in front it asks: *qaṇṭûntu̱ṅguk*, who heats her?
+- **Someone** is "any" after not, if or a question. Neuter pitch makes it "something": *tûmpùṅguk*, he heats something. With not it is "no one": *ʕampûntu̱ṅguk*, no one heats her.
+- **h is no one at all:** the empty place.
+
+**The pitch says what the consonant has not said.** In the first three columns that is **gender**: â masculine (long fall), a̱ feminine (low), à neuter (fall). In the fourth it is number. Everything else is raised, and not marked.
 
 <details>
 <summary><b>When pitch is needed, and respect</b></summary>
 
 - The pitches are the Veda's: *dirgha svarita* â, *anudatta* a̱, *svarita* à, and *udatta*, raised and unmarked. The long fall is a kind of fall. It does not make the vowel longer.
-- Pitch may be left out in ordinary verbs and nouns: *kuntuṅguk*, I heat him, her or it. Using it is much preferred.
+- Pitch may be left out in ordinary verbs and nouns: *kuntuṅguk*, I heat him, her or it; *tûndhuṅguk*, he heats the other, or others. Using it is much preferred.
 - **It is required** on describers, extra persons and hollow roots.
 - **Respect has three signs.** Pitch honours everyone, the listener too. "Many" for one person honours the one talked about: *kûndûṅguk*, I heat him (honoured). The favour of a king or a god is *ʔāhā-* in front.
 
@@ -174,15 +182,28 @@ The subject and object are always there (ħ- can take the subject's place). What
 | *adhika*, long vowel | to someone close | **qahā**, is it so, dear? |
 | *ati* | to or from a god or a king | **qāhā**, asked of a god |
 
+| Example | Built from | Meaning |
+|---|---|---|
+| **ql̥ntûntu̱ṅguk** | asks + settled | he heats her, doesn't he? |
+| **qahantûntu̱ṅguk** | asks + from what is there + with force | does he *really* heat her? |
+| **ʕuntûntu̱ṅguk** | denies + open | he does not heat her yet |
+| **ġĕntûntu̱ṅguk** | doubts + in the mind | as if he heats her |
+| **ʔāhāntûntu̱ṅguk** | reason + from what is there + beyond | because, by the grace of a god or a king, he heats her |
+
 7 x 7 x 6 = 294 prefixes from 20 things. They may be stacked, and **the first takes in the rest:** *γuṁʕantûntu̱ṅguk*, I am told that he does not heat her. More in [front prefixes](language/front-prefixes.md).
 
-**A word that opens with a vowel is a feeling,** and nothing else begins so but *aiṁ* and *auṁ*: *astûntu̱ṅguk* (aḥ + tû), how he heats her!; *axkûntu̱ṅguk* (aḥ + kû), how I heat her!; *ogûntu̱ṅguk* (aḥ + gû), how we heat her! A feeling is said once in a word.
+**A word that opens with a vowel is a feeling,** and nothing else begins so but *aiṁ* and *auṁ*: *astûntu̱ṅguk* (aḥ + tû), how he heats her!; *axkûntu̱ṅguk* (aḥ + kû), how I heat her!; *ogûntu̱ṅguk* (aḥ + gû), how we heat her! A feeling is said once in a word. It says which way the feeling points, not whether it is glad or sad.
 
 <details>
 <summary><b>Finer rules for the verb</b></summary>
 
 - **Every piece in front of the root is joined with ṁ,** but for the feeling, which ends in ḥ.
-- **Name each person once** before using the fourth column: t on the first noun, dh on the other. A third needs a noun.
+- **The shapes of ḥ after a and i:** before k, *ax ix*; before c, *aś iś*; before ṭ, *aṣ iṣ*; before t, *as is*; before p, *af if*; before q ʔ ħ, *aħ iħ*; before a voiced sound or h, *o ir*. Only a short a makes o: *ārgûntu̱ṅguk*, *urgûntu̱ṅguk*.
+- **After another prefix** the ṁ before a feeling is m: *qamastûntu̱ṅguk*.
+- **ħ stands in the subject's place,** with the one who should act after it. The other six stand before the whole verb.
+- **Front prefixes stand before nouns and forms without a person too:** *qaṅguṅkŭṭâ*, which heat?; *ʔaṁhaguṅka*, because of having heated.
+- **Order is meaning:** *ʕaṁγuntûntu̱ṅguk*, I am not told that he heats her; *γuṁʕantûntu̱ṅguk*, I am told that he does not.
+- **Name each person once** before using the fourth column: t on the first noun, dh on the other (*guṅkŭtâ, guṅkŭdhû*). A third needs a noun. *Ati* on the subject warns that the subject is about to change, and dh says to whom.
 - **A passive moves the object up** into the subject's place, and h fills the place it left.
 - **One auxiliary at a time.** It is a root.
 - When *ati* sends the action to someone else, the noun for that person takes the case of i, "for".
@@ -201,8 +222,11 @@ The subject and object are always there (ħ- can take the subject's place). What
 | **not; not yet; never** | ʕa-; ʕu-; ʕl̥- in front | **ʕaṅkûntu̱ṅguk**, I do not heat her; **ʕuṅkûntu̱ṅguk**; **ʕl̥ṅkûntu̱ṅguk** |
 | **who; whom** | the ṭ row | **ṭûntu̱ṅguk**, who heats her; **kûṇṭûṅguk**, whom I heat |
 | **someone, something** | the p row | **pûntu̱ṅguk**, someone heats her; **tûmpùṅguk**, he heats something |
+| **the other one; the others** | the fourth column; its pitch is number | **tûndhûṅguk**, he heats the other one; **tûndhùṅguk**, he heats the others |
 | **a question** | qa- in front | **qaṅkûntu̱ṅguk**, do I heat her? **qaṇṭûntu̱ṅguk**, who heats her? |
-| **if; maybe; because** | ġa-; ġu-; ʔa- in front | **ġantûntu̱ṅguk**, if he heats her |
+| **if; maybe; because** | ġa-; ġu-; ʔa- in front | **ġantûntu̱ṅguk**, if he heats her; **ġuntûntu̱ṅguk**; **ʔantûntu̱ṅguk** |
+| **I am told; I saw it** | γu-; γa- in front | **γuntûntu̱ṅguk**, he heats her, I am told; **γantûntu̱ṅguk** |
+| **how ...!; oh!** | aḥ-; r̥ḥ- in front | **astûntu̱ṅguk**, how he heats her!; **r̥stûntu̱ṅguk** |
 | **let, may, should** | ħ + who should act + root | **ħintûṅguk**, let him heat |
 | **he who did** | person + root + vowel | **tâguṅka**, he who heated |
 | **having done** | the same, with h for "no person" | **haguṅka**, having heated |
@@ -238,7 +262,7 @@ For an "if" that is not real, both verbs take ĕ.
 <summary><b>Willing (ħ)</b></summary>
 
 - **Anyone may stand after ħ:** *ħiñcu̱ṅguk*, heat!; *ħiṅgûṅguk*, let us heat.
-- What it is done to comes next, with u: *ħiñcu̱ntùṅguk*, heat it! For "do not", put ʕa- in front.
+- What it is done to comes next, with u: *ħiñcu̱ntùṅguk*, heat it! For "do not", put ʕa- in front: *ʕaṁħiñcu̱ṅguk*, do not heat!
 - **The person keeps its own time and voice:** *ħl̥ntâṅguk*, he should have heated; *ħŏntā̂uṅguk*, may he be heated.
 - Its grade is force (please, must), respect (up, down) or prayer, on any of the seven: *ħŏ*, may you prosper; *ħāho*, the same as a prayer.
 - **Three kinds of wanting:** he wants to, *guna* on the subject; if only he would, *ħĕ*; let him, *ħi*.
@@ -259,7 +283,8 @@ For an "if" that is not real, both verbs take ĕ.
 <summary><b>Nouns</b></summary>
 
 - One ending says number (consonant), gender (pitch) and case (vowel).
-- "I" and "you" work too: *guṅkŭkâ*, I, the heat.
+- **All five person rows work:** *guṅkŭkâ*, I, the heat; *guṅkŭṭâ*, which heat; *guṅkŭpâ*, some heat, any heat.
+- **The other one shows number by pitch here too:** *guṅkŭdhâ*, the other heat; *guṅkŭdha̱*, the other two; *guṅkŭdhà*, the others. *guṅkŭbhâ*, some other heat.
 - An adjective can agree in number: *guṅkŭdo*, hot, of many. Pitch is optional, as in any noun.
 - "Than" is the case of ĕ, "from".
 - The grades of the other five case vowels are free.
@@ -284,7 +309,7 @@ For an "if" that is not real, both verbs take ĕ.
 | **suffix** | a nasal before the last consonant, then a suffix | guk + a = **guṅka** | says what it is for |
 | **infix** | goes in right after the layer it changes | tap in guk = **gĭtapyuk** | changes one layer from inside |
 
-A whole root can do any of these four jobs. "What it adds" is about whole roots.
+A whole root can do any of these four jobs. "What it adds" is about whole roots. A prefix here stands next to the root and changes the idea. A **front prefix** (section 5) stands before the whole verb and says how the speaker stands.
 
 <details>
 <summary><b>Finer rules for joining</b></summary>
@@ -377,11 +402,15 @@ The fifth is for deep compression: a whole teaching in a few words.
 | **ă** | nothing: it helps the voice, at the end of a word and between two roots |
 | **h** | no one here: no object, or no person; also two vowels kept apart |
 | **ħ** | willing: let, may, should |
-| **ʕ** | not |
-| **q γ ġ ʔ ḥ** | the speaker asks, knows, doubts, gives a reason, feels |
+| **a vowel at the start of a word** | a feeling (ḥ closes it, in the shape of the next sound). Only *aiṁ* and *auṁ* also begin so |
+| **ʕ** | not, not yet, never |
+| **q γ ġ ʔ** | the speaker asks, knows, doubts, gives a reason |
+| **a fall or a low pitch** | a person: its gender, or for "the other" its number |
 
 ### 10. One verb, taken apart
 **kûntu̱ṅguk** = **k** I, one · **u** now · **^** masculine · *n* joint · **t** third person, one · **u** at that time · **low** feminine · *ṅ* joint · **guk** heat
+
+**With front prefixes: γuṁʕantûndhùṅguk** = **γu** I am told · *ṁ* joint · **ʕa** not · *n* joint · **t** third person, one · **u** now · **^** masculine · *n* joint · **dh** the other · **u** at that time · **fall** many · *ṅ* joint · **guk** heat: *I am told that he does not heat the others.*
 
 ### 11. Find it by its grammar name
 Everything the machine can say, under the name a grammar book would use.
@@ -420,8 +449,7 @@ Everything the machine can say, under the name a grammar book would use.
 | **completive**, wholly | *vriddhi* on the object | **kûnta̱uṅguk**, I heat her right through |
 | **ability**, can | *guna* on the object | **kûntū̱ṅguk**, I can heat her |
 | **applicative**, for someone | *ati* on the object | **kûntā̱hūṅguk**, I heat it for her |
-| **negative**: not, not yet, never | ʕa-; ʕu-; ʕl̥- | **ʕaṅkûntu̱ṅguk**, I do not heat her; **ʕuṅkûntu̱ṅguk**; **ʕl̥ṅkûntu̱ṅguk** |
-| **exclamative**: how ...!, oh! | aḥ-; r̥ḥ- | **astûntu̱ṅguk**, how he heats her!; **r̥stûntu̱ṅguk** |
+| **negative** | ʕa- | **ʕaṅkûntu̱ṅguk**, I do not heat her |
 | **no object** (intransitive) | h as the object | **kûṁhuṅguk**, I heat |
 | **middle**, for one's own good | *adhika*, long a, on the object | **kûṁhāuṅguk**, I heat for my own good |
 | **reflexive**, oneself | *adhika*, long vowel, on the object | **kûṁhaūṅguk**, I heat myself |
@@ -443,6 +471,60 @@ Everything the machine can say, under the name a grammar book would use.
 | please; must | *guna*; *vriddhi* of ħ | **ħīntûṅguk**; **ħaintûṅguk** |
 | respectfully; to a friend; a prayer | *adhika*, two forms; *ati* of ħ | **ħāintûṅguk**; **ħaīntûṅguk**; **ħāhīntûṅguk** |
 
+**How the speaker stands**
+
+Every line is built by section 5, so none has to be learned. Willing (ħ) has its own table above.
+
+| Name | How | Example |
+|---|---|---|
+| **question**, yes or no | qa- | **qantûntu̱ṅguk**, does he heat her? |
+| **question**: who, whom | qa- with the ṭ row | **qaṇṭûntu̱ṅguk**, who heats her? |
+| **request** | qi- | **qintûntu̱ṅguk**, will he please heat her? |
+| **wondering** (deliberative) | qu- | **quntûntu̱ṅguk**, I wonder if he heats her |
+| **surprised question** | qr̥- | **qr̥ntûntu̱ṅguk**, what, he heats her? |
+| **tag question** | ql̥- | **ql̥ntûntu̱ṅguk**, he heats her, doesn't he? |
+| **supposing** | qĕ- | **qĕntûntu̱ṅguk**, what if he heats her? |
+| **still?** | qŏ- | **qŏntûntu̱ṅguk**, does he still heat her? |
+| **direct evidence** | γa- | **γantûntu̱ṅguk**, he heats her, I saw it |
+| **expectation** (inferential) | γi- | **γintûntu̱ṅguk**, he heats her, I expect |
+| **hearsay** (reportative) | γu- | **γuntûntu̱ṅguk**, he heats her, I am told |
+| **sudden discovery** (mirative) | γr̥- | **γr̥ntûntu̱ṅguk**, he heats her, I just realised |
+| **common knowledge** | γl̥- | **γl̥ntûntu̱ṅguk**, he heats her, as is well known |
+| **imagined** | γĕ- | **γĕntûntu̱ṅguk**, he heats her, I picture it |
+| **long known** | γŏ- | **γŏntûntu̱ṅguk**, he heats her, I have long known |
+| **if** (conditional, it may happen) | ġa- | **ġantûntu̱ṅguk**, if he heats her |
+| **in case** | ġi- | **ġintûntu̱ṅguk**, in case he heats her |
+| **maybe** (dubitative) | ġu- | **ġuntûntu̱ṅguk**, maybe he heats her |
+| **if ever** | ġr̥- | **ġr̥ntûntu̱ṅguk**, if ever he heats her |
+| **no one can say** | ġl̥- | **ġl̥ntûntu̱ṅguk**, whether he heats her, no one can say |
+| **as if** | ġĕ- | **ġĕntûntu̱ṅguk**, as if he heats her |
+| **as long as** | ġŏ- | **ġŏntûntu̱ṅguk**, as long as he heats her |
+| **because** (causal) | ʔa- | **ʔantûntu̱ṅguk**, because he heats her |
+| **so that** (purposive) | ʔi- | **ʔintûntu̱ṅguk**, so that he heats her |
+| **and so** (consecutive) | ʔu- | **ʔuntûntu̱ṅguk**, and so he heats her |
+| **as soon as** | ʔr̥- | **ʔr̥ntûntu̱ṅguk**, as soon as he heats her |
+| **by the rule that** | ʔl̥- | **ʔl̥ntûntu̱ṅguk**, by the rule that he heats her |
+| **supposedly because** | ʔĕ- | **ʔĕntûntu̱ṅguk**, supposedly because he heats her |
+| **all along because** | ʔŏ- | **ʔŏntûntu̱ṅguk**, all along because he heats her |
+| **by divine or royal favour** | ʔāhā- | **ʔāhāntûntu̱ṅguk**, because, by a god's or a king's grace, he heats her |
+| **not** (negative) | ʕa- | **ʕantûntu̱ṅguk**, he does not heat her |
+| **refusal** | ʕi- | **ʕintûntu̱ṅguk**, he will not heat her |
+| **not yet** | ʕu- | **ʕuntûntu̱ṅguk**, he does not heat her yet |
+| **not once** | ʕr̥- | **ʕr̥ntûntu̱ṅguk**, not once does he heat her |
+| **never** | ʕl̥- | **ʕl̥ntûntu̱ṅguk**, he never heats her |
+| **only seemingly not** | ʕĕ- | **ʕĕntûntu̱ṅguk**, he only seems not to heat her |
+| **no longer** (cessative) | ʕŏ- | **ʕŏntûntu̱ṅguk**, he no longer heats her |
+| **exclamation**: how ...! | aḥ- | **astûntu̱ṅguk**, how he heats her! |
+| **feeling for what is ahead** | iḥ- | **istûntu̱ṅguk**, he heats her, and I look to it with feeling |
+| **growing feeling** | uḥ- | **ustûntu̱ṅguk**, he heats her, and it moves me more and more |
+| **sudden feeling**: oh! | r̥ḥ- | **r̥stûntu̱ṅguk**, oh, he heats her! |
+| **at peace with it** | l̥ḥ- | **l̥stûntu̱ṅguk**, he heats her, and I am at peace with it |
+| **ah, to think of it** | ĕḥ- | **ĕstûntu̱ṅguk**, ah, to think that he heats her |
+| **lasting feeling** | ŏḥ- | **ŏstûntu̱ṅguk**, he heats her, and it moves me still |
+| softly; with force | *guna*; *vriddhi* of any of them | **qāntûntu̱ṅguk**; **qahantûntu̱ṅguk** |
+| to someone honoured; to someone close | *adhika*, two forms | **qāhantûntu̱ṅguk**; **qahāntûntu̱ṅguk** |
+| two at once | the first takes in the rest | **γuṁʕantûntu̱ṅguk**, I am told that he does not heat her |
+
 **Linking one action to the next**
 
 | Name | How | Example |
@@ -457,12 +539,8 @@ Everything the machine can say, under the name a grammar book would use.
 | having been done; while being done | passive on the h | **hāhaguṅka**; **hāuguṅku** |
 | **switch reference**: the next verb has a new subject | *ati* on the subject | **tā̂hūṁhuṅguk** ..., he heats, and then someone else ... |
 | **an "if" that is not real** | ĕ in both verbs | *if he would come, I would see him* |
-| **if**; **in case**; **maybe** | ġa-; ġi-; ġu- | **ġantûntu̱ṅguk**; **ġintûntu̱ṅguk**; **ġuntûntu̱ṅguk** |
-| **because**; **so that**; **and so** | ʔa-; ʔi-; ʔu- | **ʔantûntu̱ṅguk**; **ʔintûntu̱ṅguk**; **ʔuntûntu̱ṅguk** |
-| **question**, yes or no; who, whom | qa-; with the ṭ row | **qaṅkûntu̱ṅguk**, do I heat her? **qaṇṭûntu̱ṅguk**, who heats her? |
-| **how I know** (evidential): saw, expect, am told | γa-; γi-; γu- | **γantûntu̱ṅguk**; **γintûntu̱ṅguk**; **γuntûntu̱ṅguk** |
 | **relative**: who, whom | the ṭ row | **ṭûntu̱ṅguk**, who heats her; **kûṇṭûṅguk**, whom I heat |
-| **further person** (obviative) | gh, jh, dh | **tûndhûṅguk**, he heats the other one |
+| **further person** (obviative); two; many | gh, jh, dh, with pitch for number | **tûndhûṅguk**, he heats the other one; **tûndhu̱ṅguk**; **tûndhùṅguk** |
 | **indefinite**: some, any; no one | the p row; with ʕa- | **pûntu̱ṅguk**; **ʕampûntu̱ṅguk** |
 | **active participle** | person + root + vowel | **tâguṅka**, he who heated |
 | **passive participle** | passive on the person | **tā̂haguṅka**, he who was heated |
@@ -485,6 +563,7 @@ Everything the machine can say, under the name a grammar book would use.
 | **indeclinable**, no case | ŭ | **guṅkŭtŭ** |
 | **singular, dual, plural** | t, th, d (and k, c rows) | **guṅkŭta, guṅkŭtha, guṅkŭda** |
 | **which; some, any; the other** | the ṭ row; the p row; dh | **guṅkŭṭâ; guṅkŭpâ; guṅkŭdhâ** |
+| **the other two; the others** | dh, low; dh, falling | **guṅkŭdha̱; guṅkŭdhà** |
 | **adjective** | *guna* of ŏ | **guṅkŭto**, hot |
 | very; more; less; most | the higher grades of ŏ | **guṅkŭtahŏ; guṅkŭtāhŏ; guṅkŭtaho; guṅkŭtāho** |
 | **adverb** | *guna* of r̥ | **guṅkŭtr̥̄**, hotly |
