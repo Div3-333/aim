@@ -85,6 +85,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | all 13 holders and hisses stand in a pure root, and no operation works on them (361 short and 6,498 long pure roots) | the founder: the operation switches them to their partner, where there is one. So ḻ ṟ ḷ ž ẓ z are made and not chosen, and 169 short and 2,197 long pure roots give the same forms ([roots.md](roots.md)) | `7127df9` |
 | Claude's first glosses for a vowel in a root, some of them things: "the source of heat" | the founder: consonants are strictly the what, and vowels the how. Now "heat arising" | `7127df9` |
 | the two consonants of a short root have no rule for how they go together | the founder accepted: C1-C2 is a C1 of C2 ([roots.md](roots.md)) | `51b8b0b` |
+| Claude's proposal: the column of a pronoun's last consonant says how many are at that side (*tàg*, this by us) | the founder: not a useful feature. The last consonant stays a plain stop | `c2f0fe6` |
 | ʔ may start a root | the founder: ʔ, ṁ and ḥ are forbidden in a root | this page only |
 
 ## Grammar and joining (all Claude's proposals)

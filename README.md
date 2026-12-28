@@ -1135,7 +1135,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **what if** (supposing) | qĕ- | 12 |
 
 ## 15. Settled and open
-**The grammar is settled. The words are not chosen yet.**
+**The word-building grammar is settled. A few rules for whole sentences are missing, and the words are not chosen yet.**
 
 | Piece | Settled | Open |
 |---|---|---|
@@ -1148,7 +1148,8 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **prefixes, suffixes and infixes that make words** | how they join | which ones: they come with the roots |
 | **compounds** | one way to join any two roots; the last one leads; the vowel between says the tie | none |
 
-- **Free for new work:** copying a syllable, doubling a root's last consonant, the nasals in a person's place, and the **column** of a pronoun's last consonant. Its **row** is in use: it is the demonstrative, whose side X is on, and so how far (section 10).
+- **Free for new work:** copying a syllable, doubling a root's last consonant, and the nasals in a person's place.
+- **Gaps found against the Grammar Atlas:** *to be*, *to have*, the order of words, *we* with or without you, stress, a script: [the list](language/claude-proposals/catalogue-gaps.md).
 - **Waiting for roots:** number words, and so compounds such as *three-footed*.
 - **Tested by computer,** with small sets of sounds: words built by these rules do not have two readings. **Not tested yet:** an infix inside one root of a compound, and people's ears.
 

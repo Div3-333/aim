@@ -172,7 +172,7 @@ For example **tĕ̀ṭ tûntu̱ṅguk, kûntùṅkat**: because he heats her, I 
 
 The program gives the literal meaning. Which English word is nearest is a matter of translation, not of Aim.
 
-## Still open
-- **The column of the last consonant.** Its row is in use: it is the demonstrative, whose side X is on, and so how far. Only the plain column is used today. A proposal for the others is in [claude-proposals/general.md](claude-proposals/general.md).
+## Settled
+- **The column of the last consonant.** Its row is in use: it is the demonstrative, whose side X is on, and so how far. It is always the plain stop: a use for the other columns, how many are at that side, was refused as not useful (the founder, 28 December 2026).
 
 \* General knowledge; still needs a cited source.

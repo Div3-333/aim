@@ -39,17 +39,3 @@ Thirteen languages in seven groups. (Nahuatl and Cree are both American but not 
 | Afroasiatic | Hebrew | a root of consonants, with vowels that change its use |
 
 Each gift must earn its place: if another already does the job, it stays out.
-
-## How many at the side of a pronoun (28 December 2026)
-**A proposal.** The last consonant of a pronoun is the demonstrative: its row says whose side X is on. Its column is still free. **Nothing new is needed:** in a person the column always says how many, so here it says how many are at that side.
-
-| Last consonant | X is a thing | X is a clause |
-|---|---|---|
-| **k, kh, g, gh** | **tàk** this by me, **tàkh** by us two, **tàg** by us, **tàgh** by all of us | **tùg** we are about to say it |
-| **c, ch, j, jh** | **tàc** that by you, **tàj** by you all | **tùj** you, many, said it |
-| **t, th, d, dh** | **tàt** over there, **tàd** over there with them | |
-| **ṯ, ṯh, ḏ, ḏh** | **tàṯ** by the other one, **tàḏ** by the others | **tùḏ** others said it: closes words quoted from several people |
-
-- **It does not touch the number of X,** which is the column of the first consonant: **dàk** these by me, **tàg** this by us, **dàg** these by us.
-- **Forms:** 18,144 x 4 = 72,576.
-- **Tested:** the clash test of the pronouns already had all 24 consonants at the end. None of 3,611,420 words has two readings, pitch kept ([gum_row.py](tests/gum_row.py) `pronouns`).
