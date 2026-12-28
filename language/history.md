@@ -188,3 +188,9 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | no quotation mark | the founder: a clause that ends in ṯ, what another said, can be a quotation particle. Claude added that ṭ may open it, as ṭ already means "the next clause names it" | `653e85b` |
 | ṭ may open a quotation; other cases of ṯ after the words; nested quotations close from the inside out (all Claude's) | the founder: no particles with overlapping uses, no needless complication. ṭ already means "that ...", and "going by what was said" came close to *γu-*. Only *tùṯ* (and *tùc*) quotes | `bf6c7d9` |
 | **current** | | see [nouns.md](nouns.md) and [pronouns.md](pronouns.md) |
+
+## The readme
+
+| Version | Why it changed | Commit |
+|---|---|---|
+| one page that grew with each decision, rewritten once before (`d3b4f84`), with the Grammar Atlas at the end | the founder asked for a clean, codified rewrite. It now goes values, places, formulas, joining, and then what they make. No rule changed. The Atlas text moved to [docs/GRAMMAR-ATLAS.md](../docs/GRAMMAR-ATLAS.md) | `fcf320a` |

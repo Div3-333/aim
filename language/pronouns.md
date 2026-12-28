@@ -104,6 +104,24 @@ Three steps, always the same:
 2. **It is a clause when no noun or person fits it:** with ṭ, a clause follows; with t, a clause came before.
 3. **A thing has a place, and an event has a time.** So l̥, position, is place for a thing and time for a clause: at it, all through it, under it (not reached yet, before), over it (already passed, after), beyond it (long after).
 
+### Two clauses tied together
+**Tables of clause words are this machine multiplied out,** and not a list to learn. With ṭ the clause follows, and with t it was said. The English is only the nearest:
+
+| Tie and grade | Read as | With ṭ | With t |
+|---|---|---|---|
+| **ĕ** | from X | **tĕ̀ṭ**, because, since | **tĕ̀t**, therefore |
+| **i** | for X | **tìṭ**, so that | **tìt**, to that end |
+| **u** | reaches X | **tùṭ**, that ("I see that ...") | **tùt**, that, it |
+| **a**, under | X has too little power for it | **tàhāṭ**, although | **tàhāt**, even so |
+| **r̥**, *guna* | in X's manner | **tr̥̄̀ṭ**, as, how | **tr̥̄̀t**, so, thus |
+| **ĕ**, fully | just as X | **tàhĕṭ**, just as | **tàhĕt**, likewise |
+| **ĕ**, over | more than X | **tā̀hĕṭ**, more than | **tā̀hĕt**, more than that |
+| **i**, fully | just enough for X | **tàiṭ**, enough to | **tàit**, enough for that |
+
+For example **tĕ̀ṭ tûntu̱ṅguk, kûntùṅkat**: because he heats her, I do it.
+
+**A person shared by two clauses** is the ṭ row in the verb: **kûntûṅkat ṭâṁhaṅguk**, I do him, who heated. If the linking clause comes first, a pronoun takes him up again: **kûṇṭûṅguk, tît kûntùṅkat**, whom I heat, for him I do it.
+
 ### Quoting
 **tùṯ after the words closes a quotation: another said this** (the founder, 28 December 2026). It is t (a clause), u (it reaches the words) and ṯ (on the other one's side). If the words are yours, the side is yours: **tùc**.
 
