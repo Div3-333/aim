@@ -12,21 +12,6 @@ The founder chose Sanskrit sandhi here. One limit is suggested:
 - **Only when they touch.** In Sanskrit this ṇ can also reach across other sounds. In Aim it does not, or roots in t and roots in ṭ would fall together.
 - The other half of RUKI, s to ṣ, is settled: it is not used ([sutras.md](../sutras.md)).
 
-## Which root of a compound leads? (not accepted)
-**Settled:** two whole roots join in one way, ă and a doubled consonant, whichever comes first ([sutras.md](../sutras.md)). An infix is the only other way to put a root with a root.
-
-**Proposal: the last root leads, and the one before it says which kind.**
-
-| Compound | Reads as |
-|---|---|
-| **tapăgguk** | a *guk* of the *tap* kind |
-| **gukăttap** | a *tap* of the *guk* kind |
-
-- **Why the last:** the rest of the word already works so. A prefix sets the scene for what follows. A noun or verb ending also stands on the last root.
-- **English and Sanskrit do the same:** a *houseboat* is a boat, a *boathouse* is a house. In Sanskrit it is the *tatpurusha*\*.
-- **Three roots** need nothing more: each says which kind of the next.
-- **Two ideas side by side,** neither leading, are two words with *and*, **tr̥̀ṭ**.
-
 ## Does the joining nasal have a case of its own? (decided 28 December 2026: way 1)
 **The founder chose way 1.** The rule is now in [sutras.md](../sutras.md), sutra 3. The comparison stays here.
 

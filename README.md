@@ -256,6 +256,7 @@ More: [roots](language/roots.md), [shifts](language/shifts.md), [sets](language/
 
 - **A suffix always ends in a vowel, and a root in a consonant.** That tells the two nasals apart: *guṅkat* is *gu-* + kat, and *guṅkati* is guk + *-ati*. Both at once: *saṅguṅkati*.
 - **A whole root is never a prefix or a suffix.** Putting it in front or behind is compounding, and the order shows in the word: *tapăgguk* or *gukăttap*.
+- **In a compound the last root leads,** and the one before says which kind: *tapăgguk* is a *guk* of the *tap* kind, *gukăttap* a *tap* of the *guk* kind, as a houseboat is a boat and a boathouse is a house. Once joined it is treated as one root: endings go on the last root, and prefixes and persons in front of the whole. More: [compounds](language/compounds.md).
 - **A root that ends in a nasal** takes one too: kan + a = *kanna*. Alone it is said *kană*.
 - **A root that ends in a holder or a hiss** takes n after it: *kalna, kasna, karṇa, kaṣṇa*. s stays s.
 
@@ -719,6 +720,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **comparative; superlative** | *adhika*, long a; *ati*, on ŏ or r̥ | 7 |
 | **comparing actions**: more, less than he does | *adhika* of ĕ | 7 |
 | **completive, wholly** | *vriddhi* on the object | 8 |
+| **compound** | root + ă + root; the last leads | 5 |
 | **conditional, would** | ĕ, ĕ | 8 |
 | **conjunctions: when, before, while, after, therefore, although** | a pronoun for the clause, ending in ṭ (it follows) or t (it was said) | 7 |
 | **converb, absolutive (having done, while doing)** | h in the person's place | 10 |
@@ -790,7 +792,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **front prefixes** | all 294 | none |
 | **auxiliaries** | a verb without a person, in the same sentence; any root | none |
 | **prefixes, suffixes and infixes that make words** | how they join | which ones: they come with the roots |
-| **compounds** | one way to join any two roots, ă and a doubled consonant | which of the two roots leads the meaning |
+| **compounds** | one way to join any two roots, and the last one leads | saying the tie between the two, after Proto-Indo-European |
 
 - **Free for new work:** copying a syllable, doubling a root's last consonant, and the nasals in a person's place.
 - **Tested by computer,** with small sets of sounds: words built by these rules do not have two readings. **Not tested yet:** people's ears.

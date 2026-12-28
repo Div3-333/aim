@@ -113,18 +113,9 @@ Both at once: *sa + guk + a* = **saṅguṅka**.
 The end of the word tells them apart: a root ends in a consonant, a suffix in a vowel.
 
 ## Compounds (decided 28 December 2026)
-*Two whole roots side by side are always joined with ă, and the consonant after it is doubled.*
+*Two whole roots side by side are always joined with ă, and the consonant after it is doubled. The last root leads.*
 
-| Roots | Compound |
-|---|---|
-| tap + guk | **tapăgguk** |
-| kan + tak | **kanăttak** |
-| tas + nat | **tasănnat** |
-
-- **Why:** without a join, *kantak* could be kan + tak, or the prefix *ka-* on the root tak. ă is forbidden in a root, so between two roots it can only be a join.
-- One rule for every compound, and no two different consonants ever crash together.
-- **It is the only way to join two whole roots** (the founder, 28 December 2026). A root put in front of another, or behind it, is a compound: **tapăgguk** or **gukăttap**. Prefixes and suffixes are the short pieces that are not whole roots. An infix stays a thing of its own (sutra 4).
-- **Tested** ([compounds.py](claude-proposals/tests/compounds.py)): two and three roots, with prefixes, suffixes, nouns, describers, hollow roots and verbs: 2,132,837 words, none with two readings, also when ă is heard as a full a.
+tap + guk = **tapăgguk**. It is the only way to put one whole root before or after another. The whole of it, with every place where grammar goes: [compounds.md](compounds.md).
 
 ## Roots that end in a holder or a hiss (decided 27 December 2026)
 *They keep their sound and add n after it, before a suffix. The n becomes ṇ after r and ṣ, as in Sanskrit. s stays s.*
@@ -157,7 +148,7 @@ The end of the word tells them apart: a root ends in a consonant, a suffix in a 
 
 | Way | Flavour |
 |---|---|
-| compound | two whole ideas in one word |
+| compound | the last root leads, the one before says which kind |
 | prefix | the first sets the scene for the second |
 | suffix | the second says what the first is for |
 | infix | the inner root changes one layer of the outer one |

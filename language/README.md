@@ -55,6 +55,8 @@ Before another vowel, a long vowel joins as in Sanskrit (ā + i = e, ā + u = o)
 
 **Roots (27 December 2026).** CVC, up to CVCVC. Each place is a layer of being, from body to bliss. See [roots.md](roots.md).
 
+**Compounds (28 December 2026).** Two whole roots join in one way, *tapăgguk*, and the last one leads. See [compounds.md](compounds.md).
+
 **Colour and flavour (28 December 2026).** Every vowel in the grammar has a colour (which vowel) and a flavour (its grade). How several work together in a verb: see [colour-and-flavour.md](colour-and-flavour.md).
 
 **Persons (28 December 2026).** Six rows (I, you, he or she, who, someone, the other one), four columns (one, two, many, all), and the pitch is the gender. See [verbs.md](verbs.md), section 2.
