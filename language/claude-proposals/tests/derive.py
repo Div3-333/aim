@@ -12,8 +12,10 @@ PITCH={'\u0302':'masculine','\u0331':'feminine','\u0300':'neuter'}
 COLOUR={'a':('X brings it about','power'),'u':('it reaches X','extent'),'i':('it is for X','enough'),'r̥':('it goes with X','manner'),'l̥':('it is at X','position'),'ĕ':('it starts from X','likeness'),'ŏ':('it belongs to X','quality')}
 GRADE=['the bare tie','the tie as a lasting quality','fully','over','under','beyond']
 G={'a':'a ā aha āha ahā āhā','i':'i ī ai āi aī āhī','u':'u ū au āu aū āhū','ĕ':'ĕ e ahĕ āhĕ ahe āhe','ŏ':'ŏ o ahŏ āhŏ aho āho','r̥':'r̥ r̥̄ ar ār rā ārā','l̥':'l̥ l̥̄ al āl lā ālā'}
-# Slot 3: whose side X is on = the rows again
-SIDE={'k':'with the speaker','c':'with the listener','t':'with neither','ṭ':'still to be named','p':'anywhere','ṯ':'with the other one'}
+# Slot 3: where X is = the rows again; breath = respect for X, voice = X includes the listener
+PLACE={'k':'right here, in reach','c':'in front of my eyes','t':'that one, yonder','ṭ':'which: still to be named','p':'some, any','ṯ':'out of sight'}
+END=['','; honoured','; the listener counted in','; the listener counted in, honoured']      # plain, breath, voice, both
+SIDE={f:PLACE[r]+e for r in PLACE for f,e in zip(FORM[r].split(),END)}
 def pitched(v,p):
     v=N(v)
     for i,ch in enumerate(v):

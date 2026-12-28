@@ -2,33 +2,51 @@
 
 **A check by Claude, 28 December 2026.** Aim's rules were compared with the [Grammar Atlas](../../docs/GRAMMAR-ATLAS.md): its 69 tests one by one (table below), and the names of the 387 Grambank and WALS features by reading down the list. Every "way" here is a proposal.
 
-**Of the 69 tests: Aim does 35, leaves out 26 on purpose or as not needed, and has a gap at 8.** The databases add the larger gaps, as they ask about whole sentences.
+**Of the 69 tests: Aim does 37, leaves out 26 on purpose or as not needed, and has a gap at 6.**
 
-## Large gaps: Aim cannot say these yet, or has no rule
+## Settled since (the founder, 28 December 2026)
 
-| | What is missing | Asked by | A way with the pieces that exist |
-|---|---|---|---|
-| **1** | **to be:** he is a king, the sun is hot, there is a house | Grambank 117, 126; WALS 117 to 120 | no verb needed: a noun already holds a person, so *guṅkŭkâ*, "I, the heat", could be the sentence "I am the heat" |
-| **2** | **to have:** I have a house | Grambank 250 to 256; WALS 117 | "a house is mine": *kŏ̂k*, of me, beside the noun |
-| **3** | **the order of words** | Grambank 130 to 136; WALS 81 to 97 | the endings already say who does what, so order is free for something else: what the sentence is about could come first |
-| **4** | **we, with you or without you** | test 14; Grambank 28; WALS 39, 40 | the side of the pronoun: *gâc*, we on your side, and *gâk*, we on my side. The verb has no way yet |
-| **5** | **numbers:** one to ten, first and second, two each, how many? | test 16; Grambank 333 to 336; WALS 53, 54, 131 | waits for roots, but the base (ten, or another) can be chosen now |
-| **6** | **where the voice is strong in a word** (stress) | WALS 14 to 17 | could follow from heavy and light syllables, as in Sanskrit metre |
-| **7** | **a script of its own** | WALS 141 | the grid would give it: one shape for each row, one mark for each column |
-
-## Small gaps
-
-| What is missing | Asked by | A way with the pieces that exist |
+| Gap | Now | Page |
 |---|---|---|
-| **a small one, a big one,** also with affection | test 65; Grambank 187, 188 | a compound with a root for size |
-| **it happened to me, I did not mean to; I feel cold** | test 24; Grambank 146 | h as the subject, and the person in i |
-| **when?** as a question | WALS 93 | *qantl̥̀ṭ* asks where. It needs a root for time |
-| **each, one by one,** apart from all | Grambank 204 | the root twice with ĕ, as in *heat after heat* |
-| **John and his people** | Grambank 46; WALS 36 | none found yet |
-| **long ago, or just today** | Grambank 309 | a word for the time |
-| **sound-pictures,** such as *splash* or *glitter* | Grambank 296 | copying a syllable is free |
-| **that one uphill; that one out of sight** | tests 60, 61; Grambank 36, 37 | above and below exist, on l̥. Out of sight does not |
-| **only I can know this; I know and you do not** | tests 56, 57 | γ- with a person |
+| **to be, to have, to become** | no verb as the standard; three verbs for stress, poetry, time and as auxiliaries; other patterns allowed | [verbs.md](../verbs.md), section 13 |
+| **the order of words** | free; subject, object, verb is neutral | [verbs.md](../verbs.md), section 14 |
+| **we, with you or without you** | voice on the last consonant: *gâg*, *gâk* | [pronouns.md](../pronouns.md), section 4 |
+| **out of sight** | ṯ at the end: *tàṯ* | [pronouns.md](../pronouns.md), section 4 |
+| **stress** | from heavy and light syllables | [alphabet.md](../alphabet.md) |
+| **numbers** | base ten. The number words wait for roots | |
+| **a script** | perhaps an extended Devanagari, later | |
+
+## Small gaps, explained
+Each is something other languages can say in a short, regular way, and Aim has no rule for yet. Every "way" is a proposal.
+
+**1. A small one, a big one.** Hindi turns *ḍibbā*, box, into *ḍibiyā*, little box. Spanish turns *perro*, dog, into *perrito*, little dog, or dear little dog\*. One short ending gives size, and often affection.
+*A way:* a compound with a root for size, once there is one.
+
+**2. It happened to me.** Hindi *maĩne gilās toṛā*, I broke the glass, puts the blame on me. *Mujhse gilās ṭūṭ gayā*, the glass broke by me, says I did not mean to. *Mujhe ṭhaṇḍ lagtī hai*, cold comes to me, says I feel it and do not do it\*. In Aim I am always the doer.
+*A way:* the founder's third pattern, *mama kr̥te X vartate*, already fits a feeling: **kîk guṅkŭtà**, to me there is heat, so I feel hot. For an accident, the person could stand in ĕ, from me: **kĕ̂k**.
+
+**3. When?** Aim's *qantl̥̀ṭ* asks *where?* of a thing. For *when?* it needs the word for time beside it.
+*A way:* it is solved on the day the root for time is chosen ([pronouns.md](../pronouns.md), section 8).
+
+**4. Each, one by one.** "All the children got a sweet" can mean one sweet between them. "Each child got a sweet" means one apiece. Hindi says *ek ek*, one one\*. Aim has *all*, and no *each*.
+*A way:* say the word twice, as Hindi does.
+
+**5. John and his people.** Japanese *Tanaka-tachi* is not many Tanakas. It is Tanaka and those with him\*. In Aim, "many" on a name would mean several people of that name.
+*A way:* none found yet.
+
+**6. How long ago.** Some languages have one past for today, one for yesterday and one for long ago. isiZulu has a near past and a far past\*. Aim has one past, and says the rest with a word such as *yesterday*.
+*A way:* leave it to words. It may need no rule.
+
+**7. Sound-pictures.** Hindi *cham-cham*, the ring of anklets, and *jhilmil*, twinkling; Tamil and Malayalam have hundreds\*. The sound paints the thing.
+*A way:* say a root twice with no ending. In Aim every sound has a meaning already, so this would come easily.
+
+**8. That one up there, that one down there.** In some mountain languages of the Himalaya, "that" has one form for uphill and one for downhill\*. Aim has near, in sight, yonder and out of sight, but no height.
+*A way:* **tā̀lŭt**, above that, comes close. It may need no rule.
+
+**9. Who can know it.** Tibetan uses one verb ending for what I know from inside, such as my own plans or pain, and another for what I only saw\*. Aim's *γ-* says how I know: I saw it, I was told. It does not say "only I can know this", nor "I know this and you do not".
+*A way:* put a person after *γ-*, for the one who knows.
+
+\* General knowledge; still needs a cited source.
 
 ## Left out, and rightly
 These add work and no meaning, or belong to one kind of language: irregular verbs, classes of verbs that must be learned, noun classes beyond gender, counting words, words that change to match each other, case that depends on the tense, an article for *the* (t on a noun already means the one meant, and p means some), and the tools of sign languages.
@@ -50,7 +68,7 @@ These add work and no meaning, or belong to one kind of language: irregular verb
 | 11 | Select a dual | has it |
 | 12 | Choose a noun class that controls other words | left out: three genders, by pitch |
 | 13 | Let animacy determine inflection | left out: gender, by pitch |
-| 14 | Include or exclude the listener | **missing**: we with you, we without you |
+| 14 | Include or exclude the listener | has it (settled 28 December 2026) |
 | 15 | Make two feature sets share one form | left out: every form has one meaning |
 | 16 | Add a trial value | **missing**: exact numbers wait for number words |
 | 17 | Mark the complement of a noun’s usual numbers | left out: number has one sign |
@@ -97,7 +115,7 @@ These add work and no meaning, or belong to one kind of language: irregular verb
 | 58 | Maintain a referent at a spatial locus | left out: sign languages only |
 | 59 | Use simultaneous independent articulators | left out: sign languages only |
 | 60 | Let elevation choose a demonstrative | **missing**, small |
-| 61 | Mark whether the referent is visible | **missing**, small |
+| 61 | Mark whether the referent is visible | has it (settled 28 December 2026) |
 | 62 | Select a verb root by participant number | left out: one root for any number |
 | 63 | Classify a participant inside the verb | left out: no shape classes |
 | 64 | Select a posture verb for an inanimate figure | left out: no forced posture verb |

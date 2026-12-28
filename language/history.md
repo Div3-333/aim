@@ -86,6 +86,11 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | Claude's first glosses for a vowel in a root, some of them things: "the source of heat" | the founder: consonants are strictly the what, and vowels the how. Now "heat arising" | `7127df9` |
 | the two consonants of a short root have no rule for how they go together | the founder accepted: C1-C2 is a C1 of C2 ([roots.md](roots.md)) | `51b8b0b` |
 | Claude's proposal: the column of a pronoun's last consonant says how many are at that side (*tàg*, this by us) | the founder: not a useful feature. The last consonant stays a plain stop | `c2f0fe6` |
+| the last consonant of a pronoun says whose side X is on: mine, yours, neither, the other's | the founder: it says where X is: right here, in front of my eyes, yonder, out of sight, which, any ([pronouns.md](pronouns.md)) | `f0911fd` |
+| that consonant is always plain | the founder: breath honours the person involved, and voice counts the listener in | `f0911fd` |
+| *gâṯ, pâṯ, ṭâṯ*, the others of us, someone else, who else; *tùc*, you said this | they rested on the old sides. Now *ṯâp, ṯâṭ*, and *tùc* is "said in front of me" | `f0911fd` |
+| pitch honours those in the sentence and the listener | the founder: only the listener | `f0911fd` |
+| no rule for *to be*, *to have*, the order of words and stress | the founder decided all four ([verbs.md](verbs.md), sections 13 and 14; [alphabet.md](alphabet.md)) | `f0911fd` |
 | ʔ may start a root | the founder: ʔ, ṁ and ḥ are forbidden in a root | this page only |
 
 ## Grammar and joining (all Claude's proposals)

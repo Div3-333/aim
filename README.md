@@ -70,6 +70,8 @@ a is the masculine energy, i the feminine, and u dissolution. Held longer, the m
 
 Only persons fall or are low. Everything else is raised, and not marked.
 
+**Stress** is loudness, and follows from heavy and light syllables. The last syllable is never strong. The one before it is, if it is heavy; if not, the third from the end, if heavy; if not, the fourth: *kûn-**tu̱ṅ**-gu-kă*, ***guṅ**-kŭ-tâ*.
+
 ### Two kinds of sound
 **Thirteen sounds are kept for grammar and are never in a root: ṁ ḥ, ĭ ŭ ă, h ħ, v, and the deep row ʔ q γ ġ ʕ.** Whoever hears one knows that it is grammar. All the others may stand in a root.
 
@@ -132,6 +134,8 @@ The meanings of the Sanskrit sounds come from the Paratrimshika and the Tantralo
 | a̱, low | feminine |
 | à, fall | neuter: a thing |
 | a, unmarked | not said |
+
+**Saying the pitch at all is respect, and only for the listener.** The person talked about is honoured with breath, on the last consonant of a pronoun (section 10).
 
 ### 2.4 The vowel: colour
 **Colour is which vowel it is. It says *which one*.**
@@ -244,7 +248,7 @@ The meanings of the Sanskrit sounds come from the Paratrimshika and the Tantralo
 | **F5** | **infix** (sutra 4) | the root, with **ĭ infix ĭ** right after the layer it changes; h for ĭ where two vowels would meet | tap in guk = **gĭtapyuk** |
 | **F6** | **noun** | root with its **nasal** + **ŭ** + person | **guṅkŭtâ**, one heat, the doer |
 | **F7** | **a further ending** | noun, adjective or adverb + **v** + **ŭ** + person | **guṅkŭtāvŭtû**, the heater, done to |
-| **F8** | **pronoun, particle** | person + a person consonant, one, for the side | **tàk**, this |
+| **F8** | **pronoun, particle** | person + a person consonant, for where it is | **tàk**, this |
 | **F9** | **verb** | (front prefixes) + subject + **ṁ** + object + **ṁ** + (extra persons + **ṁ**) + (prefix + **ṁ**) + root + (suffix) | **kûntu̱ṅguk**, I heat her |
 | **F10** | **hollow root,** in a person's place | C + V + person consonant + the same V + C + **ŭ** | **gâtakŭ-**, the heat |
 | **F11** | **form without a person** | **h** + V + root with its **nasal** + V | **haguṅka**, having heated |
@@ -690,21 +694,30 @@ For example **tapogguk**, the stone's own heat; **taprāgguk**, heat with only a
 More: [compounds](language/compounds.md).
 
 ## 10. Pronouns, particles, clauses
-**F8: person (X) + side.** A pronoun is a word of its own, never part of a verb. It is read slot by slot: **how the sentence is tied to X, what X is, and whose side X is on.**
+**F8: person (X) + place.** A pronoun is a word of its own, never part of a verb. It is read slot by slot: **how the sentence is tied to X, what X is, and where X is.**
 
 | Slot | It says |
 |---|---|
 | **first consonant, and pitch** | what X is (2.2, 2.3) |
 | **colour** | the tie (3.1) |
 | **grade** | *guna*: a new word. Higher: how much of the tie (3.2, 3.3) |
-| **last consonant** | whose side X is on |
+| **last consonant** | its row: where X is. Its column: respect for X, and whether the listener is counted in |
 
-**The side: this, that, yonder.** The row of the last consonant points, from near to far: k, c, t, ṯ.
+**The last consonant, its row: where X is**
 
-| Last consonant | k | c | t | ṭ | p | ṯ |
+| Last consonant | k | c | t | ṯ | ṭ | p |
 |---|---|---|---|---|---|---|
-| **X is a thing: where it is** | by me | by you | over there | which | any place | further off, by the other one |
-| **X is a clause: where it is in the talk** | I am about to say it | you said it | it was said | the next clause names it | whatever it may be | another said it |
+| **X is a thing or person** | right here, in reach | in front of my eyes | that one, yonder | over there, not to be seen | which | some, any |
+| **X is a clause** | I am saying it now | said in front of me | said before | said elsewhere, by another | the next clause names it | whatever it may be |
+
+**The last consonant, its column:** breath honours X. Voice counts the listener in.
+
+| "We" | Plain | Honoured |
+|---|---|---|
+| **without you** | **gâk** | **gâkh** |
+| **you too** | **gâg** | **gâgh** |
+
+So **câch** you, honoured; **tâth** he, honoured; **bhâb** everyone, you too. Voice is used only where X is two or more and is not "you". A thing or a clause stays plain. Beside a verb: **gâg gûntu̱ṅguk**, we, you too, heat her.
 
 **The tie, multiplied out:**
 
@@ -718,19 +731,37 @@ More: [compounds](language/compounds.md).
 | **ĕ** likeness | from X | what comes from X | just as X | more than X | less than X | beyond compare with X |
 | **ŏ** quality | of X | of X's kind | wholly of X's kind | more of X's kind | less of X's kind | most of X's kind |
 
-24 consonants x 3 pitches x 42 vowel forms x 6 sides = **18,144 forms,** each with one meaning. A program with no list of words builds and reads them all.
+24 consonants x 3 pitches x 42 vowel forms x 24 last consonants = **72,576 forms,** each with one meaning. A program with no list of words builds and reads them all.
 
 ### Pronouns
-- **A plain pronoun is at its own side,** so its consonant comes twice: **kâk** I, **câc** you, **tât** he, **ṭâṭ** who, **pâp** someone, **ṯâṯ** the other one.
-- **Two different consonants point:** **tàk** this, **tàc** that by you, **tàt** that, **tàṭ** which, **tàp** any one. In l̥: **tl̥̀k** here, **tl̥̀ṭ** where.
-- **Several others are told apart by the side:** **ṯâk** the other one by me, **ṯâc** by you, **ṯât** over there, **ṯâṯ** further still, **ṯâṭ** which other one, **ṯâp** any other. So one story can hold four of them.
-- **ṯ at the end** means at the other's side: **pâṯ** someone else, **ṭâṯ** who else, **gâṯ** the others of us, **jâṯ** the others of you.
+- **A plain pronoun has its consonant twice:** **kâk** I, **câc** you, **tât** he, **ṭâṭ** who, **pâp** someone, **ṯâṯ** the other one.
+- **Two different consonants point:** **tàk** this, **tàc** that, in sight, **tàt** that, yonder, **tàṯ** that, out of sight, **tàṭ** which, **tàp** any one. In l̥: **tl̥̀k** here, **tl̥̀ṭ** where.
+- **Several others are told apart by where they are:** **ṯâk** the other one here, **ṯâc** in sight, **ṯât** over there, **ṯâṯ** out of sight, **ṯâṭ** which other one, who else, **ṯâp** someone else. So one story can hold four of them.
 - **Beside a noun** it matches its person, case and pitch: **tâk guṅkŭtâ**, this heat. **Beside a verb** it only points or stresses, as the verb already holds its persons.
 - **It asks with *qa-*:** **qantl̥̀ṭ**, where? **It denies with *ʕa-*:** section 12.
 - **Its pitch is always kept:** *tak* without it is a root. So "I" and "you" as pronouns always show a gender.
 
+### The sets: here, there, where
+**The vowel gives the row and the last consonant the column,** so this is no list. *qa-* makes the linking word a question. In Hindi: *yahā̃, vahā̃, kahā̃, jahā̃*.
+
+| | here | in sight | there | out of sight | which? | which, linking | any |
+|---|---|---|---|---|---|---|---|
+| **thing,** a | **tàk** | **tàc** | **tàt** | **tàṯ** | **qantàṭ** | **tàṭ** | **tàp** |
+| **place,** l̥ | **tl̥̀k** | **tl̥̀c** | **tl̥̀t** | **tl̥̀ṯ** | **qantl̥̀ṭ** | **tl̥̀ṭ** | **tl̥̀p** |
+| **to,** i | **tìk** | **tìc** | **tìt** | **tìṯ** | **qantìṭ** | **tìṭ** | **tìp** |
+| **from,** ĕ | **tĕ̀k** | **tĕ̀c** | **tĕ̀t** | **tĕ̀ṯ** | **qantĕ̀ṭ**, also why? | **tĕ̀ṭ** | **tĕ̀p** |
+| **kind,** *guna* of ŏ | **tòk** | **tòc** | **tòt** | **tòṯ** | **qantòṭ** | **tòṭ** | **tòp** |
+| **manner,** *guna* of r̥ | **tr̥̄̀k** | **tr̥̄̀c** | **tr̥̄̀t** | **tr̥̄̀ṯ** | **qantr̥̄̀ṭ** | **tr̥̄̀ṭ** | **tr̥̄̀p** |
+| **how much,** i, fully | **tàik** | **tàic** | **tàit** | **tàiṯ** | **qantàiṭ** | **tàiṭ** | **tàip** |
+| **how many,** with d | **dàik** | **dàic** | **dàit** | **dàiṯ** | **qandàiṭ** | **dàiṭ** | **dàip** |
+
+- **Time** is l̥ with a clause: **tl̥̀ṭ** when, **tl̥̀t** then. Without a clause the word for time stands beside it, here the stand-in *yur*: **tl̥̀k yurṇŭtl̥̀** now, **qantl̥̀ṭ yurṇŭtl̥̀** when?
+- **Everywhere** **bhl̥̀p**; **elsewhere** **ṯl̥̀p**; **nowhere** **ʕantl̥̀p**.
+- **Pairs:** the first ends in ṭ and the second in t: **tr̥̄̀ṭ ... tr̥̄̀t** as ... so, **tl̥̀ṭ ... tl̥̀t** when ... then, **tàiṭ ... tàit** as much ... that much, **tàhāṭ ... tàhāt** although ... even so. *If ... then* is **ġa-** ... **tl̥̀t**.
+- **Also** is **tr̥̀t**, with what was said. **But** is **tàhāt**.
+
 ### Clauses
-**A clause as X is always t, one, neuter.** Only the tie and the side are left to choose: **tĕ̀t**, from what was said, therefore; **tĕ̀ṭ**, from what comes next, because.
+**A clause as X is always t, one, neuter.** Only the tie and the last consonant are left to choose: **tĕ̀t**, from what was said, therefore; **tĕ̀ṭ**, from what comes next, because.
 
 **A thing has a place, and an event has a time.** So with a clause l̥ is time:
 
@@ -756,7 +787,7 @@ For example **tĕ̀ṭ tûntu̱ṅguk, kûntùṅkat**: because he heats her, I 
 
 **A person shared by two clauses** is the ṭ row in the verb: **kûntûṅkat ṭâṁhaṅguk**, I do him, who heated. If the linking clause comes first, a pronoun takes him up again: **kûṇṭûṅguk, tît kûntùṅkat**, whom I heat, for him I do it.
 
-**Quoting.** **tùṯ** after the words closes a quotation: another said this. **tùc**: you said this. Nothing opens it. The words inside keep the persons, times and front prefixes of the one who said them. *γu-*, I am told, is different: it is said in your own words.
+**Quoting.** **tùṯ** after the words closes a quotation: another said this. **tùc**: this was said in front of me. Nothing opens it. The words inside keep the persons, times and front prefixes of the one who said them. *γu-*, I am told, is different: it is said in your own words.
 
 ### Particles
 
@@ -850,7 +881,23 @@ For example **tū̂ntū̱ṅguk**, he wants to be able to heat her; **tā̱uṁh
 
 **Following two people through a story:** name each once, with t on the first noun and ṯ on the second (*guṅkŭtâ, guṅkŭṯû*). After that the verb is enough. A third and a fourth are told apart by a pronoun (section 10).
 
-**Respect has three signs.** Pitch honours everyone, the listener too. "Many" for one person honours the one talked about: **kûndûṅguk**, I heat him (honoured). The *ati* of a front prefix is for a god or a king.
+**Respect.** Pitch, said and not left out, honours only the listener. Breath on the last consonant of a pronoun honours the person involved (section 10). Inside a verb, "many" for one person does that: **kûndûṅguk**, I heat him (honoured). The *ati* of a front prefix is for a god or a king.
+
+### To be, to have, to become
+**The standard way has no verb,** as a noun already holds its person: **guṅkŭkâ**, I am the heat. **rambŭtà guṅkŭtò**, the sun is hot. **rambŭtà**, there is a sun. **kŏ̂k rambŭtà**, I have a sun: of me, a sun.
+
+**Three verbs** say it for stress, poetry, time, and as auxiliaries. Stand-in roots: *lul* be, *luk* have, *ruk* become.
+
+| | |
+|---|---|
+| **be** | **kûṁhuṁlul**, I am; **guṅkŭkâ kâṁhaṁlul**, I was the heat |
+| **have** | **rambŭtù kûntùṁluk**, I have a sun |
+| **become** | **guṅkŭkâ kûṁhuṁruk**, I become the heat |
+
+**Also allowed:** **kl̥̂k rambŭtà tùṁhuṁlul**, at me a sun is (*ennidam X uṇṭŭ*). **kr̥̂k tā̀uṁhūṅkat**, by me it can be done (*ennāl Y iyalum*). **kîk rambŭtà tùṁhuṁlul**, for me a sun is (*mama kr̥te X vartate*).
+
+### The order of words
+**Free. The neutral order is subject, object, verb,** and every other order is emphatic: **rambŭtâ guṅkŭtu̱ tûntu̱ṅkat**, the sun does the heat; **guṅkŭtu̱ rambŭtâ tûntu̱ṅkat**, the *heat* is what the sun does.
 
 ### A second verb beside it: auxiliaries
 **An auxiliary is a form without a person (F11), as a word of its own in the same sentence:** **hugammu kûntu̱ṅguk**, going, I heat her; **hagamma kûntu̱ṅguk**, having gone, I heat her; **higammi kûntu̱ṅguk**, about to go, I heat her. Any root can do it, so there is no list.
@@ -1056,6 +1103,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **benedictive, blessing** | ħŏ- | 12 |
 | **case on a case** | v + ŭ + person | 8 |
 | **causative** | *adhika*, long vowel, on the subject | 11 |
+| **copula; possession; become** | no verb, or *lul, luk, ruk* | 11 |
 | **comparative; superlative** | *adhika*, long a; *ati*, on ŏ or r̥ | 8 |
 | **comparing actions**: more, less than he does | *adhika* of ĕ | 8 |
 | **completive, wholly** | *vriddhi* on the object | 11 |
@@ -1068,13 +1116,14 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **converb, absolutive (having done, while doing)** | h in the person's place | 11 |
 | **dative** | the case of i | 8 |
 | **deliberative, I wonder** | qu- | 12 |
-| **demonstrative: this, that** | a pronoun that ends in k, c or t | 10 |
+| **demonstrative: this, that** | a pronoun that ends in k, c, t or ṯ | 10 |
 | **derived nouns:** a heated thing, fuel, a desert animal, steam | *guna* of u, i, l̥, ĕ on a noun | 8 |
 | **desiderative, wants to** | *guna* on the subject | 11 |
 | **dictionary form; verbal noun** | the root itself | 7 |
 | **dubitative, maybe** | ġu- | 12 |
 | **enough; too much; too little** | i on a noun, in *vriddhi*; long a; long vowel | 8 |
 | **equative**, as ... as; **simile** | *vriddhi* of ĕ | 8 |
+| **emphasis by order** | any order but subject, object, verb | 11 |
 | **evidential: saw; expect** (inferential)**; am told** (reportative) | γa-; γi-; γu- | 12 |
 | **exclamative** | aḥ-; r̥ḥ- | 12 |
 | **future; future perfect; on a set day** (*luṭ*) | i, i; i, l̥; i, r̥ | 11 |
@@ -1083,11 +1132,12 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **gerundive**, -able | passive on the subject, *guna* on the object | 11 |
 | **habitual** | ŏ, r̥ | 11 |
 | **here, there, where; hence; thus, how** | a pronoun in l̥; ĕ; *guna* of r̥ | 10 |
-| **honorific** | pitch; "many" for one; *ati* in front | 11 |
+| **honorific** | the listener: pitch; the person involved: breath at the end of a pronoun, or "many" for one in a verb; a god or king: *ati* in front | 10, 11 |
 | **if, it may happen; in case** | ġa-; ġi- | 12 |
 | **if, not real** | ĕ in both verbs | 11 |
 | **imperative** | ħi- | 12 |
 | **in order to** (supine) | i, i with h in the person's place | 11 |
+| **inclusive and exclusive: we with you, we without you** | **gâg; gâk** | 10 |
 | **inalienable: its own part** | *guna* of ŏ as the link of a compound | 9 |
 | **incorporation, a noun inside the verb** | a hollow root | 11 |
 | **indefinite: some, any, every** | the p row: p, b, bh | 2 |
@@ -1125,7 +1175,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **reflexive** | *adhika*, long vowel, on the object | 11 |
 | **relative, who, which** | the ṭ row in the verb | 10, 11 |
 | **request; refusal** | qi-; ʕi- | 12 |
-| **someone else, who else** | a pronoun that ends in ṯ | 10 |
+| **someone else, who else** | **ṯâp, ṯâṭ** | 10 |
 | **subjunctive, shall** | ħa- | 12 |
 | **superessive, subessive**, above, below | *adhika* of l̥, two forms | 8 |
 | **switch reference** | *ati* on the subject | 11 |
@@ -1135,7 +1185,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **what if** (supposing) | qĕ- | 12 |
 
 ## 15. Settled and open
-**The word-building grammar is settled. A few rules for whole sentences are missing, and the words are not chosen yet.**
+**The grammar is settled, but for a few small gaps. The words are not chosen yet.**
 
 | Piece | Settled | Open |
 |---|---|---|
@@ -1149,7 +1199,9 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **compounds** | one way to join any two roots; the last one leads; the vowel between says the tie | none |
 
 - **Free for new work:** copying a syllable, doubling a root's last consonant, and the nasals in a person's place.
-- **Gaps found against the Grammar Atlas:** *to be*, *to have*, the order of words, *we* with or without you, stress, a script: [the list](language/claude-proposals/catalogue-gaps.md).
+- **Numbers count in tens** (decided). The number words wait for roots.
+- **A script:** perhaps an extended Devanagari, later.
+- **Small gaps against the Grammar Atlas:** [the list](language/claude-proposals/catalogue-gaps.md).
 - **Waiting for roots:** number words, and so compounds such as *three-footed*.
 - **Tested by computer,** with small sets of sounds: words built by these rules do not have two readings. **Not tested yet:** an infix inside one root of a compound, and people's ears.
 

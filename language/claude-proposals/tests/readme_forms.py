@@ -4,7 +4,7 @@ Prints the words that no formula builds. The roots and added pieces are the read
 import re,sys,unicodedata as U
 from functools import lru_cache
 N=lambda s:U.normalize('NFC',s)
-ROOTS=[N(x) for x in 'guk kat rab lod tap gam kan kak tak gutak takat gūk gik gīk kal kas kar kaṣ'.split()]+[N(a+'u'+b) for a in 'k kh g gh ṅ'.split() for b in 'k kh g gh ṅ'.split()]+[N('g'+v+'k') for v in 'a ā i ī u ū ĕ e ŏ o r̥ r̥̄ l̥ l̥̄ ai au'.split()]   # k-k with voice, and each vowel a root may hold
+ROOTS=[N(x) for x in 'guk kat rab lod tap gam kan kak tak gutak takat gūk gik gīk kal kas kar kaṣ lul luk ruk yur'.split()]+[N(a+'u'+b) for a in 'k kh g gh ṅ'.split() for b in 'k kh g gh ṅ'.split()]+[N('g'+v+'k') for v in 'a ā i ī u ū ĕ e ŏ o r̥ r̥̄ l̥ l̥̄ ai au'.split()]   # k-k with voice, and each vowel a root may hold
 INFIX=[N(x) for x in 'tap kap tapal ata'.split()];PREFIX=['sa','gu'];SUFFIX=['a','ati']
 CONS='k kh g gh c ch j jh t th d dh ṭ ṭh ḍ ḍh p ph b bh ṯ ṯh ḏ ḏh'.split()
 G={'a':'a ā aha āha ahā āhā','i':'i ī ai āi aī āhī','u':'u ū au āu aū āhū','ĕ':'ĕ e ahĕ āhĕ ahe āhe','ŏ':'ŏ o ahŏ āhŏ aho āho','r̥':'r̥ r̥̄ ar ār rā ārā','l̥':'l̥ l̥̄ al āl lā ālā'}
@@ -90,7 +90,7 @@ def noun(w):                                              # F6, F7
             if p in PER or (p[:-1] in CONS and p[-1:] in ('ŭ','ĭ')):return True
     return False
 NAS={nasal(s):s for s in STEM if s[-1] not in 'y'}
-PRO={N(u(p)+s) for p in PER if any(m in U.normalize('NFD',p) for m in PITCH[1:]) for s in ('k','c','t','ṭ','p','ṯ')}
+PRO={N(u(p)+s) for p in PER if any(m in U.normalize('NFD',p) for m in PITCH[1:]) for s in CONS}
 def lean(w):                                              # F11, F12
     for i in range(2,len(w)):
         a=w[:i]

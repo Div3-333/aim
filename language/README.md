@@ -61,7 +61,7 @@ Before another vowel, a long vowel joins as in Sanskrit (ā + i = e, ā + u = o)
 
 **Persons (28 December 2026).** Six rows (I, you, he or she, who, someone, the other one), four columns (one, two, many, all), and the pitch is the gender. See [verbs.md](verbs.md), section 2.
 
-**Pronouns, particles and clauses (28 December 2026).** One machine: person + tie (colour x grade) + whose side it is on. *tàk*, this; *tĕ̀t*, therefore. See [pronouns.md](pronouns.md).
+**Pronouns, particles and clauses (28 December 2026).** One machine: person + tie (colour x grade) + where it is. *tàk*, this; *tĕ̀t*, therefore. See [pronouns.md](pronouns.md).
 
 **Front prefixes (28 December 2026).** ħ q γ ġ ʔ ʕ ḥ, each with seven vowels and every grade, say how the speaker stands. See [front-prefixes.md](front-prefixes.md).
 

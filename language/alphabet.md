@@ -29,6 +29,14 @@ A long vowel is the same meaning, sustained.
 ## Pitch (decided 28 December 2026)
 Aim has grammatical tone. The vowel of a person falls or is low: *dirgha svarita* â for masculine, *anudatta* a̱ for feminine, *svarita* à for neuter. Every other vowel is *udatta*, raised, and is not marked. Gender may be left out in verbs, nouns and hollow roots, but saying it is respectful and literary. Describers, pronouns and extra persons always keep it. See [verbs.md](verbs.md).
 
+## Stress (28 December 2026)
+**The strong syllable follows from heavy and light syllables, as in Sanskrit metre** (accepted by the founder). So it is worked out, and never learned.
+
+- **Heavy:** a long or joined vowel, or any vowel with two consonants after it. **Light:** the rest.
+- **The rule** (Claude's wording, from how classical Sanskrit is commonly said\*): the last syllable is never strong. The one before it is, if it is heavy. If not, the third from the end, if that is heavy. If not, the fourth from the end.
+- *kûn-tu̱ṅ-gu-kă*: **tu̱ṅ** is strong. *guṅ-kŭ-tâ*: **guṅ** is strong. In a word of two syllables it is the first: **gu**-kă.
+- **Stress is loudness, and pitch is melody.** They do not disturb each other, and stress never changes a meaning.
+
 ## Stops, with ḥ and ṁ worked out for each row
 ḥ (*visarga*) is release. ṁ (*anusvara*) is joining: what comes before reaches into what comes next (28 December 2026; [sutras.md](sutras.md), sutra 3). Each takes the shape of the row that follows it, as in Sanskrit sandhi, so these are not extra letters.
 

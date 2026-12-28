@@ -2,9 +2,9 @@
 **Pronouns, pointing words, particles and the words that join clauses.** Decided by the founder, 28 December 2026. Every form is worked out from three slots, and none is remembered. Each is a word of its own, and never part of a verb.
 
 ## 1. The rule
-**person (X) + tie (colour x grade) + side = CVC**
+**person (X) + tie (colour x grade) + place = CVC**
 
-> **Meaning = how the sentence is tied to X + who or what X is + whose side X is on.**
+> **Meaning = how the sentence is tied to X + who or what X is + where X is.**
 
 - **Each slot does one job** and never changes the job of another. So a form is read slot by slot.
 - **It ends like any word:** ă closes it. *Tàk* is said **tàkă** ([sutras.md](sutras.md)).
@@ -60,43 +60,61 @@
 
 **One rule for all seven vowels:** *guna* makes a new word, and every other grade measures the tie. On a noun, a u i stay nouns in the higher grades (a strong heater), because a noun has a root that can be done more or less strongly. A pronoun has none, so only its tie can be measured (accepted 28 December 2026).
 
-## 4. Slot 3, the last consonant: whose side X is on
-**This is the demonstrative: how far, measured from people.** From near to far: k by me, c by you, t over there, ṯ further off.
+## 4. Slot 3, the last consonant: where X is
+**The demonstrative.** Its row says how near X is, and whether it can be seen (the founder, 28 December 2026):
 
-| Side | X is a thing: where it is | X is a clause: where it is in the talk |
+| Row | X is a thing or a person | X is a clause (Claude's reading of the same values) |
 |---|---|---|
-| **k**, mine | here, by me | still with me: I am about to say it |
-| **c**, yours | there, by you | you said it |
-| **t**, neither | over there | out between us: already said |
-| **ṭ**, still to be named | which | the next clause names it |
-| **p**, any | any place | whatever clause it may be |
-| **ṯ**, the other one's | by the other one: further off | another said it |
+| **k** | right here: I could touch it or reach it | what I am saying now |
+| **c** | in front of my eyes | what was said in front of me |
+| **t** | that one, yonder | what was said before |
+| **ṯ** | that one over there, not to be seen | said elsewhere, by another |
+| **ṭ** | which: still to be named | the next clause names it |
+| **p** | some, any | whatever clause it may be |
 
-Slots 1 and 3 use the same six rows. Languages point by person too: Japanese *kore, sore, are, dore* (by me, by you, over there, which), Latin *hic, iste, ille* (by me, by you, over there)\*.
+**Its column says two more things about X** (the founder, 28 December 2026):
+
+| | Plain: not honoured | With breath: honoured |
+|---|---|---|
+| **without voice: the listener is left out** | **k** c t ṯ ṭ p | **kh** ch th ṯh ṭh ph |
+| **with voice: the listener is counted in** | **g** j d ḏ ḍ b | **gh** jh dh ḏh ḍh bh |
+
+| "We", many | Plain | Honoured |
+|---|---|---|
+| **we, without you** | **gâk** | **gâkh** |
+| **we, you too** | **gâg** | **gâgh** |
+
+- **Hindi and Malayalam do both:** *tum* and *āp* for respect, *ñaṅṅaḷ* and *nammaḷ* for "we without you" and "we with you"\*.
+- **Respect works on any person:** **câc** you, **câch** you, honoured; **tât** he, **tâth** he, honoured.
+- **Voice is used only where it can say something:** when X is two or more, and is not "you". So also **dhât**, all of them, and **dhâd**, all of them and you; **bhâp**, everyone else, and **bhâb**, everyone, you too.
+- **A thing or a clause** has the plain consonant.
+- **The first consonant is not touched.** Its column is still the number.
+- **In a verb there is no last consonant.** The pronoun stands beside it: **gâg gûntu̱ṅguk**, we, you too, heat her.
+- **Three signs of respect, one job each:** breath here honours the person involved. Pitch, said and not left out, honours only the listener. *Ati* in a front prefix is for a god or a king ([verbs.md](verbs.md)).
 
 ## 5. A plain pronoun, and one that points
-- **A plain pronoun is at its own side,** so its consonant comes twice: **kâk** I, **câc** you, **tât** he, **ṭâṭ** who, **pâp** someone. *tât* is both "he" and "that one over there", as *ille* became "he" in the languages that came from Latin\*.
+- **A plain pronoun has its consonant twice,** each from its own row: **kâk** I, right here; **câc** you, in front of my eyes; **tât** he, that one; **ṭâṭ** who, still to be named; **pâp** someone; **ṯâṯ** the other one, out of sight. *tât* is both "he" and "that one over there", as *ille* became "he" in the languages that came from Latin\*.
 - **Two different consonants point:** **tâk**, he here, this one.
-- **Number shows on the first consonant.** The last stays plain.
+- **Number shows on the first consonant,** respect and "you too" on the last.
 - **Beside a noun** it has the same person, case and pitch as the noun: **tâk guṅkŭtâ**, this heat.
 - **Beside a verb** it only points or stresses. The verb already holds its persons. With *ʕa-* it stresses who is denied: **ʕantât tûntu̱ṅguk**, it is not he who heats her ([front-prefixes.md](front-prefixes.md)).
 - **It asks with *qa-*:** **qantl̥̀ṭ**, where?
 - **It denies with *ʕa-*:** **ʕampâp**, no one; **ʕantât**, not one of them ([front-prefixes.md](front-prefixes.md)).
 
 ### The other one, at many distances
-**In a verb, every other one is ṯ. A pronoun beside it says which, by its side** (the founder, 28 December 2026):
+**In a verb, every other one is ṯ. A pronoun beside it says which, by where it is** (the founder, 28 December 2026):
 
-| | Side | |
+| | Where | |
 |---|---|---|
-| **ṯâk** | mine | the other one by me |
-| **ṯâc** | yours | the other one by you |
-| **ṯât** | neither | the other one over there |
-| **ṯâṯ** | the other's own | the further one still, and the plain form |
-| **ṯâṭ** | still to be named | which other one |
-| **ṯâp** | any | any other one |
+| **ṯâk** | right here | the other one here |
+| **ṯâc** | in front of my eyes | the other one I can see |
+| **ṯât** | yonder | the other one over there |
+| **ṯâṯ** | out of sight | the one who is not to be seen, and the plain form |
+| **ṯâṭ** | still to be named | which other one, who else |
+| **ṯâp** | some, any | someone else, any other one |
 
-- **So one story can hold four others,** each with its own number and gender, before a noun is needed again. In a story the sides need not be real places: they are given once and kept.
-- **ṯ at the end of another row** means at the other's side, so: **pâṯ** someone else, **ṭâṯ** who else, **gâṯ** the others of us, **jâṯ** the others of you.
+- **So one story can hold four others,** each with its own number and gender, before a noun is needed again. In a story the places need not be real: they are given once and kept.
+- **ṯ at the end of another row** only means out of sight: **gâṯ**, we who are not there to be seen.
 
 ## 6. When X is a clause
 Three steps, always the same:
@@ -124,7 +142,7 @@ For example **tĕ̀ṭ tûntu̱ṅguk, kûntùṅkat**: because he heats her, I 
 **A person shared by two clauses** is the ṭ row in the verb: **kûntûṅkat ṭâṁhaṅguk**, I do him, who heated. If the linking clause comes first, a pronoun takes him up again: **kûṇṭûṅguk, tît kûntùṅkat**, whom I heat, for him I do it.
 
 ### Quoting
-**tùṯ after the words closes a quotation: another said this** (the founder, 28 December 2026). It is t (a clause), u (it reaches the words) and ṯ (on the other one's side). If the words are yours, the side is yours: **tùc**.
+**tùṯ after the words closes a quotation: another said this** (the founder, 28 December 2026). It is t (a clause), u (it reaches the words) and ṯ (said elsewhere, by another). **tùc** closes words that were said in front of me, so I heard them myself.
 
 **One job each, no overlap** (the founder's condition):
 
@@ -163,16 +181,63 @@ For example **tĕ̀ṭ tûntu̱ṅguk, kûntùṅkat**: because he heats her, I 
 
 | | |
 |---|---|
-| pieces, all known before | 6 rows + 4 columns + 3 pitches + 7 colours + 6 grades = **26** |
-| forms built | 6 x 4 x 3 x 42 x 6 = **18,144** |
+| pieces, all known before | 6 rows + 4 columns, each with one meaning in front and one behind, + 3 pitches + 7 colours + 6 grades = **26** |
+| forms built | 6 x 4 x 3 x 42 x 24 = **72,576** |
 | forms with two meanings | **0** |
 | meanings with two forms | **0** |
-| clash with roots, nouns, verbs and all other words, pitch kept (`gum_row.py pronouns`) | **0** of 3,611,420 |
+| clash with roots, nouns, verbs and all other words, with all 24 consonants at the end, pitch kept (`gum_row.py pronouns`) | **0** of 3,611,420 |
 | pitch left out, tested before the ṯ row was added ([pronouns.py](claude-proposals/tests/pronouns.py)) | 10,440 of 3,858,140, such as *tak* |
 
 The program gives the literal meaning. Which English word is nearest is a matter of translation, not of Aim.
 
-## Settled
-- **The column of the last consonant.** Its row is in use: it is the demonstrative, whose side X is on, and so how far. It is always the plain stop: a use for the other columns, how many are at that side, was refused as not useful (the founder, 28 December 2026).
+## 8. The sets: here, there, where
+**Does Aim have sets like Hindi *yahā̃, vahā̃, kahā̃, jahā̃*? Yes, all of them, and none is a list.** The vowel gives the row of the table and the last consonant gives the column. *qa-* in front makes the linking word a question.
+
+| | here, this | in sight | that, there | out of sight | which? | which, linking | some, any |
+|---|---|---|---|---|---|---|---|
+| *Hindi* | *ya-, a-* | | *va-* | | *ka-* | *ja-* | *kahī̃, koī* |
+| **thing,** a | **tàk** | **tàc** | **tàt** | **tàṯ** | **qantàṭ** | **tàṭ** | **tàp** |
+| **person,** a | **tâk** | **tâc** | **tât** | **tâṯ** | **qaṇṭâṭ** | **ṭâṭ** | **pâp** |
+| **place,** l̥ (*yahā̃*) | **tl̥̀k** | **tl̥̀c** | **tl̥̀t** | **tl̥̀ṯ** | **qantl̥̀ṭ** | **tl̥̀ṭ** | **tl̥̀p** |
+| **to there,** i (*idhar*) | **tìk** | **tìc** | **tìt** | **tìṯ** | **qantìṭ** | **tìṭ** | **tìp** |
+| **from there,** ĕ (*yahā̃ se*) | **tĕ̀k** | **tĕ̀c** | **tĕ̀t** | **tĕ̀ṯ** | **qantĕ̀ṭ** | **tĕ̀ṭ** | **tĕ̀p** |
+| **kind,** *guna* of ŏ (*aisā*) | **tòk** | **tòc** | **tòt** | **tòṯ** | **qantòṭ** | **tòṭ** | **tòp** |
+| **manner,** *guna* of r̥ (*aise*) | **tr̥̄̀k** | **tr̥̄̀c** | **tr̥̄̀t** | **tr̥̄̀ṯ** | **qantr̥̄̀ṭ** | **tr̥̄̀ṭ** | **tr̥̄̀p** |
+| **how much,** i, fully (*itnā*) | **tàik** | **tàic** | **tàit** | **tàiṯ** | **qantàiṭ** | **tàiṭ** | **tàip** |
+| **how many,** the same with d (*itne*) | **dàik** | **dàic** | **dàit** | **dàiṯ** | **qandàiṭ** | **dàiṭ** | **dàip** |
+
+- **How much** is "just enough for X", so it is the very measure of X: *tàik*, to the measure of this, this much. For a clause it was "enough to" already.
+- **Why?** is *qantĕ̀ṭ*, from what? **What for?** is *qantìṭ*.
+- **Everywhere** is **bhl̥̀p**, at everything. **Elsewhere** is **ṯl̥̀p**, at another. **Nowhere** is **ʕantl̥̀p**.
+
+**Time (*ab, tab, kab, jab*).** With a clause, l̥ is time already: **tl̥̀ṭ** when, **tl̥̀t** then. Without a clause the same words mean a place. So the word for time stands beside them, here the stand-in *yur*: **tl̥̀k yurṇŭtl̥̀** now, **tl̥̀t yurṇŭtl̥̀** then, **qantl̥̀ṭ yurṇŭtl̥̀** when?
+
+### Pairs that tie two clauses
+**The first ends in ṭ and the second in t.** This is the *ya-, ta-* of Sanskrit:
+
+| Sanskrit | Aim | |
+|---|---|---|
+| *yathā ... tathā* | **tr̥̄̀ṭ ... tr̥̄̀t** | as ..., so ... |
+| *yadā ... tadā* | **tl̥̀ṭ ... tl̥̀t** | when ..., then ... |
+| *yatra ... tatra* | **tl̥̀ṭ ... tl̥̀t** | where ..., there ... |
+| *yataḥ ... tataḥ* | **tĕ̀ṭ ... tĕ̀t** | because ..., therefore ... |
+| *yadyapi ... tathāpi* | **tàhāṭ ... tàhāt** | although ..., even so ... |
+| *yāvat ... tāvat* | **tàuṭ ... tàut** | as far as ..., so far ... |
+| *yādr̥śa ... tādr̥śa* | **tòṭ ... tòt** | of what kind ..., of that kind ... |
+| Hindi *jitnā ... utnā* | **tàiṭ ... tàit** | as much as ..., that much ... |
+| *yadi ... tarhi* | **ġa-** on the verb ... **tl̥̀t** | if ..., then ... |
+
+*tàut* after a word is "even". At the head of a clause it is "so far".
+
+### Other small words
+| | | Read as |
+|---|---|---|
+| **also, too** | **tr̥̀t** | with what was said |
+| **but, still** | **tàhāt** | that has too little power against it |
+| **next, then** | **tā̀lŭt** | after that |
+| **both; neither** | **thât; ʕamphâp** | those two; not any one of two |
+| **unless** | **ġaṁʕa-** | if not |
+
+**Not there yet:** *yes* and *no* as answers, *the very same one*, *he himself*, *again*, and greetings.
 
 \* General knowledge; still needs a cited source.

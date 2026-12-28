@@ -63,7 +63,7 @@ Unvoiced, breathed, voiced, and voiced **with** breath: one, two, many, all. **T
 - **Name each one once,** with the same consonants on the nouns: the first with t, the other with ṯ (*guṅkŭtâ, guṅkŭṯû*). After that the verb alone is enough.
 - **A third, a fourth and more** are told apart by a pronoun beside the verb, with its last consonant ([pronouns.md](pronouns.md), section 5).
 - **It works with *ati*.** *Ati* on the subject warns that the next verb has a new subject, and the ṯ row says who that is.
-- **"The other of us", "someone else" and "who else"** are pronouns with ṯ at the end: *gâṯ, pâṯ, ṭâṯ*.
+- **"Someone else" and "who else"** are pronouns of the ṯ row: *ṯâp, ṯâṭ* ([pronouns.md](pronouns.md), section 5).
 - **Tested** with six rows and four columns ([gum_row.py](claude-proposals/tests/gum_row.py)): 5,378,444 verbs, 2,742,083 nouns, describers and affixes, and 2,246,136 with every pitch left out. None has two readings.
 - **What this replaced:** the other one was the fourth column first. Then its pitch had to be the number, and living and not living needed a nasal in front. Now neuter is the thing, as everywhere ([history.md](history.md)).
 
@@ -102,12 +102,13 @@ Unvoiced, breathed, voiced, and voiced **with** breath: one, two, many, all. **T
 | I (m.) heat him | kûntûṅguk | **kûndûṅguk** |
 | you (f., one) heat it | cu̱ntùṅguk | **ju̱ntùṅguk** |
 
-There are three ways to show respect, and each one has its own job:
+The ways to show respect:
 
 | | Whom it honours |
 |---|---|
-| **pitch** (section 3) | those in the sentence, and the listener too |
-| **the plural for one** | directly, the one talked about |
+| **pitch,** said and not left out (section 3) | **only the listener** (the founder, 28 December 2026) |
+| **breath on the last consonant of a pronoun** ([pronouns.md](pronouns.md), section 4) | **the person involved:** *tâth*, he, honoured |
+| **the plural for one,** inside a verb | the person involved, where no pronoun stands beside the verb |
 | **a front prefix in *ati*** (section 9) | a king or a god, and the favour they grant |
 
 *kûndûṅguk* can also mean "I heat them". The noun or the situation tells which.
@@ -124,7 +125,7 @@ Aim has grammatical tone, with the pitches of the Veda. **A person's vowel falls
 
 - All six rows and all four columns take gender, so "I" can be masculine, feminine or neuter.
 - **Gender may be left out** (28 December 2026), in verbs and in nouns, and in hollow roots, but not in describers (section 10) or extra persons (section 12), nor in pronouns ([pronouns.md](pronouns.md)). The vowel is then raised, like everything without gender: *kuntuṅguk*, I heat him, her or it.
-- **But saying it is much preferred.** It is the mark of respectful and literary speech. **It shows respect to the listener too,** even when the listener has no part in the sentence.
+- **But saying it is much preferred.** It is the mark of respectful and literary speech. **The respect is for the listener, and only the listener** (the founder, 28 December 2026), who need not have a part in the sentence. What each pitch means is still gender.
 - **Why masculine is not *udatta*:** then *takanta* could be the root takat with a suffix, or a describer with "him" (section 10). Now a listener who hears a fall or a low pitch knows it is a person.
 - *Dirgha svarita* is a kind of fall here, not extra length. A short vowel stays short, so *shunya* and *guna* stay apart.
 - When a grade has two vowels, as in aha, the pitch is written on the first.
@@ -496,7 +497,50 @@ a and u are not used, because the doer and the one it is done to have their own 
 
 - **Tested** ([hollow_middle.py](claude-proposals/tests/hollow_middle.py)): 34 roots, 24 persons and 42 vowel forms give 34,272 hollow forms, all different. In 7,550,720 words, with long roots that look the same (*gatak, gutuk*), none has two readings. With every pitch left out, none of 7,339,040.
 
-## 13. Still open
+## 13. To be, to have, to become
+**Decided by the founder, 28 December 2026.**
+
+**The standard way has no verb.** A noun already holds its person, so it can be a whole sentence:
+
+| | Aim | Word by word |
+|---|---|---|
+| **I am the heat** | **guṅkŭkâ** | heat-I |
+| **I am not the heat** | **ʕaṅguṅkŭkâ** | not heat-I |
+| **the sun is hot** | **rambŭtà guṅkŭtò** | sun, hot one |
+| **there is a sun** | **rambŭtà** | a sun |
+| **I have a sun** | **kŏ̂k rambŭtà** | of me, a sun |
+
+**There are also three verbs,** for stress, for poetry, for time, and as auxiliaries. The roots are stand-ins until the real ones are chosen: *lul* be, *luk* have, *ruk* become.
+
+| | Aim | |
+|---|---|---|
+| **be** | **kûṁhuṁlul** | I am, I do exist |
+| **be,** past | **guṅkŭkâ kâṁhaṁlul** | I was the heat |
+| **have** | **rambŭtù kûntùṁluk** | I have a sun, I hold it |
+| **become** | **guṅkŭkâ kûṁhuṁruk** | I become the heat |
+| **as auxiliaries** (section 10) | **hululnu, huluṅku, huruṅku** | being, having, becoming |
+
+**Other ways to say it are allowed,** each with its own colour of meaning:
+
+| Pattern | Aim | Word by word |
+|---|---|---|
+| Malayalam *ennidam X uṇṭŭ* | **kl̥̂k rambŭtà tùṁhuṁlul** | at me a sun is: I have it with me |
+| Malayalam *ennāl Y iyalum* | **kr̥̂k tā̀uṁhūṅkat** | by means of me it can be done: I am able to |
+| Sanskrit *mama kr̥te X vartate* | **kîk rambŭtà tùṁhuṁlul** | for me a sun is: it is there for my sake |
+
+## 14. The order of words
+**Aim has no fixed order. The neutral one is subject, object, verb. Every other order is allowed, and is emphatic** (the founder, 28 December 2026).
+
+| Order | Aim | |
+|---|---|---|
+| **neutral** | **rambŭtâ guṅkŭtu̱ tûntu̱ṅkat** | the sun does the heat |
+| **emphatic** | **guṅkŭtu̱ rambŭtâ tûntu̱ṅkat** | the *heat* is what the sun does |
+| **emphatic** | **tûntu̱ṅkat rambŭtâ guṅkŭtu̱** | the sun *does* it, the heat |
+
+- **The endings carry the roles,** so no order is unclear.
+- **What does not move:** the pieces inside a word; *even, only* and the closing of a quotation, which follow their word; and the words that open a clause.
+
+## 15. Still open
 Nothing in the verb itself. Problems found in testing are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
 
 How other languages build a verb: [verb-templates.md](verb-templates.md).
