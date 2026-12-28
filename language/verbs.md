@@ -131,6 +131,16 @@ Aim has grammatical tone, with the pitches of the Veda. **A person's vowel falls
 - When a grade has two vowels, as in aha, the pitch is written on the first.
 - The accent marks are Claude's choice.
 
+**On a thing without life, the pitch is its size** (the founder, 28 December 2026):
+
+| Pitch | A living being | A thing | |
+|---|---|---|---|
+| **masculine** | he | **big** | **rambŭtâ**, a big sun |
+| **feminine** | she | **small** | **rambŭta̱**, a small sun |
+| **neuter** | | **size not said** | **rambŭtà**, a sun |
+
+Hindi does the same with some nouns: *ḍibbā*, a box, and *ḍibiyā*, a small box\*. In Aim it works on every thing, in nouns, verbs and pronouns: **tâk**, this big one. In the examples on these pages the pitch is there to show the form.
+
 ## 4. Tense: which vowel
 The seven vowels a, i, u, r̥, l̥, ĕ, ŏ (the Semitic shift) are the seven tenses:
 
@@ -527,6 +537,17 @@ a and u are not used, because the doer and the one it is done to have their own 
 | Malayalam *ennidam X uṇṭŭ* | **kl̥̂k rambŭtà tùṁhuṁlul** | at me a sun is: I have it with me |
 | Malayalam *ennāl Y iyalum* | **kr̥̂k tā̀uṁhūṅkat** | by means of me it can be done: I am able to |
 | Sanskrit *mama kr̥te X vartate* | **kîk rambŭtà tùṁhuṁlul** | for me a sun is: it is there for my sake |
+
+**A subject may stand in another case than the doer's** (the founder, 28 December 2026). This is how Aim says what happens to someone without their doing it. The case keeps its usual meaning, so the seven need no list:
+
+| Case | The person is | Example | |
+|---|---|---|---|
+| **a** | the doer | **kâk** | I do it |
+| **i** | the one it comes to | **kîk guṅkŭtà** | to me, heat: I feel hot (*mujhe garmī lagtī hai*) |
+| **ĕ** | where it came from, unmeant | **kĕ̂k tàṁhaṅguk** | from me it heated: I did not mean to |
+| **r̥** | the means | **kr̥̂k tā̀uṁhūṅkat** | by me it can be done: I am able to (*ennāl*) |
+| **l̥** | where it is | **kl̥̂k rambŭtà** | at me, a sun: I have one with me (*ennidam*) |
+| **ŏ** | the owner | **kŏ̂k rambŭtà** | of me, a sun: I have one |
 
 ## 14. The order of words
 **Aim has no fixed order. The neutral one is subject, object, verb. Every other order is allowed, and is emphatic** (the founder, 28 December 2026).

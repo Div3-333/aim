@@ -41,7 +41,7 @@ A verb has its person in front. A noun has the same person behind.
 | Part of the person | It says | Example |
 |---|---|---|
 | **consonant** | who, and how many | t one, th two, d many, dh all |
-| **pitch** | gender | â masculine, a̱ feminine, à neuter |
+| **pitch** | gender. On a thing: big, small, size not said ([verbs.md](verbs.md), section 3) | â masculine, a̱ feminine, à neuter |
 | **vowel** | the case (section 3) | a, the doer |
 
 | Pieces | Word | Meaning |

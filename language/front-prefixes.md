@@ -60,7 +60,7 @@ These are the grades of ħ, said once for all seven. They also match the four wo
 | q ʔ ħ | aħ | iħ | |
 | a voiced sound, h too | **o** | **ir** | **ogûntu̱ṅguk**, how we heat her!; **irhaguṅka**, having heated, with feeling for what is ahead |
 
-- **A word that opens with a vowel is a feeling.** No other verb or noun of Aim begins with one. Only *aiṁ* and *auṁ* do.
+- **A word that opens with a vowel is a feeling.** No other verb or noun of Aim begins with one. Only *aiṁ*, *auṁ*, *aṁ* one and *amaṁ* each do, and none of these holds ḥ.
 - **Two of the 42 feelings do not open with a vowel:** *rāḥ-* and *lāḥ-*, r̥ and l̥ said to someone close. They have no ṁ after them, and the tests find no clash.
 - **Before a voiced sound the sandhi is Sanskrit's:** a short a makes o, *ogûntu̱ṅguk*. A long ā loses ḥ, *āgûntu̱ṅguk*, but keeps r before h, *ārhaguṅka* ([alphabet.md](alphabet.md)). Every other vowel takes r, *urgûntu̱ṅguk*.
 - **A feeling is said once in a word.** Twice, 20 test words have two readings: *āḥ* + *iḥ* before a voiced sound would sound like the one feeling *āiḥ*.

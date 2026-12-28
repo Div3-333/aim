@@ -22,7 +22,7 @@
 | | p | X is not named: someone, any two, anyone, everyone, by the column |
 | | ṯ | X is the other one, not the one before |
 | **column** | plain, breath, voice, voice with breath | X is one, two, many, all |
-| **pitch** | long fall, low, fall | X is masculine, feminine, neuter |
+| **pitch** | long fall, low, fall | X is masculine, feminine, neuter. For a thing: big, small, size not said |
 
 ## 3. Slot 2, the vowel: how the sentence is tied to X
 **Colour is which tie. Grade is how much of it.**
@@ -210,7 +210,57 @@ The program gives the literal meaning. Which English word is nearest is a matter
 - **Why?** is *qantĕ̀ṭ*, from what? **What for?** is *qantìṭ*.
 - **Everywhere** is **bhl̥̀p**, at everything. **Elsewhere** is **ṯl̥̀p**, at another. **Nowhere** is **ʕantl̥̀p**.
 
-**Time (*ab, tab, kab, jab*).** With a clause, l̥ is time already: **tl̥̀ṭ** when, **tl̥̀t** then. Without a clause the same words mean a place. So the word for time stands beside them, here the stand-in *yur*: **tl̥̀k yurṇŭtl̥̀** now, **tl̥̀t yurṇŭtl̥̀** then, **qantl̥̀ṭ yurṇŭtl̥̀** when?
+### The same rows with every, another, both, none
+**Change the first consonant, or put *ʕa-* in front, and each row above gives four more words.** Nothing new is needed.
+
+| | every (*sarva-*) | another (*anya-*) | both (*ubhaya-*) | none |
+|---|---|---|---|---|
+| **thing** | **bhàp** | **ṯàp** | **thàt** | **ʕampàp** |
+| **place** | **bhl̥̀p**, *sarvatra* | **ṯl̥̀p**, *anyatra* | **thl̥̀t**, *ubhayatra* | **ʕantl̥̀p** |
+| **from there** | **bhĕ̀p**, *sarvataḥ* | **ṯĕ̀p**, *anyataḥ* | **thĕ̀t**, *ubhayataḥ* | **ʕantĕ̀p** |
+| **kind** | **bhòp**, of every kind | **ṯòp**, *anyādr̥śa* | **thòt**, of both kinds | **ʕantòp** |
+| **manner** | **bhr̥̄̀p**, *sarvathā* | **ṯr̥̄̀p**, *anyathā*, otherwise, or else | **thr̥̄̀t**, *ubhayathā* | **ʕantr̥̄̀p** |
+
+### Time (*ab, tab, kab, jab*)
+**Take the root for time, and ask with the usual *qa-*** (the founder, 28 December 2026). The root is not chosen yet: *yur* stands in. The person on it is the row, as on any noun.
+
+| | Aim | Hindi | Sanskrit |
+|---|---|---|---|
+| **when?** | **qaṁyurṇŭṭl̥̀** | *kab* | *kadā* |
+| **when,** linking | **yurṇŭṭl̥̀** | *jab* | *yadā* |
+| **now** | **tl̥̀k yurṇŭtl̥̀**, at this time | *ab* | *idānīm* |
+| **then** | **tl̥̀t yurṇŭtl̥̀**, at that time | *tab* | *tadā* |
+| **sometimes** | **yurṇŭpl̥̀** | *kabhī* | *kadācit* |
+| **always** | **yurṇŭbhl̥̀** | *sadā* | *sarvadā* |
+| **another time** | **yurṇŭṯl̥̀** | | *anyadā* |
+| **never** | **ʕaṁyurṇŭpl̥̀** | *kabhī nahī̃* | *na kadācit* |
+| **since when?** | **qaṁyurṇŭṭĕ̀** | *kab se* | |
+| **until when?** | **qaṁyurṇŭṭàu** | *kab tak* | |
+
+- **Which day, which year** work the same way, with the root for day or year.
+- **Between two clauses** l̥ is time already, so no root is needed: **tl̥̀ṭ ... tl̥̀t**, when ... then.
+
+### Which of two, which of many (*katara, katama*)
+**ŏ, of X, with the number on X:** one of which two?
+
+| | of two | of many |
+|---|---|---|
+| **which?** | **qaṇṭhŏ̂ṭ**, *katara* | **qaṇḍŏ̂ṭ**, *katama* |
+| **the one which** | **ṭhŏ̂ṭ**, *yatara* | **ḍŏ̂ṭ**, *yatama* |
+| **either, any one** | **phŏ̂p**, *anyatara* | **bŏ̂p**, *anyatama* |
+
+### From here, like me, by himself
+| | Aim | Read as |
+|---|---|---|
+| ***ihatya, tatratya, kutratya*** | **tl̥̄̀k, tl̥̄̀t, qantl̥̄̀ṭ** | what lives here, there, where?: *guna* of l̥ |
+| ***mādr̥śa, tvādr̥śa, tādr̥śa*** | **kôk, côc, tôt** | of my kind, your kind, his kind: *guna* of ŏ |
+| **mine, yours, his** | **kŏ̂k, cŏ̂c, tŏ̂t** | of me, you, him |
+| ***svayam*,** Hindi *khud* | **kâhak, câhac, tâhat** | by my, your, his own full power: a, fully |
+| ***upari, adhaḥ*** | **tā̀lŭt, tlā̀t** | above that, below that: l̥, over and under |
+
+### One by one, and so on
+- **One** is **aṁ**, a vowel with *anusvara*. **Each, one by one,** is the same word twice: **amaṁ guṅkŭtâ**, each heat (the founder, 28 December 2026). Sanskrit *ekaikam* and Hindi *ek ek* are built so. The choice of a is Claude's: a is the source, where counting starts.
+- **And so on; X and his people:** a compound with a root for *what follows* (the founder, 28 December 2026). The root is picked by Claude and is y-s, a movement of order, so *yus*: **gukăyyusnŭdà**, heat and so on. After a man's name: he and those with him.
 
 ### Pairs that tie two clauses
 **The first ends in ṭ and the second in t.** This is the *ya-, ta-* of Sanskrit:
@@ -236,8 +286,10 @@ The program gives the literal meaning. Which English word is nearest is a matter
 | **but, still** | **tàhāt** | that has too little power against it |
 | **next, then** | **tā̀lŭt** | after that |
 | **both; neither** | **thât; ʕamphâp** | those two; not any one of two |
+| **not only ..., also ...** | **tā̀ut ... tr̥̀t** | further than that ..., with that |
+| **some ..., others ...** | **bâp ... ḏâp** | |
 | **unless** | **ġaṁʕa-** | if not |
 
-**Not there yet:** *yes* and *no* as answers, *the very same one*, *he himself*, *again*, and greetings.
+**What Sanskrit and Hindi have and Aim does not yet:** [the full check](claude-proposals/word-sets.md).
 
 \* General knowledge; still needs a cited source.

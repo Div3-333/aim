@@ -10,6 +10,7 @@
 | [core-roots.md](core-roots.md) | one rule that gives a meaning to all 169 core roots, and a first test against real literature |
 | [easy-roots.md](easy-roots.md) | the root families that are easiest to say and to tell apart: 211, cut from a first list of 360. No meanings yet |
 | [catalogue-gaps.md](catalogue-gaps.md) | what Aim lacks, checked against the 69 tests and the databases of the Grammar Atlas |
+| [word-sets.md](word-sets.md) | every set such as *yahā̃, vahā̃, kahā̃* in Sanskrit and Hindi, checked against Aim, and what is missing |
 | [verb-coverage.md](verb-coverage.md) | what the verb covers from the seven families, and what has no place yet |
 | [verb-vowels.md](verb-vowels.md) | proposals for what is still open in the verb, with a test of the whole verb |
 | [sutra-4-fixes.md](sutra-4-fixes.md) | notes on how sutra 4 was tested and how it sounds |

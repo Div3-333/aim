@@ -135,6 +135,8 @@ The meanings of the Sanskrit sounds come from the Paratrimshika and the Tantralo
 | à, fall | neuter: a thing |
 | a, unmarked | not said |
 
+**On a thing without life the pitch is its size:** masculine is big, feminine is small, neuter does not say. **rambŭtâ** a big sun, **rambŭta̱** a small one, **rambŭtà** a sun.
+
 **Saying the pitch at all is respect, and only for the listener.** The person talked about is honoured with breath, on the last consonant of a pronoun (section 10).
 
 ### 2.4 The vowel: colour
@@ -689,6 +691,8 @@ For example **tapogguk**, the stone's own heat; **taprāgguk**, heat with only a
 | **one who has it,** as in *redhead* (*bahuvrihi*) | *guna* of ŏ at the end | **gukăttampŭto**, having hot stones |
 | **a doer,** as in *cowherd* | the link u, and *guna* of a at the end | **tapugguṅkŭtā**, a stone-heater |
 | **again and again** (*amredita*) | the same root twice, with ĕ | **gukĕgguk**, heat after heat |
+| **a sound-picture** | the same root twice, with ă: the exact meaning is lost, and the sound paints it | **gukăgguk** |
+| **and so on; X and his people** | the root *yus*, what follows, last | **gukăyyusnŭdà**, heat and so on |
 | **two side by side** (*dvandva*) | not a compound: two words with **tr̥̀ṭ**, and | |
 
 More: [compounds](language/compounds.md).
@@ -755,10 +759,13 @@ So **câch** you, honoured; **tâth** he, honoured; **bhâb** everyone, you too.
 | **how much,** i, fully | **tàik** | **tàic** | **tàit** | **tàiṯ** | **qantàiṭ** | **tàiṭ** | **tàip** |
 | **how many,** with d | **dàik** | **dàic** | **dàit** | **dàiṯ** | **qandàiṭ** | **dàiṭ** | **dàip** |
 
-- **Time** is l̥ with a clause: **tl̥̀ṭ** when, **tl̥̀t** then. Without a clause the word for time stands beside it, here the stand-in *yur*: **tl̥̀k yurṇŭtl̥̀** now, **qantl̥̀ṭ yurṇŭtl̥̀** when?
-- **Everywhere** **bhl̥̀p**; **elsewhere** **ṯl̥̀p**; **nowhere** **ʕantl̥̀p**.
+- **Time** is the root for time, with the row on it and the usual *qa-*. *yur* stands in: **qaṁyurṇŭṭl̥̀** when?, **yurṇŭṭl̥̀** when, linking, **tl̥̀k yurṇŭtl̥̀** now, **tl̥̀t yurṇŭtl̥̀** then, **yurṇŭpl̥̀** sometimes, **yurṇŭbhl̥̀** always, **yurṇŭṯl̥̀** another time, **ʕaṁyurṇŭpl̥̀** never. Between two clauses l̥ is time already.
+- **Every, another, both, none:** change the first consonant, or put *ʕa-* in front, in any row: **bhl̥̀p** everywhere, **ṯl̥̀p** elsewhere, **thl̥̀t** in both places, **ʕantl̥̀p** nowhere; **bhr̥̄̀p** in every way, **ṯr̥̄̀p** otherwise.
+- **Which of two, of many:** **qaṇṭhŏ̂ṭ, qaṇḍŏ̂ṭ**. **Either; any one of them:** **phŏ̂p; bŏ̂p**.
+- **Who lives here, there:** **tl̥̄̀k, tl̥̄̀t**. **Like me:** **kôk**. **Mine:** **kŏ̂k**. **I myself:** **kâhak**, by my own full power. **Above, below that:** **tā̀lŭt, tlā̀t**.
+- **One** is **aṁ**. **Each, one by one,** is **amaṁ**: *amaṁ guṅkŭtâ*, each heat.
 - **Pairs:** the first ends in ṭ and the second in t: **tr̥̄̀ṭ ... tr̥̄̀t** as ... so, **tl̥̀ṭ ... tl̥̀t** when ... then, **tàiṭ ... tàit** as much ... that much, **tàhāṭ ... tàhāt** although ... even so. *If ... then* is **ġa-** ... **tl̥̀t**.
-- **Also** is **tr̥̀t**, with what was said. **But** is **tàhāt**.
+- **Not only ... also** is **tā̀ut ... tr̥̀t**. **Also** alone is **tr̥̀t**, with what was said. **But** is **tàhāt**.
 
 ### Clauses
 **A clause as X is always t, one, neuter.** Only the tie and the last consonant are left to choose: **tĕ̀t**, from what was said, therefore; **tĕ̀ṭ**, from what comes next, because.
@@ -896,6 +903,8 @@ For example **tū̂ntū̱ṅguk**, he wants to be able to heat her; **tā̱uṁh
 
 **Also allowed:** **kl̥̂k rambŭtà tùṁhuṁlul**, at me a sun is (*ennidam X uṇṭŭ*). **kr̥̂k tā̀uṁhūṅkat**, by me it can be done (*ennāl Y iyalum*). **kîk rambŭtà tùṁhuṁlul**, for me a sun is (*mama kr̥te X vartate*).
 
+**A subject may stand in another case,** for what someone does not do but undergoes. The case keeps its meaning: **kîk guṅkŭtà**, to me, heat: I feel hot. **kĕ̂k tàṁhaṅguk**, from me it heated: I did not mean to.
+
 ### The order of words
 **Free. The neutral order is subject, object, verb,** and every other order is emphatic: **rambŭtâ guṅkŭtu̱ tûntu̱ṅkat**, the sun does the heat; **guṅkŭtu̱ rambŭtâ tûntu̱ṅkat**, the *heat* is what the sun does.
 
@@ -1007,7 +1016,7 @@ More: [verbs](language/verbs.md), [vowel pairs](language/vowel-pairs.md), [colou
 | aḥ + gû | **ogûntu̱ṅguk**, how we heat her! |
 | r̥ḥ + tû | **r̥stûntu̱ṅguk**, oh, he heats her! |
 
-- **So a word that opens with a vowel is a feeling.** Only *aiṁ* and *auṁ* also begin so.
+- **So a word that opens with a vowel is a feeling.** Only *aiṁ*, *auṁ*, *aṁ* one and *amaṁ* each also begin so.
 - It says that there is a feeling and which way it points, not whether it is glad or sad.
 
 ### Willing
@@ -1104,6 +1113,11 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **case on a case** | v + ŭ + person | 8 |
 | **causative** | *adhika*, long vowel, on the subject | 11 |
 | **copula; possession; become** | no verb, or *lul, luk, ruk* | 11 |
+| **diminutive; augmentative** | feminine pitch; masculine pitch, on a thing | 2.3 |
+| **distributive, each** | **amaṁ** | 10 |
+| **experiencer; not meant to** | the person in i; in ĕ | 11 |
+| **ideophone, sound-picture** | a root joined to itself with ă | 9 |
+| **and so on; associative plural** | a compound that ends in *yus* | 9 |
 | **comparative; superlative** | *adhika*, long a; *ati*, on ŏ or r̥ | 8 |
 | **comparing actions**: more, less than he does | *adhika* of ĕ | 8 |
 | **completive, wholly** | *vriddhi* on the object | 11 |
@@ -1185,7 +1199,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **what if** (supposing) | qĕ- | 12 |
 
 ## 15. Settled and open
-**The grammar is settled, but for a few small gaps. The words are not chosen yet.**
+**The grammar is settled, but for a few small words. The roots are not chosen yet.**
 
 | Piece | Settled | Open |
 |---|---|---|
@@ -1201,7 +1215,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 - **Free for new work:** copying a syllable, doubling a root's last consonant, and the nasals in a person's place.
 - **Numbers count in tens** (decided). The number words wait for roots.
 - **A script:** perhaps an extended Devanagari, later.
-- **Small gaps against the Grammar Atlas:** [the list](language/claude-proposals/catalogue-gaps.md).
+- **Small words that Sanskrit and Hindi have and Aim does not yet:** yes and no, *the very same*, *again*, *the more ... the more*: [the check](language/claude-proposals/word-sets.md). Against the Grammar Atlas only exact numbers are left: [the list](language/claude-proposals/catalogue-gaps.md).
 - **Waiting for roots:** number words, and so compounds such as *three-footed*.
 - **Tested by computer,** with small sets of sounds: words built by these rules do not have two readings. **Not tested yet:** an infix inside one root of a compound, and people's ears.
 

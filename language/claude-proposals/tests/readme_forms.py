@@ -4,7 +4,7 @@ Prints the words that no formula builds. The roots and added pieces are the read
 import re,sys,unicodedata as U
 from functools import lru_cache
 N=lambda s:U.normalize('NFC',s)
-ROOTS=[N(x) for x in 'guk kat rab lod tap gam kan kak tak gutak takat gūk gik gīk kal kas kar kaṣ lul luk ruk yur'.split()]+[N(a+'u'+b) for a in 'k kh g gh ṅ'.split() for b in 'k kh g gh ṅ'.split()]+[N('g'+v+'k') for v in 'a ā i ī u ū ĕ e ŏ o r̥ r̥̄ l̥ l̥̄ ai au'.split()]   # k-k with voice, and each vowel a root may hold
+ROOTS=[N(x) for x in 'guk kat rab lod tap gam kan kak tak gutak takat gūk gik gīk kal kas kar kaṣ lul luk ruk yur yus'.split()]+[N(a+'u'+b) for a in 'k kh g gh ṅ'.split() for b in 'k kh g gh ṅ'.split()]+[N('g'+v+'k') for v in 'a ā i ī u ū ĕ e ŏ o r̥ r̥̄ l̥ l̥̄ ai au'.split()]   # k-k with voice, and each vowel a root may hold
 INFIX=[N(x) for x in 'tap kap tapal ata'.split()];PREFIX=['sa','gu'];SUFFIX=['a','ati']
 CONS='k kh g gh c ch j jh t th d dh ṭ ṭh ḍ ḍh p ph b bh ṯ ṯh ḏ ḏh'.split()
 G={'a':'a ā aha āha ahā āhā','i':'i ī ai āi aī āhī','u':'u ū au āu aū āhū','ĕ':'ĕ e ahĕ āhĕ ahe āhe','ŏ':'ŏ o ahŏ āhŏ aho āho','r̥':'r̥ r̥̄ ar ār rā ārā','l̥':'l̥ l̥̄ al āl lā ālā'}
@@ -54,7 +54,7 @@ def infix(root,at):                                       # F5, J6
 LINK=['ă']+[u(v) for v in V]
 def comp(a,l,b):return N(a+l+double(split('a'+b)[1] if 0 else re.match(r'.h?',b)[0])+b[len(re.match(r'.h?',b)[0]):])
 R={r:'root' for r in ROOTS}
-C2={comp(a,l,b):'compound' for a in ('tap','guk') for b in ('tap','guk') for l in LINK};C2['tapăggukăkkat']=C2['tapăkkhat']='compound'
+C2={comp(a,l,b):'compound' for a in ('tap','guk') for b in ('tap','guk') for l in LINK};C2.update({comp(a,'ă','yus'):'compound' for a in ('tap','guk')});C2['tapăggukăkkat']=C2['tapăkkhat']='compound'
 from itertools import combinations,product
 INF={}
 for r in ('guk','gutak','takat'):
@@ -136,6 +136,7 @@ def parse(w,state='front'):
 def reads(w):
     w=N(w)
     if w in (N('aiṁ'),N('auṁ'),N('eṁ'),N('oṁ')):return ('sutra 1',)
+    if w in (N('aṁ'),N('amaṁ')):return ('one, each',)
     x=parse(w)
     if x:return x
     if w.endswith('ă'):

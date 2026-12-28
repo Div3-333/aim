@@ -118,8 +118,11 @@
 | **with "not"** (PIE *n̥-*) | *un-* | *ʕa-* in front | **ʕaṅguṅkŭto**, not hot |
 | **with a number** | *three-footed* | waits for number roots | |
 | **repeated** (*amredita*, day after day) | the same twice | one root twice, tied by ĕ | **gukĕgguk**, heat after heat |
+| **sound-picture** (*jhilmil*, twinkling) | the same twice, for its sound | one root twice, tied by ă | **gukăgguk** |
+| **and so on** (*ādi*) | X and what follows | the root *yus* last ([pronouns.md](pronouns.md), section 8) | **gukăyyus** |
 | **side by side** (*dvandva*) | both lead | two words with **tr̥̀ṭ**, and | |
 
+- **A sound-picture** is a root joined to itself with ă (the founder, 28 December 2026). It loses its exact meaning, and what was an idea becomes a sound. With ĕ the root keeps its meaning: heat after heat.
 - **Vedic tells the first kind from the third by accent:** *indra-śatrú*, Indra's killer, and *índra-śatru*, one whose killer is Indra ([1]). Aim's pitch only says gender, so the ending says it.
 
 ### What the sources say

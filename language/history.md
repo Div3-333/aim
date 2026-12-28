@@ -91,6 +91,9 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | *gâṯ, pâṯ, ṭâṯ*, the others of us, someone else, who else; *tùc*, you said this | they rested on the old sides. Now *ṯâp, ṯâṭ*, and *tùc* is "said in front of me" | `f0911fd` |
 | pitch honours those in the sentence and the listener | the founder: only the listener | `f0911fd` |
 | no rule for *to be*, *to have*, the order of words and stress | the founder decided all four ([verbs.md](verbs.md), sections 13 and 14; [alphabet.md](alphabet.md)) | `f0911fd` |
+| pitch is gender only, also on a thing | the founder: on a thing masculine is big, feminine small, neuter not said ([verbs.md](verbs.md)) | `4b45d1d` |
+| *when?* is two words, *qantl̥̀ṭ yurṇŭtl̥̀* | the founder: the root for time with the usual *qa-*, one word, *qaṁyurṇŭṭl̥̀* | `4b45d1d` |
+| nine small gaps against the Grammar Atlas | the founder answered all nine; most were covered already ([the list](claude-proposals/catalogue-gaps.md)) | `4b45d1d` |
 | ʔ may start a root | the founder: ʔ, ṁ and ḥ are forbidden in a root | this page only |
 
 ## Grammar and joining (all Claude's proposals)
