@@ -47,7 +47,7 @@ This is the grid of [alphabet.md](alphabet.md), read downwards. The p row is a l
 | time, voice, wanting, being able | the vowels of the subject and object ([verbs.md](verbs.md)) |
 | more ideas | stacking: prefix, suffix, infix, compound ([sutras.md](sutras.md)) |
 
-**In a person the column counts:** one, two, many, all. Persons and roots stand in different places, so the two never meet, except in a hollow root (below).
+**In a person the column counts:** one, two, many, all. Persons and roots stand in different places, so the two never meet. In a hollow root the person stands in the middle, and the root's own consonants stay free to shift ([verbs.md](verbs.md), section 12).
 
 ## Tested
 [root_family.py](claude-proposals/tests/root_family.py): 345 roots, with whole families of the k, t and p rows, as nouns, verbs, describers and compounds, with prefixes, suffixes and infixes.
@@ -58,7 +58,6 @@ This is the grid of [alphabet.md](alphabet.md), read downwards. The p row is a l
 | pitch left out (without describers, which always keep it) | 5,145,099 | **0** |
 
 ## Still open
-- **Number on a hollow root** clashes with this rule. *gâṅkhŭ-* would be "two of g-k" and also "one of g-kh": 135 of 225 forms have two readings. Without number there are none ([verbs.md](verbs.md), section 12).
 - **The gum row** has no meaning in a root yet, so its shifts have none.
 - **Holders and hisses** have no columns, so they do not shift.
 - **Hardening** (doubling the last consonant) has no job now. It is free.

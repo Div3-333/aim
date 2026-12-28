@@ -146,6 +146,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | in a passive, h always fills the object's place | the founder: h when no doer is named, or a normal person, who is then the doer (*tā̱untûṅguk*, she is heated by him) | `707eb04` |
 | the other one is the fourth column; its pitch is number, and a nasal in front is not living | the founder: the fourth column (depressed consonants) is **all**, and the other one is a row of its own, at the gum. The columns are now one, two, many, all, and pitch is only gender. Neuter is the thing, so the five nasal consonants and the living rule are gone. A pronoun's last consonant tells several others apart. (Claude had offered the gum row for "every one"; ChatGPT had once offered a row for the other one.) | `cb02129` |
 | a hollow root shows one, two or many | the founder: all too, as in every other form (*gâṅghŭ-*) | `653e85b` |
+| a hollow root shows number on its own last consonant: *gâṅkŭ-, gâṅkhŭ-, gâṅgŭ-, gâṅghŭ-* | any consonant of a root can now shift, so 135 of 225 forms had two readings. The founder put the person in the middle, with the vowel on both sides: *gâtaṅkŭ-*. It now shows any person, and works for every CVC root. CVCVC roots are never hollow | `253f331` |
 | **current** | | see [verbs.md](verbs.md) |
 
 ## Settled on 28 December 2026, after a full reread

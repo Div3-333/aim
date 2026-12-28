@@ -81,17 +81,17 @@ This grid is not to be learned. Each cell is its row around its column, in the n
 **The best find is *hāhāguṅka*.** "Having heated" normally shares its subject with the main verb. With *ati* it does not: *the sun having set, they left*. Sanskrit has the locative absolute for this\*, and Latin the ablative absolute\*. In Aim it falls out of a rule that was already there.
 
 ## 5. Hollow roots
-**A hollow root in a person's place takes that place's colour and flavour in its middle.** No new rule.
+**A hollow root in a person's place takes that place's colour and flavour,** on both sides of the person in its middle. No new rule.
 
 | Where it stands | Example | Meaning |
 |---|---|---|
-| subject | **gâṅkŭnta̱ṅkat** | the heat did her |
-| subject, *guna* | **gā̂ṅkŭnta̱ṅkat** | the heat wanted to do her |
-| subject, long a | **gā̂haṅkŭ-** | the heat was ...ed |
-| subject, long vowel | **gâhāṅkŭ-** | the heat had her do it |
-| extra person, r̥ plain | **kûntu̱ṅgr̥̂ṅkŭṅkat** | I do her with heat |
-| extra person, r̥ in *guna* | **kûntu̱ṅgr̥̄̂ṅkŭṅkat** | I do her **hotly** |
-| extra person, ŏ in *guna* | **kûntu̱ṅgôṅkŭṅkat** | I do her, **the hot one** |
+| subject | **gâtaṅkŭnta̱ṅkat** | the heat did her |
+| subject, *guna* | **gā̂tāṅkŭnta̱ṅkat** | the heat wanted to do her |
+| subject, long a | **gā̂hatāhaṅkŭ-** | the heat was ...ed |
+| subject, long vowel | **gâhātahāṅkŭ-** | the heat had her do it |
+| extra person, r̥ plain | **kûntu̱ṅgr̥̂tr̥ṅkŭṅkat** | I do her with heat |
+| extra person, r̥ in *guna* | **kûntu̱ṅgr̥̄̂tr̥̄ṅkŭṅkat** | I do her **hotly** |
+| extra person, ŏ in *guna* | **kûntu̱ṅgôtoṅkŭṅkat** | I do her, **the hot one** |
 
 - **The last two:** an extra person's colour is its case, as on a noun. So its flavour works as on a noun too. Then **an adverb or an adjective can stand inside the verb,** and one word holds who, whom, how and what.
 - The flavour of a hollow root says nothing about the root it stands in front of. It belongs to its own place, by rule 1.

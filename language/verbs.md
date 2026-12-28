@@ -252,7 +252,7 @@ One vowel holds one grade. To say two things, such as "wants to" and passive, **
 | no doer named | tā̱u + ṁ + hu + ṁ + guk | **tā̱uṁhuṅguk** | she is heated |
 | the doer named | tā̱u + ṁ + tû + ṁ + guk | **tā̱untûṅguk** | she is heated **by him** |
 | and with what | tā̱u + ṁ + tû + ṁ + tr̥̀ + ṁ + guk | **tā̱untûntr̥̀ṅguk** | she is heated by him **with it** |
-| the thing as a hollow root | tā̱u + ṁ + tû + ṁ + gr̥̂ṅkŭ + ṁ + kat | **tā̱untûṅgr̥̂ṅkŭṅkat** | she is done by him **with heat** |
+| the thing as a hollow root | tā̱u + ṁ + tû + ṁ + gr̥̂tr̥ṅkŭ + ṁ + kat | **tā̱untûṅgr̥̂tr̥ṅkŭṅkat** | she is done by him **with heat** |
 
 - The long a on the subject says that it is a passive, so the second person cannot be taken for the object.
 - **By him and with it stay apart:** the doer is the second person. The means is an extra person with r̥ (section 12), or a noun in r̥ beside the verb.
@@ -443,40 +443,42 @@ The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix
 | ĕ | from | tĕ̂ |
 | ŏ | of | tŏ̂ |
 
-**Its grade works as on a noun** (28 December 2026): *guna* makes a quality, so an adverb or adjective can stand inside the verb: **kûntu̱ṅgr̥̄̂ṅkŭṅkat**, I do her hotly ([colour-and-flavour.md](colour-and-flavour.md), section 5). The higher grades say fully, over, under and beyond ([nouns.md](nouns.md), section 5).
+**Its grade works as on a noun** (28 December 2026): *guna* makes a quality, so an adverb or adjective can stand inside the verb: **kûntu̱ṅgr̥̄̂tr̥̄ṅkŭṅkat**, I do her hotly ([colour-and-flavour.md](colour-and-flavour.md), section 5). The higher grades say fully, over, under and beyond ([nouns.md](nouns.md), section 5).
 
 a and u are not used, because the doer and the one it is done to have their own places. The one exception is u after *ħi-* (section 8).
 
 **kû + ṁ + tu̱ + ṁ + tî + ṁ + guk = kûntu̱ntîṅguk,** I (m.) heat her **for him**.
 
 ### Roots as persons
-**A hollow root may stand in a person's place.** Take the two consonants of a root, such as g-k, and leave the middle open. **The vowel that a person would have goes in the middle,** with the full power of both shifts:
+**A hollow root may stand in a person's place.** Take the two consonants of a CVC root, such as g-k, and leave the middle open. **The person goes in the middle, with the vowel of the place on both sides of it** (the founder, 28 December 2026):
 
-| | Person, t | Hollow root, g-k |
+**C + vowel + person + the same vowel + C**
+
+| Part | It says | Example, g-k |
 |---|---|---|
-| Semitic shift: past, present, future | ta, tu, ti | g**a**k, g**u**k, g**i**k |
-| ablaut: plain, wants to, passive | ta, tā, tāha | g**a**k, g**ā**k, g**āha**k |
+| **the two consonants** of the root | which idea | **g**ata**k** |
+| **the consonant in the middle** | who, and how many: any of the 24 persons | ga**t**ak one, ga**th**ak two, ga**d**ak many, ga**dh**ak all |
+| **the pitch,** on the first vowel | gender | g**â**tak, g**a̱**tak, g**à**tak |
+| **the vowel,** its colour | time, or case for an extra person | g**a**t**a**k past, g**u**t**u**k present, g**i**t**i**k future |
+| **the vowel,** its grade | as on any person | g**a**t**a**k plain, g**ā**t**ā**k wants to, g**āha**t**āha**k passive |
 
-- So the thing itself becomes the subject or the object, with its own tense, grade and pitch.
-- **A hollow root in a person's place always has a pitch** (28 December 2026). This keeps it apart from a prefix, which is raised. Extra persons follow the same rule: without pitch, *ti* could be "for him" or a prefix.
+- So the thing itself becomes the subject or the object, with its own number, gender, time and grade. This is a noun's ending, moved inside.
+- **Every row works,** as on a noun: with k it is "I, the heat", with p "some heat", with ṯ "the other heat".
+- **Every CVC root can do it,** whatever it ends in. Its own consonants are not touched, so each member of a root family ([shifts.md](shifts.md)) keeps its own hollow form.
+- **CVCVC roots can never be hollow** (the founder). A hollow root has that shape itself.
+- **It always has a pitch.** This keeps it apart from a prefix, which is raised. Extra persons follow the same rule: without pitch, *ti* could be "for him" or a prefix.
 - This does not break the rule that a root's vowels are never touched. That rule is about the root the verb is built on. A hollow root has no vowel of its own.
-- **A hollow root means the idea that its whole family shares** (28 December 2026). *guk*, *gik* and *gāk* all become g-k, so g-k is what they have in common. If the exact root matters, say it as a noun beside the verb.
+- **It means the idea shared by every root with those two consonants.** *guk*, *gik* and *gāk* all become g-k. If the exact root matters, say it as a noun beside the verb.
 - **This is for poetry, metre and literature only.** That is why a wider meaning is no problem: everyday speech uses the full noun, which is exact.
 
-**How it joins: as a noun does, with its nasal and ŭ.** *gak* becomes **gaṅkŭ-**, as *guk* becomes *guṅkŭ-* in a noun.
+**It joins as a noun does, with its nasal and ŭ.** *gâtak* becomes **gâtaṅkŭ-**.
 
 | Pieces | Word | Meaning, if g-k is heat and *kat* is to do |
 |---|---|---|
-| gâṅkŭ + ṁ + ta̱ + ṁ + kat | **gâṅkŭnta̱ṅkat** | the heat did her |
-| kû + ṁ + tu̱ + ṁ + gr̥̂ṅkŭ + ṁ + kat | **kûntu̱ṅgr̥̂ṅkŭṅkat** | I (m.) do her **with heat** |
+| gâtaṅkŭ + ṁ + ta̱ + ṁ + kat | **gâtaṅkŭnta̱ṅkat** | the heat did her |
+| kû + ṁ + tu̱ + ṁ + gr̥̂tr̥ṅkŭ + ṁ + kat | **kûntu̱ṅgr̥̂tr̥ṅkŭṅkat** | I (m.) do her **with heat** |
 
-- Why the nasal: with ŭ alone, *gârŭ-* has two readings, the hollow root g-r with a, or "we" (g) with *vriddhi* of r̥. With it, g-r is **gârnŭ-**.
-- Only CVC roots for now. CVCVC has two vowels, and it is not clear which would carry the tense.
-- A hollow root is a third person.
-- **Number is on the last consonant: breath for two, voice for many, both for all** (28 December 2026), as in the persons. g-k is **gâṅkŭ-** for one, **gâṅkhŭ-** for two, **gâṅgŭ-** for many, **gâṅghŭ-** for all.
-- **Open again** (28 December 2026): any consonant of a root may now shift, and *gukh* is a member of the family of *guk* ([shifts.md](shifts.md)). So *gâṅkhŭ-* would be both "two of g-k" and "one of g-kh".
-- **Tested,** before that, with all 24 persons and all four numbers ([extra_slots.py](claude-proposals/tests/extra_slots.py)): 13,224,912 words, none with two readings, also with ă heard as a full a.
-- A root that ends in a nasal, a holder or a hiss cannot show number this way. A noun beside the verb can.
+- **Tested** ([hollow_middle.py](claude-proposals/tests/hollow_middle.py)): 34 roots, 24 persons and 42 vowel forms give 34,272 hollow forms, all different. In 7,550,720 words, with long roots that look the same (*gatak, gutuk*), none has two readings. With every pitch left out, none of 7,339,040.
 
 ## 13. Still open
 - The sounds of the auxiliary roots.

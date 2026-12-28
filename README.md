@@ -521,8 +521,10 @@ For an "if" that is not real, both verbs take ĕ: *if he would come, I would see
 
 ### For poetry
 - **Extra persons** follow the object, and their vowel is a case: **kûntu̱ntîṅguk**, I heat her for him. They use i r̥ l̥ ĕ ŏ, as a and u belong to the subject and object. Their flavour works as on a noun.
-- **A hollow root** is a root without its vowel, such as g-k. It can stand as a person. It takes the person's vowel and pitch, then its nasal and ŭ: **gâṅkŭnta̱ṅkat**, the heat did her. It takes the colour and flavour of its place: **gā̂ṅkŭnta̱ṅkat**, the heat wanted to do her; as an extra person, **kûntu̱ṅgr̥̄̂ṅkŭṅkat**, I do her hotly. It means the idea shared by every root with those consonants. Only CVC roots do this.
-- **Its number is on its last consonant:** *gâṅkŭ-* one, *gâṅkhŭ-* two, *gâṅgŭ-* many, *gâṅghŭ-* all. **Open again:** this clashes with the root families of section 4, where *kh* is another member and not "two". A root that ends in a nasal, a holder or a hiss needs a noun beside the verb for this.
+- **A hollow root** lets a thing itself stand as a person. Take a CVC root without its vowel, such as g-k, and put the person in the middle, with the vowel of its place on both sides: **g + a + t + a + k**. It joins with its nasal and ŭ: **gâtaṅkŭnta̱ṅkat**, the heat did her.
+  - **The middle consonant** is any person of section 6: *gatak* one, *gathak* two, *gadak* many, *gadhak* all. **The pitch,** on the first vowel, is gender, and is always kept.
+  - **The vowel** has the colour and flavour of its place: **gā̂tāṅkŭnta̱ṅkat**, the heat wanted to do her; as an extra person, **kûntu̱ṅgr̥̄̂tr̥̄ṅkŭṅkat**, I do her hotly.
+  - It means the idea shared by every root with those two consonants. A CVCVC root is never hollow.
 
 More: [verbs](language/verbs.md), [vowel pairs](language/vowel-pairs.md), [colour and flavour](language/colour-and-flavour.md).
 
@@ -673,7 +675,7 @@ A describer goes with the doer, unless it is passive. It belongs to the higher r
 |---|---|---|---|
 | **in front of everything** | front prefix | 7 consonants x 7 vowels x 6 grade forms = 294 | 9 |
 | **in front of the root** | subject and object | 24 person consonants, 6 rows x 4 columns, and h for no one; each with 7 vowels x 6 grade forms and a pitch | 6, 8 |
-| | extra persons, hollow roots | the same persons with a case vowel; any CVC root without its vowel | 8 |
+| | extra persons, hollow roots | the same persons with a case vowel; any CVC root, with a person in place of its vowel | 8 |
 | | auxiliary | its place only: **none chosen** | 8 |
 | | prefix that makes a word | + ṁ: **none chosen** | 5 |
 | **inside the root** | infix | four slots, marked with ĭ, y or h: **none chosen** | 5 |
@@ -772,7 +774,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 
 | Piece | Settled | Open |
 |---|---|---|
-| **roots** | shape, layers, sets, families | every real root; number on a hollow root |
+| **roots** | shape, layers, sets, families | every real root |
 | **sounds** | all 72, and how they meet | the meaning in a root of the gum row, the partners, ĕ and ŏ |
 | **persons, nouns, tenses, voices** | all | none |
 | **pronouns, particles, clauses** | all three slots | "or" and "even"; how "I" and "you" can leave their gender unsaid |
