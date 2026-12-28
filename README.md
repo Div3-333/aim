@@ -307,7 +307,7 @@ More: [the sutras](language/sutras.md).
 ## 7. The noun
 **root, with a nasal before its last consonant + ŭ + person**
 
-One ending says it all: the consonant is the number, the pitch the gender, and the vowel the case.
+One ending says it all: the consonant is the number, the pitch the gender, and the vowel the case. **The vowel's colour gives the case. Its flavour turns the case into a new word, and says how much.**
 
 | Case | Vowel | *guk*, one, masculine |
 |---|---|---|
@@ -348,7 +348,7 @@ One ending says it all: the consonant is the number, the pitch the gender, and t
 | **adhika**, long vowel | less | **guṅkŭtaho** | **guṅkŭtrā** | **guṅkŭtahā** |
 | **ati** | most | **guṅkŭtāho** | **guṅkŭtārā** | **guṅkŭtāhā** |
 
-- "Than" is the case of ĕ, from: hotter *from fire* is hotter than fire.
+- **Comparing:** "than" is the case of ĕ, from. *kantŭtĕ guṅkŭtāhŏ*, hotter from the deed, is hotter than the deed. With the long vowel it is less: *kantŭtĕ guṅkŭtaho*.
 - An adjective can agree in number: *guṅkŭdo*, hot, of many. Pitch is optional.
 
 ### An ending on an ending: v
@@ -665,7 +665,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 |---|---|---|
 | **roots** | shape, layers, sets | every real root; what shifting the last consonant means |
 | **sounds** | all 72, and how they meet | the meaning in a root of the gum row, the partners, ĕ and ŏ |
-| **persons, nouns, tenses, voices** | all | none |
+| **persons, nouns, tenses, voices** | all | how to say *as hot as*, and *hottest of all* |
 | **front prefixes** | all 294 | none |
 | **auxiliaries** | their place | which roots |
 | **prefixes, suffixes and infixes that make words** | how they join | which ones: they come with the roots |

@@ -47,7 +47,7 @@ Before another vowel, a long vowel joins as in Sanskrit (ā + i = e, ā + u = o)
 
 **Grammar by shifting (27 December 2026).** Moving a consonant across its row, or changing a vowel, is a grammatical operation. See [shifts.md](shifts.md).
 
-**Nouns (28 December 2026).** The root on its own is the noun. The pieces around it make it a verb. See [nouns.md](nouns.md).
+**Nouns (28 December 2026).** The root on its own is the noun. One ending gives number, gender and case. Its vowel, made longer, gives new nouns, adjectives, adverbs, degree and comparison. The whole machine: see [nouns.md](nouns.md).
 
 **Verbs (28 December 2026).** Subject and object stand in front of the root. Their consonant shows person and number, their vowel tense and mood, and their pitch gender. See [verbs.md](verbs.md).
 
@@ -55,7 +55,7 @@ Before another vowel, a long vowel joins as in Sanskrit (ā + i = e, ā + u = o)
 
 **Roots (27 December 2026).** CVC, up to CVCVC. Each place is a layer of being, from body to bliss. See [roots.md](roots.md).
 
-**Colour and flavour (28 December 2026).** Every vowel in the grammar has a colour (which vowel) and a flavour (its grade). How several work together, qualities from every case, and endings on endings with v: see [colour-and-flavour.md](colour-and-flavour.md).
+**Colour and flavour (28 December 2026).** Every vowel in the grammar has a colour (which vowel) and a flavour (its grade). How several work together in a verb: see [colour-and-flavour.md](colour-and-flavour.md).
 
 **Persons (28 December 2026).** Five rows (I, you, he or she, who, someone) and four columns (one, two, many, the other one). For the other one, pitch is number, and a nasal in front makes it not living. See [verbs.md](verbs.md), section 2.
 

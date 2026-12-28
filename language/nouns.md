@@ -1,109 +1,205 @@
-# Nouns
+# Nouns: the whole machine
 
-**The root is the noun (the founder, 28 December 2026).**
+**The founder's system, decided 28 December 2026.** One root, one ending, and four choices in that ending give every case, number and gender, and then new nouns, adjectives, adverbs, degrees and comparison. Nothing here is a list to learn: each form is read from its parts.
 
-A verb puts all its grammar in the pieces around the root and never touches the root. So the root on its own means only a thing or an idea. **The pieces around it are what make it a verb.**
+*guk* stands in for "heat" and *kat* for "deed". Items marked \* are general knowledge and still need a cited source.
 
-| Word | What is around the root | Meaning, if *guk* is "heat" |
+## The machine at a glance
+
+| Step | What you do | You get | Example |
+|---|---|---|---|
+| **1** | say the root | a bare noun | **guk**, heat |
+| **2** | add ŭ + a **person** | number and gender | **guṅkŭtâ**, one heat (m.) |
+| **3** | choose the person's vowel, its **colour** | the **case** | **guṅkŭtî**, for the heat |
+| **4** | lengthen that vowel, its **flavour** *guna* | a **new word class** | **guṅkŭtī**, fuel; **guṅkŭto**, hot |
+| **5** | raise the flavour further | **degree and comparison** | **guṅkŭtāhŏ**, hotter |
+| **6** | add v, and start again at step 2 | a **new noun with its own case** | **guṅkŭtāhŏvŭtû**, the hotter one, done to |
+
+**Colour** is which vowel it is: a, i, u, r̥, l̥, ĕ or ŏ. This is the Semitic shift. **Flavour** is the grade of that vowel. This is ablaut. So:
+
+> **The Semitic shift gives the case. Ablaut turns the case into a new word, and says how much.**
+
+## 1. The bare root
+**The root is the noun** (the founder, 28 December 2026). A verb puts all its grammar around the root and never touches it. So the root on its own means only a thing or an idea, and the pieces around it are what make it anything else.
+
+| Word | What is around the root | Meaning |
 |---|---|---|
 | **guk** | nothing | heat |
-| **kûntu̱ṅguk** | subject and object | I (m.) heat her |
-| **haguṅka** | h for "no person", and a vowel on each side | having heated |
-| **tâguṅka** | a person, and a vowel | he who heated |
+| **guṅkŭtâ** | a person behind | one heat, the doer: a noun |
+| **kûntu̱ṅguk** | subject and object in front | I (m.) heat her: a verb |
+| **tâguṅka** | a person in front, a vowel behind | he who heated: a participle |
 
-**What follows**
-- **Nouns cost nothing.** Every root is one already. There is no ending to learn that makes a noun out of a verb.
+- **Nouns cost nothing.** No ending is needed to make a noun out of a verb.
 - **One entry in a dictionary is enough:** the root, with its meaning as a noun.
-- A root's vowels are raised (*udatta*), like everything without gender. The gender is in the suffix.
+- A root's vowels are raised (*udatta*). The gender is in the ending.
 
-## Number and gender: the person as a suffix (the founder, 28 December 2026)
-A verb has its person in front. **A noun has the same person behind:** the same consonant for number, the same pitch for gender.
+## 2. The ending: number and gender
+**root, with a nasal before its last consonant (sutra 2) + ŭ + person**
 
-**root with its nasal (sutra 2) + ŭ + person**
+A verb has its person in front. A noun has the same person behind.
+
+| Part of the person | It says | Example |
+|---|---|---|
+| **consonant** | who, and how many | t one, th two, d many |
+| **pitch** | gender | â masculine, a̱ feminine, à neuter |
+| **vowel** | the case (section 3) | a, the doer |
 
 | Pieces | Word | Meaning |
 |---|---|---|
-| guk | **guk** | heat, nothing more said |
 | guṅk + ŭ + tâ | **guṅkŭtâ** | one heat (m.) |
 | guṅk + ŭ + tha̱ | **guṅkŭtha̱** | two heats (f.) |
 | guṅk + ŭ + dà | **guṅkŭdà** | many heats (n.) |
 
-- **The pitch may be left out:** *guṅkŭta*, one heat, gender not said; *guṅkŭda*, many heats. With it, the speech is respectful and literary ([verbs.md](verbs.md), section 3).
-- **Why ŭ:** without it three consonants meet: *guṅktâ*.
-- The k and c rows work too: *guṅkŭkâ*, "I, the heat". Nahuatl does this: *nitlācatl*, I am a person.
-- **All five person rows and the fourth column work here** (28 December 2026):
+- **The pitch may be left out:** *guṅkŭta*, one heat, gender not said. With it, the speech is respectful and literary ([verbs.md](verbs.md), section 3).
+- **Why ŭ:** without it three consonants meet, *guṅktâ*.
+
+**All five person rows and the fourth column work here:**
 
 | Word | Meaning |
 |---|---|
-| **guṅkŭdhâ** | the other heat (*guṅkŭdha̱*, the other two; *guṅkŭdhà*, the others: the pitch is the number here) |
+| **guṅkŭkâ** | I, the heat. The c row gives "you, the heat". Nahuatl does this: *nitlācatl*, I am a person\* |
 | **guṅkŭṭâ** | which heat; with *qa-* in front, *qaṅguṅkŭṭâ*, which heat? |
 | **guṅkŭpâ** | some heat, any heat |
+| **guṅkŭdhâ** | the other heat. Here the pitch is the number: *guṅkŭdha̱*, the other two; *guṅkŭdhà*, the others |
+| **guṅkŭndhâ** | the other heat, not living: a nasal before the consonant ([verbs.md](verbs.md), section 2) |
 | **guṅkŭbhâ** | some other heat |
-| **guṅkŭndhâ** | the other heat, as a thing: a nasal before the last consonant is "not living" ([verbs.md](verbs.md), section 2) |
 
-- In front of a root a person makes a verb or a describer. Behind it, a noun.
+## 3. Colour: the seven cases
+**In a verb the person's vowel is the time. A noun has no time, so there it is the case.** Each case follows from what its vowel always means. They match Panini's seven, and no second ending is needed.
 
-## Case: the vowel of the person (decided 28 December 2026)
-In a verb the person's vowel is the tense. A noun has no tense, so there it is the **case.** Aim's seven vowels are Panini's seven cases, and no second suffix is needed.
-
-| Vowel | It means | Case | Panini's role | *guk*, one, m. |
-|---|---|---|---|---|
-| **a** | source | **the doer** | *kartr̥* | guṅkŭtâ |
-| **u** | unfolding | **what it is done to** | *karman* | guṅkŭtû |
-| **i** | will, aim | **for, to** | *sampradana* | guṅkŭtî |
-| **r̥** | a flash, fire at work | **with, by means of** | *karana* | guṅkŭtr̥̂ |
-| **l̥** | stillness, earth | **in, on, at** | *adhikarana* | guṅkŭtl̥̂ |
-| **ĕ** | a with i | **from** | *apadana* | guṅkŭtĕ̂ |
-| **ŏ** | a with u | **of** | the genitive | guṅkŭtŏ̂ |
-
-- **One suffix does it all:** the consonant is the number, the pitch is the gender, the vowel is the case.
-- **A noun with no case takes ŭ** in the place of the vowel (28 December 2026): *guṅkŭtŭ*, one heat, no case. This is for words that never change (indeclinables). The number, and the gender if wanted, can still be said.
-- **Calling someone (the vocative) takes ĭ** (28 December 2026): *guṅkŭtĭ*, "O heat!" No other word in Aim ends in ĭ.
-- So ŭ and ĭ, the two half-beats kept for grammar, stand beside the seven cases: ŭ for no case, ĭ for a call.
-- In a verb, *ati* on the object says the action reaches someone else. The noun for that person stands in the case of i.
-- **The grades of all seven case vowels make qualities** (28 December 2026): of ŏ, adjectives; of r̥, adverbs; of the other five, new nouns such as *a heater* (below).
-
-## Adjectives and adverbs in everyday speech (decided 28 December 2026)
-The higher register uses describers ([verbs.md](verbs.md), section 10). Everyday speech uses a noun, with its case vowel held longer. ***Guna* means "quality",** and that is what it makes:
-
-| | Case vowel | Plain: the case | In *guna*: the quality |
-|---|---|---|---|
-| **adjective** | ŏ, "of" | guṅkŭtŏ, of the heat | **guṅkŭto**, hot |
-| **adverb** | r̥, "with, by means of" | guṅkŭtr̥, with the heat | **guṅkŭtr̥̄**, hotly |
-
-- The consonant shows the number, so an adjective can agree with its noun: *guṅkŭdo*, hot, of many.
-- Pitch is optional, as in any noun.
-
-### The other five case vowels (decided 28 December 2026)
-***Guna* turns any case into a lasting quality.** With ŏ it is an adjective, with r̥ an adverb, and **with the other five a new noun:**
-
-| Vowel | The case | In *guna* | Word class | Meaning |
-|---|---|---|---|---|
-| **a** | the doer | **guṅkŭtā** | **noun** | what heats, a heater |
-| **u** | done to | **guṅkŭtū** | **noun** | what heat acts on, a heated thing |
-| **i** | for, to | **guṅkŭtī** | **noun** | what is meant for heat, such as fuel |
-| **l̥** | in, on, at | **guṅkŭtl̥̄** | **noun** | what lives in heat, such as a desert animal |
-| **ĕ** | from | **guṅkŭte** | **noun** | what comes from heat, such as steam |
-| **ŏ** | of | **guṅkŭto** | **adjective** | hot |
-| **r̥** | with, by | **guṅkŭtr̥̄** | **adverb** | hotly |
-
-**A secondary noun takes a person and a case of its own, after v:** *guṅkŭtāvŭtû*, the heater, done to. So may a plain noun, an adjective or an adverb. **A verb or a participle may not.** More in [colour-and-flavour.md](colour-and-flavour.md), sections 6 and 7.
-
-### Comparison and degree (decided 28 December 2026)
-The higher grades of the same vowel show how much, for all seven vowels. Here are the two commonest. Each grade keeps the meaning of its name.
-
-| Grade | Meaning of the name | Adjective (ŏ) | | Adverb (r̥) | |
+| Colour | It always means | So the case is | Name | Panini's role | One, masculine |
 |---|---|---|---|---|---|
-| *guna* | quality | **guṅkŭto** | hot | **guṅkŭtr̥̄** | hotly |
-| *vriddhi* | growth | **guṅkŭtahŏ** | very hot | **guṅkŭtară** | very hotly |
-| *adhika*, long a | surplus | **guṅkŭtāhŏ** | hotter | **guṅkŭtārră** | more hotly |
-| *adhika*, long vowel | its mirror | **guṅkŭtaho** | less hot | **guṅkŭtrā** | less hotly |
-| *ati* | beyond | **guṅkŭtāho** | hottest | **guṅkŭtārā** | most hotly |
+| **a** | source | **the doer** | nominative | *kartr̥* | **guṅkŭtâ** |
+| **u** | unfolding | **what it is done to** | accusative | *karman* | **guṅkŭtû** |
+| **i** | will, aim | **for, to** | dative | *sampradana* | **guṅkŭtî** |
+| **r̥** | a flash, fire at work | **with, by means of** | instrumental | *karana* | **guṅkŭtr̥̂** |
+| **l̥** | stillness, earth | **in, on, at** | locative | *adhikarana* | **guṅkŭtl̥̂** |
+| **ĕ** | a with i | **from, than** | ablative | *apadana* | **guṅkŭtĕ̂** |
+| **ŏ** | a with u | **of** | genitive | none: it links two nouns | **guṅkŭtŏ̂** |
 
-- **It matches the verb,** where *vriddhi* on the subject already means "does it strongly".
-- ***Adhika* has two mirrored forms.** In the verb they are passive and causative; here they are more and less.
-- **"Than" is the case of ĕ, "from":** *hotter from fire* = hotter than fire. Sanskrit does this too\*.
+**Two half-beats stand beside the seven. They have no flavour.**
 
-\* General knowledge; still needs a cited source.
+| Vowel | Use | Example |
+|---|---|---|
+| **ŭ** | no case, for words that never change | **guṅkŭtŭ** |
+| **ĭ** | calling someone. No other word in Aim ends in ĭ | **guṅkŭtĭ**, O heat! |
 
-**Still open:** what the shifts of the last consonant do in a noun.
+**Case works with the verb.** When *ati* on a verb's object sends the action to someone else, the noun for that person takes the case of i.
+
+## 4. Flavour, first step: a new word class
+**In the plain grade (*shunya*) the vowel is only a case. In *guna* the case becomes a lasting quality: the one that stands in that relation to the root, by nature.** *Guna* means "quality".
+
+**Five vowels make nouns, ŏ makes adjectives, and r̥ makes adverbs** (the founder, 28 December 2026):
+
+| Colour | *Shunya*: the case | | *Guna*: the new word | Word class | Meaning |
+|---|---|---|---|---|---|
+| **a** | guṅkŭta | the heat does | **guṅkŭtā** | **noun** | what heats, a heater |
+| **u** | guṅkŭtu | done to the heat | **guṅkŭtū** | **noun** | what heat acts on, a heated thing |
+| **i** | guṅkŭti | for the heat | **guṅkŭtī** | **noun** | what is meant for heat, such as fuel |
+| **l̥** | guṅkŭtl̥ | in the heat | **guṅkŭtl̥̄** | **noun** | what lives in heat, such as a desert animal |
+| **ĕ** | guṅkŭtĕ | from the heat | **guṅkŭte** | **noun** | what comes from heat, such as steam |
+| **ŏ** | guṅkŭtŏ | of the heat | **guṅkŭto** | **adjective** | hot |
+| **r̥** | guṅkŭtr̥ | with the heat | **guṅkŭtr̥̄** | **adverb** | hotly |
+
+- **The five are secondary nouns.** Once *guṅkŭtā* is formed it is a noun in its own right, and no longer a form of *guk*.
+- **An adjective can agree in number:** *guṅkŭdo*, hot, of many. Pitch is optional, as in any noun.
+- **It is not a participle.** *tâguṅka*, he who heated, is one act at one time. *guṅkŭtā* is what heats by nature. Sanskrit parts *-ta* and *-tr̥* in much the same way\*. Participles belong to the higher register ([verbs.md](verbs.md), section 10).
+- **It is Panini's own way of making words.** He builds derived nouns on the case relations: *tatra bhavah*, found there (in); *tata agatah*, come from there (from); *tasmai hitam*, good for that (for); *tasyedam*, of that (of)\*.
+
+## 5. Flavour, further steps: degree
+**After *guna*, each higher grade keeps the word class and says how much.** The names say it already:
+
+| Grade | The name means | It says | Adjective | Adverb | Noun |
+|---|---|---|---|---|---|
+| ***guna*** | quality | the quality | **guṅkŭto**, hot | **guṅkŭtr̥̄**, hotly | **guṅkŭtā**, a heater |
+| ***vriddhi*** | growth | **very** | **guṅkŭtahŏ**, very hot | **guṅkŭtară**, very hotly | **guṅkŭtaha**, a strong heater |
+| ***adhika*,** long a | surplus | **more** | **guṅkŭtāhŏ**, hotter | **guṅkŭtārră**, more hotly | **guṅkŭtāha**, more of a heater |
+| ***adhika*,** long vowel | its mirror | **less** | **guṅkŭtaho**, less hot | **guṅkŭtrā**, less hotly | **guṅkŭtahā**, less of a heater |
+| ***ati*** | beyond | **most** | **guṅkŭtāho**, hottest | **guṅkŭtārā**, most hotly | **guṅkŭtāhā**, the greatest heater |
+
+**The whole field.** 7 colours x 6 flavours = 42 endings, from 13 things. This is to look at, not to learn:
+
+| Colour | *shunya*: case | *guna*: quality | *vriddhi*: very | long a: more | long vowel: less | *ati*: most |
+|---|---|---|---|---|---|---|
+| **a** | guṅkŭta | guṅkŭtā | guṅkŭtaha | guṅkŭtāha | guṅkŭtahā | guṅkŭtāhā |
+| **u** | guṅkŭtu | guṅkŭtū | guṅkŭtau | guṅkŭtāu | guṅkŭtaū | guṅkŭtāhū |
+| **i** | guṅkŭti | guṅkŭtī | guṅkŭtai | guṅkŭtāi | guṅkŭtaī | guṅkŭtāhī |
+| **l̥** | guṅkŭtl̥ | guṅkŭtl̥̄ | guṅkŭtală | guṅkŭtāllă | guṅkŭtlā | guṅkŭtālā |
+| **ĕ** | guṅkŭtĕ | guṅkŭte | guṅkŭtahĕ | guṅkŭtāhĕ | guṅkŭtahe | guṅkŭtāhe |
+| **ŏ** | guṅkŭtŏ | guṅkŭto | guṅkŭtahŏ | guṅkŭtāhŏ | guṅkŭtaho | guṅkŭtāho |
+| **r̥** | guṅkŭtr̥ | guṅkŭtr̥̄ | guṅkŭtară | guṅkŭtārră | guṅkŭtrā | guṅkŭtārā |
+
+A form that ends in r or l is said with ă, and the consonant doubles after a long vowel, as everywhere ([sutras.md](sutras.md)).
+
+**The same flavours do the same kind of work in a verb.** *Vriddhi* is "strongly" there and "very" here. *Adhika* has two mirrored forms in both: passive and causative there, more and less here. *Ati* goes beyond: to someone else there, past all others here.
+
+## 6. Comparison
+**The thing compared takes the grade. The thing it is measured against takes the case of ĕ, "from".** *Hotter from the deed* is hotter than the deed. Sanskrit does this too\*.
+
+| To say | Build | Example |
+|---|---|---|
+| **hotter than the deed** | noun in ĕ + long a | **kantŭtĕ guṅkŭtāhŏ** |
+| **less hot than the deed** | noun in ĕ + long vowel | **kantŭtĕ guṅkŭtaho** |
+| **more hotly than the deed** | the same, with r̥ | **kantŭtĕ guṅkŭtārră** |
+| **more of a heater than the deed** | the same, with a | **kantŭtĕ guṅkŭtāha** |
+| **hottest** | *ati* | **guṅkŭtāho** |
+
+**Why ĕ:** comparing starts *from* one thing and measures how far the other goes past it.
+
+**Not decided yet:** how to say *as hot as*, and which case names the group in *hottest of all*.
+
+## 7. Endings on endings: v
+**noun, adjective or adverb + v + ŭ + person**
+
+**v means "one more ending follows"** (the founder, 28 December 2026). It has no other use: it is never in a root. What follows is the ordinary ending of section 2, so the machine starts again at step 2, with a new number, gender, case and flavour.
+
+| Word | Built from | Meaning |
+|---|---|---|
+| **guṅkŭtāvŭtû** | a heater + v + ŭ + tû | the heater (m.), done to, as in "I see the heater" |
+| **guṅkŭtāvŭda̱** | a heater + v + ŭ + da̱ | the heaters (f.), as the doers |
+| **guṅkŭtāvŭkâ** | a heater + v + ŭ + kâ | I, the heater |
+| **guṅkŭtāvŭtĭ** | a heater + v + ŭ + tĭ | O heater! |
+| **guṅkŭtovŭtû** | hot + v + ŭ + tû | the hot one (m.), done to |
+| **guṅkŭtāhŏvŭtû** | hotter + v + ŭ + tû | the hotter one (m.), done to |
+| **guṅkŭtŏ̂vŭdû** | of the one heat + v + ŭ + dû | those (m., many) of the one heat, done to |
+| **guṅkŭtāvŭto** | a heater + v + ŭ + to | heater-like: a noun made into an adjective |
+| **guṅkŭtāvŭtovŭtû** | heater-like + v + ŭ + tû | the heater-like one (m.), done to |
+
+- **The last person is the thing the word names.** An earlier one counts what is inside: in *guṅkŭtŏ̂vŭdû* the heat is one, and those who belong to it are many.
+- **The new ending takes in the whole word before it.** In front of a root the first piece takes in the rest, and behind it the last one does. The outside takes in the inside.
+- **It can be repeated without end,** and each turn may change the word class again. In Sanskrit too, a derived noun can be derived again\*.
+- A piece that ends in r or l takes ŭ before v: *guṅkŭtālŭvŭtû*, what lives more in heat, done to.
+- *guṅkŭtŏ̂vŭdû* is a case on a case. Old Georgian and Hurrian do this\*.
+
+### Never on a verb or a participle
+**A verb or a participle may not take a second person and case** (the founder, 28 December 2026). They are still verbs: their persons are the ones who act and are acted on, and their vowels are time. Forms without a person are participles with h, so this covers them too.
+
+| Allowed before v | Not allowed |
+|---|---|
+| a noun, a secondary noun, an adjective, an adverb | a verb, *kûntu̱ṅguk*; a participle, *tâguṅka*, *haguṅka* |
+
+- **So v also tells the word class.** Whoever hears it knows that the word before it is not a verb.
+- "Him who heated" is said with the ṭ row. A secondary noun, *guṅkŭtāvŭtû*, the heater, is close, but it means one who heats by nature.
+
+## 8. One word, taken apart
+**guṅkŭtāhŏvŭdî**, for the hotter ones (m.)
+
+| guṅk | ŭ | t | āhŏ | v | ŭ | d | î |
+|---|---|---|---|---|---|---|---|
+| heat, with the nasal of an ending | an ending joins | one | of, *adhika*: hotter | one more ending | an ending joins | many | for, masculine |
+
+## 9. Inside a verb
+**An extra person or a hollow root in a verb uses the same colours and flavours as a noun ending:** *kûntu̱ṅgr̥̂ṅkŭṅkat*, I do her with heat; *kûntu̱ṅgr̥̄̂ṅkŭṅkat*, I do her hotly. See [colour-and-flavour.md](colour-and-flavour.md), section 5.
+
+## 10. Tested
+
+| What | Words | With two readings |
+|---|---|---|
+| all 42 endings with every person, against participles, prefixes, infixes and suffixes ([person_rows_full.py](claude-proposals/tests/person_rows_full.py)) | 2,912,005 | 0 |
+| one or two further endings after v, against participles and verbs ([recursive_v.py](claude-proposals/tests/recursive_v.py)) | 3,136,632 | 0 |
+
+The second is also 0 with every pitch left out, and with ă heard as a full a. The computer checks that words differ. It cannot check that a meaning feels right.
+
+## Still open
+- *As ... as*, and the group in *most of all* (section 6).
+- What the shifts of the root's last consonant do in a noun ([shifts.md](shifts.md)).

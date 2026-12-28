@@ -76,7 +76,7 @@ The p row is a ladder and does not follow the elements.
 | earth | l ल holding firm | **ḷ ळ ள** |
 | water | w व flowing | none |
 
-**v is no longer a holder** (the founder, 28 December 2026). The Sanskrit sound व, flowing, is **w**, made with both lips, and it stays with y, r and l. **v**, made with lip and teeth, is the added sound. It is kept for grammar and forbidden in a root: it only ever means that one more ending follows ([colour-and-flavour.md](colour-and-flavour.md), section 7). The other three holders have one partner each.
+**v is no longer a holder** (the founder, 28 December 2026). The Sanskrit sound व, flowing, is **w**, made with both lips, and it stays with y, r and l. **v**, made with lip and teeth, is the added sound. It is kept for grammar and forbidden in a root: it only ever means that one more ending follows ([nouns.md](nouns.md), section 7). The other three holders have one partner each.
 
 ## The hisses and what stands above
 

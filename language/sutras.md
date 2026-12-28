@@ -15,7 +15,7 @@ So wherever one is heard, it is grammar and not part of the idea. These have a j
 | ħ | willing: let, may, should ([verbs.md](verbs.md), section 8). It is one of the front prefixes too |
 | q γ ġ ʔ ʕ | at the front, how the speaker stands: asks, knows, doubts, gives a reason, says no ([front-prefixes.md](front-prefixes.md)) |
 | ḥ after a vowel, in the shape of the next sound | at the front, a feeling ([front-prefixes.md](front-prefixes.md)) |
-| v | one more noun ending follows; never on a verb or a participle ([colour-and-flavour.md](colour-and-flavour.md), section 7) |
+| v | one more noun ending follows; never on a verb or a participle ([nouns.md](nouns.md), section 7) |
 | ŭ | the join before the person of a noun, and the vowel of a noun without case ([nouns.md](nouns.md)) |
 
 **Every one of them now has a job** (28 December 2026). h took over from ʔ as the empty place, because ʔ sounded choppy. ḥ marked infixes in earlier forms of sutra 4.
@@ -70,7 +70,7 @@ See [README.md](README.md): a + i + ṁ, all at once, is **aiṁ**; a + u + ṁ 
 - **A root that ends in a nasal takes one too** (28 December 2026): *kanna*, against *kană* for the bare root. If the root is heavy, the bare form is doubled as well, and only the last vowel differs: *gānna* with the suffix, *gānnă* without.
 - **Why it changed:** in the first form the last consonant *became* the nasal, so *guk* and *gug* both gave *guṅ-*. Now the shift is kept.
 - Sanskrit does the same inside some roots: *yuj*, join, gives *yuñj-*. Indo-European has this nasal infix too (general knowledge; still needs a cited source).
-- **An ending on a word that already has one** is joined with v, not with a second nasal ([colour-and-flavour.md](colour-and-flavour.md), section 7).
+- **An ending on a word that already has one** is joined with v, not with a second nasal ([nouns.md](nouns.md), section 7).
 - **Why a suffix ends in a vowel** (decided 28 December 2026): a nasal and a consonant are also the sign of a prefix (sutra 3). *guṅkat* could be guk with *-at*, or *gu-* on the root kat. *guṅkati* can only be guk with *-ati*, because every root ends in a consonant and *kati* does not.
 - **A nasal may stand alone in the middle of a root again** (28 December 2026), as in *gumat*. It was forbidden when a lone nasal marked a suffix. Now it does not.
 
