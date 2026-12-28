@@ -83,15 +83,15 @@ The default set stays as it is. Any other pair is free to use, and says what its
 
 | Vowels | Word | Meaning |
 |---|---|---|
-| a, a | hakanta | having done |
-| āha, a | hāhakanta | having been done |
-| a, āha | **hakantāha** | having done it for one's own good |
-| a, ahā | **hakantahā** | having done it to oneself |
-| u, āu | **hukantāu** | while doing it for one's own good |
-| a, l̥ | **hakantl̥** | having already done it by then |
-| r̥, u | **hr̥kantu** | on beginning to do it |
+| a, a | haṭuṇṭa | having done |
+| āha, a | hāhaṭuṇṭa | having been done |
+| a, āha | **haṭuṇṭāha** | having done it for one's own good |
+| a, ahā | **haṭuṇṭahā** | having done it to oneself |
+| u, āu | **huṭuṇṭāu** | while doing it for one's own good |
+| a, l̥ | **haṭuṇṭl̥** | having already done it by then |
+| r̥, u | **hr̥ṭuṇṭu** | on beginning to do it |
 
-So nothing is special about these forms: *tâkanta*, he who did; *hakanta*, having done. There is no copied syllable, and no glide between the two vowels. A glide keeps its one job, two grades in one place.
+So nothing is special about these forms: *tâṭuṇṭa*, he who did; *haṭuṇṭa*, having done. There is no copied syllable, and no glide between the two vowels. A glide keeps its one job, two grades in one place.
 
 ## Beside the binyanim\*
 

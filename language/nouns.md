@@ -2,7 +2,7 @@
 
 **The founder's system, decided 28 December 2026.** One root, one ending, and four choices in that ending give every case, number and gender, and then new nouns, adjectives, adverbs, place, likeness, degree and comparison. Nothing here is a list to learn: each form is read from its parts.
 
-*guk* is heat. *kat* "do", *rab* "sun" and *lod* "iron" are only examples. The real words are on [core-words.md](core-words.md). Items marked \* are general knowledge and still need a cited source.
+*guk* is heat, *ṭuṭ* do, *gūk* sun and *gl̥c* iron ([core-words.md](core-words.md)). *guk* and *gūk* are one pure root: heat going on, and what is heat by nature. Items marked \* are general knowledge and still need a cited source.
 
 ## The machine at a glance
 
@@ -152,15 +152,15 @@ A form that ends in r or l is said with ă, and the consonant doubles after a lo
 - **ŏ and r̥, quality and manner.** Very, more, less and most are the same four words, said of *hot* and *hotly*.
 
 ### Place
-*rab* is an example for "sun"; the real word is *gūk*.
+*gūk* is sun.
 
 | Where | Grade of l̥ | Example |
 |---|---|---|
-| in, on, at | plain | **rambŭtl̥**, in the sun |
-| all through | fully | **rambŭtală** |
-| above | over | **rambŭtāllă** |
-| below | under | **rambŭtlā** |
-| past, on the far side | beyond | **rambŭtālā** |
+| in, on, at | plain | **gūṅkŭtl̥**, in the sun |
+| all through | fully | **gūṅkŭtală** |
+| above | over | **gūṅkŭtāllă** |
+| below | under | **gūṅkŭtlā** |
+| past, on the far side | beyond | **gūṅkŭtālā** |
 
 ### Which word class
 - **a, u and i stay nouns** in every grade: a strong heater, an overheated thing, enough for heat.
@@ -175,24 +175,24 @@ A form that ends in r or l is said with ă, and the consonant doubles after a lo
 
 | To say | Build | Example |
 |---|---|---|
-| **as hot as the sun** | the sun in ĕ, *fully* + hot | **rambŭtahĕ guṅkŭto** |
-| **hotter than the sun** | the sun in plain ĕ + hot, *over* | **rambŭtĕ guṅkŭtāhŏ** |
-| **less hot than the sun** | the sun in plain ĕ + hot, *under* | **rambŭtĕ guṅkŭtaho** |
-| **hottest of the suns** | the group in l̥, "among" + hot, *beyond* | **rambŭdl̥ guṅkŭtāho** |
-| **he heats her as the sun does** | the sun in ĕ, *fully*, beside a verb | **tûntu̱ṅguk rambŭtahĕ** |
-| **he heats her more than the sun does** | ĕ, *over* | **tûntu̱ṅguk rambŭtāhĕ** |
-| **he heats her less than the sun does** | ĕ, *under* | **tûntu̱ṅguk rambŭtahe** |
-| **he heats her as nothing under the sun does** | ĕ, *beyond* | **tûntu̱ṅguk rambŭtāhe** |
+| **as hot as the sun** | the sun in ĕ, *fully* + hot | **gūṅkŭtahĕ guṅkŭto** |
+| **hotter than the sun** | the sun in plain ĕ + hot, *over* | **gūṅkŭtĕ guṅkŭtāhŏ** |
+| **less hot than the sun** | the sun in plain ĕ + hot, *under* | **gūṅkŭtĕ guṅkŭtaho** |
+| **hottest of the suns** | the group in l̥, "among" + hot, *beyond* | **gūṅkŭdl̥ guṅkŭtāho** |
+| **he heats her as the sun does** | the sun in ĕ, *fully*, beside a verb | **tûntu̱ṅguk gūṅkŭtahĕ** |
+| **he heats her more than the sun does** | ĕ, *over* | **tûntu̱ṅguk gūṅkŭtāhĕ** |
+| **he heats her less than the sun does** | ĕ, *under* | **tûntu̱ṅguk gūṅkŭtahe** |
+| **he heats her as nothing under the sun does** | ĕ, *beyond* | **tûntu̱ṅguk gūṅkŭtāhe** |
 
-- **Adverbs work the same way:** *rambŭtĕ guṅkŭtārră*, more hotly than the sun.
+- **Adverbs work the same way:** *gūṅkŭtĕ guṅkŭtārră*, more hotly than the sun.
 - **The group in "most of all" stands in l̥** (the founder, 28 December 2026): the hottest one stands out *among* them.
 
-**Which part does the compared thing play?** *I love her more than you* has two meanings in English. Beside a verb, ĕ is about the **doer**: more than you do. For any other part, say its case first and add the likeness with v (section 7). *lod* is an example for "iron":
+**Which part does the compared thing play?** *I love her more than you* has two meanings in English. Beside a verb, ĕ is about the **doer**: more than you do. For any other part, say its case first and add the likeness with v (section 7). *gl̥c* is iron:
 
 | Example | Meaning |
 |---|---|
-| **tûntu̱ṅguk londŭtahĕ** | he heats her as iron does |
-| **tûntu̱ṅguk londŭtuvŭtahĕ** | he heats her as one heats iron: iron, done to + v + just as |
+| **tûntu̱ṅguk gl̥ñcŭtahĕ** | he heats her as iron does |
+| **tûntu̱ṅguk gl̥ñcŭtuvŭtahĕ** | he heats her as one heats iron: iron, done to + v + just as |
 
 ## 7. Endings on endings: v
 **noun, adjective or adverb + v + ŭ + person**
@@ -208,7 +208,7 @@ A form that ends in r or l is said with ă, and the consonant doubles after a lo
 | **guṅkŭtovŭtû** | hot + v + ŭ + tû | the hot one (m.), done to |
 | **guṅkŭtāhŏvŭtû** | hotter + v + ŭ + tû | the hotter one (m.), done to |
 | **guṅkŭtŏ̂vŭdû** | of the one heat + v + ŭ + dû | those (m., many) of the one heat, done to |
-| **rambŭtahĕvŭtû** | just as the sun + v + ŭ + tû | the sun-like one (m.), done to |
+| **gūṅkŭtahĕvŭtû** | just as the sun + v + ŭ + tû | the sun-like one (m.), done to |
 | **guṅkŭtāvŭto** | a heater + v + ŭ + to | heater-like: a noun made into an adjective |
 | **guṅkŭtāvŭtovŭtû** | heater-like + v + ŭ + tû | the heater-like one (m.), done to |
 
@@ -226,7 +226,7 @@ A form that ends in r or l is said with ă, and the consonant doubles after a lo
 | a noun, a secondary noun, an adjective, an adverb | a verb, *kûntu̱ṅguk*; a participle, *tâguṅka*, *haguṅka* |
 
 - **So v also tells the word class.** Whoever hears it knows that the word before it is not a verb.
-- "Him who heated" is said with the ṭ row, as two verbs: **kûntûṅkat ṭâṁhaṅguk**, I do him, who heated. A secondary noun, *guṅkŭtāvŭtû*, the heater, is close, but it means one who heats by nature.
+- "Him who heated" is said with the ṭ row, as two verbs: **kûntûṇṭuṭ ṭâṁhaṅguk**, I do him, who heated. A secondary noun, *guṅkŭtāvŭtû*, the heater, is close, but it means one who heats by nature.
 
 ## 8. One word, taken apart
 **guṅkŭtāhŏvŭdî**, for the hotter ones (m.)
@@ -236,9 +236,9 @@ A form that ends in r or l is said with ă, and the consonant doubles after a lo
 | heat, with the nasal of an ending | an ending joins | one | of, *over*: hotter | one more ending | an ending joins | many | for, masculine |
 
 ## 9. Inside a verb, and on a compound
-**An extra person or a hollow root in a verb uses the same colours and flavours as a noun ending:** *kûntu̱ṅgr̥̂tr̥kŭṅkat*, I do her with heat; *kûntu̱ṅgr̥̄̂tr̥̄kŭṅkat*, I do her hotly. See [colour-and-flavour.md](colour-and-flavour.md), section 5.
+**An extra person or a hollow root in a verb uses the same colours and flavours as a noun ending:** *kûntu̱ṅgr̥̂tr̥kŭṇṭuṭ*, I do her with heat; *kûntu̱ṅgr̥̄̂tr̥̄kŭṇṭuṭ*, I do her hotly. See [colour-and-flavour.md](colour-and-flavour.md), section 5.
 
-**A compound takes these endings as one root,** on its last root: *tapăgguṅkŭtâ*. The vowel between its roots uses the same colours and grades to say how they are tied ([compounds.md](compounds.md)).
+**A compound takes these endings as one root,** on its last root: *kl̥kăgguṅkŭtâ*. The vowel between its roots uses the same colours and grades to say how they are tied ([compounds.md](compounds.md)).
 
 ## 10. Tested
 

@@ -29,7 +29,7 @@ So wherever one is heard, it is grammar and not part of the idea. These have a j
 | | Example | Said |
 |---|---|---|
 | **long or joined:** ā ī ū r̥̄ l̥̄ ai au | gūk | **gūkkă** |
-| **half a beat** (ĭ ĕ ŏ), so that two consonants nearly touch | guytapĭk, gĕk | **guytapĭkkă**, **gĕkkă** |
+| **half a beat** (ĭ ĕ ŏ), so that two consonants nearly touch | guykl̥kĭk, gĕk | **guykl̥kĭkkă**, **gĕkkă** |
 | **followed by a glide** | guhatayk | **guhataykkă** |
 
 Every other syllable is light, and its consonant stays single:
@@ -38,9 +38,9 @@ Every other syllable is light, and its consonant stays single:
 |---|---|---|
 | **end of a word** | guk | **gukă** |
 | | kûntu̱ṅguk | **kûntu̱ṅgukă** |
-| | hakantar | **hakantară** |
-| | hakantār, heavy | **hakantārră** |
-| **between two roots** | tap + guk | **tapăgguk**, at the end of a word **tapăggukă** |
+| | haṭuṇṭar | **haṭuṇṭară** |
+| | haṭuṇṭār, heavy | **haṭuṇṭārră** |
+| **between two roots** | kl̥k + guk | **kl̥kăgguk**, at the end of a word **kl̥kăggukă** |
 | **already ends in a vowel** | guṅka | guṅka, nothing is added |
 
 - **Why:** a bare consonant at the end sounds abrupt, and after a heavy vowel a doubled one is easier to say.
@@ -71,7 +71,7 @@ See [README.md](README.md): a + i + ṁ, all at once, is **aiṁ**; a + u + ṁ 
 - **Why it changed:** in the first form the last consonant *became* the nasal, so *guk* and *gug* both gave *guṅ-*. Now the shift is kept.
 - Sanskrit does the same inside some roots: *yuj*, join, gives *yuñj-*. Indo-European has this nasal infix too (general knowledge; still needs a cited source).
 - **An ending on a word that already has one** is joined with v, not with a second nasal ([nouns.md](nouns.md), section 7).
-- **Why a suffix ends in a vowel** (decided 28 December 2026): a nasal and a consonant are also the sign of a prefix (sutra 3). *guṅkat* could be guk with *-at*, or *gu-* on the root kat. *guṅkati* can only be guk with *-ati*, because every root ends in a consonant and *kati* does not.
+- **Why a suffix ends in a vowel** (decided 28 December 2026): a nasal and a consonant are also the sign of a prefix (sutra 3). *guṅkait* could be guk with *-ait*, or *gu-* on the root kait. *guṅkati* can only be guk with *-ati*, because every root ends in a consonant and *kati* does not.
 - **A nasal may stand alone in the middle of a root again** (28 December 2026), as in *gumat*. It was forbidden when a lone nasal marked a suffix. Now it does not.
 
 ## Sutra 3. The prefix (decided 27 December 2026)
@@ -80,7 +80,7 @@ See [README.md](README.md): a + i + ṁ, all at once, is **aiṁ**; a + u + ṁ 
 | Prefix | Root | Word |
 |---|---|---|
 | sa | guk | saṅ-guk |
-| sa | tap | san-tap |
+| sa | taus | san-taus |
 | sa | rak | saṁ-rak |
 
 - **What the listener knows:** a nasal followed by a consonant means *the root starts at that consonant*.
@@ -115,7 +115,7 @@ The end of the word tells them apart: a root ends in a consonant, a suffix in a 
 ## Compounds (decided 28 December 2026)
 *Two whole roots side by side are always joined with ă, and the consonant after it is doubled. The last root leads.*
 
-tap + guk = **tapăgguk**. It is the only way to put one whole root before or after another. A case vowel in place of ă says how the two are tied: **tapl̥gguk**, *guk* in *tap*. The grade of that vowel says whether the tie holds by nature, or how much of it there is. The whole of it: [compounds.md](compounds.md).
+kl̥k + guk = **kl̥kăgguk**. It is the only way to put one whole root before or after another. A case vowel in place of ă says how the two are tied: **kl̥kl̥gguk**, *guk* in *kl̥k*. The grade of that vowel says whether the tie holds by nature, or how much of it there is. The whole of it: [compounds.md](compounds.md).
 
 ## Roots that end in a holder or a hiss (decided 27 December 2026)
 *They keep their sound and add n after it, before a suffix. The n becomes ṇ after r and ṣ, as in Sanskrit. s stays s.*
@@ -158,12 +158,12 @@ tap + guk = **tapăgguk**. It is the only way to put one whole root before or af
 ### How it is built
 **ĭ** is the kutriyalikaram, an i of half a beat. **ŭ** is the kutriyalugaram, a u of half a beat. **h** is the plain breath.
 
-| Step | Do this | *tap* | *ata* |
+| Step | Do this | *kl̥k* | *ata* |
 |---|---|---|---|
-| 1 | **Mark both ends of the infix with ĭ.** Where its own vowel would meet a vowel of the root, use h instead | ĭtapĭ | ĭatah, hataĭ |
-| 2 | **Put it in its slot** | g + ĭtapĭ + uk, gu + ĭtapĭ + k | g + ĭatah + uk, gu + hataĭ + k |
-| 3 | **Where ĭ meets a vowel,** it lengthens to i and then glides to y: ĭ + V = yV, V + ĭ = Vy | gĭtapyuk, guytapĭk | gyatahuk, guhatayk |
-| 4 | **If the word ends in ĭ (or its y) and a consonant,** that syllable is heavy, so it closes with ă and a doubled consonant | guytapĭkkă | guhataykkă |
+| 1 | **Mark both ends of the infix with ĭ.** Where its own vowel would meet a vowel of the root, use h instead | ĭkl̥kĭ | ĭatah, hataĭ |
+| 2 | **Put it in its slot** | g + ĭkl̥kĭ + uk, gu + ĭkl̥kĭ + k | g + ĭatah + uk, gu + hataĭ + k |
+| 3 | **Where ĭ meets a vowel,** it lengthens to i and then glides to y: ĭ + V = yV, V + ĭ = Vy | gĭkl̥kyuk, guykl̥kĭk | gyatahuk, guhatayk |
+| 4 | **If the word ends in ĭ (or its y) and a consonant,** that syllable is heavy, so it closes with ă and a doubled consonant | guykl̥kĭkkă | guhataykkă |
 
 **The shapes for all four slots.** Slots 3 and 4 work like 1 and 2:
 
@@ -174,18 +174,18 @@ tap + guk = **tapăgguk**. It is the only way to put one whole root before or af
 
 | Root | Slot | Infix | Put in | Word |
 |---|---|---|---|---|
-| guk | 1, body | tap | g + ĭtapĭ + uk | **gĭtapyuk** |
-| guk | 2, breath | tap | gu + ĭtapĭ + k | **guytapĭkkă** |
-| gutak | 3, mind | kap | gut + ĭkapĭ + ak | **gutĭkapyak** |
-| gutak | 4, wisdom | kap | guta + ĭkapĭ + k | **gutaykapĭkkă** |
+| guk | 1, body | kl̥k | g + ĭkl̥kĭ + uk | **gĭkl̥kyuk** |
+| guk | 2, breath | kl̥k | gu + ĭkl̥kĭ + k | **guykl̥kĭkkă** |
+| gutak | 3, mind | kl̥k | gut + ĭkl̥kĭ + ak | **gutĭkl̥kyak** |
+| gutak | 4, wisdom | kl̥k | guta + ĭkl̥kĭ + k | **gutaykl̥kĭkkă** |
 | guk | 1, body | tapal | g + ĭtapalĭ + uk | **gĭtapalyuk** |
 | guk | 2, breath | tapal | gu + ĭtapalĭ + k | **guytapalĭkkă** |
 | guk | 1, body | ata | g + ĭatah + uk | **gyatahuk** |
 | guk | 2, breath | ata | gu + hataĭ + k | **guhataykkă** |
 | gutak | 3, mind | ata | gut + ĭatah + ak | **gutyatahak** |
 | gutak | 4, wisdom | ata | guta + hataĭ + k | **gutahataykkă** |
-| guk | 1 and 2 | tap, ata | g + ĭtapĭ + u + hataĭ + k | **gĭtapyuhataykkă** |
-| gutak | all four | tap in each | g + ĭtapĭ + u + ĭtapĭ + t + ĭtapĭ + a + ĭtapĭ + k | **gĭtapyuytapĭtĭtapyaytapĭkkă** |
+| guk | 1 and 2 | kl̥k, ata | g + ĭkl̥kĭ + u + hataĭ + k | **gĭkl̥kyuhataykkă** |
+| gutak | all four | kl̥k in each | g + ĭkl̥kĭ + u + ĭkl̥kĭ + t + ĭkl̥kĭ + a + ĭkl̥kĭ + k | **gĭkl̥kyuykl̥kĭtĭkl̥kyaykl̥kĭkkă** |
 
 **What the listener hears:** a mark at each end, like a pair of brackets.
 

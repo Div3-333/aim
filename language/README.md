@@ -59,7 +59,7 @@ Before another vowel, a long vowel joins as in Sanskrit (ā + i = e, ā + u = o)
 
 **Core words and numbers (28 December 2026).** *Be, have, become, again*, time, day and year, directions, and numbers in base ten, all made from the 169. See [core-words.md](core-words.md).
 
-**Compounds (28 December 2026).** Two whole roots join in one way, *tapăgguk*, and the last one leads. A case vowel between them says how they are tied, and its grade says whether the tie holds by nature, or how much of it there is. See [compounds.md](compounds.md).
+**Compounds (28 December 2026).** Two whole roots join in one way, *kl̥kăgguk*, and the last one leads. A case vowel between them says how they are tied, and its grade says whether the tie holds by nature, or how much of it there is. See [compounds.md](compounds.md).
 
 **Colour and flavour (28 December 2026).** Every vowel in the grammar has a colour (which vowel) and a flavour (its grade). How several work together in a verb: see [colour-and-flavour.md](colour-and-flavour.md).
 

@@ -52,7 +52,7 @@ Voice, breath, nose and the vowel make many words from one root, and none has to
 | Root | By the rule | In plain words |
 |---|---|---|
 | **k-k** | a thing of matter | matter, a solid body, stone |
-| **k-c** | a thing of quality | material: wood, metal, gold |
+| **k-c** | a thing of quality | material: wood, metal, iron, gold |
 | **k-ṭ** | a thing of doing | tool, weapon, hand |
 | **k-t** | a thing of sensing | sense organ, face, front |
 | **k-p** | a thing of mind | living being, person, body |

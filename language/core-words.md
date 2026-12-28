@@ -18,6 +18,7 @@
 | **and so on** | **yus** | y-s, a movement of order: what follows | u: going on |
 | **peace** | **sal** | s-l, an order of holding | a: arising |
 | **stone** | **kl̥k** | k-k, a thing of matter | l̥: at rest |
+| **iron, metal** | **gl̥c** | k-c, a thing of quality: material. Voice on the first: of fire | l̥: at rest |
 | **heat, fire** | **guk** | k-k, voice on the first: matter as fire | u: going on |
 
 **The sky, and time**
@@ -50,7 +51,7 @@
 | **south** | **rl̥dăccl̥s** | *rl̥d* + *cl̥s* | right, when you face the dawn. Sanskrit *dakṣiṇa* is also both right and south\* |
 | **north** | **rl̥dăccl̥z** | *rl̥d* + *cl̥z* | left, when you face the dawn |
 
-*Left* is the shadow of *right* only as a side. It is not a judgement.
+*Iron* and *metal* are one word, as Sanskrit *loha* can be both\*. *Left* is the shadow of *right* only as a side. It is not a judgement.
 
 ## Using them
 They are ordinary roots, so everything on the other pages works on them.
@@ -130,7 +131,7 @@ Long ā ī ū r̥̄ l̥̄ e o go on from ten millions to 10 to the power 13. The
 - **The two words for one do not overlap.** One that stands alone is **aṁ**, and each is **amaṁ**. As soon as something is joined to it, it is *tas*: *tisăttas*, *tasnŭto*.
 - **Two needs no number word** where the ending already says it: *guṅkŭthâ* is two heats. **thas guṅkŭthâ** stresses it.
 - **A number is never a sound-picture.** That is one root twice with ă, and in a number two digits never have the same vowel.
-- **What it costs:** in t-s the vowels a to o say a place, and not how the idea is there. It is the only root where they do, and it is on the list of exceptions in the [main readme](../README.md), section 13.
+- **What it costs:** in t-s the vowels a to o say a place, and not how the idea is there. It is the only root where they do, and it is on the list of exceptions in the [main readme](../README.md), section 14.
 - **The largest** is 14 digits long. No word is made yet for more.
 
 ## Tested
@@ -138,9 +139,9 @@ Long ā ī ū r̥̄ l̥̄ e o go on from ten millions to 10 to the power 13. The
 
 | | Result |
 |---|---|
-| every word comes from one of the 169, no two are alike, and none is a number | yes, all 32 |
+| every word comes from one of the 169, no two are alike, and none is a number | yes, all 33 |
 | every number from 0 to 99,999, and about 177,000 more of up to 14 digits, builds one word and is read back | 277,459 numbers, all right |
-| the words and 24 numbers with endings, in compounds with every link, as describers and in verbs (`core_words.py 1000 mix`) | 13,391,625 words, **0** with two readings |
+| the words and 24 numbers with endings, in compounds with every link, as describers and in verbs (`core_words.py 1000 mix`) | 13,902,977 words, **0** with two readings |
 
 It is tested by computer, and not by ear. *Tas* and *thas*, or *das* and *dhas*, differ in one breath.
 

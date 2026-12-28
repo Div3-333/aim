@@ -2,7 +2,7 @@
 
 **Decided (28 December 2026).** The two words and the endings with v are the founder's. The rules built on the two words were proposed by Claude, and accepted. They answer four questions from the founder: what the grades of the five unused case vowels could do; whether a grade goes on the subject or the object; what happens when there are several; and how this reaches hollow roots and forms without a person.
 
-*guk* is heat, and *kat* an example for "do". The real words are on [core-words.md](core-words.md). Items marked \* are general knowledge and still need a cited source.
+*guk* is heat and *ṭuṭ* is do ([core-words.md](core-words.md)). Items marked \* are general knowledge and still need a cited source.
 
 ## 1. The two words
 
@@ -87,13 +87,13 @@ This grid is not to be learned. Each cell is its row around its column, in the n
 
 | Where it stands | Example | Meaning |
 |---|---|---|
-| subject | **gâtakŭnta̱ṅkat** | the heat did her |
-| subject, *guna* | **gā̂tākŭnta̱ṅkat** | the heat wanted to do her |
+| subject | **gâtakŭnta̱ṇṭuṭ** | the heat did her |
+| subject, *guna* | **gā̂tākŭnta̱ṇṭuṭ** | the heat wanted to do her |
 | subject, long a | **gā̂hatāhakŭ-** | the heat was ...ed |
 | subject, long vowel | **gâhātahākŭ-** | the heat had her do it |
-| extra person, r̥ plain | **kûntu̱ṅgr̥̂tr̥kŭṅkat** | I do her with heat |
-| extra person, r̥ in *guna* | **kûntu̱ṅgr̥̄̂tr̥̄kŭṅkat** | I do her **hotly** |
-| extra person, ŏ in *guna* | **kûntu̱ṅgôtokŭṅkat** | I do her, **the hot one** |
+| extra person, r̥ plain | **kûntu̱ṅgr̥̂tr̥kŭṇṭuṭ** | I do her with heat |
+| extra person, r̥ in *guna* | **kûntu̱ṅgr̥̄̂tr̥̄kŭṇṭuṭ** | I do her **hotly** |
+| extra person, ŏ in *guna* | **kûntu̱ṅgôtokŭṇṭuṭ** | I do her, **the hot one** |
 
 - **The last two:** an extra person's colour is its case, as on a noun. So its flavour works as on a noun too. Then **an adverb or an adjective can stand inside the verb,** and one word holds who, whom, how and what.
 - The flavour of a hollow root says nothing about the root it stands in front of. It belongs to its own place, by rule 1.

@@ -137,9 +137,9 @@ Three steps, always the same:
 | **ĕ**, over | more than X | **tā̀hĕṭ**, more than | **tā̀hĕt**, more than that |
 | **i**, fully | just enough for X | **tàiṭ**, enough to | **tàit**, enough for that |
 
-For example **tĕ̀ṭ tûntu̱ṅguk, kûntùṅkat**: because he heats her, I do it.
+For example **tĕ̀ṭ tûntu̱ṅguk, kûntùṇṭuṭ**: because he heats her, I do it.
 
-**A person shared by two clauses** is the ṭ row in the verb: **kûntûṅkat ṭâṁhaṅguk**, I do him, who heated. If the linking clause comes first, a pronoun takes him up again: **kûṇṭûṅguk, tît kûntùṅkat**, whom I heat, for him I do it.
+**A person shared by two clauses** is the ṭ row in the verb: **kûntûṇṭuṭ ṭâṁhaṅguk**, I do him, who heated. If the linking clause comes first, a pronoun takes him up again: **kûṇṭûṅguk, tît kûntùṇṭuṭ**, whom I heat, for him I do it.
 
 ### Quoting
 **tùṯ after the words closes a quotation: another said this** (the founder, 28 December 2026). It is t (a clause), u (it reaches the words) and ṯ (said elsewhere, by another). **tùc** closes words that were said in front of me, so I heard them myself.
@@ -169,7 +169,7 @@ For example **tĕ̀ṭ tûntu̱ṅguk, kûntùṅkat**: because he heats her, I 
 | **not even** | **ʕantàut** | not + *even* | not all the way to that | after the word |
 | **only** | **ʕantā̀ut** | not + u, *over* | no further than that | after the word |
 
-- **guṅkŭtâ phŏ̀ṭ kantŭtâ,** the heat or the deed. **guṅkŭtâ tàut,** even the heat.
+- **guṅkŭtâ phŏ̀ṭ ṭuṇṭŭtâ,** the heat or the deed. **guṅkŭtâ tàut,** even the heat.
 - Hindi *tak*, up to, and French *jusqu'à*, as far as, say "even" in the same way\*.
 
 **A person inside a clause is not this machine.** That is the ṭ row in the verb ([verbs.md](verbs.md), section 2). ṭ **in the verb** is a thing or person in the clause. ṭ **at the end of a pronoun outside it** is the whole clause.

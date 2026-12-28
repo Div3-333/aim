@@ -68,7 +68,7 @@ These show only which set a root is read by. What each root means: [core-roots.m
 | kakat | k row | CVCVC | elements: k earth, a water, k fire, a air, t space |
 | takat | t row | CVCVC | senses |
 | pakat | p row | CVCVC | the inner organ |
-| takat with *kap* in slot 3: **takĭkapyat** | t row | CVCVC | senses, with **seeing** changed |
+| takat with *kl̥k* in slot 3: **takĭkl̥kyat** | t row | CVCVC | senses, with **seeing** changed |
 
 ## Where the sets come from
 

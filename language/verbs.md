@@ -126,7 +126,7 @@ Aim has grammatical tone, with the pitches of the Veda. **A person's vowel falls
 - All six rows and all four columns take gender, so "I" can be masculine, feminine or neuter.
 - **Gender may be left out** (28 December 2026), in verbs and in nouns, and in hollow roots, but not in describers (section 10) or extra persons (section 12), nor in pronouns ([pronouns.md](pronouns.md)). The vowel is then raised, like everything without gender: *kuntuṅguk*, I heat him, her or it.
 - **But saying it is much preferred.** It is the mark of respectful and literary speech. **The respect is for the listener, and only the listener** (the founder, 28 December 2026), who need not have a part in the sentence. What each pitch means is still gender.
-- **Why masculine is not *udatta*:** then *takanta* could be the root takat with a suffix, or a describer with "him" (section 10). Now a listener who hears a fall or a low pitch knows it is a person.
+- **Why masculine is not *udatta*:** then *taṭuṇṭa* could be the root taṭuṭ with a suffix, or a describer with "him" (section 10). Now a listener who hears a fall or a low pitch knows it is a person.
 - *Dirgha svarita* is a kind of fall here, not extra length. A short vowel stays short, so *shunya* and *guna* stay apart.
 - When a grade has two vowels, as in aha, the pitch is written on the first.
 - The accent marks are Claude's choice.
@@ -135,9 +135,9 @@ Aim has grammatical tone, with the pitches of the Veda. **A person's vowel falls
 
 | Pitch | A living being | A thing | |
 |---|---|---|---|
-| **masculine** | he | **big** | **rambŭtâ**, a big sun |
-| **feminine** | she | **small** | **rambŭta̱**, a small sun |
-| **neuter** | | **size not said** | **rambŭtà**, a sun |
+| **masculine** | he | **big** | **gūṅkŭtâ**, a big sun |
+| **feminine** | she | **small** | **gūṅkŭta̱**, a small sun |
+| **neuter** | | **size not said** | **gūṅkŭtà**, a sun |
 
 Hindi does the same with some nouns: *ḍibbā*, a box, and *ḍibiyā*, a small box\*. In Aim it works on every thing, in nouns, verbs and pronouns: **tâk**, this big one. In the examples on these pages the pitch is there to show the form.
 
@@ -203,7 +203,7 @@ The same vowel twice means the plain tense. With no object, h still carries the 
 
 - ***Ati* always has h in the middle:** ā + h + the long vowel (the founder, 28 December 2026; it was *āī, āū*). Only r̥ and l̥ use their own r and l.
 - a, ĕ and ŏ would lose themselves beside the a, so h holds them apart in the other grades too. r̥ and l̥ become plain r and l beside a. Their second *adhika* turns the letters round, **rā, lā**, and their *ati* is long on both sides, **ārā, ālā** (28 December 2026).
-- **ar, ār, al, āl take ŭ after them** before ṁ and before a root: *kârŭṅguk*. At the end of a word they take ă, as every consonant does: *hakantară*, and *hakantārră* where the vowel is long. The r and l then never crash into the next consonant.
+- **ar, ār, al, āl take ŭ after them** before ṁ and before a root: *kârŭṅguk*. At the end of a word they take ă, as every consonant does: *haṭuṇṭară*, and *haṭuṇṭārră* where the vowel is long. The r and l then never crash into the next consonant.
 - The founder's *e and *o are taken as ĕ and ŏ, and his iA as aī, to match his aU.
 - These names are Aim's own. Sanskrit *guna* turns i into e; here it makes i long.
 
@@ -267,7 +267,7 @@ One vowel holds one grade. To say two things, such as "wants to" and passive, **
 | no doer named | tā̱u + ṁ + hu + ṁ + guk | **tā̱uṁhuṅguk** | she is heated |
 | the doer named | tā̱u + ṁ + tû + ṁ + guk | **tā̱untûṅguk** | she is heated **by him** |
 | and with what | tā̱u + ṁ + tû + ṁ + tr̥̀ + ṁ + guk | **tā̱untûntr̥̀ṅguk** | she is heated by him **with it** |
-| the thing as a hollow root | tā̱u + ṁ + tû + ṁ + gr̥̂tr̥kŭ + ṁ + kat | **tā̱untûṅgr̥̂tr̥kŭṅkat** | she is done by him **with heat** |
+| the thing as a hollow root | tā̱u + ṁ + tû + ṁ + gr̥̂tr̥kŭ + ṁ + ṭuṭ | **tā̱untûṅgr̥̂tr̥kŭṇṭuṭ** | she is done by him **with heat** |
 
 - The long a on the subject says that it is a passive, so the second person cannot be taken for the object.
 - **By him and with it stay apart:** the doer is the second person. The means is an extra person with r̥ (section 12), or a noun in r̥ beside the verb.
@@ -379,20 +379,20 @@ For "having done", "while doing" and the like. **They are participles with h in 
 
 The two vowels show tense and stem as in any verb. The same vowel twice is the plain tense.
 
-| Form of *kat* | Vowels | Meaning |
+| Form of *ṭuṭ* | Vowels | Meaning |
 |---|---|---|
-| **hakanta** | a, a: past | having done |
-| **hukantu** | u, u: present | while doing |
-| **hikanti** | i, i: future | about to do, in order to do |
-| **hr̥kantr̥** | r̥, r̥: aorist | on doing it, once |
-| **hl̥kantl̥** | l̥, l̥: perfect | once it is done |
-| **hĕkantĕ** | ĕ, ĕ: conditional | if one did it |
-| **hŏkantŏ** | ŏ, ŏ: continuing | having been doing |
-| **hāhakanta** | a passive, a | having been done |
-| **hahākanta** | a causative, a | having made someone do |
-| **hāukantu** | u passive, u | while being done |
-| **hakantāha** | a, a middle | having done it for one's own good |
-| **hakantahā** | a, a reflexive | having done it to oneself |
+| **haṭuṇṭa** | a, a: past | having done |
+| **huṭuṇṭu** | u, u: present | while doing |
+| **hiṭuṇṭi** | i, i: future | about to do, in order to do |
+| **hr̥ṭuṇṭr̥** | r̥, r̥: aorist | on doing it, once |
+| **hl̥ṭuṇṭl̥** | l̥, l̥: perfect | once it is done |
+| **hĕṭuṇṭĕ** | ĕ, ĕ: conditional | if one did it |
+| **hŏṭuṇṭŏ** | ŏ, ŏ: continuing | having been doing |
+| **hāhaṭuṇṭa** | a passive, a | having been done |
+| **hahāṭuṇṭa** | a causative, a | having made someone do |
+| **hāuṭuṇṭu** | u passive, u | while being done |
+| **haṭuṇṭāha** | a, a middle | having done it for one's own good |
+| **haṭuṇṭahā** | a, a reflexive | having done it to oneself |
 
 - **No ṁ after h here.** With ṁ it would be the object of a whole verb.
 - **A whole verb still needs a subject.** h in the person's place makes a form without a person, never a sentence. **Such a form always leans on a whole verb in the same sentence** (the founder, 28 December 2026): *having heated it, he goes*.
@@ -401,13 +401,13 @@ The two vowels show tense and stem as in any verb. The same vowel twice is the p
 - **Copying a syllable has no job now.** It made these forms until this rule, and is free for something else. *kakat* is an ordinary root.
 
 ### Auxiliaries: a second verb without a person
-**An auxiliary never joins the main verb. It is a form without a person, in the same sentence** (the founder, 28 December 2026). *guk* is heat, and *gam* an example for "go" (the real word is *yuk*):
+**An auxiliary never joins the main verb. It is a form without a person, in the same sentence** (the founder, 28 December 2026). *guk* is heat, and *yuk* go:
 
 | Sentence | Meaning |
 |---|---|
-| **hugammu kûntu̱ṅguk** | going, I (m.) heat her: I heat her on the way |
-| **hagamma kûntu̱ṅguk** | having gone, I heat her |
-| **higammi kûntu̱ṅguk** | about to go, or in order to go, I heat her |
+| **huyuṅku kûntu̱ṅguk** | going, I (m.) heat her: I heat her on the way |
+| **hayuṅka kûntu̱ṅguk** | having gone, I heat her |
+| **hiyuṅki kûntu̱ṅguk** | about to go, or in order to go, I heat her |
 
 - **Nothing new is needed.** Its two vowels say when, and which voice and stem, as in the table above. The main verb holds the persons.
 - **Any root can be one,** so there is no list of auxiliaries to learn. More than one may stand in a sentence.
@@ -421,11 +421,11 @@ The two vowels show tense and stem as in any verb. The same vowel twice is the p
 
 | Pieces | Word | It goes with |
 |---|---|---|
-| ha + kant + a | **hakanta** | lack of person: having done |
-| kâ + kant + a | **kâkanta** | me (m.) |
-| jâ + kant + a | **jâkanta** | you, many (m.) |
-| tu̱ + kant + u | **tu̱kantu** | her |
-| dà + kant + i | **dàkanti** | them (n.) |
+| ha + ṭuṇṭ + a | **haṭuṇṭa** | lack of person: having done |
+| kâ + ṭuṇṭ + a | **kâṭuṇṭa** | me (m.) |
+| jâ + ṭuṇṭ + a | **jâṭuṇṭa** | you, many (m.) |
+| tu̱ + ṭuṇṭ + u | **tu̱ṭuṇṭu** | her |
+| dà + ṭuṇṭ + i | **dàṭuṇṭi** | them (n.) |
 
 - **A describer goes with the doer,** unless its person carries the passive:
 
@@ -436,9 +436,9 @@ The two vowels show tense and stem as in any verb. The same vowel twice is the p
 
 - The consonant agrees with the noun in person and number, and the pitch in gender.
 - The person is joined **without ṁ**. With ṁ it would be part of a whole verb.
-- **A describer always keeps its pitch** (28 December 2026). So do extra persons (section 12). Without it, *takanta* is both a describer and the root takat with *-a*.
+- **A describer always keeps its pitch** (28 December 2026). So do extra persons (section 12). Without it, *taṭuṇṭa* is both a describer and the root taṭuṭ with *-a*.
 - **A describer never takes a second person and case,** and nor does a verb or a form without a person ([nouns.md](nouns.md), section 7).
-- *takanta*, the root takat with the suffix *-a*, and *tâkanta*, a describer, differ only in pitch.
+- *taṭuṇṭa*, the root taṭuṭ with the suffix *-a*, and *tâṭuṇṭa*, a describer, differ only in pitch.
 - **The person's vowel is the subject's vowel, and the last vowel is the object's** (28 December 2026). So a describer has every tense and stem that a verb has: *tâguṅkl̥*, he who had heated; *tâguṅkahā*, he who heated himself ([vowel-pairs.md](vowel-pairs.md), section 4).
 
 ## 11. Built step by step
@@ -470,7 +470,7 @@ The prefix *pa-* is only an example.
 | ĕ | from | tĕ̂ |
 | ŏ | of | tŏ̂ |
 
-**Its grade works as on a noun** (28 December 2026): *guna* makes a quality, so an adverb or adjective can stand inside the verb: **kûntu̱ṅgr̥̄̂tr̥̄kŭṅkat**, I do her hotly ([colour-and-flavour.md](colour-and-flavour.md), section 5). The higher grades say fully, over, under and beyond ([nouns.md](nouns.md), section 5).
+**Its grade works as on a noun** (28 December 2026): *guna* makes a quality, so an adverb or adjective can stand inside the verb: **kûntu̱ṅgr̥̄̂tr̥̄kŭṇṭuṭ**, I do her hotly ([colour-and-flavour.md](colour-and-flavour.md), section 5). The higher grades say fully, over, under and beyond ([nouns.md](nouns.md), section 5).
 
 a and u are not used, because the doer and the one it is done to have their own places. The one exception is u after *ħi-* (section 8).
 
@@ -500,10 +500,10 @@ a and u are not used, because the doer and the one it is done to have their own 
 
 **It joins with ŭ alone** (the founder, 28 December 2026). *gâtak* becomes **gâtakŭ-**. A nasal before the last consonant says that something comes after the root. Here nothing does, as the person is inside.
 
-| Pieces | Word | Meaning, if g-k is heat and *kat* is to do |
+| Pieces | Word | Meaning, if g-k is heat and *ṭuṭ* is to do |
 |---|---|---|
-| gâtakŭ + ṁ + ta̱ + ṁ + kat | **gâtakŭnta̱ṅkat** | the heat did her |
-| kû + ṁ + tu̱ + ṁ + gr̥̂tr̥kŭ + ṁ + kat | **kûntu̱ṅgr̥̂tr̥kŭṅkat** | I (m.) do her **with heat** |
+| gâtakŭ + ṁ + ta̱ + ṁ + ṭuṭ | **gâtakŭnta̱ṇṭuṭ** | the heat did her |
+| kû + ṁ + tu̱ + ṁ + gr̥̂tr̥kŭ + ṁ + ṭuṭ | **kûntu̱ṅgr̥̂tr̥kŭṇṭuṭ** | I (m.) do her **with heat** |
 
 - **Tested** ([hollow_middle.py](claude-proposals/tests/hollow_middle.py)): 34 roots, 24 persons and 42 vowel forms give 34,272 hollow forms, all different. In 7,550,720 words, with long roots that look the same (*gatak, gutuk*), none has two readings. With every pitch left out, none of 7,339,040.
 
@@ -516,9 +516,9 @@ a and u are not used, because the doer and the one it is done to have their own 
 |---|---|---|
 | **I am the heat** | **guṅkŭkâ** | heat-I |
 | **I am not the heat** | **ʕaṅguṅkŭkâ** | not heat-I |
-| **the sun is hot** | **rambŭtà guṅkŭtò** | sun, hot one |
-| **there is a sun** | **rambŭtà** | a sun |
-| **I have a sun** | **kŏ̂k rambŭtà** | of me, a sun |
+| **the sun is hot** | **gūṅkŭtà guṅkŭtò** | sun, hot one |
+| **there is a sun** | **gūṅkŭtà** | a sun |
+| **I have a sun** | **kŏ̂k gūṅkŭtà** | of me, a sun |
 
 **There are also three verbs,** for stress, for poetry, for time, and as auxiliaries. *lul* be, l-l, a hold of holding; *luk* have, l-k, a hold of matter; *ruk* become, r-k, a change of matter ([core-words.md](core-words.md)).
 
@@ -526,7 +526,7 @@ a and u are not used, because the doer and the one it is done to have their own 
 |---|---|---|
 | **be** | **kûṁhuṁlul** | I am, I do exist |
 | **be,** past | **guṅkŭkâ kâṁhaṁlul** | I was the heat |
-| **have** | **rambŭtù kûntùṁluk** | I have a sun, I hold it |
+| **have** | **gūṅkŭtù kûntùṁluk** | I have a sun, I hold it |
 | **become** | **guṅkŭkâ kûṁhuṁruk** | I become the heat |
 | **as auxiliaries** (section 10) | **hululnu, huluṅku, huruṅku** | being, having, becoming |
 
@@ -534,9 +534,9 @@ a and u are not used, because the doer and the one it is done to have their own 
 
 | Pattern | Aim | Word by word |
 |---|---|---|
-| Malayalam *ennidam X uṇṭŭ* | **kl̥̂k rambŭtà tùṁhuṁlul** | at me a sun is: I have it with me |
-| Malayalam *ennāl Y iyalum* | **kr̥̂k tā̀uṁhūṅkat** | by means of me it can be done: I am able to |
-| Sanskrit *mama kr̥te X vartate* | **kîk rambŭtà tùṁhuṁlul** | for me a sun is: it is there for my sake |
+| Malayalam *ennidam X uṇṭŭ* | **kl̥̂k gūṅkŭtà tùṁhuṁlul** | at me a sun is: I have it with me |
+| Malayalam *ennāl Y iyalum* | **kr̥̂k tā̀uṁhūṇṭuṭ** | by means of me it can be done: I am able to |
+| Sanskrit *mama kr̥te X vartate* | **kîk gūṅkŭtà tùṁhuṁlul** | for me a sun is: it is there for my sake |
 
 **A subject may stand in another case than the doer's** (the founder, 28 December 2026). This is how Aim says what happens to someone without their doing it. The case keeps its usual meaning, so the seven need no list:
 
@@ -545,18 +545,18 @@ a and u are not used, because the doer and the one it is done to have their own 
 | **a** | the doer | **kâk** | I do it |
 | **i** | the one it comes to | **kîk guṅkŭtà** | to me, heat: I feel hot (*mujhe garmī lagtī hai*) |
 | **ĕ** | where it came from, unmeant | **kĕ̂k tàṁhaṅguk** | from me it heated: I did not mean to |
-| **r̥** | the means | **kr̥̂k tā̀uṁhūṅkat** | by me it can be done: I am able to (*ennāl*) |
-| **l̥** | where it is | **kl̥̂k rambŭtà** | at me, a sun: I have one with me (*ennidam*) |
-| **ŏ** | the owner | **kŏ̂k rambŭtà** | of me, a sun: I have one |
+| **r̥** | the means | **kr̥̂k tā̀uṁhūṇṭuṭ** | by me it can be done: I am able to (*ennāl*) |
+| **l̥** | where it is | **kl̥̂k gūṅkŭtà** | at me, a sun: I have one with me (*ennidam*) |
+| **ŏ** | the owner | **kŏ̂k gūṅkŭtà** | of me, a sun: I have one |
 
 ## 14. The order of words
 **Aim has no fixed order. The neutral one is subject, object, verb. Every other order is allowed, and is emphatic** (the founder, 28 December 2026).
 
 | Order | Aim | |
 |---|---|---|
-| **neutral** | **rambŭtâ guṅkŭtu̱ tûntu̱ṅkat** | the sun does the heat |
-| **emphatic** | **guṅkŭtu̱ rambŭtâ tûntu̱ṅkat** | the *heat* is what the sun does |
-| **emphatic** | **tûntu̱ṅkat rambŭtâ guṅkŭtu̱** | the sun *does* it, the heat |
+| **neutral** | **gūṅkŭtâ guṅkŭtu̱ tûntu̱ṇṭuṭ** | the sun does the heat |
+| **emphatic** | **guṅkŭtu̱ gūṅkŭtâ tûntu̱ṇṭuṭ** | the *heat* is what the sun does |
+| **emphatic** | **tûntu̱ṇṭuṭ gūṅkŭtâ guṅkŭtu̱** | the sun *does* it, the heat |
 
 - **The endings carry the roles,** so no order is unclear.
 - **What does not move:** the pieces inside a word; *even, only* and the closing of a quotation, which follow their word; and the words that open a clause.

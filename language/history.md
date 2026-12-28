@@ -99,6 +99,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | *lul, luk, ruk, yur, yus* are stand-ins; no root for *again*, day, year, directions | the founder: make roots for the missing core words, accepted without asking. The five fit the rule and are kept. The rest are on [core-words.md](core-words.md) | `559e281` |
 | numbers count in tens, and have no words | the same. Claude built them from t-s, to count: the column is the finger, voice the second hand, the vowel the place | `559e281` |
 | no rule for the nasal after a partner, ḻ ṟ ḷ ž ẓ z | *naz* and *ruḻ* needed one. Claude: a partner does as its plain sound ([sutras.md](sutras.md)) | `559e281` |
+| the examples use *kat, rab, lod, tap, gam, kap*, made before the roots had meanings | the founder: swap them for real ones. *ṭuṭ* do, *gūk* sun, *gl̥c* iron (new, k-c), *kl̥k* stone, *yuk* go, and *kl̥k* for *kap*. Shapes without a meaning (*gutak, takat, tapal, ata*) stay. This page and the older proposals keep the old words | `8b16c84` |
 | ʔ may start a root | the founder: ʔ, ṁ and ḥ are forbidden in a root | this page only |
 
 ## Grammar and joining (all Claude's proposals)
@@ -214,4 +215,5 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | Version | Why it changed | Commit |
 |---|---|---|
 | no core words and no numbers; the roots listed as not chosen | the core words were made. A reread of all messages of 27 and 28 December against every page found no lost decision. It found three things that were not written down: how a long root is read is still open, the nasal after a partner had no rule (it has one now), and most example roots are not the real words | `559e281` |
+| core words told under Roots, numbers under Compounds; the last consonant of a pronoun taught only in part B; auxiliaries before the form they use; A to Z out of order | the founder asked if the page had become patchwork again. Words and numbers have their own section 13, the last consonant is value 2.8, and the rest is in order. Every form was kept. A check against each detail page then added what the readme had left out: *both, neither, unless, since when, until when, the one which*, more pairs of clauses, what does not move in a sentence, and what a heavy syllable is | `8b16c84` |
 | one page that grew with each decision, rewritten once before (`d3b4f84`), with the Grammar Atlas at the end | the founder asked for a clean, codified rewrite. It now goes values, places, formulas, joining, and then what they make. No rule changed. The Atlas text moved to [docs/GRAMMAR-ATLAS.md](../docs/GRAMMAR-ATLAS.md) | `fcf320a` |
