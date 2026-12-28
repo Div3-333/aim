@@ -1,5 +1,5 @@
 # Compounds: a root with a root
-**The founder's rules, 28 December 2026.** Everything about joining two whole roots is on this page. *guk* stands in for "heat", *tap* for "stone", *kat* for "deed", *gam* for "go". None of them is a chosen root.
+**The founder's rules, 28 December 2026.** Everything about joining two whole roots is on this page. *guk*, heat, is a real root. *tap* "stone", *kat* "deed" and *gam* "go" are examples from before the roots were chosen, kept because they are easy to say. The real words are *kl̥k*, *ṭuṭ* and *yuk* ([core-words.md](core-words.md)).
 
 ## 1. The form
 **root + ă + root, and the consonant after ă is doubled.**
@@ -116,7 +116,7 @@
 | **verb first** (*pickpocket*) | the act comes first | not needed: the last root always leads, so it is the row above | |
 | **with a preposition** | *above X, like X* | a grade on the link | **taplāgguk** |
 | **with "not"** (PIE *n̥-*) | *un-* | *ʕa-* in front | **ʕaṅguṅkŭto**, not hot |
-| **with a number** | *three-footed* | waits for number roots | |
+| **with a number** | *three-footed* | the number first, and *guna* of ŏ at the end ([core-words.md](core-words.md)) | **dasăyyūṅkŭto** |
 | **repeated** (*amredita*, day after day) | the same twice | one root twice, tied by ĕ | **gukĕgguk**, heat after heat |
 | **sound-picture** (*jhilmil*, twinkling) | the same twice, for its sound | one root twice, tied by ă | **gukăgguk** |
 | **and so on** (*ādi*) | X and what follows | the root *yus* last ([pronouns.md](pronouns.md), section 8) | **gukăyyus** |

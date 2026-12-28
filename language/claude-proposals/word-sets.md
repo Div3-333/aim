@@ -2,7 +2,7 @@
 
 **A check by Claude, 28 December 2026.** Sanskrit builds these sets with endings on a few pronouns, and Panini lists the endings (*Ashtadhyayi* 5.2 to 5.4). So his list was used as the checklist, together with the 330 commonest small words of the Digital Corpus of Sanskrit. The Hindi words are from general knowledge\*, but for the pairs that tie two clauses ([University of Minnesota](https://open.lib.umn.edu/hindiurdu/chapter/grammar-notes-9-2-relative-correlative-construction/)).
 
-**Result: Aim's machine already makes nearly all of them. Four small words were missing. The founder accepted a form for three the same day, and *again* waits for a root, with three groups more.**
+**Result: Aim's machine already makes nearly all of them. Four small words were missing. The founder accepted a form for three the same day. *Again*, and the three groups that waited for roots, got their words the same day too, so nothing is left.**
 
 ## What the machine makes
 
@@ -36,14 +36,21 @@ The forms and how each is read: [pronouns.md](../pronouns.md), section 8.
 | **1. just, the very same** | *eva*; Hindi *hī*, and the set *abhī, yahī̃, vahī̃, tabhī* | a particle after the word: **tàrŭt**, *exactly in that manner*. **tl̥̀k tàrŭt**, right here, *yahī̃* |
 | **2. yes, no** | *om, ām; na*; Hindi *hā̃, nahī̃* | **auṁ** for yes: the Chandogya Upanishad (1.1.8) calls *om* the syllable of assent ([translation](https://www.wisdomlib.org/hinduism/book/chandogya-upanishad-english/d/doc238717.html)). **ʕaṁ** for no: the prefix *not*, alone |
 | **3. the more ..., the more ...** | *yathā yathā ... tathā tathā*; Hindi *jaise-jaise ... vaise-vaise* | the pair, each said twice, as both languages do: **tr̥̄̀ṭ tr̥̄̀ṭ ... tr̥̄̀t tr̥̄̀t** |
-| **4. again** | *punar*; Hindi *phir* | needs a root |
+| **4. again** | *punar*; Hindi *phir* | **yr̥ṉṯŭtr̥̄**, in the manner of a coming back ([core-words.md](../core-words.md)) |
 
-## Waiting for roots, not for rules
+## The groups that waited for roots
+**All have their words now** ([core-words.md](../core-words.md)).
 
-| Group | Panini | Examples | Waits for |
+| Group | Panini | Sanskrit, Hindi | In Aim |
 |---|---|---|---|
-| **counted sets** | 5.3.42, 5.4.17 to 19, 5.2.48 | *dvidhā* in two ways, *dvis* twice, *dvitīya* second; Hindi *dugunā, dūsrā, tīnõ* | the numbers |
-| **days and years** | 5.3.22 | *adya, śvaḥ, hyaḥ, parut*; Hindi *āj, kal, parsõ* | day, year |
-| **directions** | 5.3.27 | *purastāt, paścāt, dakṣiṇataḥ*; Hindi *āge, pīche, dāẽ, bāẽ* | front, right, the quarters |
+| **counted sets** | 5.3.42 | *dvidhā*, in two ways | *thasnŭtr̥̄* |
+| | 5.4.18 | *dvis*, twice | *thasnŭtr̥* |
+| | 5.2.54 | *dvitīya*, second; Hindi *dūsrā* | *thasnŭto* |
+| | | Hindi *tīnõ*, all three | *dasnŭdhâ* |
+| **days and years** | 5.3.22, for *adya* only | *adya, śvaḥ, hyaḥ*; Hindi *āj, kal* | *tl̥̀k, tā̀lŭk, tlā̀k randŭtl̥̀* |
+| | | Hindi *parsõ*, in two days, two days ago | *tā̀lŭk, tlā̀k thasnŭto randŭtl̥̀* |
+| | 5.3.22 | *parut*, last year | *tlā̀k ruḻnŭtl̥̀* |
+| **directions** | 5.3.27 to 41 | *purastāt, paścāt*; Hindi *āge, pīche* | *kaintŭtl̥̀, śaintŭtl̥̀* |
+| | | *dakṣiṇataḥ*; Hindi *dāẽ, bāẽ* | *cl̥snŭtl̥̀, cl̥znŭtl̥̀* |
 
 \* General knowledge; still needs a cited source.

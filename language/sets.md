@@ -57,7 +57,7 @@ The founder accepted the full table on 28 December 2026.
 - ***Sushumna*,** the middle channel, comes last as the finest.
 
 ## Examples
-The roots are stand-ins. No meaning is decided.
+These show only which set a root is read by. What each root means: [core-roots.md](core-roots.md).
 
 | Root | C1 | Length | Read by |
 |---|---|---|---|

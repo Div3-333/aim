@@ -1,10 +1,14 @@
 """Builds every Aim word on the main readme from its formulas (F1 to F15) and joining rules (J1 to J8), and nothing else.
 Run from the main folder: python3 language/claude-proposals/tests/readme_forms.py [FILE] [-v]
-Prints the words that no formula builds. The roots and added pieces are the readme's stand-ins."""
+Prints the words that no formula builds. The roots are the readme's examples, the core words (core_words.tsv) and the numbers."""
 import re,sys,unicodedata as U
+from core_words import number,digit,HERE
 from functools import lru_cache
 N=lambda s:U.normalize('NFC',s)
 ROOTS=[N(x) for x in 'guk kat rab lod tap gam kan kak tak gutak takat gūk gik gīk kal kas kar kaṣ lul luk ruk yur yus'.split()]+[N(a+'u'+b) for a in 'k kh g gh ṅ'.split() for b in 'k kh g gh ṅ'.split()]+[N('g'+v+'k') for v in 'a ā i ī u ū ĕ e ŏ o r̥ r̥̄ l̥ l̥̄ ai au'.split()]   # k-k with voice, and each vowel a root may hold
+CORE=[N(l.split('\t')[1]) for l in open(HERE+'/core_words.tsv',encoding='utf-8')]
+NUM=[number(n) for n in range(10000)]+[digit(d,p) for d in range(1,10) for p in range(4,14)]
+ROOTS+=[w for w in CORE if w not in ROOTS]+NUM+[N(x) for x in 'zuk s-k'.split()[:1]]
 INFIX=[N(x) for x in 'tap kap tapal ata'.split()];PREFIX=['sa','gu'];SUFFIX=['a','ati']
 CONS='k kh g gh c ch j jh t th d dh ṭ ṭh ḍ ḍh p ph b bh ṯ ṯh ḏ ḏh'.split()
 G={'a':'a ā aha āha ahā āhā','i':'i ī ai āi aī āhī','u':'u ū au āu aū āhū','ĕ':'ĕ e ahĕ āhĕ ahe āhe','ŏ':'ŏ o ahŏ āhŏ aho āho','r̥':'r̥ r̥̄ ar ār rā ārā','l̥':'l̥ l̥̄ al āl lā ālā'}
@@ -30,10 +34,10 @@ def vis(v,r):                                             # J3, for the breath
     if v[-1]=='ā' and c!='h':return v
     return N(u(v)+'r')
 def split(root):
-    m=re.match(r'(.*?)([kgcjtdpbṭḍṯḏ]h?|[ṅñṇnmṉyrlwśṣs])$',root);return m[1],m[2]
+    m=re.match(r'(.*?)([kgcjtdpbṭḍṯḏ]h?|[ṅñṇnmṉyrlwḻṟḷśṣsžẓz])$',root);return m[1],m[2]
 def nasal(root):                                          # J4
     a,c=split(root)
-    return N(a+c+('ṇ' if c in 'rṣ' else 'n')) if c in list('yrlwśṣs') else N(a+(c if c in 'ṅñṇnmṉ' else nas(c))+c)
+    return N(a+c+('ṇ' if c in 'rṣṟẓ' else 'n')) if c in list('yrlwḻṟḷśṣsžẓz') else N(a+(c if c in 'ṅñṇnmṉ' else nas(c))+c)
 LETTER=set(N(x) for x in 'ṅ ñ ṇ n m ṉ y r l w ḻ ṟ ḷ ś ṣ s ž ẓ z h ħ ḥ ṁ v ʔ q γ ġ ʕ x f kṣ ă ĭ ŭ a̱ à â î û ārh'.split()+CONS)
 SANSKRIT=set(N(x) for x in 'laṭ laṅ lṛṭ luṅ liṭ lṛṅ luṭ loṭ liṅ leṭ'.split())    # Panini's names, not Aim
 def piece(w):
@@ -54,7 +58,7 @@ def infix(root,at):                                       # F5, J6
 LINK=['ă']+[u(v) for v in V]
 def comp(a,l,b):return N(a+l+double(split('a'+b)[1] if 0 else re.match(r'.h?',b)[0])+b[len(re.match(r'.h?',b)[0]):])
 R={r:'root' for r in ROOTS}
-C2={comp(a,l,b):'compound' for a in ('tap','guk') for b in ('tap','guk') for l in LINK};C2.update({comp(a,'ă','yus'):'compound' for a in ('tap','guk')});C2['tapăggukăkkat']=C2['tapăkkhat']='compound'
+C2={comp(a,l,b):'compound' for a in ('tap','guk') for b in ('tap','guk') for l in LINK};C2.update({comp(a,'ă','yus'):'compound' for a in ('tap','guk')});C2.update({comp(a,l,b):'compound' for a in NUM[:21] for l in LINK for b in NUM[:21]+['guk',N('yūk')]});C2['tapăggukăkkat']=C2['tapăkkhat']='compound'
 from itertools import combinations,product
 INF={}
 for r in ('guk','gutak','takat'):

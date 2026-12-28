@@ -1,7 +1,7 @@
 k	k	matter, a solid body, stone
 k	c	material: wood, metal, gold
 k	ṭ	tool, weapon, hand
-k	t	sense organ, face
+k	t	sense organ, face, front
 k	p	living being, person, body
 k	ṯ	mark, trace, token
 k	y	animal, vehicle
@@ -23,7 +23,7 @@ c	l	firmness, lastingness
 c	w	plenty, ease, softness
 c	ś	darkness, depth
 c	ṣ	cleverness
-c	s	rightness, straightness
+c	s	rightness, straightness, the right side
 ṭ	k	make, build, take in hand
 ṭ	c	improve, adorn, turn into
 ṭ	ṭ	act, work, deed
@@ -49,8 +49,8 @@ t	l	attend, gaze
 t	w	enjoy, savour
 t	ś	suspect, fear
 t	ṣ	find, find out
-t	s	measure, count
-p	k	self, heart
+t	s	measure, count, the numbers
+p	k	self, heart, middle
 p	c	nature, temper
 p	ṭ	intend, decide, will
 p	t	feel, pleasure and pain
@@ -81,10 +81,10 @@ y	c	way of going, manner
 y	ṭ	set out, approach, attack
 y	t	appear, arrive in sight
 y	p	journey, traveller, companion
-y	ṯ	come back
+y	ṯ	come back, again
 y	y	run, motion itself
-y	r	pass, day, time going by
-y	l	come, reach, stop
+y	r	pass, time going by
+y	l	come, reach, near, stop
 y	w	sail, swim, fly
 y	ś	flee, leave, be lost
 y	ṣ	seek, ask
@@ -92,17 +92,17 @@ y	s	road, following, dance
 r	k	be born, grow, become
 r	c	ripen, fade, wear out
 r	ṭ	transform, craft
-r	t	sign of change, dawn, weather
+r	t	sign of change, dawn, day, weather
 r	p	child, growing up
 r	ṯ	history, age, era
-r	y	turn, year
-r	r	time, change itself
+r	y	turn, turn back, year
+r	r	change itself
 r	l	heal, settle
 r	w	melt, rot, burn away
 r	ś	death
 r	ṣ	learn, news
 r	s	season, cycle, exchange
-l	k	earth, land, mountain
+l	k	earth, land, mountain, have
 l	c	truth, reality
 l	ṭ	stand, endure, resist
 l	t	be present, place
@@ -128,10 +128,10 @@ w	w	ocean, the endless
 w	ś	spring, source
 w	ṣ	speech, word, language
 w	s	verse, rhythm
-ś	k	cloud, shadow, night
+ś	k	cloud, shadow, night, moon
 ś	c	secrecy, dimness
 ś	ṭ	trick, theft
-ś	t	silence, the unseen
+ś	t	silence, the unseen, back
 ś	p	stranger, enemy, spirit
 ś	ṯ	forget
 ś	y	ambush, go astray
@@ -153,7 +153,7 @@ w	s	verse, rhythm
 ṣ	w	advice, talk
 ṣ	ś	secret teaching
 ṣ	ṣ	wisdom, consciousness
-ṣ	s	science, number
+ṣ	s	science
 s	k	city, country
 s	c	rank, honour, worth
 s	ṭ	rule, govern

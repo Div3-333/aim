@@ -14,7 +14,7 @@
 
 **Part A is all there is to learn.** Every table in part B is part A multiplied out. It is there to look at and to check yourself against.
 
-**The examples use stand-ins.** No real root has been chosen yet. *guk* is "heat", *kat* "do" or "deed", *rab* "sun", *lod* "iron", *tap* "stone", *gam* "go". *kap*, *tapal*, *ata*, *sa-*, *-a* and *-ati* are added pieces without a meaning. "I" and "you" have a gender in Aim, and the English leaves it out.
+**About the examples.** *guk*, heat, is a real root. A few others are older than the real roots and were kept because they are easy to say: *kat* "do" or "deed", *rab* "sun", *lod* "iron", *tap* "stone", *gam* "go". The real words are *ṭuṭ* deed, *gūk* sun, *kl̥k* stone and *yuk* go ([core words](#the-core-words)). *kap*, *tapal*, *ata*, *sa-*, *-a* and *-ati* are added pieces without a meaning. "I" and "you" have a gender in Aim, and the English leaves it out.
 
 ---
 
@@ -313,7 +313,7 @@ The meanings of the Sanskrit sounds come from the Paratrimshika and the Tantralo
 
 *x* is the Semitic kh. *x* and *f* are shapes of ḥ, not letters.
 
-**J4. The nasal of a root** takes the row of the consonant after it: *guṅk-, gunt-, gump-*. A root that ends in a nasal takes one too: *kanna*. After a holder or a hiss n comes second: *kalna, kasna*, and it is ṇ after r and ṣ: *karṇa, kaṣṇa*. s stays s.
+**J4. The nasal of a root** takes the row of the consonant after it: *guṅk-, gunt-, gump-*. A root that ends in a nasal takes one too: *kanna*. After a holder or a hiss n comes second: *kalna, kasna*, and it is ṇ after r and ṣ: *karṇa, kaṣṇa*. A partner does as its plain sound does: *ruḻna*. s stays s.
 
 **J5. After the link of a compound the next consonant doubles.** One with breath doubles without it: *tapăkkhat*.
 
@@ -503,7 +503,30 @@ The fifth is for deep compression: a whole teaching in a few words.
 
 The 13 are six stops, four holders and three hisses: **k c ṭ t p ṯ, y r l w, ś ṣ s**. A y in the middle always takes voice, and is said ḻ, as a bare y there marks the edge of an infix. **2,366 ideas make every root there is.**
 
-**The 169 short ones are the core lexis.** The aim is that they cover 90% of literature.
+**The 169 short ones are the core lexis.** The aim is that they cover 90% of literature. A first small test, made and judged by Claude, came to 68% with one root and 91% with two together. [All 169, with their nearest English](language/core-roots.md).
+
+### The core words
+**Everyday words are core roots with their operations done.** Nothing here is a new root:
+
+| | Aim | Built from |
+|---|---|---|
+| **be, have, become** | **lul, luk, ruk** | a hold of holding; a hold of matter; a change of matter |
+| **do, go, foot** | **ṭuṭ, yuk, yūk** | a doing of doing; a movement of matter; what goes, by nature |
+| **again** | **yr̥ṯ** | a movement of memory, at a stroke: coming back |
+| **and so on** | **yus** | a movement of order: what follows |
+| **peace** | **sal** | an order of holding |
+| **stone; heat, fire; sun** | **kl̥k; guk; gūk** | matter at rest; matter as fire; fire by nature |
+| **moon; star** | **śug; śr̥g** | fire in the veil of night; the same in a flash |
+| **time** | **yur** | a movement of changing |
+| **day; night** | **rad; śl̥k** | a change of seeing, dawn; a veil over matter, at rest |
+| **month; season; year** | **śugărruḻ; rus; ruḻ** | moon-year; a change of order; the change that turns back |
+| **front; back** | **kait; śait** | the face; the unseen side |
+| **right; left** | **cl̥s; cl̥z** | the straight side; its shadow |
+| **near; far; middle** | **yil; ḻil; pl̥k** | reaching; its shadow; the heart |
+| **east; west** | **rl̥d; yl̥ś** | the place of dawn; the place of leaving |
+| **south; north** | **rl̥dăccl̥s; rl̥dăccl̥z** | right, and left, when you face the dawn |
+
+In use: **yr̥ṉṯŭtr̥̄** again; **tl̥̀k randŭtl̥̀** today, **tā̀lŭk randŭtl̥̀** tomorrow, **tlā̀k randŭtl̥̀** yesterday, and the same with *ruḻ* for years; **gūṅkŭtŏ̀ kaintŭtl̥̀** in front of the sun; **cl̥snŭtì** to the right; **salnŭtà cîc**, peace to you, a greeting. More: [core words and numbers](language/core-words.md).
 
 ### Adding to a root
 
@@ -695,7 +718,33 @@ For example **tapogguk**, the stone's own heat; **taprāgguk**, heat with only a
 | **and so on; X and his people** | the root *yus*, what follows, last | **gukăyyusnŭdà**, heat and so on |
 | **two side by side** (*dvandva*) | not a compound: two words with **tr̥̀ṭ**, and | |
 
-More: [compounds](language/compounds.md).
+### Numbers
+**Base ten, all from one root, t-s, to count.** The consonant is the finger, and s takes voice for the second hand:
+
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 |
+|---|---|---|---|---|---|---|---|---|---|
+| **tas** | **thas** | **das** | **dhas** | **nas** | **taz** | **thaz** | **daz** | **dhaz** | **naz** |
+
+**The vowel is the place,** in the order of the vowels: a ones, i tens, u hundreds, r̥ thousands, l̥ ten thousands, ĕ hundred thousands, ŏ millions. Long ā ī ū r̥̄ l̥̄ e o go on to 14 digits. **A longer number is a compound,** the biggest first, and an empty place is left out:
+
+| 10 | 11 | 20 | 100 | 365 | 2,026 |
+|---|---|---|---|---|---|
+| **tis** | **tisăttas** | **this** | **tus** | **dusăttizănnas** | **thr̥sătthisăttaz** |
+
+| To say | Aim | How |
+|---|---|---|
+| **three heats** | **das guṅkŭdâ** | the number alone, before the noun |
+| **first, second** | **tasnŭto, thasnŭto** | *guna* of ŏ, an adjective |
+| **once, twice** | **tasnŭtr̥, thasnŭtr̥** | with one, with two |
+| **in two ways** | **thasnŭtr̥̄** | *guna* of r̥, an adverb |
+| **all three; about ten** | **dasnŭdhâ; tisnŭpà** | the column for all; the row for some |
+| **two by two** | **thasĕtthas** | the same twice, with ĕ |
+| **half** | **aṁ thasnŭtĕ̀** | one out of two |
+| **three-footed** | **dasăyyūṅkŭto** | three + foot, as an adjective |
+
+One that stands alone is **aṁ**. With anything joined to it, it is *tas*. **taus** is to measure or count.
+
+More: [compounds](language/compounds.md), [core words and numbers](language/core-words.md).
 
 ## 10. Pronouns, particles, clauses
 **F8: person (X) + place.** A pronoun is a word of its own, never part of a verb. It is read slot by slot: **how the sentence is tied to X, what X is, and where X is.**
@@ -759,11 +808,11 @@ So **câch** you, honoured; **tâth** he, honoured; **bhâb** everyone, you too.
 | **how much,** i, fully | **tàik** | **tàic** | **tàit** | **tàiṯ** | **qantàiṭ** | **tàiṭ** | **tàip** |
 | **how many,** with d | **dàik** | **dàic** | **dàit** | **dàiṯ** | **qandàiṭ** | **dàiṭ** | **dàip** |
 
-- **Time** is the root for time, with the row on it and the usual *qa-*. *yur* stands in: **qaṁyurṇŭṭl̥̀** when?, **yurṇŭṭl̥̀** when, linking, **tl̥̀k yurṇŭtl̥̀** now, **tl̥̀t yurṇŭtl̥̀** then, **yurṇŭpl̥̀** sometimes, **yurṇŭbhl̥̀** always, **yurṇŭṯl̥̀** another time, **ʕaṁyurṇŭpl̥̀** never. Between two clauses l̥ is time already.
+- **Time** is *yur*, with the row on it and the usual *qa-*: **qaṁyurṇŭṭl̥̀** when?, **yurṇŭṭl̥̀** when, linking, **tl̥̀k yurṇŭtl̥̀** now, **tl̥̀t yurṇŭtl̥̀** then, **yurṇŭpl̥̀** sometimes, **yurṇŭbhl̥̀** always, **yurṇŭṯl̥̀** another time, **ʕaṁyurṇŭpl̥̀** never. Between two clauses l̥ is time already.
 - **Every, another, both, none:** change the first consonant, or put *ʕa-* in front, in any row: **bhl̥̀p** everywhere, **ṯl̥̀p** elsewhere, **thl̥̀t** in both places, **ʕantl̥̀p** nowhere; **bhr̥̄̀p** in every way, **ṯr̥̄̀p** otherwise.
 - **Which of two, of many:** **qaṇṭhŏ̂ṭ, qaṇḍŏ̂ṭ**. **Either; any one of them:** **phŏ̂p; bŏ̂p**.
 - **Who lives here, there:** **tl̥̄̀k, tl̥̄̀t**. **Like me:** **kôk**. **Mine:** **kŏ̂k**. **I myself:** **kâhak**, by my own full power. **Above, below that:** **tā̀lŭt, tlā̀t**.
-- **One** is **aṁ**. **Each, one by one,** is **amaṁ**: *amaṁ guṅkŭtâ*, each heat.
+- **One** is **aṁ** (numbers: section 9). **Each, one by one,** is **amaṁ**: *amaṁ guṅkŭtâ*, each heat.
 - **Pairs:** the first ends in ṭ and the second in t: **tr̥̄̀ṭ ... tr̥̄̀t** as ... so, **tl̥̀ṭ ... tl̥̀t** when ... then, **tàiṭ ... tàit** as much ... that much, **tàhāṭ ... tàhāt** although ... even so. *If ... then* is **ġa-** ... **tl̥̀t**.
 - **The more ... the more:** the pair *as ... so*, each said twice: **tr̥̄̀ṭ tr̥̄̀ṭ ... tr̥̄̀t tr̥̄̀t**.
 - **Not only ... also** is **tā̀ut ... tr̥̀t**. **Also** alone is **tr̥̀t**, with what was said. **But** is **tàhāt**.
@@ -897,7 +946,7 @@ For example **tū̂ntū̱ṅguk**, he wants to be able to heat her; **tā̱uṁh
 ### To be, to have, to become
 **The standard way has no verb,** as a noun already holds its person: **guṅkŭkâ**, I am the heat. **rambŭtà guṅkŭtò**, the sun is hot. **rambŭtà**, there is a sun. **kŏ̂k rambŭtà**, I have a sun: of me, a sun.
 
-**Three verbs** say it for stress, poetry, time, and as auxiliaries. Stand-in roots: *lul* be, *luk* have, *ruk* become.
+**Three verbs** say it for stress, poetry, time, and as auxiliaries: *lul* be, *luk* have, *ruk* become.
 
 | | |
 |---|---|
@@ -1082,6 +1131,7 @@ More: [every front prefix in a sentence](language/front-prefixes.md).
 | **6** | **āḥ before h** keeps r (*ārh-*), where Sanskrit loses it |
 | **7** | **Two feelings open with r and l:** *rāḥ-* and *lāḥ-*, r̥ and l̥ said to someone close |
 | **8** | **"Many" for one person** sounds the same as "many". The noun or the situation tells which |
+| **9** | **In t-s, the root of the numbers,** the first consonant is a finger, voice on s is the second hand, and the vowels a to o are the place of the digit, not how the idea is there |
 
 **Limits**
 
@@ -1107,6 +1157,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **all, everyone** | the fourth column: gh jh dh ḍh bh ḏh | 2 |
 | **always true** (gnomic) | l̥, u | 11 |
 | **and; or; even; only** | **tr̥̀ṭ**; **phŏ̀ṭ**, **bŏ̀ṭ**; **tàut**; **ʕantā̀ut** | 10 |
+| **again** | **yr̥ṉṯŭtr̥̄** | 7 |
 | **aorist** | r̥, r̥ | 11 |
 | **applicative, for someone** | *ati* on the object | 11 |
 | **as if; as long as** | ġĕ-; ġŏ- | 12 |
@@ -1118,7 +1169,8 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **causative** | *adhika*, long vowel, on the subject | 11 |
 | **copula; possession; become** | no verb, or *lul, luk, ruk* | 11 |
 | **diminutive; augmentative** | feminine pitch; masculine pitch, on a thing | 2.3 |
-| **distributive, each** | **amaṁ** | 10 |
+| **directions: front, right, east** | a root in l̥, i or ĕ | 7 |
+| **distributive, each; two by two** | **amaṁ**; a number twice with ĕ | 10, 9 |
 | **experiencer; not meant to** | the person in i; in ĕ | 11 |
 | **ideophone, sound-picture** | a root joined to itself with ă | 9 |
 | **and so on; associative plural** | a compound that ends in *yus* | 9 |
@@ -1136,6 +1188,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **continuous: is, was, will be, has been doing** | u, u; a, u; i, u; ŏ, ŏ | 11 |
 | **converb, absolutive (having done, while doing)** | h in the person's place | 11 |
 | **dative** | the case of i | 8 |
+| **days: today, tomorrow, yesterday** | *rad* with **tl̥̀k, tā̀lŭk, tlā̀k** | 7 |
 | **deliberative, I wonder** | qu- | 12 |
 | **demonstrative: this, that** | a pronoun that ends in k, c, t or ṯ | 10 |
 | **derived nouns:** a heated thing, fuel, a desert animal, steam | *guna* of u, i, l̥, ĕ on a noun | 8 |
@@ -1176,6 +1229,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **no one, nothing; not one; not all** | ʕa- over p; over t; over the fourth column. On the verb, or on a noun or pronoun | 12 |
 | **nominative** | the case of a | 8 |
 | **number: one, two, many, all** (singular, dual, plural, universal) | the column of the person | 2 |
+| **numerals: cardinal; ordinal; multiplicative** | t-s; *guna* of ŏ; r̥ | 9 |
 | **obligation, should** | ħl̥- | 12 |
 | **obviative, the other one** | the gum row, ṯ; further ones by the last consonant of a pronoun | 11, 10 |
 | **optative, if only** | ħĕ- | 12 |
@@ -1206,24 +1260,25 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **what if** (supposing) | qĕ- | 12 |
 
 ## 15. Settled and open
-**The grammar is settled. The roots are not chosen yet.**
+**The grammar and the core lexis are settled.** What is left is long roots, short word-making pieces, a script, and testing with people.
 
 | Piece | Settled | Open |
 |---|---|---|
-| **roots** | pure roots and their operations, layers, sets | the nearest words for each of the 169: a [proposal](language/claude-proposals/core-roots.md) |
+| **short roots** | pure roots, operations, layers, sets, C1 of C2, and the nearest words for [all 169](language/core-roots.md) | none |
+| **long roots,** C-C-C | their layers, sets, vowels and operations | how the three consonants are read together |
+| **core words and numbers** | [all that were missing](language/core-words.md) | numbers of more than 14 digits |
 | **sounds** | all 72, what they mean, and how they meet | none |
 | **persons, nouns, tenses, voices** | all | none |
 | **pronouns, particles, clauses** | all | none |
 | **front prefixes** | all 294 | none |
 | **auxiliaries** | a verb without a person, in the same sentence; any root | none |
-| **prefixes, suffixes and infixes that make words** | how they join | which ones: they come with the roots |
+| **prefixes, suffixes and infixes that make words** | how they join | any core root can be an infix. Pieces shorter than a root, such as *sa-* and *-ati*: none has a meaning yet |
 | **compounds** | one way to join any two roots; the last one leads; the vowel between says the tie | none |
 
 - **Free for new work:** copying a syllable, doubling a root's last consonant, and the nasals in a person's place.
-- **Numbers count in tens** (decided). The number words wait for roots.
 - **A script:** perhaps an extended Devanagari, later.
-- **Small words against Sanskrit and Hindi:** only *again* is missing, and it needs a root: [the check](language/claude-proposals/word-sets.md). Against the Grammar Atlas only exact numbers are left: [the list](language/claude-proposals/catalogue-gaps.md).
-- **Waiting for roots:** number words, and so compounds such as *three-footed*.
+- **Checked against other languages:** nothing is missing from the [small words of Sanskrit and Hindi](language/claude-proposals/word-sets.md). Of the 69 tests of the Grammar Atlas Aim does 43 and leaves out 26 on purpose: [the list](language/claude-proposals/catalogue-gaps.md).
+- **Not proven yet:** that the 169 cover 90% of literature. The first test had 192 words, and Claude both made the meanings and judged them.
 - **Tested by computer,** with small sets of sounds: words built by these rules do not have two readings. **Not tested yet:** an infix inside one root of a compound, and people's ears.
 
 More: [all language pages](language/README.md) · [how other languages build a verb](language/verb-templates.md) · [sounds that Sanskrit lacks](language/sounds-beyond-sanskrit.md) · [every change and why](language/history.md) · [ideas not accepted yet](language/claude-proposals/README.md)

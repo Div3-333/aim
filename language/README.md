@@ -55,6 +55,10 @@ Before another vowel, a long vowel joins as in Sanskrit (ā + i = e, ā + u = o)
 
 **Roots (28 December 2026).** A pure root is consonants only, C-C or C-C-C, with only the plain sounds k c ṭ t p ṯ, y r l w, ś ṣ s. The consonants are the *what*. Voice, breath and nose change their element or give the shadow. The vowels are the *how*. Together they give CVC, up to CVCVC. Each place is a layer of being, from body to bliss. See [roots.md](roots.md).
 
+**The core lexis (28 December 2026).** The 169 short pure roots, each read as a C1 of C2, with their nearest English. They should cover 90% of literature. See [core-roots.md](core-roots.md).
+
+**Core words and numbers (28 December 2026).** *Be, have, become, again*, time, day and year, directions, and numbers in base ten, all made from the 169. See [core-words.md](core-words.md).
+
 **Compounds (28 December 2026).** Two whole roots join in one way, *tapăgguk*, and the last one leads. A case vowel between them says how they are tied, and its grade says whether the tie holds by nature, or how much of it there is. See [compounds.md](compounds.md).
 
 **Colour and flavour (28 December 2026).** Every vowel in the grammar has a colour (which vowel) and a flavour (its grade). How several work together in a verb: see [colour-and-flavour.md](colour-and-flavour.md).

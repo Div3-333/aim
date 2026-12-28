@@ -1,6 +1,6 @@
 # The easiest roots
 
-**A proposal (28 December 2026). No root here has a meaning yet, and none is chosen. The list to use is [the clear list](#the-clear-list-211-roots).** The founder asked for as many easy roots as a Vedic year has days. That is **360**: the wheel with twelve rims and 360 spokes in Rigveda 1.164.48, which Sayana reads as the year, its months and its days ([translation and commentary](https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc830791.html)). Some modern readers take the spokes as degrees.
+**A proposal (28 December 2026). It was a list of shapes, made before the roots had meanings. The core lexis is now the 169 on [core-roots.md](../core-roots.md). The list to use is [the clear list](#the-clear-list-211-roots).** The founder asked for as many easy roots as a Vedic year has days. That is **360**: the wheel with twelve rims and 360 spokes in Rigveda 1.164.48, which Sayana reads as the year, its months and its days ([translation and commentary](https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc830791.html)). Some modern readers take the spokes as degrees.
 
 **Since later that day a root is a pure root, consonants only** ([roots.md](../roots.md)). The lists below are forms, vowels included. The 211 clear ones come from only **47 pure roots**, easiest first:
 

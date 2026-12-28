@@ -95,6 +95,10 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | *when?* is two words, *qantl̥̀ṭ yurṇŭtl̥̀* | the founder: the root for time with the usual *qa-*, one word, *qaṁyurṇŭṭl̥̀* | `4b45d1d` |
 | nine small gaps against the Grammar Atlas | the founder answered all nine; most were covered already ([the list](claude-proposals/catalogue-gaps.md)) | `4b45d1d` |
 | no word for *just, the very same*, *yes*, *no*, *the more ... the more* | the founder accepted *tàrŭt*, *auṁ*, *ʕaṁ*, and the pair said twice ([pronouns.md](pronouns.md)) | `4687c01` |
+| the plain words for the 169 core roots are Claude's proposal | the founder accepted all. The page moved to [core-roots.md](core-roots.md). Fourteen glosses were made fuller or narrower the same day, so that *time, day* and *number* each have one home | `559e281` |
+| *lul, luk, ruk, yur, yus* are stand-ins; no root for *again*, day, year, directions | the founder: make roots for the missing core words, accepted without asking. The five fit the rule and are kept. The rest are on [core-words.md](core-words.md) | `559e281` |
+| numbers count in tens, and have no words | the same. Claude built them from t-s, to count: the column is the finger, voice the second hand, the vowel the place | `559e281` |
+| no rule for the nasal after a partner, ḻ ṟ ḷ ž ẓ z | *naz* and *ruḻ* needed one. Claude: a partner does as its plain sound ([sutras.md](sutras.md)) | `559e281` |
 | ʔ may start a root | the founder: ʔ, ṁ and ḥ are forbidden in a root | this page only |
 
 ## Grammar and joining (all Claude's proposals)
@@ -209,4 +213,5 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 
 | Version | Why it changed | Commit |
 |---|---|---|
+| no core words and no numbers; the roots listed as not chosen | the core words were made. A reread of all messages of 27 and 28 December against every page found no lost decision. It found three things that were not written down: how a long root is read is still open, the nasal after a partner had no rule (it has one now), and most example roots are not the real words | `559e281` |
 | one page that grew with each decision, rewritten once before (`d3b4f84`), with the Grammar Atlas at the end | the founder asked for a clean, codified rewrite. It now goes values, places, formulas, joining, and then what they make. No rule changed. The Atlas text moved to [docs/GRAMMAR-ATLAS.md](../docs/GRAMMAR-ATLAS.md) | `fcf320a` |

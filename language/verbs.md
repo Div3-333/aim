@@ -401,7 +401,7 @@ The two vowels show tense and stem as in any verb. The same vowel twice is the p
 - **Copying a syllable has no job now.** It made these forms until this rule, and is free for something else. *kakat* is an ordinary root.
 
 ### Auxiliaries: a second verb without a person
-**An auxiliary never joins the main verb. It is a form without a person, in the same sentence** (the founder, 28 December 2026). *gam* stands in for "go" and *guk* for "heat":
+**An auxiliary never joins the main verb. It is a form without a person, in the same sentence** (the founder, 28 December 2026). *guk* is heat, and *gam* an example for "go" (the real word is *yuk*):
 
 | Sentence | Meaning |
 |---|---|
@@ -442,7 +442,7 @@ The two vowels show tense and stem as in any verb. The same vowel twice is the p
 - **The person's vowel is the subject's vowel, and the last vowel is the object's** (28 December 2026). So a describer has every tense and stem that a verb has: *tâguṅkl̥*, he who had heated; *tâguṅkahā*, he who heated himself ([vowel-pairs.md](vowel-pairs.md), section 4).
 
 ## 11. Built step by step
-The root *guk* is only a stand-in, and so is the prefix *pa-*.
+The prefix *pa-* is only an example.
 
 | Who and what | Pieces | Word |
 |---|---|---|
@@ -520,7 +520,7 @@ a and u are not used, because the doer and the one it is done to have their own 
 | **there is a sun** | **rambŭtà** | a sun |
 | **I have a sun** | **kŏ̂k rambŭtà** | of me, a sun |
 
-**There are also three verbs,** for stress, for poetry, for time, and as auxiliaries. The roots are stand-ins until the real ones are chosen: *lul* be, *luk* have, *ruk* become.
+**There are also three verbs,** for stress, for poetry, for time, and as auxiliaries. *lul* be, l-l, a hold of holding; *luk* have, l-k, a hold of matter; *ruk* become, r-k, a change of matter ([core-words.md](core-words.md)).
 
 | | Aim | |
 |---|---|---|
@@ -562,7 +562,7 @@ a and u are not used, because the doer and the one it is done to have their own 
 - **What does not move:** the pieces inside a word; *even, only* and the closing of a quotation, which follow their word; and the words that open a clause.
 
 ## 15. Still open
-Nothing in the verb itself. Problems found in testing are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
+Nothing in the verb itself. Tests and older problems found in testing are in [claude-proposals/verb-vowels.md](claude-proposals/verb-vowels.md).
 
 How other languages build a verb: [verb-templates.md](verb-templates.md).
 

@@ -2,7 +2,7 @@
 
 **Decided (28 December 2026).** The two words and the endings with v are the founder's. The rules built on the two words were proposed by Claude, and accepted. They answer four questions from the founder: what the grades of the five unused case vowels could do; whether a grade goes on the subject or the object; what happens when there are several; and how this reaches hollow roots and forms without a person.
 
-*guk* stands in for "heat" and *kat* for "do". Items marked \* are general knowledge and still need a cited source.
+*guk* is heat, and *kat* an example for "do". The real words are on [core-words.md](core-words.md). Items marked \* are general knowledge and still need a cited source.
 
 ## 1. The two words
 

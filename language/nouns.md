@@ -2,7 +2,7 @@
 
 **The founder's system, decided 28 December 2026.** One root, one ending, and four choices in that ending give every case, number and gender, and then new nouns, adjectives, adverbs, place, likeness, degree and comparison. Nothing here is a list to learn: each form is read from its parts.
 
-*guk* stands in for "heat", *kat* for "do", *rab* for "sun" and *lod* for "iron". Items marked \* are general knowledge and still need a cited source.
+*guk* is heat. *kat* "do", *rab* "sun" and *lod* "iron" are only examples. The real words are on [core-words.md](core-words.md). Items marked \* are general knowledge and still need a cited source.
 
 ## The machine at a glance
 
@@ -152,7 +152,7 @@ A form that ends in r or l is said with ă, and the consonant doubles after a lo
 - **ŏ and r̥, quality and manner.** Very, more, less and most are the same four words, said of *hot* and *hotly*.
 
 ### Place
-*rab* stands in for "sun".
+*rab* is an example for "sun"; the real word is *gūk*.
 
 | Where | Grade of l̥ | Example |
 |---|---|---|
@@ -187,7 +187,7 @@ A form that ends in r or l is said with ă, and the consonant doubles after a lo
 - **Adverbs work the same way:** *rambŭtĕ guṅkŭtārră*, more hotly than the sun.
 - **The group in "most of all" stands in l̥** (the founder, 28 December 2026): the hottest one stands out *among* them.
 
-**Which part does the compared thing play?** *I love her more than you* has two meanings in English. Beside a verb, ĕ is about the **doer**: more than you do. For any other part, say its case first and add the likeness with v (section 7). *lod* stands in for "iron":
+**Which part does the compared thing play?** *I love her more than you* has two meanings in English. Beside a verb, ĕ is about the **doer**: more than you do. For any other part, say its case first and add the likeness with v (section 7). *lod* is an example for "iron":
 
 | Example | Meaning |
 |---|---|

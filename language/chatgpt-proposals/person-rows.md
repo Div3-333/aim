@@ -1,6 +1,6 @@
 # Two people, one shift
 
-**Proposal for [§12](../../README.md#12-still-open) · d9f7b58 · open for review**
+**Proposal for [§12](../../README.md#15-settled-and-open) · d9f7b58 · open for review**
 
 Give two brothers a line each. The first warms the second. The second warms the first. Today both lines can read **tûntûṅguk**. Even perfect pitch leaves us guessing. As elsewhere, *guk* stands in for heat.
 

@@ -2,7 +2,7 @@
 
 **A check by Claude, 28 December 2026.** Aim's rules were compared with the [Grammar Atlas](../../docs/GRAMMAR-ATLAS.md): its 69 tests one by one (table below), and the names of the 387 Grambank and WALS features by reading down the list. Every "way" here is a proposal.
 
-**Of the 69 tests: Aim does 42, leaves out 26 on purpose or as not needed, and has a gap at 1:** exact numbers, which wait for the number words.
+**Of the 69 tests: Aim does 43, and leaves out 26 on purpose or as not needed. No gap is left.** The last one, exact numbers, was filled on 28 December 2026 ([core-words.md](../core-words.md)).
 
 ## Settled since (the founder, 28 December 2026)
 
@@ -13,7 +13,7 @@
 | **we, with you or without you** | voice on the last consonant: *gâg*, *gâk* | [pronouns.md](../pronouns.md), section 4 |
 | **out of sight** | ṯ at the end: *tàṯ* | [pronouns.md](../pronouns.md), section 4 |
 | **stress** | from heavy and light syllables | [alphabet.md](../alphabet.md) |
-| **numbers** | base ten. The number words wait for roots | |
+| **numbers** | base ten; the finger is the consonant and the place is the vowel | [core-words.md](../core-words.md) |
 | **a script** | perhaps an extended Devanagari, later | |
 
 ## The nine small ones: answered by the founder, 28 December 2026
@@ -53,7 +53,7 @@ These add work and no meaning, or belong to one kind of language: irregular verb
 | 13 | Let animacy determine inflection | left out: gender, by pitch |
 | 14 | Include or exclude the listener | has it (settled 28 December 2026) |
 | 15 | Make two feature sets share one form | left out: every form has one meaning |
-| 16 | Add a trial value | **missing**: exact numbers wait for number words |
+| 16 | Add a trial value | has it (settled 28 December 2026): *das guṅkŭdâ*, three heats |
 | 17 | Mark the complement of a noun’s usual numbers | left out: number has one sign |
 | 18 | Require a classifier when counting ordinary objects | left out: no counting words |
 | 19 | Change the possessed head before an owner | left out: the owner is marked, not the thing owned |

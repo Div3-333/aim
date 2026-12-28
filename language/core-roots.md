@@ -2,9 +2,9 @@
 
 **Decided by the founder, 28 December 2026:** the 13 x 13 = 169 short pure roots are the core lexis of Aim, and should cover **90% of literature**.
 
-**Accepted the same day: C1-C2 is a C1 of C2,** in CVC ([roots.md](../roots.md)).
+**Accepted the same day: C1-C2 is a C1 of C2,** in CVC ([roots.md](roots.md)), **and the plain words for all 169** in the tables below. The rule is the meaning. The plain words are its nearest English, chosen by Claude, and they never say more than the rule does.
 
-**Still Claude's proposal:** the plain words for each root, and the way of counting.
+**Words made from them:** time, day and year, directions, *again*, *be, have, become*, and the numbers are on [core-words.md](core-words.md).
 
 ## One rule gives all 169
 **C1-C2 is a C1 of C2.** The first consonant says what it is. The second says what it is about. Nobody learns 169 meanings: whoever knows the 13 consonants can work out every one.
@@ -45,7 +45,7 @@ Voice, breath, nose and the vowel make many words from one root, and none has to
 | **k-p** person, **s-p** king | the pitch of a noun | man and woman, king and queen |
 
 ## The 169
-"By the rule" is made by a script from the table above. "In plain words" is Claude's choice of the nearest English.
+"By the rule" is made by a script from the table above. "In plain words" is the nearest English (accepted 28 December 2026). A root has all of them in it, and its vowel, voice, breath and nose, or a second root, say which.
 
 ### k: things
 
@@ -54,7 +54,7 @@ Voice, breath, nose and the vowel make many words from one root, and none has to
 | **k-k** | a thing of matter | matter, a solid body, stone |
 | **k-c** | a thing of quality | material: wood, metal, gold |
 | **k-ṭ** | a thing of doing | tool, weapon, hand |
-| **k-t** | a thing of sensing | sense organ, face |
+| **k-t** | a thing of sensing | sense organ, face, front |
 | **k-p** | a thing of mind | living being, person, body |
 | **k-ṯ** | a thing of memory | mark, trace, token |
 | **k-y** | a thing of moving | animal, vehicle |
@@ -81,7 +81,7 @@ Voice, breath, nose and the vowel make many words from one root, and none has to
 | **c-w** | a quality of flowing | plenty, ease, softness |
 | **c-ś** | a quality of hiding | darkness, depth |
 | **c-ṣ** | a quality of knowing | cleverness |
-| **c-s** | a quality of order | rightness, straightness |
+| **c-s** | a quality of order | rightness, straightness, the right side |
 
 ### ṭ: doing
 
@@ -117,13 +117,13 @@ Voice, breath, nose and the vowel make many words from one root, and none has to
 | **t-w** | a sensing of flowing | enjoy, savour |
 | **t-ś** | a sensing of hiding | suspect, fear |
 | **t-ṣ** | a sensing of knowing | find, find out |
-| **t-s** | a sensing of order | measure, count |
+| **t-s** | a sensing of order | measure, count, the numbers |
 
 ### p: the inner person
 
 | Root | By the rule | In plain words |
 |---|---|---|
-| **p-k** | a mind of matter | self, heart |
+| **p-k** | a mind of matter | self, heart, middle |
 | **p-c** | a mind of quality | nature, temper |
 | **p-ṭ** | a mind of doing | intend, decide, will |
 | **p-t** | a mind of sensing | feel, pleasure and pain |
@@ -164,10 +164,10 @@ Voice, breath, nose and the vowel make many words from one root, and none has to
 | **y-ṭ** | a movement of doing | set out, approach, attack |
 | **y-t** | a movement of sensing | appear, arrive in sight |
 | **y-p** | a movement of mind | journey, traveller, companion |
-| **y-ṯ** | a movement of memory | come back |
+| **y-ṯ** | a movement of memory | come back, again |
 | **y-y** | a movement of moving | run, motion itself |
-| **y-r** | a movement of changing | pass, day, time going by |
-| **y-l** | a movement of holding | come, reach, stop |
+| **y-r** | a movement of changing | pass, time going by |
+| **y-l** | a movement of holding | come, reach, near, stop |
 | **y-w** | a movement of flowing | sail, swim, fly |
 | **y-ś** | a movement of hiding | flee, leave, be lost |
 | **y-ṣ** | a movement of knowing | seek, ask |
@@ -180,11 +180,11 @@ Voice, breath, nose and the vowel make many words from one root, and none has to
 | **r-k** | a change of matter | be born, grow, become |
 | **r-c** | a change of quality | ripen, fade, wear out |
 | **r-ṭ** | a change of doing | transform, craft |
-| **r-t** | a change of sensing | sign of change, dawn, weather |
+| **r-t** | a change of sensing | sign of change, dawn, day, weather |
 | **r-p** | a change of mind | child, growing up |
 | **r-ṯ** | a change of memory | history, age, era |
-| **r-y** | a change of moving | turn, year |
-| **r-r** | a change of changing | time, change itself |
+| **r-y** | a change of moving | turn, turn back, year |
+| **r-r** | a change of changing | change itself |
 | **r-l** | a change of holding | heal, settle |
 | **r-w** | a change of flowing | melt, rot, burn away |
 | **r-ś** | a change of hiding | death |
@@ -195,7 +195,7 @@ Voice, breath, nose and the vowel make many words from one root, and none has to
 
 | Root | By the rule | In plain words |
 |---|---|---|
-| **l-k** | a hold of matter | earth, land, mountain |
+| **l-k** | a hold of matter | earth, land, mountain, have |
 | **l-c** | a hold of quality | truth, reality |
 | **l-ṭ** | a hold of doing | stand, endure, resist |
 | **l-t** | a hold of sensing | be present, place |
@@ -231,10 +231,10 @@ Voice, breath, nose and the vowel make many words from one root, and none has to
 
 | Root | By the rule | In plain words |
 |---|---|---|
-| **ś-k** | a veil of matter | cloud, shadow, night |
+| **ś-k** | a veil of matter | cloud, shadow, night, moon |
 | **ś-c** | a veil of quality | secrecy, dimness |
 | **ś-ṭ** | a veil of doing | trick, theft |
-| **ś-t** | a veil of sensing | silence, the unseen |
+| **ś-t** | a veil of sensing | silence, the unseen, back |
 | **ś-p** | a veil of mind | stranger, enemy, spirit |
 | **ś-ṯ** | a veil of memory | forget |
 | **ś-y** | a veil of moving | ambush, go astray |
@@ -261,7 +261,7 @@ Voice, breath, nose and the vowel make many words from one root, and none has to
 | **ṣ-w** | a knowing of flowing | advice, talk |
 | **ṣ-ś** | a knowing of hiding | secret teaching |
 | **ṣ-ṣ** | a knowing of knowing | wisdom, consciousness |
-| **ṣ-s** | a knowing of order | science, number |
+| **ṣ-s** | a knowing of order | science |
 
 ### s: order
 
@@ -294,7 +294,7 @@ Voice, breath, nose and the vowel make many words from one root, and none has to
 
 So one root must do the work of about 15 to 50 words. A root of two stops has 400 forms, and two roots together make 169 x 169 = 28,561 compounds.
 
-**A first test.** The 169 were fixed first. Then 100 running words were drawn at random from the Latin and 100 from the Sanskrit. Each was given a root, or none ([core_sample.tsv](tests/core_sample.tsv)). The 8 names are left out.
+**A first test.** The 169 were fixed first. Then 100 running words were drawn at random from the Latin and 100 from the Sanskrit. Each was given a root, or none ([core_sample.tsv](claude-proposals/tests/core_sample.tsv)). The 8 names are left out.
 
 | | Latin, 99 | Sanskrit, 93 | Both, 192 |
 |---|---|---|---|
@@ -310,8 +310,10 @@ So one root must do the work of about 15 to 50 words. A root of two stops has 40
 - **Covered means the idea is there, not that the word is exact.** *Lake* and *sea* are both l-w. The operations and compounds must tell them apart, and that is not worked out yet.
 - **192 words is a small sample.** The true share could be several points higher or lower.
 
-**What had no root:** numbers (3 words), *middle, near, right-hand* (3), kinds of animal such as wolf, boar and tortoise (3), dirt (2), the moon under two of its names (2), *allow, cough, of Sindhu*, and one word that Claude could not place.
+**What had no root at the time of the test:** numbers (3 words), *middle, near, right-hand* (3), kinds of animal such as wolf, boar and tortoise (3), dirt (2), the moon under two of its names (2), *allow, cough, of Sindhu*, and one word that Claude could not place.
 
-## To settle
-1. **What counts as covered?** Proposed: one core root or two, with operations and grammar. Names are left out.
-2. **Hard shapes come back.** 46 of the 169 have a shape that was cut from the easy list: they end in y or w (26), or have r or l (4) or c ś ṣ s (16) at both ends. Voice softens some: *yay* becomes *yaḻ*.
+**Since then** the numbers, *middle, near, right* and the moon have words ([core-words.md](core-words.md)), and *allow* is the front prefix *ħu-*. The test was not run again, so the 91% stands as it was.
+
+## How it is counted, and one cost
+- **Covered** means one core root or two, with operations and grammar (accepted). Names are left out.
+- **Hard shapes come back.** 46 of the 169 have a shape that was cut from the easy list: they end in y or w (26), or have r or l (4) or c ś ṣ s (16) at both ends. Voice softens some: *yay* becomes *yaḻ*.

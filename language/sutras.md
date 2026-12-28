@@ -127,6 +127,8 @@ tap + guk = **tapăgguk**. It is the only way to put one whole root before or af
 | r | rṇ | karṇ-a |
 | ṣ | ṣṇ | kaṣṇ-a |
 
+**A partner does as its plain sound does** (written down on 28 December 2026, when *naz* and *ruḻ* needed it): n after ḻ ḷ ž z, as in *ruḻna*, and ṇ after ṟ and ẓ.
+
 **s does not become ṣ** (28 December 2026). RUKI, the Sanskrit rule that would turn *tisna* into *tiṣṇa*, is not used. s is order and ṣ is knowing, so the roots *tis* and *tiṣ* would fall together.
 
 ## Sutra 4. The infix (the founder's trace form, 27 December 2026; h in place of ʔ, 28 December 2026)

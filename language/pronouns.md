@@ -222,7 +222,7 @@ The program gives the literal meaning. Which English word is nearest is a matter
 | **manner** | **bhr̥̄̀p**, *sarvathā* | **ṯr̥̄̀p**, *anyathā*, otherwise, or else | **thr̥̄̀t**, *ubhayathā* | **ʕantr̥̄̀p** |
 
 ### Time (*ab, tab, kab, jab*)
-**Take the root for time, and ask with the usual *qa-*** (the founder, 28 December 2026). The root is not chosen yet: *yur* stands in. The person on it is the row, as on any noun.
+**Take the root for time, and ask with the usual *qa-*** (the founder, 28 December 2026). The root is *yur*, y-r, a movement of changing ([core-words.md](core-words.md)). The person on it is the row, as on any noun.
 
 | | Aim | Hindi | Sanskrit |
 |---|---|---|---|
@@ -237,7 +237,7 @@ The program gives the literal meaning. Which English word is nearest is a matter
 | **since when?** | **qaṁyurṇŭṭĕ̀** | *kab se* | |
 | **until when?** | **qaṁyurṇŭṭàu** | *kab tak* | |
 
-- **Which day, which year** work the same way, with the root for day or year.
+- **Which day, which year** work the same way, with *rad*, day, or *ruḻ*, year: **qaṁrandŭṭl̥̀**, on which day? *Today, tomorrow, yesterday*: [core-words.md](core-words.md).
 - **Between two clauses** l̥ is time already, so no root is needed: **tl̥̀ṭ ... tl̥̀t**, when ... then.
 
 ### Which of two, which of many (*katara, katama*)
@@ -259,8 +259,8 @@ The program gives the literal meaning. Which English word is nearest is a matter
 | ***upari, adhaḥ*** | **tā̀lŭt, tlā̀t** | above that, below that: l̥, over and under |
 
 ### One by one, and so on
-- **One** is **aṁ**, a vowel with *anusvara*. **Each, one by one,** is the same word twice: **amaṁ guṅkŭtâ**, each heat (the founder, 28 December 2026). Sanskrit *ekaikam* and Hindi *ek ek* are built so. The choice of a is Claude's: a is the source, where counting starts.
-- **And so on; X and his people:** a compound with a root for *what follows* (the founder, 28 December 2026). The root is picked by Claude and is y-s, a movement of order, so *yus*: **gukăyyusnŭdà**, heat and so on. After a man's name: he and those with him.
+- **One** is **aṁ**, a vowel with *anusvara*. **Each, one by one,** is the same word twice: **amaṁ guṅkŭtâ**, each heat (the founder, 28 December 2026). Sanskrit *ekaikam* and Hindi *ek ek* are built so. The a is Claude's choice, accepted the same day: a is the source, where counting starts. As soon as something is joined to one, it is *tas*: *tasnŭto*, first ([core-words.md](core-words.md)).
+- **And so on; X and his people:** a compound with a root for *what follows* (the founder, 28 December 2026). The root is *yus*, y-s, a movement of order (picked by Claude, accepted the same day): **gukăyyusnŭdà**, heat and so on. After a man's name: he and those with him.
 
 ### Pairs that tie two clauses
 **The first ends in ṭ and the second in t.** This is the *ya-, ta-* of Sanskrit:
@@ -305,6 +305,6 @@ Accepted by the founder, 28 December 2026.
 
 - ***Just*, *even* and *only* do not overlap:** *tàrŭt* is this one and the same, *tàut* reaches as far as this, *ʕantā̀ut* goes no further.
 
-**Again** (*punar*, Hindi *phir*) needs a root. The rest that waits for roots: [the full check](claude-proposals/word-sets.md).
+**Again** (*punar*, Hindi *phir*) is **yr̥ṉṯŭtr̥̄**, in the manner of a coming back. Twice, second, today, in front, to the right and the numbers: [core-words.md](core-words.md). The whole check against Sanskrit and Hindi: [word-sets.md](claude-proposals/word-sets.md).
 
 \* General knowledge; still needs a cited source.

@@ -46,9 +46,9 @@
 - **k-y** is a thing of moving, an animal. **y-k** is a movement of matter, walking.
 - **It fits the layers:** C1 is the body, and C2 is how the mind takes it.
 - **In a compound it is the other way round:** there the last root leads. Inside a root C1 leads, as it also chooses the set.
-- **Long roots** are not decided yet.
+- **How to read a long root, C1-C2-C3, is not decided yet.** Its layers, its set and its vowels are.
 
-**The core.** The 13 x 13 = **169 short pure roots are the core lexis of Aim** (the founder, 28 December 2026). The aim is that they cover 90% of literature. The nearest words for each are a proposal: [claude-proposals/core-roots.md](claude-proposals/core-roots.md).
+**The core.** The 13 x 13 = **169 short pure roots are the core lexis of Aim** (the founder, 28 December 2026). The aim is that they cover 90% of literature. The nearest words for each are accepted too: [core-roots.md](core-roots.md). The everyday words made from them, and the numbers: [core-words.md](core-words.md).
 
 **Two words for two things.** The **pure root** is k-k. A **root** on the other pages is the form with its operations done, CVC or CVCVC, which the grammar builds on.
 
@@ -88,7 +88,7 @@
 - Roots can take prefixes, infixes and suffixes (see [sutras.md](sutras.md)), and join with each other (see [compounds.md](compounds.md)).
 - **A root on its own is a noun** (28 December 2026). The pieces around it make it a verb (see [nouns.md](nouns.md)).
 - **Any consonant may shift across its row** (28 December 2026). The idea stays and the element changes (see [shifts.md](shifts.md)). This is now the operations voice, breath and nose.
-- Twelve sounds, and ă, are forbidden in a root, because they are kept for grammar. See "What a root may hold" below.
+- Thirteen sounds (ṁ ḥ, ĭ ŭ ă, h ħ, v, ʔ q γ ġ ʕ) are forbidden in a root, because they are kept for grammar. See "What a root may hold" below.
 
 Ideas for how to read the places are in [claude-proposals/roots.md](claude-proposals/roots.md).
 

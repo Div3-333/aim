@@ -49,7 +49,7 @@ So bliss and turiya are not the same thing there. In the table of states turiya 
 Counted in [roots.md](../roots.md). An earlier count here (817 and 102,942) came from before the first consonant could shift, and had only one vowel or three.
 
 ## Two examples
-For illustration only. No root is decided.
+For illustration only. Long roots have no way of reading decided yet. Short ones have ([core-roots.md](../core-roots.md)).
 
 **CVC: g + k.** Heat (C1), taken as a thing (C2). *(An older line made it "it is hot" with ŭ. A root alone is a noun now, so guk is only "heat".)*
 

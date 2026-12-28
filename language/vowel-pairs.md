@@ -2,7 +2,7 @@
 
 **Decided (28 December 2026).** The idea is the founder's: use the empty places in the vowels, keep the current tenses as the default, and let anyone build more, as the Semitic *binyanim* do. The founder accepted which pair and which grade does what. The basic rules are in [verbs.md](verbs.md).
 
-*guk* stands in for "heat". Items marked * are general knowledge and still need a cited source.
+*guk* is heat. Items marked * are general knowledge and still need a cited source.
 
 ## The machine
 A verb already has two vowels, and each one has a **colour** (which vowel: a i u r̥ l̥ ĕ ŏ) and a **flavour** (its grade). See [colour-and-flavour.md](colour-and-flavour.md).
