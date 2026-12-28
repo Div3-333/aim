@@ -30,7 +30,7 @@ The five layers are from the Taittiriya Upanishad, part 2*.
 | t | something sensed |
 | p | part of the inner person: thought, self, understanding |
 
-In a CVCVC root C2 is no longer last, so it does not shift, and its column is free to add meaning.
+Since 28 December 2026 every consonant shifts, C2 too ([shifts.md](../shifts.md)): its column is its element.
 
 ## Other sets
 Moved to [sets.md](sets.md). The founder decided on 28 December 2026 that the row of C1 chooses the set.
@@ -76,6 +76,6 @@ Five sounds can **point to** a teaching, as *huṣam* does. They cannot **hold**
 ## To settle
 1. **Can people guess it?** *Heat, as a thing* could be a fire, the sun or a fever. A root built on the spot narrows the meaning down and does not fix it. Test: one person builds a root, another says what it means.
 2. **Prefixes, suffixes and infixes** are in [sutras.md](../sutras.md). Sutra 4 was settled on 27 December 2026.
-3. **Roots ending in a holder or a hiss** still need their own shifts.
-4. **How far the long root shifts.** Proposal: V1 carries time and C3 carries grammar, so that both stay in the same kind of place at any length.
-5. **Roots with the same consonants.** A hollow root means the idea its family shares ([verbs.md](../verbs.md), section 12), and up to 16 roots share one. Proposal: when roots are given meanings, keep those with the same consonants close in idea. Semitic roots work this way*: k-t-b is writing, and the vowels make a book or a writer.
+3. **Holders and hisses** have no columns, so they do not shift. The four plain holders do carry elements (l earth, w water, r fire, y air). They could be read as a row of their own. Not proposed to the founder yet.
+4. **How far the long root shifts:** settled. All three consonants shift, and the vowels never do.
+5. **Roots with the same consonants.** A hollow root means the idea shared by every root with its two consonants ([verbs.md](../verbs.md), section 12), and up to 16 roots share one. Proposal: when roots are given meanings, keep those with the same consonants close in idea. Semitic roots work this way*: k-t-b is writing, and the vowels make a book or a writer.

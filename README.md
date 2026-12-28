@@ -130,7 +130,7 @@ These rules hold everywhere in the language, and most are Sanskrit's.
 
 | | The consonant | The vowel: **colour** | The grade: **flavour** | The pitch |
 |---|---|---|---|---|
-| **in general** | who, or what job | which way | how strongly, and for whom | what the consonant left unsaid |
+| **in general** | who, or what job | which way | how strongly, and for whom | gender |
 | **a person in a verb** | person and number | time | voice | gender |
 | **a person on a noun** | person and number | case | a new word; then fully, over, under, beyond | the same |
 | **a front prefix** | what the speaker does | the direction | force and respect | none |
@@ -658,7 +658,7 @@ A describer goes with the doer, unless it is passive. It belongs to the higher r
 |---|---|
 | **a vowel at the start of a word** | a feeling |
 | **q γ ġ ʔ ʕ ħ** | a front prefix: asks, knows, doubts, gives a reason, says no, wills |
-| **a fall or a low pitch** | a person. With one more consonant and nothing else, a pronoun |
+| **a fall or a low pitch** | a person. With one more consonant and nothing else, a pronoun; with a person and the same vowel after it, a hollow root |
 | **ṁ**, in the shape of the next sound | the piece before it stands **in front of** the root |
 | **a nasal before the last consonant** | something comes **after** the root |
 | **ĭ**, or **y** or **h** with it | an infix **inside** the root |
@@ -744,6 +744,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **middle** | *adhika*, long a, on the object | 8 |
 | **mirative, sudden discovery** | γr̥- | 9 |
 | **negative: not, not yet, never, no longer** | ʕa-; ʕu-; ʕl̥-; ʕŏ- | 9 |
+| **no one, nothing; not all** | ʕa- over the p row; ʕa- over the fourth column | 6 |
 | **nominative** | the case of a | 7 |
 | **obligation, should** | ħl̥- | 9 |
 | **obviative, the other one** | the gum row, ṯ; further ones by the last consonant of a pronoun | 6, 7 |
@@ -763,6 +764,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **reciprocal, each other** | the reflexive with a real person | 8 |
 | **reflexive** | *adhika*, long vowel, on the object | 8 |
 | **relative, who, which** | the ṭ row | 6 |
+| **someone else, who else** | a pronoun that ends in ṯ | 7 |
 | **subjunctive, shall** | ħa- | 9 |
 | **superessive, subessive**, above, below | *adhika* of l̥, two forms | 7 |
 | **switch reference** | *ati* on the subject | 8 |

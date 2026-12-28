@@ -34,6 +34,8 @@ The places are decided, and since 28 December 2026 so is what each consonant, vo
 | someone, something | the p row |
 | who, which | the ṭ row |
 | nearer and further person | the gum row: ṯ, ṯh, ḏ, ḏh |
+| everyone, all | the fourth column: gh, jh, dh, ḍh, bh, ḏh |
+| this, that, here, there; joining clauses; quoting | a pronoun, a word of its own ([pronouns.md](../pronouns.md)) |
 | respect | pitch, and the plural for one person |
 | commands, let, may, should | *ħi-* in place of the subject, and who should act after it |
 | for or to someone | *ati* on the object, or an extra person |

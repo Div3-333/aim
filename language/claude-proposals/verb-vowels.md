@@ -32,6 +32,8 @@
 
 - **Extra persons and hollow roots:** `python3 language/claude-proposals/tests/extra_slots.py PART JOIN`. A sample of persons, 14 hollow roots, up to two extra persons, and prefixes that look like persons (*ti-*, *ka-*).
 
+**These are the older shapes.** The person now stands in the middle of a hollow root. For that, see `hollow_middle.py` ([verbs.md](../verbs.md), section 12).
+
 | Pitch | Hollow root joins with | Words | With two readings |
 |---|---|---|---|
 | **kept** | **nasal + ŭ** (the rule) | 1,572,528 | **0** |
