@@ -75,6 +75,20 @@ Only persons fall or are low. Everything else is raised, and not marked.
 ### Two kinds of sound
 **Thirteen sounds are kept for grammar and are never in a root: ṁ ḥ, ĭ ŭ ă, h ħ, v, and the deep row ʔ q γ ġ ʕ.** Whoever hears one knows that it is grammar. All the others may stand in a root.
 
+### Script
+**Aim has one alphabet of its own, and a font.** Install [Aim-Regular.ttf](font/Aim-Regular.ttf) and type Aim in Roman letters: the font turns them into the script. For γ, type ɣ.
+
+![The Aim alphabet](language/script.png)
+
+- **A letter alone holds a.** A stroke on it changes the vowel, and a second stroke makes it longer.
+- **Two points below are half a beat.** The shape at their left says which vowel.
+- **A bar above means no vowel.** At the end of a word it is said ă.
+- **Pitch:** two strokes above are masculine, one is neuter, a line below is feminine.
+- **A dot at the upper right is ṁ:** a root is still to come. Two dots are ḥ.
+- **A dot under a letter makes its shadow:** t and ṯ, s and z.
+
+Every sign, every letter and the tests: [the script](language/script.md).
+
 ### How to say the added letters
 
 | Added letter | Sound |
@@ -1333,7 +1347,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **yes; no** | **auṁ; ʕaṁ** | 10 |
 
 ## 16. Settled and open
-**The grammar and the core lexis are settled.** What is left is long roots, short word-making pieces, a script, and testing with people.
+**The grammar and the core lexis are settled.** What is left is long roots, short word-making pieces, and testing with people.
 
 | Piece | Settled | Open |
 |---|---|---|
@@ -1349,7 +1363,6 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **compounds** | one way to join any two roots; the last one leads; the vowel between says the tie | none |
 
 - **Free for new work:** copying a syllable, doubling a root's last consonant, and the nasals in a person's place.
-- **A script:** two trials, not accepted yet: [extended Devanagari](language/claude-proposals/script-devanagari.md), and [Brahmi with Hebrew](language/claude-proposals/script-brahmi-hebrew.md).
 - **Checked against other languages:** nothing is missing from the [small words of Sanskrit and Hindi](language/claude-proposals/word-sets.md). Of the 69 tests of the Grammar Atlas Aim does 43 and leaves out 26 on purpose: [the list](language/claude-proposals/catalogue-gaps.md).
 - **Not proven yet:** that the 169 cover 90% of literature. The first test had 192 words, and Claude both made the meanings and judged them.
 - **Tested by computer,** with small sets of sounds: words built by these rules do not have two readings. **Not tested yet:** an infix inside one root of a compound, and people's ears. A core word inside another one was tested with the 32 single core words: 67,530 words, none with two readings.

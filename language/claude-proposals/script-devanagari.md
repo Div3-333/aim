@@ -1,6 +1,6 @@
 # A script: extended Devanagari, a trial
 
-**Not accepted. A trial by Claude, 28 December 2026.** The founder: "use the extended devanagari script as a trial and show me".
+**Not chosen: Aim has [its own script](../script.md).** A trial by Claude, 28 December 2026. The founder: "use the extended devanagari script as a trial and show me".
 
 ![Every letter, the pitch marks, one verb taken apart, and words and sentences](script-devanagari.png)
 

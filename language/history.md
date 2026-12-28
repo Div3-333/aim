@@ -210,6 +210,16 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | ṭ may open a quotation; other cases of ṯ after the words; nested quotations close from the inside out (all Claude's) | the founder: no particles with overlapping uses, no needless complication. ṭ already means "that ...", and "going by what was said" came close to *γu-*. Only *tùṯ* (and *tùc*) quotes | `bf6c7d9` |
 | **current** | | see [nouns.md](nouns.md) and [pronouns.md](pronouns.md) |
 
+## The script (28 December 2026)
+
+| Version | Whose | Why it was replaced | Commit |
+|---|---|---|---|
+| extended Devanagari | the founder's idea, Claude's signs | the founder wanted to try Brahmi. The page is kept: [script-devanagari.md](claude-proposals/script-devanagari.md) | `4401f2a` |
+| Brahmi with Aramaic | founder | the founder: "actually swap the aramaic with hebrew" | never drawn |
+| Brahmi for roots, Hebrew for grammar. A Hebrew letter held no vowel | founder, with Claude's signs | the founder: "can we make hebrew letters recieve brahmi diacritics" | `2e05fc5` |
+| the same, with the Brahmi signs on Hebrew letters; ă ĭ ŭ were letters of their own; ĕ ŏ had the Tamil dot | founder | the founder: "can you make the brahmi take the hebrew diacritics too", and one alphabet, not two | `8f4f779` |
+| **one Aim alphabet, with its own font** | founder, drawn by Claude | **current** | see [script.md](script.md) |
+
 ## The readme
 
 | Version | Why it changed | Commit |

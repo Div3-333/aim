@@ -8,8 +8,7 @@
 | [added-sounds.md](added-sounds.md) | the closest pairs of sounds, to test by ear |
 | [roots.md](roots.md) | reading the five places, the order of the old sets, how many roots, two examples |
 | [easy-roots.md](easy-roots.md) | the root families that are easiest to say and to tell apart: 211, cut from a first list of 360. A list of shapes, older than the core roots |
-| [script-devanagari.md](script-devanagari.md) | a trial of Aim in extended Devanagari, with a picture and a converter |
-| [script-brahmi-hebrew.md](script-brahmi-hebrew.md) | a trial of Aim in Brahmi for roots and Hebrew for grammar, with a picture and a converter |
+| [script-devanagari.md](script-devanagari.md) | a trial of Aim in extended Devanagari. Not chosen: Aim has [its own script](../script.md) |
 | [catalogue-gaps.md](catalogue-gaps.md) | what Aim lacks, checked against the 69 tests and the databases of the Grammar Atlas |
 | [word-sets.md](word-sets.md) | every set such as *yahā̃, vahā̃, kahā̃* in Sanskrit and Hindi, checked against Aim. Nothing is missing any more |
 | [verb-coverage.md](verb-coverage.md) | what the verb covers from the seven families, and what has no place yet |

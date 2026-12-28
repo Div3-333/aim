@@ -1,6 +1,6 @@
 # The alphabet
 
-72 sounds: the whole Sanskrit alphabet, and 23 added to it. **Added sounds are in bold.**
+72 sounds: the whole Sanskrit alphabet, and 23 added to it. **Added sounds are in bold.** How they are written: [the script](script.md).
 
 **Decided:** the sounds, their places in the grid, the lengths, and the use of sandhi for ḥ and ṁ (27 December 2026).
 **Meanings:** those of the Sanskrit sounds come from the mantra books; the short English words are Claude's glosses. Those of the added sounds follow from the Sanskrit ones by the rules in "What the added sounds mean" (accepted 28 December 2026). ħ is constriction. ʔ, q, γ, ġ, ʕ and v have a job in grammar instead ([sutras.md](sutras.md)).
