@@ -31,7 +31,7 @@ def run(part):
             for q,tq in P[::9]:
                 for o,to in P[::31]+N:add(pre(q,pre(o,r)),'verb',tq,to,r);add(pre(q,pre(o,suf(r)+'a')),'verb + suffix',tq,to,r)
     elif part.startswith('noperson'):
-        g=lambda v:{'a':'y','i':'y','E':'y','u':'v','O':'v','R':'r','L':'l'}[v]
+        g=lambda v:{'a':'y','i':'y','E':'y','u':'w','O':'w','R':'r','L':'l'}[v]
         one=[(s,(k,)) for k,s in F.items()]
         stack=[(s+g(k[0])+F[k[0],m],(k,(k[0],m))) for k,s in F.items() for m in [x[1] for x in F if x[0]==k[0]] if 'shunya' not in (k[1],m) and m!=k[1]]
         for r in ('guk','kat','tis','gar','takat'):

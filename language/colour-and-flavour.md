@@ -1,6 +1,6 @@
 # Colour and flavour
 
-**Not accepted yet. The two words are the founder's suggestion (28 December 2026); the rules built on them here are Claude's.** They answer four questions from the founder: what the grades of the five unused case vowels could do; whether a grade goes on the subject or the object; what happens when there are several; and how this reaches hollow roots and forms without a person.
+**Decided (28 December 2026).** The two words and the endings with v are the founder's. The rules built on the two words were proposed by Claude, and accepted. They answer four questions from the founder: what the grades of the five unused case vowels could do; whether a grade goes on the subject or the object; what happens when there are several; and how this reaches hollow roots and forms without a person.
 
 *guk* stands in for "heat" and *kat* for "do". Items marked \* are general knowledge and still need a cited source.
 
@@ -18,10 +18,8 @@
 | **subject** | when, seen from now | who drives the action |
 | **object** | when, seen from that moment | where the action lands |
 | **noun ending** | the case | the case as a quality, and how much of it |
-| **extra person** | the case | the same as on a noun (new, section 5) |
+| **extra person** | the case | the same as on a noun (section 5) |
 | **front prefix** | the direction | the force, and to whom |
-
-If this is accepted, the front prefix pages should call their vowels *colours* too. They say "flavour" for both now.
 
 ## 2. Subject or object? Both, and they say different things
 **The place decides what a flavour does.** The same flavour in the other place is a different meaning, so it is never a free choice:
@@ -34,7 +32,7 @@ If this is accepted, the front prefix pages should call their vowels *colours* t
 **Tense and aspect are colour, not flavour.** The subject's colour is close to tense, and the object's colour is close to aspect: whether, at that moment, the action is going on (u), done (l̥), still ahead (i) or a single stroke (r̥). Only *vriddhi* comes near aspect, since "again and again" and "right through" are kinds of action.
 
 ## 3. Several at once: three rules
-**Rule 1. Each flavour colours only its own place.**
+**Rule 1. Each flavour works only on its own place.**
 
 **Rule 2. The subject takes in the object,** as the first front prefix takes in the rest, and as the first of two grades on one vowel takes in the second. So: *wants* (*to be able* (*to heat*)), never the other way round.
 
@@ -95,23 +93,23 @@ This grid is not to be learned. Each cell is its row around its column, in the n
 | extra person, r̥ in *guna* | **kûntu̱ṅgr̥̄̂ṅkŭṅkat** | I do her **hotly** |
 | extra person, ŏ in *guna* | **kûntu̱ṅgôṅkŭṅkat** | I do her, **the hot one** |
 
-- **The last two are new.** An extra person's colour is its case, as on a noun. So its flavour should work as on a noun too. Then **an adverb or an adjective can stand inside the verb,** and one word holds who, whom, how and what.
+- **The last two:** an extra person's colour is its case, as on a noun. So its flavour works as on a noun too. Then **an adverb or an adjective can stand inside the verb,** and one word holds who, whom, how and what.
 - The flavour of a hollow root says nothing about the root it stands in front of. It belongs to its own place, by rule 1.
 
-## 6. The grades of the five unused case vowels
-**Today:** ŏ, "of heat", becomes *hot*. r̥, "with heat", becomes *hotly*. The other five do nothing.
+## 6. The flavour of a case vowel
+ŏ, "of heat", becomes *hot*, and r̥, "with heat", becomes *hotly*. The other five follow the same rule.
 
-**Proposal: one rule for all seven. *Guna* turns a case into a lasting quality: "the one that stands in this relation to heat, by nature".** *Guna* means "quality" already. The higher grades say how much, as they do now.
+**One rule for all seven: *guna* turns a case into a lasting quality: "the one that stands in this relation to heat, by nature".** *Guna* means "quality" already. The higher grades say how much, as they do now.
 
 | Colour | The case | In *guna* | What it is | In English |
 |---|---|---|---|---|
 | **a** | the doer | **guṅkŭtā** | what heats, by nature | heating, a heater |
 | **u** | done to | **guṅkŭtū** | what heat acts on | heat-struck, heated |
 | **i** | for, to | **guṅkŭtī** | what is meant for heat | for heating, as fuel is |
-| **r̥** | with, by | **guṅkŭtr̥̄** | the manner | hotly (decided) |
+| **r̥** | with, by | **guṅkŭtr̥̄** | the manner | hotly |
 | **l̥** | in, on, at | **guṅkŭtl̥̄** | what is found in heat | of the hot place, as a desert animal is |
 | **ĕ** | from | **guṅkŭte** | what comes from heat | heat-born, as steam is |
-| **ŏ** | of | **guṅkŭto** | what has the nature of heat | hot (decided) |
+| **ŏ** | of | **guṅkŭto** | what has the nature of heat | hot |
 
 **The degrees then come free,** the same five for every colour:
 
@@ -124,25 +122,43 @@ This grid is not to be learned. Each cell is its row around its column, in the n
 | **ĕ**, heat-born | guṅkŭte | guṅkŭtahĕ | guṅkŭtāhĕ | guṅkŭtahe | guṅkŭtāhe |
 
 **Why this one**
-- **It adds no rule.** It removes one: the special cases for ŏ and r̥ become the general case.
+- **It adds no rule.** It removes one: ŏ and r̥ were special cases before, and are now the general one.
 - **It is Panini's own way of making words.** He builds derived nouns on the case relations: *tatra bhavah*, found there (in); *tata agatah*, come from there (from); *tasmai hitam*, good for that (for); *tasyedam*, of that (of)\*.
 - **It does not repeat the describers.** *tâguṅka*, he who heated, is one act at one time. *guṅkŭtā* is what heats by nature. Sanskrit parts *-ta* and *-tr̥* in much the same way\*.
 
 **The other idea,** splitting a case more finely (in, into, out of, through), is weaker. The five grades have no natural order there, so each would have to be learned.
 
-**Still to solve:** such a word has used its vowel for the quality, so it has no room for a case of its own: "I see *the heater*". It works beside a noun, as adjectives do. The glide could carry a second colour, but that is not worked out or tested.
+## 7. An ending on an ending: v (the founder, 28 December 2026)
+**v means "one more ending follows".** It has no other use anywhere: v is never in a root, and the glide of u and ŏ is w. A word that already has an ending takes v and a new vowel, which again has a colour and a flavour:
 
-## 7. Tested
+**whole word + v + vowel**
+
+| Word | Built from | Meaning |
+|---|---|---|
+| **guṅkŭtā** | heat + doer, as a quality | what heats, a heater |
+| **guṅkŭtāvu** | + v + done to | I see **the heater** |
+| **guṅkŭtāvi** | + v + for | for the heater |
+| **guṅkŭtāvĭ** | + v + a call | O heater! |
+| **guṅkŭtovu** | hot + v + done to | the hot one, done to. So an adjective can agree in case |
+| **guṅkŭtāvo** | heater + v + *of*, as a quality | heater-like |
+| **guṅkŭtāvovu** | + v + done to | the heater-like one, done to |
+| **tâguṅkavu** | he who heated + v + done to | him who heated |
+| **haguṅkavĕ** | having heated + v + from | from having heated |
+| **guṅkŭtŏ̂vu** | of the heat + v + done to | the one of the heat, done to |
+
+- **The new ending takes in the whole word before it.** In front of the root the first piece takes in the rest. Behind it, the last one does. Both are the same rule: the outside takes in the inside.
+- **It can be repeated without end,** as in Sanskrit, where a derived noun can be derived again\*. Each v opens one more layer.
+- **Only the vowel is new.** Number and gender were said by the person, and are not said again (Claude's reading). So no pitch falls on a vowel after v.
+- **Describers and forms without a person get their case this way too.** They had none before.
+- A piece that ends in r or l takes ŭ before v, as before any other piece: *guṅkŭtālŭvu*, what is found more in heat, done to.
+- *guṅkŭtŏ̂vu* is a case on a case. Old Georgian and Hurrian do this\*.
+
+## 8. Tested
 | What | Words | With two readings |
 |---|---|---|
-| every colour and flavour on a noun, against describers, prefixes and suffixes ([person_rows_full.py](tests/person_rows_full.py)) | 2,912,005 | 0 |
+| every colour and flavour on a noun, against describers, prefixes and suffixes ([person_rows_full.py](claude-proposals/tests/person_rows_full.py)) | 2,912,005 | 0 |
 | every colour and flavour on subject and object (the same, verbs) | 5,756,216 | 0 |
-| forms without a person and describers, every pair of vowels ([pairs.py](tests/pairs.py)) | see [vowel-pairs.md](../vowel-pairs.md) | 0 |
+| one or two further endings with v, on nouns, describers, forms without a person and suffixes ([recursive_v.py](claude-proposals/tests/recursive_v.py)), also with ă as a full a, and with no pitch | 5,900,632 | 0 |
+| forms without a person and describers, every pair of vowels ([pairs.py](claude-proposals/tests/pairs.py)) | see [vowel-pairs.md](vowel-pairs.md) | 0 |
 
-Extra persons and hollow roots in higher grades are in the sample of [extra_slots.py](tests/extra_slots.py), which had no clash either. The computer checks that words differ. It cannot check that a meaning feels right.
-
-## What needs a yes
-1. The words **colour** and **flavour**.
-2. The three rules for several flavours at once.
-3. *Guna* turns **every** case into a quality.
-4. An extra person's flavour works as on a noun.
+Extra persons and hollow roots in higher grades are in the sample of [extra_slots.py](claude-proposals/tests/extra_slots.py), which had no clash either. The computer checks that words differ. It cannot check that a meaning feels right.

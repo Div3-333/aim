@@ -65,7 +65,7 @@ The p row is a ladder and does not follow the elements.
 - **γ** is Modern Greek gamma, made where k is made. **ġ** is Arabic ghayn, made further back, close to a French r*. In PHOIBLE, 36 of 3,020 sound lists have both ɣ and ʁ.
 - **ṯ** is the old Malayalam t, the sound of doubled ṟ in Tamil. **ḏ** is the sound in ku**nd**ram (குன்றம்).
 - **ẓ** is ž with the tongue curled, as ṣ is to ś.
-- **w** is made with both lips, as in English *wet*; v with lip and teeth. In PHOIBLE 609 of 3,020 sound lists have both v and w. Many Indian languages do not keep them apart*.
+- **v** is made with lip and teeth; w with both lips, as in English *wet*. In PHOIBLE 609 of 3,020 sound lists have both v and w. Many Indian languages do not keep them apart*.
 
 ## The holders
 
@@ -74,9 +74,9 @@ The p row is a ladder and does not follow the elements.
 | air | y य moving | **ḻ ऴ ழ** |
 | fire | r र changing | **ṟ ऱ ற** |
 | earth | l ल holding firm | **ḷ ळ ள** |
-| water | v व flowing | **w** |
+| water | w व flowing | none |
 
-Each holder has one partner.
+**v is no longer a holder** (the founder, 28 December 2026). The Sanskrit sound व, flowing, is **w**, made with both lips, and it stays with y, r and l. **v**, made with lip and teeth, is the added sound. It is kept for grammar and forbidden in a root: it only ever means that one more ending follows ([colour-and-flavour.md](colour-and-flavour.md), section 7). The other three holders have one partner each.
 
 ## The hisses and what stands above
 
@@ -103,6 +103,6 @@ Each holder has one partner.
 - **Vowels:** a is *anuttara* (nothing above it), ā *ananda* (bliss), i *iccha* (will), ī *ishana* (mastery), u *unmesha* (opening out), ū *unata* (growing less). r̥ and l̥ are the will as a flash of fire and as steady earth (Tantraloka 3.72 to 3.79).
 - **Rows from vowels:** Tantraloka 3.149 to 152.
 - **Columns:** verse 6 says the principles from earth up to the person stand, in order, in the rows from k to m. The passages read so far do not spell out each letter, so the usual order of these principles was used.
-- **l is earth and v is water:** decided. The verse implies the reverse; the Shiva Svarodaya (209 to 212) gives l to earth and v to water.
+- **l is earth and w is water:** decided. The verse implies the reverse; the Shiva Svarodaya (209 to 212) gives l to earth and व to water.
 - **ś ṣ s h kṣ:** *mahamaya*, *vidya*, *ishvara*, *sadashiva*, *shakti*, in the commentary on verse 7. h was first glossed as being or presence, from *sadashiva*. The founder set it to release, with ħ as its opposite (27 December 2026).
 - **Not used:** the Ekakshara Kosha gives each letter several unconnected meanings, so it would have to be memorised.

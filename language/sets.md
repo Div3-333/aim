@@ -8,7 +8,7 @@
 3. **The places hold the members in order,** from the heaviest to the finest, or in the order they happen.
 4. **An infix changes the member in its slot** ([sutras.md](sutras.md), sutra 4). The last member is closed.
 
-**Why it always works:** every root has one C1, and every C1 is in one group: 30 stops and nasals in six rows, 8 holders and 6 hisses make the 44 sounds that can start a root. An infix goes in after C1 and only the last consonant shifts, so grammar never changes the set.
+**Why it always works:** every root has one C1, and every C1 is in one group: 30 stops and nasals in six rows, 7 holders and 6 hisses make the 43 sounds that can start a root. An infix goes in after C1 and only the last consonant shifts, so grammar never changes the set.
 
 **The five layers stay underneath** (Claude's reading). The first place is always the body and the last the finest. The set says what those layers are made of.
 
@@ -23,7 +23,7 @@ The founder accepted the full table on 28 December 2026.
 | **t** sensing | **states** | waking | dream | deep sleep |
 | **p** the inner person | **inner organ** | *manas*, mind | *ahamkara*, "I" | *buddhi*, understanding |
 | **gum** ṯ ṯh ḏ ḏh ṉ | **channels** (*nadi*) | *ida* | *pingala* | *sushumna* |
-| **holders** y r l v, ḻ ṟ ḷ w | **essences** | *ojas* | *prana* | *tejas* |
+| **holders** y r l w, ḻ ṟ ḷ | **essences** | *ojas* | *prana* | *tejas* |
 | **hisses** ś ṣ s, ž ẓ z | **acts** | creation | sustaining | dissolution |
 
 ## Sets of five, on CVCVC
@@ -36,7 +36,7 @@ The founder accepted the full table on 28 December 2026.
 | **t** sensing | **senses** | smelling | tasting | seeing | feeling | hearing |
 | **p** the inner person | **inner organ** | *manas*, mind | *ahamkara*, "I" | *buddhi*, understanding | *citta*, memory | *antahkarana*, the whole |
 | **gum** ṯ ṯh ḏ ḏh ṉ | **channels** (*nadi*) | *gandhari* | *hastijihva* | *ida* | *pingala* | *sushumna* |
-| **holders** y r l v, ḻ ṟ ḷ w | **breaths** | *apana* | *prana* | *udana* | *vyana* | *samana* |
+| **holders** y r l w, ḻ ṟ ḷ | **breaths** | *apana* | *prana* | *udana* | *vyana* | *samana* |
 | **hisses** ś ṣ s, ž ẓ z | **acts** | creation | sustaining | dissolution | veiling | unveiling |
 
 ## Why each row has its set

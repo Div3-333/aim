@@ -1,6 +1,6 @@
 # The front prefixes as one machine
 
-**The founder's system, accepted 28 December 2026.** A front prefix is built, not looked up: consonant x vowel x grade, each with one fixed flavour, "such that every operation gives a regular meaning". The flavours were proposed by Claude and accepted. Giving the deep sounds one family of work began with Gemini ([discourse-row.md](gemini-proposals/discourse-row.md)).
+**The founder's system, accepted 28 December 2026.** A front prefix is built, not looked up: consonant x vowel x grade, each with one fixed meaning, "such that every operation gives a regular meaning". The meanings were proposed by Claude and accepted. The vowel is the **colour** and the grade is the **flavour** ([colour-and-flavour.md](colour-and-flavour.md)). Giving the deep sounds one family of work began with Gemini ([discourse-row.md](gemini-proposals/discourse-row.md)).
 
 ## Three choices build every prefix
 
@@ -24,7 +24,7 @@
 ### 2. The vowel: from where, or which way
 Each keeps the meaning it has everywhere in Aim.
 
-| | Meaning | Flavour in front |
+| | Meaning | Direction in front |
 |---|---|---|
 | **a** | source | **from what is there** |
 | **i** | will | **towards what is ahead** |
@@ -68,7 +68,7 @@ These are the grades of ħ, said once for all seven. They also match the adjecti
 - Before q, ʔ and ħ the shape is ħ, the unvoiced sound of the deep row (proposed by Claude and accepted; the alphabet had left it open).
 
 ## What comes out
-**This grid is not to be learned.** Every cell is the row's job with the column's flavour. The words in it are only the nearest English.
+**This grid is not to be learned.** Every cell is the row's job in the column's direction. The words in it are only the nearest English.
 
 | | a, from what is there | i, ahead | u, open | r̥, at once | l̥, settled | ĕ, in the mind | ŏ, going on |
 |---|---|---|---|---|---|---|---|
@@ -80,9 +80,9 @@ These are the grades of ħ, said once for all seven. They also match the adjecti
 | **ʕ** denies | not | will not | not yet | not once | never | only seemingly not | no longer |
 | **ḥ** feels | how ...! | I look to it with feeling | it moves me more and more | oh! | I am at peace with it | ah, to think of it | it moves me still |
 
-The cells of ħ, and the a, i and u of q, γ, ġ and ʔ, were accepted before the machine. None of them had to change: the flavours reproduce them. The row of ḥ was Claude's reading, and the founder accepted it the same day.
+The cells of ħ, and the a, i and u of q, γ, ġ and ʔ, were accepted before the machine. None of them had to change: the directions reproduce them. The row of ḥ was Claude's reading, and the founder accepted it the same day.
 
-**The weakest cells,** where the flavour gives a meaning but English has no close word: *ġr̥, ʔr̥, ʕĕ*, and most of ḥ. "No longer" for *ʕŏ* is "the not goes on".
+**The weakest cells,** where the direction gives a meaning but English has no close word: *ġr̥, ʔr̥, ʕĕ*, and most of ḥ. "No longer" for *ʕŏ* is "the not goes on".
 
 | Word | Built from | Meaning |
 |---|---|---|

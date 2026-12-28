@@ -225,17 +225,17 @@ One vowel holds one grade. To say two things, such as "wants to" and passive, **
 | Vowel | Its glide |
 |---|---|
 | a, i, ĕ | y |
-| u, ŏ | v |
+| u, ŏ | w |
 | r̥ | r |
 | l̥ | l |
 
 | Pieces | Subject | Meaning |
 |---|---|---|
-| k + ū + v + āu, with the long fall | **kū̂vāu-** | I (m.) want to be ...ed (present) |
+| k + ū + w + āu, with the long fall | **kū̂wāu-** | I (m.) want to be ...ed (present) |
 | t + ī + y + aī, low | **tī̱yaī-** | she will want to make someone ... |
 
 - The first grade takes in the second: *wants* (*to be heated*). The other order says that the wanting itself is passive.
-- The glides follow Sanskrit, where i becomes y, u becomes v, r̥ becomes r and l̥ becomes l. a takes y.
+- The glides follow Sanskrit, where i becomes y, u becomes व (Aim's w), r̥ becomes r and l̥ becomes l. a takes y.
 - The pitch is written once, on the first vowel.
 
 ## 6. Voice
@@ -249,7 +249,7 @@ One vowel holds one grade. To say two things, such as "wants to" and passive, **
 | **each other** | the reflexive, with a real person as the object: **kûnta̱ūṅguk**, she and I heat each other |
 | **motion and others** | one auxiliary root in the auxiliary slot |
 
-The subject's grade says who drives the action, and the object's grade says where it lands. The two mix freely: 6 x 6 = 36 stems ([vowel-pairs.md](vowel-pairs.md)).
+The subject's grade says who drives the action, and the object's grade says where it lands. The two mix freely: 6 x 6 = 36 stems ([vowel-pairs.md](vowel-pairs.md)). **How several grades work together** is in [colour-and-flavour.md](colour-and-flavour.md): each works on its own place, the subject takes in the object, and each happens at the time of its own vowel.
 
 ## 7. Not
 **ʕ at the very front,** like the Sanskrit augment *a-*: ʕa + ṁ + the whole verb, *ʕaṅkûntu̱ṅguk*, I do not heat her. It takes all seven vowels and every grade, as the other front prefixes do (section 9): *ʕu-*, not yet; *ʕl̥-*, never.
@@ -317,7 +317,7 @@ Each kind follows from what the vowel already means.
 | **let him** (command) | the speaker, and expects it to happen | ħi | ħintûṅguk, let him heat |
 
 ## 9. The front prefixes: one machine (28 December 2026)
-**consonant + vowel in a grade + ṁ** (for a feeling, **vowel + ḥ**). Three choices build every front prefix, and each choice has one fixed flavour. The full page is [front-prefixes.md](front-prefixes.md).
+**consonant + vowel in a grade + ṁ** (for a feeling, **vowel + ḥ**). Three choices build every front prefix, and each choice has one fixed meaning. The full page is [front-prefixes.md](front-prefixes.md).
 
 | Choice | What it says |
 |---|---|
@@ -398,6 +398,7 @@ The two vowels show tense and stem as in any verb. The same vowel twice is the p
 - The consonant agrees with the noun in person and number, and the pitch in gender.
 - The person is joined **without ṁ**. With ṁ it would be part of a whole verb.
 - **A describer always keeps its pitch** (28 December 2026). So do hollow roots and extra persons (section 12). Without it, *takanta* is both a describer and the root takat with *-a*.
+- **A describer takes its own case with v:** *tâguṅkavu*, him who heated ([colour-and-flavour.md](colour-and-flavour.md), section 7).
 - *takanta*, the root takat with the suffix *-a*, and *tâkanta*, a describer, differ only in pitch.
 - **The person's vowel is the subject's vowel, and the last vowel is the object's** (28 December 2026). So a describer has every tense and stem that a verb has: *tâguṅkl̥*, he who had heated; *tâguṅkahā*, he who heated himself ([vowel-pairs.md](vowel-pairs.md), section 4).
 
@@ -431,6 +432,8 @@ The root *guk* is only a stand-in, and so are the auxiliary *gam* and the prefix
 | l̥ | in, on, at | tl̥̂ |
 | ĕ | from | tĕ̂ |
 | ŏ | of | tŏ̂ |
+
+**Its grade works as on a noun** (28 December 2026): *guna* makes a quality, so an adverb or adjective can stand inside the verb: **kûntu̱ṅgr̥̄̂ṅkŭṅkat**, I do her hotly ([colour-and-flavour.md](colour-and-flavour.md), section 5).
 
 a and u are not used, because the doer and the one it is done to have their own places. The one exception is u after *ħi-* (section 8).
 

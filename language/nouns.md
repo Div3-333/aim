@@ -61,7 +61,7 @@ In a verb the person's vowel is the tense. A noun has no tense, so there it is t
 - **Calling someone (the vocative) takes ĭ** (28 December 2026): *guṅkŭtĭ*, "O heat!" No other word in Aim ends in ĭ.
 - So ŭ and ĭ, the two half-beats kept for grammar, stand beside the seven cases: ŭ for no case, ĭ for a call.
 - In a verb, *ati* on the object says the action reaches someone else. The noun for that person stands in the case of i.
-- The grades of ŏ and r̥ make adjectives and adverbs (below). On the other five case vowels they are free. They could split a case more finely: *in, into, out of, through*.
+- **The grades of all seven case vowels make qualities** (28 December 2026): of ŏ, adjectives; of r̥, adverbs; of the other five, words such as *heater* and *heat-born* (below).
 
 ## Adjectives and adverbs in everyday speech (decided 28 December 2026)
 The higher register uses describers ([verbs.md](verbs.md), section 10). Everyday speech uses a noun, with its case vowel held longer. ***Guna* means "quality",** and that is what it makes:
@@ -74,8 +74,21 @@ The higher register uses describers ([verbs.md](verbs.md), section 10). Everyday
 - The consonant shows the number, so an adjective can agree with its noun: *guṅkŭdo*, hot, of many.
 - Pitch is optional, as in any noun.
 
+### The other five case vowels (decided 28 December 2026)
+***Guna* turns any case into a lasting quality:** what stands in that relation to the root, by nature.
+
+| Vowel | Case | In *guna* | |
+|---|---|---|---|
+| a | the doer | **guṅkŭtā** | what heats, a heater |
+| u | done to | **guṅkŭtū** | heat-struck |
+| i | for, to | **guṅkŭtī** | meant for heating |
+| l̥ | in, on, at | **guṅkŭtl̥̄** | found in heat |
+| ĕ | from | **guṅkŭte** | heat-born |
+
+**Such a word takes its own case with v:** *guṅkŭtāvu*, the heater, done to; *guṅkŭtovu*, the hot one, done to. More in [colour-and-flavour.md](colour-and-flavour.md), sections 6 and 7.
+
 ### Comparison and degree (decided 28 December 2026)
-The higher grades of the same vowel show how much. Each grade keeps the meaning of its name.
+The higher grades of the same vowel show how much, for all seven vowels. Here are the two commonest. Each grade keeps the meaning of its name.
 
 | Grade | Meaning of the name | Adjective (ŏ) | | Adverb (r̥) | |
 |---|---|---|---|---|---|

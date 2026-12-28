@@ -4,7 +4,6 @@
 
 | Page | About |
 |---|---|
-| [colour-and-flavour.md](colour-and-flavour.md) | **newest:** vowel and grade as colour and flavour, several grades in one verb, hollow roots, and the five unused case vowels |
 | [general.md](general.md) | reading sutra 1, half a beat, the energies, how to test the language, what each source language brings |
 | [added-sounds.md](added-sounds.md) | meanings for the added sounds (ĭ has none yet) |
 | [shifts.md](shifts.md) | what each shift means, and 100 forms from eight things |

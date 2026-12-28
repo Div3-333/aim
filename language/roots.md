@@ -8,7 +8,7 @@
 - CVC roots can take prefixes, infixes and suffixes (see [sutras.md](sutras.md)).
 - **A root on its own is a noun** (28 December 2026). The pieces around it make it a verb (see [nouns.md](nouns.md)).
 - Only the last consonant shifts for grammar (see [shifts.md](shifts.md)).
-- Eleven sounds are forbidden in a root, because they are kept for grammar. See "What a root may hold" below.
+- Twelve sounds, and ă, are forbidden in a root, because they are kept for grammar. See "What a root may hold" below.
 
 Ideas for how to read the places are in [claude-proposals/roots.md](claude-proposals/roots.md).
 
@@ -20,6 +20,7 @@ Ideas for how to read the places are in [claude-proposals/roots.md](claude-propo
 | **Never** | ă | it only helps the voice, at the end of a word and between two roots |
 | **Never** | the deep row: ʔ q γ ġ ʕ | kept for grammar |
 | **Never** | h and ħ (since 28 December 2026) | h marks an empty place, and ħ marks willing |
+| **Never** | v (since 28 December 2026) | it only means that one more ending follows |
 | **Not as C2 of CVCVC** | y | y is what ĭ becomes at the edge of an infix |
 | **Allowed** | a nasal anywhere, also alone in the middle (since 28 December 2026) | a lone nasal no longer marks a suffix |
 | **Allowed** | ĕ and ŏ | Dravidian roots have short e and o |
@@ -27,8 +28,8 @@ Ideas for how to read the places are in [claude-proposals/roots.md](claude-propo
 
 | Place | Sounds allowed |
 |---|---|
-| C1, and the last consonant | 44 |
-| C2 of CVCVC | 43 (all but y) |
+| C1, and the last consonant | 43 |
+| C2 of CVCVC | 42 (all but y) |
 | V1, V2 | 16 |
 
 ## Shifted sounds in a root

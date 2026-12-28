@@ -134,6 +134,10 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | the feeling prefix is ḥ + vowel + ṁ (*ḥantûntu̱ṅguk*) | the founder: at the start of a word ḥ sounds like h. It is now vowel + ḥ, with no ṁ (*astûntu̱ṅguk*) | `324f270` |
 | āḥ before a voiced sound is ār (*ārgûntu̱ṅguk*); ḥ before a hiss and the gum row is open | the founder: the same visarga sandhi as Sanskrit. āḥ loses ḥ (*āgûntu̱ṅguk*), a hiss is the same hiss. Before h, r is kept, because losing it gave 298 test words two readings | `d3b4f84` |
 | "the other" shows number only, and its gender nowhere | the founder: it is living or not living. Plain is living, and a nasal before the consonant is not living (*guṅkŭdhâ*, *guṅkŭndhâ*) | `d3b4f84` |
+| v is a holder, flowing (water), with w as its partner; v is the glide of u and ŏ (*kū̂vāu-*) | the founder: v is kept only for an ending on an ending. The Sanskrit sound is w, and stays with y, r and l; the glide is w too (*kū̂wāu-*). Roots have 43 sounds at their edges, not 44 | `f664d3a` |
+| only ŏ and r̥ have grades on a noun; the grades of a, i, u, l̥ and ĕ are free | *guna* turns every case into a quality (*guṅkŭtā*, a heater), one rule for all seven | `f664d3a` |
+| an extra person has a case but no grade | its grade works as on a noun, so an adverb can stand in the verb | `f664d3a` |
+| "flavour" is used for the vowel and for the grade | the founder: **colour** is the vowel, **flavour** is the grade | `f664d3a` |
 | **current** | | see [verbs.md](verbs.md) |
 
 ## Settled on 28 December 2026, after a full reread
