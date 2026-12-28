@@ -80,6 +80,12 @@ Only persons fall or are low. Everything else is raised, and not marked.
 ### Script
 **Aim has one alphabet of its own, and a font.** The words of each part of this page stand in it at the end of the part, above their Roman. The Roman has each word as it is said, *kûntu̱ṅguk*; the script has it as it is built, with ṁ and ḥ: *kûṁtu̱ṁguk*.
 
+**In those pictures each part of a word has its colour,** in the script and in the Roman, so the machine can be seen at work:
+
+![The colours of the parts of a word](language/colours.svg)
+
+A sign has the colour of the letter it stands on.
+
 ![The Aim alphabet](language/script.png)
 
 - **A letter alone holds a.** A stroke on it changes the vowel, and a second stroke makes it longer.
@@ -112,8 +118,6 @@ Only persons fall or are low. Everything else is raised, and not marked.
 *ku^Mtu_Mguk* gives *kûṁtu̱ṁguk*, I heat her.
 
 Every sign, every letter and the tests: [the script](language/script.md).
-
-![In the script: Script](language/words/script.svg)
 
 ### How to say the added letters
 

@@ -47,25 +47,31 @@ def close(w):                                             # J8
     if isv(w,len(w)-1) or w[-1] in ('\u0325','\u0304','\u0302','\u0331','\u0300'):return w
     a,c=split(w);h=base(a[-1]) and (a[-1] in N('āīūĭĕŏy') or a.endswith(('ai','au')))
     return N(a+(double(c) if h else c)+'ă')
-def infix(root,at):                                       # F5, J6
-    L=re.findall(r'[kgcjtdpbṭḍṯḏ]h?|[aiuāīū]|.',root);o=''
+def infix(root,at,part=False):                            # F5, J6; part: the part of each letter, in place of the word
+    L=re.findall(r'[kgcjtdpbṭḍṯḏ]h?|[aiuāīū]|.',root);o='';q=''
     for n,x in enumerate(L,1):
-        o+=x
+        o+=x;q+='R'*len(x)
         for s,f in at:
             if s==n:
-                v=isv(f);o+=('ĭ'+f+'h' if n%2 else 'h'+f+'ĭ') if v else 'ĭ'+f+'ĭ'
+                v=isv(f);o+=('ĭ'+f+'h' if n%2 else 'h'+f+'ĭ') if v else 'ĭ'+f+'ĭ';q+='J'+'A'*len(f)+'J'
+    if part:return q
     o=re.sub(r'ĭ(?=[aiuāīū])','y',o);return N(re.sub(r'(?<=[aiuāīū])ĭ','y',o))
 LINK=['ă']+[u(v) for v in V]
 def comp(a,l,b):return N(a+l+double(split('a'+b)[1] if 0 else re.match(r'.h?',b)[0])+b[len(re.match(r'.h?',b)[0]):])
 R={r:'root' for r in ROOTS}
-C2={comp(a,l,b):'compound' for a in ('kl̥k','guk') for b in ('kl̥k','guk') for l in LINK};C2.update({comp(a,'ă','yus'):'compound' for a in ('kl̥k','guk')});C2.update({comp(a,l,b):'compound' for a in NUM[:21] for l in LINK for b in NUM[:21]+['guk',N('yūk')]});C2.update({comp(a,'ă',b):'compound' for a in CORE for b in CORE+[N('khat')]});C2[N('kl̥kăggukăṭṭuṭ')]='compound'
+C2={}
+def pair(A,links,B):
+    for a in A:
+        for l in links:
+            for b in B:C2[comp(a,l,b)]=(a,l,b)
+pair(CORE,['ă'],CORE+[N('khat')]);pair(NUM[:21],LINK,NUM[:21]+['guk',N('yūk')]);pair(('kl̥k','guk'),['ă'],['yus']);pair(('kl̥k','guk'),LINK,('kl̥k','guk'));C2[N('kl̥kăggukăṭṭuṭ')]=(N('kl̥kăgguk'),'ă',N('ṭuṭ'))
 from itertools import combinations,product
 INF={}
 for r in ('guk','gutak','takat'):
     S=range(1,len(re.findall(r'[kgcjtdpb]h?|[aiuāīū]',r)))
     for k in range(1,5):
         for ss in combinations(S,k):
-            for fs in product(INFIX,repeat=k):INF[infix(r,list(zip(ss,fs)))]='infix'
+            for fs in product(INFIX,repeat=k):INF[infix(r,list(zip(ss,fs)))]=(r,list(zip(ss,fs)))
 STEM={**R,**C2,**INF}
 PER={N(c+pit(v,p)):f'{c}+{v}' for c in CONS for v in V for p in PITCH}
 H={'h'+v:'h+'+v for v in V}
@@ -83,70 +89,87 @@ for r in ('gk',):
         for v in V:
             for p in PITCH:HOL[N(r[0]+pit(v,p)+('ŭ' if v[-1] in 'rl' else '')+c+u(v)+r[1]+'ŭ')]='hollow'
 IN={**PER,**H,**HOL}
+# The part of each letter of a word, as a string of the same length:
+# F front prefix or feeling, S subject, O object, X extra person, R root, A affix or link, E ending person, P where it is, J joint
+def stem(w):                                              # F1, F2, F5
+    if w in C2:a,l,b=C2[w];return stem(a)+'A'*len(l)+'J'*(len(w)-len(a+l+b))+stem(b)
+    if w in INF:return infix(*INF[w],part=True)
+    q='R'*len(w)
+    for m in re.finditer(r'ă(?=(.)\1)',w):q=q[:m.start()]+'AJ'+q[m.start()+2:]   # the numbers and core words that are compounds
+    return q
+def nose(n):                                              # a root with its nasal
+    s=NAS[n];q=stem(s);k=len(s) if split(s)[1] in list('yrlwḻṟḷśṣsžẓz') else len(split(s)[0]);return q[:k]+'J'+q[k:]
 def noun(w):                                              # F6, F7
     if 'vŭ' in w:
         a,b=w.rsplit('vŭ',1)
-        if (b in PER or b[-1:]in 'ŭĭ') and (noun(a) or (a.endswith('ŭ') and noun(a[:-1]))):return True
-        return False
+        if b in PER or b[-1:]in 'ŭĭ':
+            if noun(a):return noun(a)+'JJ'+'E'*len(b)
+            if a.endswith('ŭ') and noun(a[:-1]):return noun(a[:-1])+'JJJ'+'E'*len(b)
+        return None
     for i in range(1,len(w)):
         if w[i]=='ŭ' and w[:i] in NAS:
             p=w[i+1:]
-            if p in PER or (p[:-1] in CONS and p[-1:] in ('ŭ','ĭ')):return True
-    return False
-NAS={nasal(s):s for s in STEM if s[-1] not in 'y'}
-PRO={N(u(p)+s) for p in PER if any(m in U.normalize('NFD',p) for m in PITCH[1:]) for s in CONS}
+            if p in PER or (p[:-1] in CONS and p[-1:] in ('ŭ','ĭ')):return nose(w[:i])+'J'+'E'*len(p)
+NAS={nasal(s):s for s in reversed(STEM) if s[-1] not in 'y'}
+PRO={N(u(p)+s):'E'*len(p)+'J'*(len(u(p))-len(p))+'P'*len(s) for p in PER if any(m in U.normalize('NFD',p) for m in PITCH[1:]) for s in CONS}
 def lean(w):                                              # F11, F12
     for i in range(2,len(w)):
-        a=w[:i]
-        if a in H or a in PER or (a[-1]=='ŭ' and (a[:-1] in H or a[:-1] in PER)):
+        a=w[:i];b=a if a in H or a in PER else a[:-1] if a[-1]=='ŭ' else ''
+        if b in H or b in PER:
             for v in V:
-                if w.endswith(v) and w[i:len(w)-len(v)] in NAS:return True
-    return False
-def bare(w):                                              # the word as it is built, or None
-    if w in STEM:return w
+                if w.endswith(v) and w[i:len(w)-len(v)] in NAS:return 'S'*len(b)+'J'*(i-len(b))+nose(w[i:len(w)-len(v)])+'O'*len(v)
+def cut(w,q):                                             # letters and their parts to pieces: as said, as built, the part
+    o=[];i=0
+    for k in range(1,len(w)+1):
+        if k==len(w) or q[k]!=q[i]:o.append((w[i:k],w[i:k],q[i]));i=k
+    assert len(w)==len(q),(w,q);return tuple(o)
+def bare(w):                                              # the pieces of a word with no person, or None
+    if w in STEM:return cut(w,stem(w))
     for s in SUFFIX:
-        if w.endswith(s) and w[:-len(s)] in NAS:return w
+        if w.endswith(s) and w[:-len(s)] in NAS:return cut(w,nose(w[:-len(s)])+'A'*len(s))
     for p in PREFIX:
         r=w[len(p)+1:]
-        if w.startswith(p) and r and w[len(p)]==nas(r) and bare(r):return p+'ṁ'+bare(r)
+        if w.startswith(p) and r and w[len(p)]==nas(r) and bare(r):return ((p,p,'A'),(w[len(p)],'ṁ','J'))+bare(r)
 @lru_cache(None)
 def parse(w,state='front'):
-    """The names of the pieces, and the word as it is built, with ṁ and ḥ.
-    state: front (anything may come), subj, obj, extra"""
+    """The names of the pieces, and the pieces: each as it is said, as it is built (with ṁ and ḥ), and its part.
+    state: front (anything may come), obj, extra; after ħ: will (who should act), done (what it is done to)"""
     if state=='front':
         if bare(w):return ('bare',),bare(w)
-        if noun(w):return ('noun',),w
-        if w in PRO:return ('pronoun',),w
-        if lean(w):return ('leaning',),w
-    elif state=='extra' and bare(w):return ('root',),bare(w)
+        if noun(w):return ('noun',),cut(w,noun(w))
+        if w in PRO:return ('pronoun',),cut(w,PRO[w])
+        if lean(w):return ('leaning',),cut(w,lean(w))
+    elif state in ('extra','done') and bare(w):return ('root',),bare(w)
     for i in range(1,len(w)):
         r=w[i:]
         if state=='front':
             for v in V:
                 if w[:i]==vis(v,r):
                     x=parse(r,'front')
-                    if x:return ('feeling '+v,)+x[0],v+'ḥ'+x[1]
+                    if x:return ('feeling '+v,)+x[0],((w[:i],v+'ḥ','F'),)+x[1]
         a=w[:i-1]
         if i<2 or w[i-1]!=nas(r):continue
         a2=a[:-1] if a.endswith('ŭ') and a[-2:-1] in ('r','l') else a
         if u(a2)!=a:continue
+        def piece(part):return ((a2,a2,part),)+(((a[len(a2):],)*2+('J',),) if a!=a2 else ())+((w[i-1],'ṁ','J'),)
         if state=='front' and a2 in FRONT:
-            x=parse(r,'obj' if a2[0]=='ħ' else 'front')
-            if x:return (FRONT[a2],)+x[0],a+'ṁ'+x[1]
-        nxt={'front':'obj','obj':'extra','extra':'extra'}[state]
+            x=parse(r,'will' if a2[0]=='ħ' else 'front')
+            if x:return (FRONT[a2],)+x[0],piece('F')+x[1]
+        nxt,part={'front':('obj','S'),'obj':('extra','O'),'extra':('extra','X'),'will':('done','S'),'done':('extra','O')}[state]
         if a in HOL or a2 in IN or a2 in TWO:
             x=parse(r,nxt)
-            if x:return (IN.get(a2) or HOL.get(a) or TWO[a2],)+x[0],a+'ṁ'+x[1]
+            if x:return (IN.get(a2) or HOL.get(a) or TWO[a2],)+x[0],piece(part)+x[1]
     return None
 def reads(w):                                             # as parse, for a whole word as it is said
     w=N(w)
-    if w in (N('aiṁ'),N('auṁ'),N('eṁ'),N('oṁ')):return ('sutra 1',),w
-    if w in (N('aṁ'),N('amaṁ'),N('ʕaṁ')):return ('one, each, no',),w
+    if w in (N('aiṁ'),N('auṁ'),N('eṁ'),N('oṁ')):return ('sutra 1',),cut(w,'R'*len(w))
+    if w in (N('aṁ'),N('amaṁ'),N('ʕaṁ')):return ('one, each, no',),cut(w,'F'*len(w) if w[0]=='ʕ' else 'R'*len(w))
     x=parse(w)
     if x:return x
     if w.endswith('ă'):
         for b in (w[:-1],w[:-2] if len(w)>2 and w[-2]==w[-3] else ''):
-            if b and parse(b) and close(b)==w:return parse(b)[0]+('closed',),parse(b)[1]+w[len(b):]
+            if b and parse(b) and close(b)==w:return parse(b)[0]+('closed',),parse(b)[1]+((w[len(b):],)*2+('J',),)
+def built(w):return N(''.join(b for _,b,_ in reads(w)[1]))
 if __name__=='__main__':
     f=[a for a in sys.argv[1:] if a!='-v'];t=N(open(f[0] if f else 'README.md',encoding='utf-8').read())
     t=t.split('\n## 14.')[0] if not f else t
@@ -156,4 +179,4 @@ if __name__=='__main__':
     good=[w for w in aim if reads(w)];rest=[w for w in aim if not reads(w)];bad=[w for w in rest if not piece(w)]
     print(len(aim),'with Aim letters |',len(good),'words built from the formulas |',len(rest)-len(bad),'single pieces | not built:',len(bad));print(' '.join(bad))
     if '-v' in sys.argv:
-        for w in good:print(w,*reads(w))
+        for w in good:assert N(''.join(s for s,_,_ in reads(w)[1]))==w,w;print(w,built(w),' '.join(s+':'+q for s,_,q in reads(w)[1]))

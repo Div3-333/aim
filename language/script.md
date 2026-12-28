@@ -97,6 +97,6 @@ From northern Brahmi, Tamil Brahmi and Hebrew, drawn anew in one line width, so 
 - Every vowel sign on every Brahmi letter was laid beside the Brahmi letters that come with macOS, and corrected to match them.
 - Not tested: writing by hand, very small print, and programs other than Chrome and HarfBuzz.
 
-**To change a key,** edit [keys.json](../keyboard/keys.json). The font and the page are both made from it: run [font/build.py](../font/build.py), then [keyboard/build.py](../keyboard/build.py). [font/words.py](../font/words.py) draws the words on the readme.
+**To change a key,** edit [keys.json](../keyboard/keys.json). The font and the page are both made from it: run [font/build.py](../font/build.py), then [keyboard/build.py](../keyboard/build.py). [font/words.py](../font/words.py) draws the words on the readme, and colours each part of a word. The parts come from the grammar checker, [readme_forms.py](claude-proposals/tests/readme_forms.py), and not from a list by hand.
 
 [build.py](../font/build.py) draws the font from lines and arcs. Nothing in it is copied from another font.

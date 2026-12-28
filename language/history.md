@@ -222,13 +222,14 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | shadows as mirrors, and one sign for each half-beat. The strokes of the vowels had turned ends, and stood in the same place on every letter | founder, drawn by Claude | the founder: "some of your brahmi matras are wrong, like for u, *r, e, ai, o, au. look at the original brahmi" | `cd4144b` |
 | **the same, with the vowel signs of Brahmi, letter by letter** | founder, drawn by Claude | **current.** The founder accepted it on 28 December 2026 | see [script.md](script.md) |
 
-**Typing.** The first font took Roman letters with their marks only (`61889ac`). The founder asked to type it "with a standard qwerty keyboard (os neutral), with mappings to shift, ctrl, etc." The keys are Claude's choice: [script.md](script.md).
+**Typing.** The first font took Roman letters with their marks only (`61889ac`). The founder asked to type it "with a standard qwerty keyboard (os neutral), with mappings to shift, ctrl, etc." The keys are Claude's choice, and the founder accepted them the same day: [script.md](script.md).
 
 ## The readme
 
 | Version | Why it changed | Commit |
 |---|---|---|
 | Roman only, with the alphabet as one picture | the founder asked "to include script with roman". Each part now ends with its words in the script | `61889ac` |
+| the words in the script all in black | the founder asked for colours "to visually show the machine and parts in words". GitHub allows no colour in text, so the pictures have it | `333f1a8` |
 | no core words and no numbers; the roots listed as not chosen | the core words were made. A reread of all messages of 27 and 28 December against every page found no lost decision. It found three things that were not written down: how a long root is read is still open, the nasal after a partner had no rule (it has one now), and most example roots are not the real words | `559e281` |
 | core words told under Roots, numbers under Compounds; the last consonant of a pronoun taught only in part B; auxiliaries before the form they use; A to Z out of order | the founder asked if the page had become patchwork again. Words and numbers have their own section 13, the last consonant is value 2.8, and the rest is in order. Every form was kept. A check against each detail page then added what the readme had left out: *both, neither, unless, since when, until when, the one which*, more pairs of clauses, what does not move in a sentence, and what a heavy syllable is | `8b16c84` |
 | one page that grew with each decision, rewritten once before (`d3b4f84`), with the Grammar Atlas at the end | the founder asked for a clean, codified rewrite. It now goes values, places, formulas, joining, and then what they make. No rule changed. The Atlas text moved to [docs/GRAMMAR-ATLAS.md](../docs/GRAMMAR-ATLAS.md) | `fcf320a` |

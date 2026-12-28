@@ -12,7 +12,7 @@ for w in re.findall(r"[^\W\d_](?:[^\W\d_]|[\u0300-\u036f])*",t):
         try:
             if not any(x in ('x','f') for _,x,_ in split(w)):W.add(w)      # x and f are heard, and written as ḥ
         except (AssertionError,KeyError):pass                             # words of other languages
-W|={F.reads(w)[1] for w in W if F.reads(w)}               # the same words as they are built, with ṁ and ḥ
+W|={F.built(w) for w in W if F.reads(w)}               # the same words as they are built, with ṁ and ḥ
 W|=set(F.CORE)|set(F.NUM)|set(F.PER)|set(F.ROOTS)|set(F.PRO)|set(F.C2)|set(F.INF)
 C='k kh g gh ṅ c ch j jh ñ ṭ ṭh ḍ ḍh ṇ t th d dh n p ph b bh m ṯ ṯh ḏ ḏh ṉ ʔ q γ ġ ʕ y r l w ḻ ṟ ḷ ś ṣ s ž ẓ z h ħ v'.split()
 V='a ā i ī u ū r̥ r̥̄ l̥ l̥̄ e ai o au ă ĭ ŭ ĕ ŏ'.split()
