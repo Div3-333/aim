@@ -9,7 +9,7 @@
 - **Each slot does one job** and never changes the job of another. So a form is read slot by slot.
 - **It ends like any word:** ă closes it. *Tàk* is said **tàkă** ([sutras.md](sutras.md)).
 - **r and l take ŭ before the last consonant,** as before any piece: *tàl* + ṭ = **tàlŭṭ**.
-- **The pitch is always kept,** as on describers and extra persons. *tâk* is a pronoun, *tak* is a root.
+- **The pitch is always kept,** as on describers and extra persons. So "I" and "you" always show a gender (the founder, 28 December 2026). *tâk* is a pronoun, *tak* is a root.
 
 ## 2. Slot 1, the first consonant and the pitch: what X is
 
@@ -139,8 +139,7 @@ Three steps, always the same:
 The program gives the literal meaning. Which English word is nearest is a matter of translation, not of Aim.
 
 ## Still open
-- **"I" and "you" have to show a gender.** A way to leave it unsaid is not chosen.
-- **"Or" and "even"** come from no tie. They need another machine.
+- **"Or" and "even"** are particles (the founder, 28 December 2026). Their forms are proposed in [particles.md](claude-proposals/particles.md).
 - The last consonant could shift too, such as g for "at our side". It has no meaning yet.
 
 \* General knowledge; still needs a cited source.

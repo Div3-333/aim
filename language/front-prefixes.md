@@ -206,8 +206,8 @@ The k, c and ṭ rows work as t does: not I, not you, not which. So "no one" and
 
 | ʕa- on | No one | Not he | What it does |
 |---|---|---|---|
-| **the verb** | **ʕampûntu̱ṅguk**, no one heats her | **ʕantûntu̱ṅguk**, he does not heat her | plain: the whole sentence is denied |
-| **the pronoun** | **ʕampâp pûntu̱ṅguk**, *no one* heats her | **ʕantât tûntu̱ṅguk**, it is *not he* who heats her | the stress is on the person. For poetry and emphasis |
+| **the verb** | **ʕampûntu̱ṅguk**, no one heats her | **ʕantûntu̱ṅguk**, he does not heat her | denies **the verb**: it does not happen |
+| **the pronoun** | **ʕampâp pûntu̱ṅguk**, *no one* heats her | **ʕantât tûntu̱ṅguk**, it is *not he* who heats her | denies **the person**: not this one. With *he*, someone else may do it. For poetry and emphasis |
 | **both** | **ʕampâp ʕampûntu̱ṅguk**, someone *does* heat her | **ʕantât ʕantûntu̱ṅguk**, he *does* heat her | not + not = yes. Only for wordplay in poetry |
 
 - **The verb keeps its person** in all three, as its places are never empty. The pronoun beside it only stresses, as always ([pronouns.md](pronouns.md), section 5).

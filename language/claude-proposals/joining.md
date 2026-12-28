@@ -23,6 +23,9 @@ The founder chose Sanskrit sandhi here. One limit is suggested:
 | **infix** | g(tap)uk = gĭtapyuk | ĭ and y at its ends | the inner root changes one layer of the outer one |
 
 - **The linking a** (proposed): a prefix must end in a vowel to carry ṁ, and a suffix must start with one. When a whole root is used, a (source) fills the place.
+  - **Why it is needed:** *tap* ends in a consonant, and *tapṁguk* cannot be said, as ṁ needs a vowel in front of it. With a it can: tap + **a** + ṁ + guk = **tapaṅguk**. An auxiliary is the same: gam + **a** + ṁ = *gamaṁ-*. Behind a root it parts two consonants: guṅk + **a** + tap = *guṅkatap-*.
+  - **It means nothing by itself,** as the joining o in *speed-o-meter*.
+  - **Tested** ([linking_a.py](tests/linking_a.py)): 357,189 words, none with two readings. A root in front may be a prefix or an auxiliary. The two look the same, so the test counts them as one.
 - How each kind of compound is read is still to be worked out.
 
 ## Does the joining nasal have a case of its own? (decided 28 December 2026: way 1)

@@ -610,7 +610,7 @@ The grade works as everywhere, here with *qa-*, is it so?
 
 **They stand before nouns and leaning forms too:** **qaṅguṅkŭṭâ**, which heat? **ʔaṁhaguṅka**, because of having heated. *ʕa-* there denies only that word, and its row and column say what is denied: **ʕampâp** no one, **ʕampàp** nothing (p, any); **ʕantât** not one of them (t); **ʕandhât** not all of them (dh). On a noun: **ʕaṅguṅkŭpâ** no heat, **ʕaṅguṅkŭtâ** not one heat.
 
-**Where *ʕa-* stands is where the stress falls.** On the verb it is plain: **ʕantûntu̱ṅguk**, he does not heat her. On a pronoun beside the verb it stresses the person: **ʕantât tûntu̱ṅguk**, it is not he who heats her. On both, the two cancel: **ʕantât ʕantûntu̱ṅguk**, he *does* heat her. That is kept for wordplay in poetry.
+**Where *ʕa-* stands is where the stress falls.** On the verb it denies what happens: **ʕantûntu̱ṅguk**, he does not heat her. On a pronoun beside the verb it denies the person: **ʕantât tûntu̱ṅguk**, it is not he who heats her. On both, the two cancel: **ʕantât ʕantûntu̱ṅguk**, he *does* heat her. That is kept for wordplay in poetry.
 
 **Gods and kings:** *ħāhī-* is what you ask of them. *ʔāhā-* is what they give: **ʔāhāntûntu̱ṅguk**, because, by their grace, he heats her.
 
@@ -783,7 +783,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **roots** | shape, layers, sets, families | every real root |
 | **sounds** | all 72, and how they meet | the meaning in a root of the gum row, the partners, ĕ and ŏ |
 | **persons, nouns, tenses, voices** | all | none |
-| **pronouns, particles, clauses** | all three slots | "or" and "even"; how "I" and "you" can leave their gender unsaid |
+| **pronouns, particles, clauses** | all three slots | the forms of "or" and "even", which are particles |
 | **front prefixes** | all 294 | none |
 | **auxiliaries** | their place | which roots |
 | **prefixes, suffixes and infixes that make words** | how they join | which ones: they come with the roots |
