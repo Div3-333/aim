@@ -4,7 +4,7 @@ Prints the words that no formula builds. The roots and added pieces are the read
 import re,sys,unicodedata as U
 from functools import lru_cache
 N=lambda s:U.normalize('NFC',s)
-ROOTS=[N(x) for x in 'guk kat rab lod tap gam kan kak tak gutak takat gūk gik gīk kal kas kar kaṣ'.split()]+[N(a+'u'+b) for a in 'k kh g gh ṅ'.split() for b in 'k kh g gh ṅ'.split()]
+ROOTS=[N(x) for x in 'guk kat rab lod tap gam kan kak tak gutak takat gūk gik gīk kal kas kar kaṣ'.split()]+[N(a+'u'+b) for a in 'k kh g gh ṅ'.split() for b in 'k kh g gh ṅ'.split()]+[N('g'+v+'k') for v in 'a ā i ī u ū ĕ e ŏ o r̥ r̥̄ l̥ l̥̄ ai au'.split()]   # k-k with voice, and each vowel a root may hold
 INFIX=[N(x) for x in 'tap kap tapal ata'.split()];PREFIX=['sa','gu'];SUFFIX=['a','ati']
 CONS='k kh g gh c ch j jh t th d dh ṭ ṭh ḍ ḍh p ph b bh ṯ ṯh ḏ ḏh'.split()
 G={'a':'a ā aha āha ahā āhā','i':'i ī ai āi aī āhī','u':'u ū au āu aū āhū','ĕ':'ĕ e ahĕ āhĕ ahe āhe','ŏ':'ŏ o ahŏ āhŏ aho āho','r̥':'r̥ r̥̄ ar ār rā ārā','l̥':'l̥ l̥̄ al āl lā ālā'}
