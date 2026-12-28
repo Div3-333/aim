@@ -422,7 +422,7 @@ Beside a verb, ĕ is about the doer. For another part, say its case first and ad
 
 - **A thing:** the side is a place. **tàk** this, **tàc** that by you, **tàt** that, **tàṭ** which, **tàp** any one; with l̥, **tl̥̀k** here, **tl̥̀ṭ** where.
 - **A clause:** X is always t, one, neuter, and the side is its place in the talk. k: I am about to say it. c: you said it. t: it was said. ṭ: the next clause names it. p: whatever it may be. ṯ: another said it. **tĕ̀t**, from what was said, therefore; **tĕ̀ṭ**, from what comes next, because.
-- **Quoting:** a clause on the other one's side is what another said. So a pronoun in ṯ after the words closes a quotation: *...* **tùṯ**, "...", they say. In c it quotes you: **tùc**. **tùṭ** may open it. Its case is what the quoted words do in the sentence.
+- **Quoting:** **tùṯ** after the words closes a quotation: another said this. **tùc**: you said this. Nothing opens it.
 - **A thing has a place, an event has a time.** So with a clause l̥ is time: *under* is before, bare is at, *fully* is all through, *over* is after, *beyond* is long after.
 - **The other one, near and far:** with ṯ first, the side tells several others apart. **ṯâk** the other one by me, **ṯâc** by you, **ṯât** over there, **ṯâṯ** further still, **ṯâṭ** which other one, **ṯâp** any other.
 - **A plain pronoun is at its own side,** so its consonant comes twice: **kâk** I, **câc** you, **tât** he, **ṭâṭ** who, **pâp** someone.
@@ -743,7 +743,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **potential, can** | *guna* on the object | 8 |
 | **present** | u, u | 8 |
 | **pronoun: I, you, he** | the person's consonant twice, with a case vowel between | 7 |
-| **quotation** (Sanskrit *iti*) | a pronoun in ṯ after the words; one in ṭ may open them | 7 |
+| **quotation** (Sanskrit *iti*) | **tùṯ** after the words | 7 |
 | **question: yes or no; who; which, where** | qa-; qa- with the ṭ row; qa- with a pronoun that ends in ṭ | 9, 6, 7 |
 | **reciprocal, each other** | the reflexive with a real person | 8 |
 | **reflexive** | *adhika*, long vowel, on the object | 8 |

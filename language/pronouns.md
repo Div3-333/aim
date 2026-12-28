@@ -104,19 +104,19 @@ Three steps, always the same:
 3. **A thing has a place, and an event has a time.** So l̥, position, is place for a thing and time for a clause: at it, all through it, under it (not reached yet, before), over it (already passed, after), beyond it (long after).
 
 ### Quoting
-**A clause on the other one's side is what another said. So ṯ marks a quotation** (the founder, 28 December 2026). No new piece is needed:
+**tùṯ after the words closes a quotation: another said this** (the founder, 28 December 2026). It is t (a clause), u (it reaches the words) and ṯ (on the other one's side). If the words are yours, the side is yours: **tùc**.
 
-| | Which side | Its work |
-|---|---|---|
-| **ṭ**, before the words | the next clause names it | may open the quotation |
-| **ṯ**, after the words | another's | closes it: another said this |
-| **c**, after the words | yours | closes it: you said this |
-| **t**, after the words | neither: already said | looks back, and quotes no one |
+**One job each, no overlap** (the founder's condition):
 
-- **Tie:** the vowel says what the quoted words do in the sentence, as with any clause. **tùṯ**, it reaches the words: they are what is said, heard or thought. **tĕ̀ṯ**, it starts from them: going by what was said. **tr̥̄̀ṯ**, in their manner: in those words.
-- **The close is always said.** The opening is only needed when the start is not clear. A quotation in a quotation closes from the inside out.
-- **The words inside are untouched.** They keep the persons, times and front prefixes of the one who said them.
-- **Beside *γu-*, I am told:** *γu-* says how sure the speaker is, in the speaker's own words. ṯ gives the words themselves.
+| | Its only job |
+|---|---|
+| **tùṯ**, after the words | these are another's own words |
+| **tùṭ**, before a clause | the next clause names it: "that ...", in the speaker's words |
+| **tùt** | looks back at what was already said |
+| ***γu-*,** on a verb | how the speaker knows: I am told |
+
+- The words inside keep the persons, times and front prefixes of the one who said them.
+- Nothing opens a quotation.
 - Sanskrit closes a quotation with *iti*, thus, in the same place\*.
 
 **A person inside a clause is not this machine.** That is the ṭ row in the verb ([verbs.md](verbs.md), section 2). ṭ **in the verb** is a thing or person in the clause. ṭ **at the end of a pronoun outside it** is the whole clause.
