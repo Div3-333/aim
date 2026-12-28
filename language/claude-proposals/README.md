@@ -4,6 +4,7 @@
 
 | Page | About |
 |---|---|
+| [similes.md](similes.md) | **newest:** similes in the higher grades of the five noun vowels: *as the sun does*, *more than the sun does* |
 | [general.md](general.md) | reading sutra 1, half a beat, the energies, how to test the language, what each source language brings |
 | [added-sounds.md](added-sounds.md) | meanings for the added sounds (ĭ has none yet) |
 | [shifts.md](shifts.md) | what each shift means, and 100 forms from eight things |

@@ -143,10 +143,13 @@ A form that ends in r or l is said with ă, and the consonant doubles after a lo
 | **more hotly than the deed** | the same, with r̥ | **kantŭtĕ guṅkŭtārră** |
 | **more of a heater than the deed** | the same, with a | **kantŭtĕ guṅkŭtāha** |
 | **hottest** | *ati* | **guṅkŭtāho** |
+| **hottest of all the deeds** | the group in l̥, "in, among" + *ati* | **kantŭdl̥ guṅkŭtāho** |
 
 **Why ĕ:** comparing starts *from* one thing and measures how far the other goes past it.
 
-**Not decided yet:** how to say *as hot as*, and which case names the group in *hottest of all*.
+**The group stands in l̥** (the founder, 28 December 2026): the hottest one stands out *among* them.
+
+**Not decided yet:** how to say *as hot as*. The proposal is [similes.md](claude-proposals/similes.md).
 
 ## 7. Endings on endings: v
 **noun, adjective or adverb + v + ŭ + person**
@@ -201,5 +204,5 @@ A form that ends in r or l is said with ă, and the consonant doubles after a lo
 The second is also 0 with every pitch left out, and with ă heard as a full a. The computer checks that words differ. It cannot check that a meaning feels right.
 
 ## Still open
-- *As ... as*, and the group in *most of all* (section 6).
+- *As ... as* (section 6), and a better use for degree on the five noun vowels: the founder finds "more of a heater" of little use. One proposal answers both: [similes.md](claude-proposals/similes.md).
 - What the shifts of the root's last consonant do in a noun ([shifts.md](shifts.md)).

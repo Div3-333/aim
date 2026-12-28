@@ -348,7 +348,7 @@ One ending says it all: the consonant is the number, the pitch the gender, and t
 | **adhika**, long vowel | less | **guṅkŭtaho** | **guṅkŭtrā** | **guṅkŭtahā** |
 | **ati** | most | **guṅkŭtāho** | **guṅkŭtārā** | **guṅkŭtāhā** |
 
-- **Comparing:** "than" is the case of ĕ, from. *kantŭtĕ guṅkŭtāhŏ*, hotter from the deed, is hotter than the deed. With the long vowel it is less: *kantŭtĕ guṅkŭtaho*.
+- **Comparing:** "than" is the case of ĕ, from. *kantŭtĕ guṅkŭtāhŏ*, hotter from the deed, is hotter than the deed. With the long vowel it is less: *kantŭtĕ guṅkŭtaho*. The group in "hottest of all" stands in l̥, among: *kantŭdl̥ guṅkŭtāho*, the hottest of the deeds.
 - An adjective can agree in number: *guṅkŭdo*, hot, of many. Pitch is optional.
 
 ### An ending on an ending: v
@@ -665,7 +665,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 |---|---|---|
 | **roots** | shape, layers, sets | every real root; what shifting the last consonant means |
 | **sounds** | all 72, and how they meet | the meaning in a root of the gum row, the partners, ĕ and ŏ |
-| **persons, nouns, tenses, voices** | all | how to say *as hot as*, and *hottest of all* |
+| **persons, nouns, tenses, voices** | all | how to say *as hot as*; a better use for degree on the five noun vowels |
 | **front prefixes** | all 294 | none |
 | **auxiliaries** | their place | which roots |
 | **prefixes, suffixes and infixes that make words** | how they join | which ones: they come with the roots |
