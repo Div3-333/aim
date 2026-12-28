@@ -17,7 +17,7 @@
 |---|---|---|
 | **subject** | when, seen from now | who drives the action |
 | **object** | when, seen from that moment | where the action lands |
-| **noun ending** | the case | the case as a quality, and how much of it |
+| **noun ending** | the case | a new word from the case; then fully, over, under, beyond |
 | **extra person** | the case | the same as on a noun (section 5) |
 | **front prefix** | the direction | the force, and to whom |
 
@@ -97,7 +97,7 @@ This grid is not to be learned. Each cell is its row around its column, in the n
 - The flavour of a hollow root says nothing about the root it stands in front of. It belongs to its own place, by rule 1.
 
 ## 6. On a noun
-**Colour is the case. Flavour turns the case into a new noun, an adjective or an adverb, and then says how much.** After v, a noun takes one more ending and the machine starts again. The whole of it is in [nouns.md](nouns.md): cases in section 3, word classes in 4, degree in 5, comparison in 6, and endings on endings in 7.
+**Colour is the case. Flavour turns the case into a new noun, an adjective or an adverb, and then says fully, over, under or beyond.** After v, a noun takes one more ending and the machine starts again. The whole of it is in [nouns.md](nouns.md): cases in section 3, word classes in 4, the higher grades in 5, comparison and likeness in 6, and endings on endings in 7.
 
 ## 7. Tested
 | What | Words | With two readings |

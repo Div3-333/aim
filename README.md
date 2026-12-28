@@ -24,7 +24,7 @@ This page is the whole system in order: sounds, then roots, then nouns, then ver
 
 **The name** is the first word the system makes: **a**, the source, + **i**, the will to create, + **ṁ**, joining = **aiṁ**.
 
-**About the examples.** No real root has been chosen yet. *guk*, "heat", and *kat*, "do", are stand-ins, and so are *tap*, *kap*, *tapal*, *ata*, *sa-*, *-a* and *-ati* as added pieces. "I" and "you" have a gender in Aim, and the English leaves it out.
+**About the examples.** No real root has been chosen yet. *guk*, "heat", *kat*, "do", *rab*, "sun", and *lod*, "iron", are stand-ins, and so are *tap*, *kap*, *tapal*, *ata*, *sa-*, *-a* and *-ati* as added pieces. "I" and "you" have a gender in Aim, and the English leaves it out.
 
 ---
 
@@ -131,7 +131,7 @@ These rules hold everywhere in the language, and most are Sanskrit's.
 |---|---|---|---|---|
 | **in general** | who, or what job | which way | how strongly, and for whom | what the consonant left unsaid |
 | **a person in a verb** | person and number | time | voice | gender; for "the other", number |
-| **a person on a noun** | person and number | case | quality and degree | the same |
+| **a person on a noun** | person and number | case | a new word; then fully, over, under, beyond | the same |
 | **a front prefix** | what the speaker does | the direction | force and respect | none |
 
 This is the heart of Aim. Whoever knows the seven vowels and the grades below knows tense, case, voice, comparison and mood.
@@ -168,12 +168,12 @@ This is the heart of Aim. Whoever knows the seven vowels and the grades below kn
 
 | Grade | Always says | On the subject | On the object | Front prefix | On a noun |
 |---|---|---|---|---|---|
-| **shunya** | plain | does it | it is done to | plain | (only the case) |
-| **guna** | held longer | **wants to** | **can** | softly, please | hot, hotly |
-| **vriddhi** | growth | strongly, again and again | wholly | with force, must | very hot |
-| **adhika**, long a | surplus | **passive** | **middle**: for one's own good | to someone honoured | hotter |
-| **adhika**, long vowel | its mirror | **causative** | **reflexive**: oneself | to someone close | less hot |
-| **ati** | beyond | the next verb has a new subject | for someone else | to or from a god or a king | hottest |
+| **shunya** | plain | does it | it is done to | plain | only the case |
+| **guna** | held longer | **wants to** | **can** | softly, please | a new word: hot, a heater |
+| **vriddhi** | growth | strongly, again and again | wholly | with force, must | **fully**: very hot, heated through |
+| **adhika**, long a | surplus | **passive** | **middle**: for one's own good | to someone honoured | **over**: hotter, above |
+| **adhika**, long vowel | its mirror | **causative** | **reflexive**: oneself | to someone close | **under**: less hot, below |
+| **ati** | beyond | the next verb has a new subject | for someone else | to or from a god or a king | **beyond**: hottest, past |
 
 **Two grades at once.** Use the vowel twice, joined by a glide: y for a i ĕ, w for u ŏ, r for r̥, l for l̥. The first takes in the second: *kū̂wāu-*, I want to be ...ed.
 
@@ -307,7 +307,7 @@ More: [the sutras](language/sutras.md).
 ## 7. The noun
 **root, with a nasal before its last consonant + ŭ + person**
 
-One ending says it all: the consonant is the number, the pitch the gender, and the vowel the case. **The vowel's colour gives the case. Its flavour turns the case into a new word, and says how much.**
+One ending says it all: the consonant is the number, the pitch the gender, and the vowel the case. **The vowel's colour gives the case. Its flavour turns the case into a new word, and then says fully, over, under or beyond.**
 
 | Case | Vowel | *guk*, one, masculine |
 |---|---|---|
@@ -338,18 +338,58 @@ One ending says it all: the consonant is the number, the pitch the gender, and t
 | **ŏ** | of | **guṅkŭto** | **adjective** | hot |
 | **r̥** | with, by | **guṅkŭtr̥̄** | **adverb** | hotly |
 
-**The higher grades say how much,** for all seven. Three of them:
+### Fully, over, under, beyond
+**The four higher grades are four plain words, and the case decides what they measure.**
 
-| Grade | | Adjective, from ŏ | Adverb, from r̥ | Heater, from a |
-|---|---|---|---|---|
-| **guna** | the quality | **guṅkŭto** | **guṅkŭtr̥̄** | **guṅkŭtā** |
-| **vriddhi** | very | **guṅkŭtahŏ** | **guṅkŭtară** | **guṅkŭtaha** |
-| **adhika**, long a | more | **guṅkŭtāhŏ** | **guṅkŭtārră** | **guṅkŭtāha** |
-| **adhika**, long vowel | less | **guṅkŭtaho** | **guṅkŭtrā** | **guṅkŭtahā** |
-| **ati** | most | **guṅkŭtāho** | **guṅkŭtārā** | **guṅkŭtāhā** |
+| Vowel | Case | Measures | *Guna* | *Vriddhi*: **fully** | Long a: **over** | Long vowel: **under** | *Ati*: **beyond** |
+|---|---|---|---|---|---|---|---|
+| **a** | the doer | **power** | a heater | a strong heater | a master heater | a helper, a lesser heater | the supreme heater |
+| **u** | done to | **how far it was done** | a heated thing | heated right through | overheated | underheated, half done | heated past saving |
+| **i** | for | **enough or not** | a thing for heat, fuel | just enough for heat | more than enough | not enough | far past any need |
+| **l̥** | in, on, at | **place** | what lives in heat | all through the heat | above the heat | below the heat | past the heat, on the far side |
+| **ĕ** | from, than | **likeness** | what comes from heat | just as heat | more than heat | less than heat | beyond compare with heat |
+| **ŏ** | of | **quality** | hot | very hot | hotter | less hot | hottest |
+| **r̥** | with | **manner** | hotly | very hotly | more hotly | less hotly | most hotly |
 
-- **Comparing:** "than" is the case of ĕ, from. *kantŭtĕ guṅkŭtāhŏ*, hotter from the deed, is hotter than the deed. With the long vowel it is less: *kantŭtĕ guṅkŭtaho*. The group in "hottest of all" stands in l̥, among: *kantŭdl̥ guṅkŭtāho*, the hottest of the deeds.
-- An adjective can agree in number: *guṅkŭdo*, hot, of many. Pitch is optional.
+| Vowel | *Shunya*: case | *Guna* | Fully | Over | Under | Beyond |
+|---|---|---|---|---|---|---|
+| **a** | guṅkŭta | guṅkŭtā | guṅkŭtaha | guṅkŭtāha | guṅkŭtahā | guṅkŭtāhā |
+| **u** | guṅkŭtu | guṅkŭtū | guṅkŭtau | guṅkŭtāu | guṅkŭtaū | guṅkŭtāhū |
+| **i** | guṅkŭti | guṅkŭtī | guṅkŭtai | guṅkŭtāi | guṅkŭtaī | guṅkŭtāhī |
+| **l̥** | guṅkŭtl̥ | guṅkŭtl̥̄ | guṅkŭtală | guṅkŭtāllă | guṅkŭtlā | guṅkŭtālā |
+| **ĕ** | guṅkŭtĕ | guṅkŭte | guṅkŭtahĕ | guṅkŭtāhĕ | guṅkŭtahe | guṅkŭtāhe |
+| **ŏ** | guṅkŭtŏ | guṅkŭto | guṅkŭtahŏ | guṅkŭtāhŏ | guṅkŭtaho | guṅkŭtāho |
+| **r̥** | guṅkŭtr̥ | guṅkŭtr̥̄ | guṅkŭtară | guṅkŭtārră | guṅkŭtrā | guṅkŭtārā |
+
+- **a, u and i stay nouns,** ŏ an adjective and r̥ an adverb. **l̥ and ĕ** make a noun in *guna* only: higher up they are finer cases, *above the heat*, *just as heat*.
+- **An adjective can agree in number:** *guṅkŭdo*, hot, of many. Pitch is optional.
+
+### Place
+Here *rab* stands in for "sun".
+
+| Where | Grade of l̥ | Example |
+|---|---|---|
+| in, on, at | plain | **rambŭtl̥**, in the sun |
+| all through | fully | **rambŭtală** |
+| above | over | **rambŭtāllă** |
+| below | under | **rambŭtlā** |
+| past, on the far side | beyond | **rambŭtālā** |
+
+### Comparison and likeness
+**Everything is measured from ĕ, "from".** A quality is compared with the grade on the adjective. An action is compared with the grade on ĕ.
+
+| To say | Build | Example |
+|---|---|---|
+| **as hot as the sun** | the sun in ĕ, *fully* + hot | **rambŭtahĕ guṅkŭto** |
+| **hotter than the sun** | the sun in plain ĕ + hot, *over* | **rambŭtĕ guṅkŭtāhŏ** |
+| **less hot than the sun** | the sun in plain ĕ + hot, *under* | **rambŭtĕ guṅkŭtaho** |
+| **hottest of the suns** | the group in l̥, "among" + hot, *beyond* | **rambŭdl̥ guṅkŭtāho** |
+| **he heats her as the sun does** | the sun in ĕ, *fully*, beside a verb | **tûntu̱ṅguk rambŭtahĕ** |
+| **he heats her more than the sun does** | ĕ, *over* | **tûntu̱ṅguk rambŭtāhĕ** |
+| **he heats her less than the sun does** | ĕ, *under* | **tûntu̱ṅguk rambŭtahe** |
+| **he heats her as nothing under the sun does** | ĕ, *beyond* | **tûntu̱ṅguk rambŭtāhe** |
+
+Beside a verb, ĕ is about the doer. For another part, say its case first and add the likeness with v: *londŭtuvŭtahĕ*, as one does to iron (*lod*).
 
 ### An ending on an ending: v
 **noun, adjective or adverb + v + ŭ + person.** Once *guṅkŭtā* is formed it is a noun in its own right, so it can take a person and a case of its own. v means "one more ending follows", and nothing else.
@@ -360,6 +400,7 @@ One ending says it all: the consonant is the number, the pitch the gender, and t
 | **guṅkŭtāvŭkâ** | a heater + kâ | I, the heater |
 | **guṅkŭtovŭtû** | hot + tû | the hot one, done to |
 | **guṅkŭtŏ̂vŭdû** | of the one heat + dû | those (many) of the one heat, done to |
+| **rambŭtahĕvŭtû** | just as the sun + tû | the sun-like one, done to |
 | **guṅkŭtāvŭto** | a heater + to | heater-like |
 | **guṅkŭtāvŭtovŭtû** | heater-like + tû | the heater-like one, done to |
 
@@ -612,12 +653,15 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **case on a case** | v + ŭ + person | 7 |
 | **causative** | *adhika*, long vowel, on the subject | 8 |
 | **comparative; superlative** | *adhika*, long a; *ati*, on ŏ or r̥ | 7 |
+| **comparing actions**: more, less than he does | *adhika* of ĕ | 7 |
 | **completive, wholly** | *vriddhi* on the object | 8 |
 | **conditional, would** | ĕ, ĕ | 8 |
 | **converb, absolutive (having done, while doing)** | h in the person's place | 10 |
 | **dative** | the case of i | 7 |
 | **desiderative, wants to** | *guna* on the subject | 8 |
 | **dubitative, maybe** | ġu- | 9 |
+| **enough; too much; too little** | i on a noun, in *vriddhi*; long a; long vowel | 7 |
+| **equative**, as ... as; **simile** | *vriddhi* of ĕ | 7 |
 | **evidential: saw, expect, am told** | γa-; γi-; γu- | 9 |
 | **exclamative** | aḥ-; r̥ḥ- | 9 |
 | **future; future perfect** | i, i; i, l̥ | 8 |
@@ -654,6 +698,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 | **reflexive** | *adhika*, long vowel, on the object | 8 |
 | **relative, who, which** | the ṭ row | 6 |
 | **subjunctive, shall** | ħa- | 9 |
+| **superessive, subessive**, above, below | *adhika* of l̥, two forms | 7 |
 | **switch reference** | *ati* on the subject | 8 |
 | **tag question** | ql̥- | 9 |
 | **vocative** | ĭ at the end of a noun | 7 |
@@ -665,7 +710,7 @@ For anyone who knows the name in a grammar book and wants to know how Aim does i
 |---|---|---|
 | **roots** | shape, layers, sets | every real root; what shifting the last consonant means |
 | **sounds** | all 72, and how they meet | the meaning in a root of the gum row, the partners, ĕ and ŏ |
-| **persons, nouns, tenses, voices** | all | how to say *as hot as*; a better use for degree on the five noun vowels |
+| **persons, nouns, tenses, voices** | all | none |
 | **front prefixes** | all 294 | none |
 | **auxiliaries** | their place | which roots |
 | **prefixes, suffixes and infixes that make words** | how they join | which ones: they come with the roots |

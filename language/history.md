@@ -138,6 +138,7 @@ What never changed: the four slots, the layer each one changes, and that bliss i
 | only ŏ and r̥ have grades on a noun; the grades of a, i, u, l̥ and ĕ are free | *guna* turns every case into a quality (*guṅkŭtā*, a heater), one rule for all seven | `f664d3a` |
 | an extra person has a case but no grade | its grade works as on a noun, so an adverb can stand in the verb | `f664d3a` |
 | after v comes only a vowel, on any word (*guṅkŭtāvu*, *tâguṅkavu*) | the founder: *guṅkŭtā* is a noun by then, so a new person and case may follow (*guṅkŭtāvŭtû*). They may not on a verb or a participle | `0848b44` |
+| the higher grades of every noun vowel are degree: *guṅkŭtāha*, more of a heater | the founder: that makes little sense on a noun. Fully, over, under and beyond now measure power (a), extent (u), enough (i), place (l̥) and likeness (ĕ). The first idea, all five as similes, was turned down: only one vowel should mean that | `d5611bf` |
 | "flavour" is used for the vowel and for the grade | the founder: **colour** is the vowel, **flavour** is the grade | `f664d3a` |
 | **current** | | see [verbs.md](verbs.md) |
 

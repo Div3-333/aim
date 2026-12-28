@@ -1,8 +1,8 @@
 # Nouns: the whole machine
 
-**The founder's system, decided 28 December 2026.** One root, one ending, and four choices in that ending give every case, number and gender, and then new nouns, adjectives, adverbs, degrees and comparison. Nothing here is a list to learn: each form is read from its parts.
+**The founder's system, decided 28 December 2026.** One root, one ending, and four choices in that ending give every case, number and gender, and then new nouns, adjectives, adverbs, place, likeness, degree and comparison. Nothing here is a list to learn: each form is read from its parts.
 
-*guk* stands in for "heat" and *kat* for "deed". Items marked \* are general knowledge and still need a cited source.
+*guk* stands in for "heat", *kat* for "do", *rab* for "sun" and *lod* for "iron". Items marked \* are general knowledge and still need a cited source.
 
 ## The machine at a glance
 
@@ -12,7 +12,7 @@
 | **2** | add ŭ + a **person** | number and gender | **guṅkŭtâ**, one heat (m.) |
 | **3** | choose the person's vowel, its **colour** | the **case** | **guṅkŭtî**, for the heat |
 | **4** | lengthen that vowel, its **flavour** *guna* | a **new word class** | **guṅkŭtī**, fuel; **guṅkŭto**, hot |
-| **5** | raise the flavour further | **degree and comparison** | **guṅkŭtāhŏ**, hotter |
+| **5** | raise the flavour further: fully, over, under, beyond | **power, extent, enough, place, likeness, degree** | **guṅkŭtāhŏ**, hotter; **guṅkŭtāu**, overheated; **guṅkŭtlā**, below the heat |
 | **6** | add v, and start again at step 2 | a **new noun with its own case** | **guṅkŭtāhŏvŭtû**, the hotter one, done to |
 
 **Colour** is which vowel it is: a, i, u, r̥, l̥, ĕ or ŏ. This is the Semitic shift. **Flavour** is the grade of that vowel. This is ablaut. So:
@@ -106,20 +106,31 @@ A verb has its person in front. A noun has the same person behind.
 - **It is not a participle.** *tâguṅka*, he who heated, is one act at one time. *guṅkŭtā* is what heats by nature. Sanskrit parts *-ta* and *-tr̥* in much the same way\*. Participles belong to the higher register ([verbs.md](verbs.md), section 10).
 - **It is Panini's own way of making words.** He builds derived nouns on the case relations: *tatra bhavah*, found there (in); *tata agatah*, come from there (from); *tasmai hitam*, good for that (for); *tasyedam*, of that (of)\*.
 
-## 5. Flavour, further steps: degree
-**After *guna*, each higher grade keeps the word class and says how much.** The names say it already:
+## 5. Flavour, further steps: fully, over, under, beyond
+**The four higher grades are four plain words.** They mean the same on every vowel (accepted by the founder, 28 December 2026):
 
-| Grade | The name means | It says | Adjective | Adverb | Noun |
-|---|---|---|---|---|---|
-| ***guna*** | quality | the quality | **guṅkŭto**, hot | **guṅkŭtr̥̄**, hotly | **guṅkŭtā**, a heater |
-| ***vriddhi*** | growth | **very** | **guṅkŭtahŏ**, very hot | **guṅkŭtară**, very hotly | **guṅkŭtaha**, a strong heater |
-| ***adhika*,** long a | surplus | **more** | **guṅkŭtāhŏ**, hotter | **guṅkŭtārră**, more hotly | **guṅkŭtāha**, more of a heater |
-| ***adhika*,** long vowel | its mirror | **less** | **guṅkŭtaho**, less hot | **guṅkŭtrā**, less hotly | **guṅkŭtahā**, less of a heater |
-| ***ati*** | beyond | **most** | **guṅkŭtāho**, hottest | **guṅkŭtārā**, most hotly | **guṅkŭtāhā**, the greatest heater |
+| Grade | The name means | In one word |
+|---|---|---|
+| ***vriddhi*** | growth | **fully** |
+| ***adhika*,** long a | surplus | **over** |
+| ***adhika*,** long vowel | its mirror | **under** |
+| ***ati*** | beyond | **beyond** |
 
-**The whole field.** 7 colours x 6 flavours = 42 endings, from 13 things. This is to look at, not to learn:
+**The case decides what is measured.** So each vowel has one operation of its own, and none has to be learned: *over* + *done to* can only be overdone, and *over* + *in* can only be above.
 
-| Colour | *shunya*: case | *guna*: quality | *vriddhi*: very | long a: more | long vowel: less | *ati*: most |
+| Vowel | Case | Measures | *Guna* | *Vriddhi*: **fully** | Long a: **over** | Long vowel: **under** | *Ati*: **beyond** |
+|---|---|---|---|---|---|---|---|
+| **a** | the doer | **power** | a heater | a strong heater | a master heater | a helper, a lesser heater | the supreme heater |
+| **u** | done to | **how far it was done** | a heated thing | heated right through | overheated | underheated, half done | heated past saving |
+| **i** | for | **enough or not** | a thing for heat, fuel | just enough for heat | more than enough | not enough | far past any need |
+| **l̥** | in, on, at | **place** | what lives in heat | all through the heat | above the heat | below the heat | past the heat, on the far side |
+| **ĕ** | from, than | **likeness** | what comes from heat | just as heat | more than heat | less than heat | beyond compare with heat |
+| **ŏ** | of | **quality** | hot | very hot | hotter | less hot | hottest |
+| **r̥** | with | **manner** | hotly | very hotly | more hotly | less hotly | most hotly |
+
+**The forms.** 7 vowels x 6 grades = 42 endings, from 13 things. This is to look at, not to learn:
+
+| Vowel | *Shunya*: case | *Guna* | Fully | Over | Under | Beyond |
 |---|---|---|---|---|---|---|
 | **a** | guṅkŭta | guṅkŭtā | guṅkŭtaha | guṅkŭtāha | guṅkŭtahā | guṅkŭtāhā |
 | **u** | guṅkŭtu | guṅkŭtū | guṅkŭtau | guṅkŭtāu | guṅkŭtaū | guṅkŭtāhū |
@@ -131,25 +142,56 @@ A verb has its person in front. A noun has the same person behind.
 
 A form that ends in r or l is said with ă, and the consonant doubles after a long vowel, as everywhere ([sutras.md](sutras.md)).
 
-**The same flavours do the same kind of work in a verb.** *Vriddhi* is "strongly" there and "very" here. *Adhika* has two mirrored forms in both: passive and causative there, more and less here. *Ati* goes beyond: to someone else there, past all others here.
+### Why each is natural
+- **a, power.** The doer is the source, and a stronger source is a stronger doer.
+- **u, how far it was done.** The verb does this already: *vriddhi* on the object is "wholly", *kûnta̱uṅguk*, I heat her right through. Here the thing itself shows it.
+- **i, enough or not.** i is the aim. A thing can meet its aim, pass it or fall short.
+- **l̥, place.** Plain l̥ is only in, on and at. The grades give the rest (below).
+- **ĕ, likeness.** ĕ is already "than", because measuring starts *from* something (section 6).
+- **ŏ and r̥, quality and manner.** Very, more, less and most are the same four words, said of *hot* and *hotly*.
 
-## 6. Comparison
-**The thing compared takes the grade. The thing it is measured against takes the case of ĕ, "from".** *Hotter from the deed* is hotter than the deed. Sanskrit does this too\*.
+### Place
+*rab* stands in for "sun".
+
+| Where | Grade of l̥ | Example |
+|---|---|---|
+| in, on, at | plain | **rambŭtl̥**, in the sun |
+| all through | fully | **rambŭtală** |
+| above | over | **rambŭtāllă** |
+| below | under | **rambŭtlā** |
+| past, on the far side | beyond | **rambŭtālā** |
+
+### Which word class
+- **a, u and i stay nouns** in every grade: a strong heater, an overheated thing, enough for heat.
+- **ŏ stays an adjective, and r̥ an adverb.**
+- **l̥ and ĕ make a noun in *guna* only.** In the higher grades they are cases again, finer ones: above the heat, just as heat. This is the one uneven place in the machine. It is so because "above the sun" is needed far more often than "a thing above the sun", and v makes the second (section 7): *guṅkŭtālŭvŭtû*, the one above the heat, done to.
+
+## 6. Comparison and likeness
+**Everything is measured from the case of ĕ, "from".** Sanskrit uses this case for "than" too\*.
+
+- **To compare a quality,** the grade is on the adjective or adverb, and the other thing stands in plain ĕ. Only "as ... as" puts the grade on ĕ.
+- **To compare an action,** the grade is on ĕ itself, beside the verb.
 
 | To say | Build | Example |
 |---|---|---|
-| **hotter than the deed** | noun in ĕ + long a | **kantŭtĕ guṅkŭtāhŏ** |
-| **less hot than the deed** | noun in ĕ + long vowel | **kantŭtĕ guṅkŭtaho** |
-| **more hotly than the deed** | the same, with r̥ | **kantŭtĕ guṅkŭtārră** |
-| **more of a heater than the deed** | the same, with a | **kantŭtĕ guṅkŭtāha** |
-| **hottest** | *ati* | **guṅkŭtāho** |
-| **hottest of all the deeds** | the group in l̥, "in, among" + *ati* | **kantŭdl̥ guṅkŭtāho** |
+| **as hot as the sun** | the sun in ĕ, *fully* + hot | **rambŭtahĕ guṅkŭto** |
+| **hotter than the sun** | the sun in plain ĕ + hot, *over* | **rambŭtĕ guṅkŭtāhŏ** |
+| **less hot than the sun** | the sun in plain ĕ + hot, *under* | **rambŭtĕ guṅkŭtaho** |
+| **hottest of the suns** | the group in l̥, "among" + hot, *beyond* | **rambŭdl̥ guṅkŭtāho** |
+| **he heats her as the sun does** | the sun in ĕ, *fully*, beside a verb | **tûntu̱ṅguk rambŭtahĕ** |
+| **he heats her more than the sun does** | ĕ, *over* | **tûntu̱ṅguk rambŭtāhĕ** |
+| **he heats her less than the sun does** | ĕ, *under* | **tûntu̱ṅguk rambŭtahe** |
+| **he heats her as nothing under the sun does** | ĕ, *beyond* | **tûntu̱ṅguk rambŭtāhe** |
 
-**Why ĕ:** comparing starts *from* one thing and measures how far the other goes past it.
+- **Adverbs work the same way:** *rambŭtĕ guṅkŭtārră*, more hotly than the sun.
+- **The group in "most of all" stands in l̥** (the founder, 28 December 2026): the hottest one stands out *among* them.
 
-**The group stands in l̥** (the founder, 28 December 2026): the hottest one stands out *among* them.
+**Which part does the compared thing play?** *I love her more than you* has two meanings in English. Beside a verb, ĕ is about the **doer**: more than you do. For any other part, say its case first and add the likeness with v (section 7). *lod* stands in for "iron":
 
-**Not decided yet:** how to say *as hot as*. The proposal is [noun-grades.md](claude-proposals/noun-grades.md).
+| Example | Meaning |
+|---|---|
+| **tûntu̱ṅguk londŭtahĕ** | he heats her as iron does |
+| **tûntu̱ṅguk londŭtuvŭtahĕ** | he heats her as one heats iron: iron, done to + v + just as |
 
 ## 7. Endings on endings: v
 **noun, adjective or adverb + v + ŭ + person**
@@ -165,13 +207,14 @@ A form that ends in r or l is said with ă, and the consonant doubles after a lo
 | **guṅkŭtovŭtû** | hot + v + ŭ + tû | the hot one (m.), done to |
 | **guṅkŭtāhŏvŭtû** | hotter + v + ŭ + tû | the hotter one (m.), done to |
 | **guṅkŭtŏ̂vŭdû** | of the one heat + v + ŭ + dû | those (m., many) of the one heat, done to |
+| **rambŭtahĕvŭtû** | just as the sun + v + ŭ + tû | the sun-like one (m.), done to |
 | **guṅkŭtāvŭto** | a heater + v + ŭ + to | heater-like: a noun made into an adjective |
 | **guṅkŭtāvŭtovŭtû** | heater-like + v + ŭ + tû | the heater-like one (m.), done to |
 
 - **The last person is the thing the word names.** An earlier one counts what is inside: in *guṅkŭtŏ̂vŭdû* the heat is one, and those who belong to it are many.
 - **The new ending takes in the whole word before it.** In front of a root the first piece takes in the rest, and behind it the last one does. The outside takes in the inside.
 - **It can be repeated without end,** and each turn may change the word class again. In Sanskrit too, a derived noun can be derived again\*.
-- A piece that ends in r or l takes ŭ before v: *guṅkŭtālŭvŭtû*, what lives more in heat, done to.
+- A piece that ends in r or l takes ŭ before v: *guṅkŭtālŭvŭtû*, the one above the heat, done to.
 - *guṅkŭtŏ̂vŭdû* is a case on a case. Old Georgian and Hurrian do this\*.
 
 ### Never on a verb or a participle
@@ -189,7 +232,7 @@ A form that ends in r or l is said with ă, and the consonant doubles after a lo
 
 | guṅk | ŭ | t | āhŏ | v | ŭ | d | î |
 |---|---|---|---|---|---|---|---|
-| heat, with the nasal of an ending | an ending joins | one | of, *adhika*: hotter | one more ending | an ending joins | many | for, masculine |
+| heat, with the nasal of an ending | an ending joins | one | of, *over*: hotter | one more ending | an ending joins | many | for, masculine |
 
 ## 9. Inside a verb
 **An extra person or a hollow root in a verb uses the same colours and flavours as a noun ending:** *kûntu̱ṅgr̥̂ṅkŭṅkat*, I do her with heat; *kûntu̱ṅgr̥̄̂ṅkŭṅkat*, I do her hotly. See [colour-and-flavour.md](colour-and-flavour.md), section 5.
@@ -204,5 +247,4 @@ A form that ends in r or l is said with ă, and the consonant doubles after a lo
 The second is also 0 with every pitch left out, and with ă heard as a full a. The computer checks that words differ. It cannot check that a meaning feels right.
 
 ## Still open
-- *As ... as* (section 6), and a better use for degree on the five noun vowels: the founder finds "more of a heater" of little use. One proposal answers both: [noun-grades.md](claude-proposals/noun-grades.md).
 - What the shifts of the root's last consonant do in a noun ([shifts.md](shifts.md)).
